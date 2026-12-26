@@ -4,7 +4,7 @@ description: "Licencier un salarié en CDI (côté employeur). Méthode professi
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 27/07/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 27/07/2026 et le 26/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Avant de lire ce qui suit
 
@@ -38,8 +38,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Inaptitude non professionnelle : seules dispensent de reclassement les mentions « tout maintien du salarié dans un emploi serait gravement préjudiciable à sa santé » ou « son état de santé fait obstacle à tout reclassement dans un emploi », ou une formule équivalente.
 - Avis avec dispense de reclassement : la lettre énonce l'inaptitude et cette mention.
 - Avis sans dispense de reclassement : l'employeur écrit au salarié les motifs qui empêchent son reclassement.
-- Inaptitude professionnelle : indemnité légale doublée, sans condition d'ancienneté.
-- Inaptitude professionnelle : une indemnité égale au préavis s'ajoute.
+- Inaptitude professionnelle : indemnité légale doublée, sans condition d'ancienneté, plus une indemnité égale au préavis.
 - Inaptitude non professionnelle : préavis non payé, mais compté dans l'ancienneté.
 - Mise à pied conservatoire sans faute grave ou lourde retenue : son salaire est dû, en plus du préavis et de l'indemnité.
 - Mise à pied impayée sans faute grave ou lourde : elle vaut sanction et en interdit une autre pour ces faits.
@@ -52,6 +51,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Aucun représentant du personnel : la convocation mentionne le conseiller du salarié et les adresses de la mairie et de l'inspection du travail.
 - Motif économique : baisse d'activité significative dès un trimestre sous 11 salariés, deux consécutifs de 11 à 49, trois de 50 à 299, quatre dès 300.
 - Temps plein puis partiel, ou l'inverse : indemnité par période, sur le salaire de référence actuel converti à chaque durée.
+- Engagé à temps plein, en congé parental à temps partiel : indemnité et préavis non travaillé sur le salaire à temps plein.
 - CDD poursuivi sans interruption en CDI, apprentissage ou stage de plus de deux mois suivi d'une embauche : la durée compte dans l'ancienneté, 8 mois compris.
 
 ## Ce qui vient de changer
@@ -61,15 +61,15 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 
 ## Les pièges
 - Entretien préalable : il a lieu après cinq jours ouvrables pleins suivant la présentation de la convocation.
-- Cinquième jour ouvrable un samedi : le délai glisse au lundi, entretien prudemment le mardi.
+- Convocation présentée un lundi : le cinquième jour ouvrable tombe un samedi, reporté au lundi inclus ; entretien dès le mardi.
+- Entretien un jeudi ou un vendredi, semaines sans férié : lettre au plus tôt le mardi suivant.
 - Insuffisance professionnelle sans traces d'alertes, d'accompagnement et de formation : licenciement contestable.
 - Faute grave : les congés payés non pris restent dus.
 - Abandon de poste : la présomption de démission, après mise en demeure, est une voie distincte du licenciement.
 - Mise en demeure pour abandon de poste : au moins 15 jours calendaires dès la première présentation, même si le pli n'est pas retiré.
 - Abandon de poste sans mise en demeure : le contrat reste en cours, suspendu et sans salaire.
 - Prime annuelle versée hors des trois derniers mois : un douzième s'ajoute à chacun de ces trois mois.
-- Salarié absent à l'entretien : la procédure peut continuer.
-- Salarié absent à l'entretien : cela ne peut pas lui être reproché.
+- Salarié absent à l'entretien : la procédure peut continuer, sans le lui reprocher.
 
 ## Ce qu'on oublie de lui dire
 - Rupture notifiée : le salarié a 12 mois pour la contester.
@@ -175,7 +175,8 @@ fériés ; le jour de départ ne compte pas) :
    au premier jour ouvrable suivant (R1231-1) ; lecture prudente : l'entretien se tient le jour ouvrable
    qui suit ce dernier jour.
 3. **Lettre de licenciement** **recommandée avec avis de réception**, expédiée au moins **2 jours ouvrables**
-   après l'entretien (L1232-6), motifs précis : elle fixe les limites du litige. Dans les **15 jours** de la
+   après l'entretien (L1232-6), avec le même report (R1231-1) : après un entretien le jeudi ou le vendredi,
+   semaines sans férié, au plus tôt le mardi suivant. Motifs précis : elle fixe les limites du litige. Dans les **15 jours** de la
    notification, l'employeur peut, de lui-même, **préciser les motifs** par la même voie ; le salarié peut
    aussi demander des précisions dans ces 15 jours, l'employeur disposant alors de 15 jours pour répondre
    (L1235-2, R1232-13).
@@ -242,7 +243,9 @@ sans elle, il la demande dès que l'ancienneté de fin de préavis est proche du
   3 ans à temps plein puis 2 ans à mi-temps, salaire de référence à mi-temps 1 000 € (soit 2 000 € à temps
   plein) : (2 000 × 1/4 × 3) + (1 000 × 1/4 × 2) = 2 000 €. Exception donnée par la même page : le
   salarié à temps plein licencié pendant un congé parental à temps partiel est indemnisé sur son salaire
-  à temps plein. L'outil ne fait pas ce calcul par période : il se fait à la main ;
+  à temps plein. S'il a été engagé à temps plein, l'indemnité compensatrice de préavis se calcule aussi sur
+  ce salaire à temps plein (CJUE, 22 octobre 2009, Meerts, C-116/08 ; Cass. soc., 14 avril 2021,
+  n° 19-21.508). L'outil ne fait pas ce calcul par période : il se fait à la main ;
 - **inaptitude d'origine professionnelle** : indemnité spéciale égale au **double** de l'indemnité légale,
   versée **sans condition d'ancienneté** (le seuil de 8 mois ne joue pas), plus une indemnité égale au
   préavis (L1226-14) ; inaptitude non professionnelle : préavis ni exécuté ni
@@ -311,7 +314,7 @@ convocation à l'entretien (mêmes mentions que ci-dessus, **5 jours ouvrables**
 **proposition du contrat de sécurisation professionnelle** à l'entretien (entreprise de moins de 1 000
 salariés ; délai de réflexion de **21 jours calendaires** à compter du lendemain de la remise du document ;
 sans réponse ou refus, le licenciement est notifié ; si le salarié accepte, le contrat est rompu à la fin de ce délai, sans lettre de licenciement, mais le motif économique lui est remis par écrit au plus tard à l'acceptation et la priorité de réembauche lui est aussi indiquée par écrit), lettre de licenciement expédiée au plus tôt **7 jours
-ouvrables après l'entretien** (**15** pour un cadre, L1233-15), avec le motif économique, la mention de la
+ouvrables après l'entretien** (**15** pour un cadre, L1233-15 ; même report, R1231-1), avec le motif économique, la mention de la
 **priorité de réembauche d'un an** (L1233-16, L1233-45) et du CSP si la réponse n'est pas donnée, puis
 **information écrite de l'autorité administrative dans les 8 jours** de l'envoi de la lettre (D1233-3).
 Un licenciement économique « de façade », un poste aussitôt recréé ou un salarié protégé : avocat.

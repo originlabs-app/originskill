@@ -21,7 +21,7 @@ sauf le dimanche et les jours fériés, jour de départ non compté (L1232-4, L1
    (R1231-1), entretien le jour ouvrable suivant ; exposer les motifs, écouter les
    explications, ne rien décider en séance.
 5. **Délai de réflexion** puis **notification** par lettre recommandée, au moins 2 jours
-   ouvrables après l'entretien (L1232-6), recommandée avec avis de réception, avec des motifs précis et
+   ouvrables après l'entretien (L1232-6), même report (R1231-1), recommandée avec avis de réception, avec des motifs précis et
    vérifiables, que l'employeur peut préciser de lui-même dans les 15 jours (R1232-13) ; sanction
    disciplinaire au plus tard un mois après le jour fixé pour l'entretien (L1332-2). Si le dernier
    jour tombe un samedi, un dimanche ou un jour férié ou chômé, reporter au premier jour ouvrable

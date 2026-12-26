@@ -1309,6 +1309,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Service-Public F10485, droit de rétractation du consommateur <https://www.service-public.gouv.fr/particuliers/vosdroits/F10485>, relevée le 25/12/2026
 - Service-Public F175, indemnités journalières après un accident du travail <https://www.service-public.gouv.fr/particuliers/vosdroits/F175>, relevée le 25/12/2026
 - Service-Public F2839, Entretien préalable au licenciement <https://www.service-public.gouv.fr/particuliers/vosdroits/F2839>, relevée le 25/12/2026
+- Service-Public F39809, journée de solidarité <https://www.service-public.gouv.fr/particuliers/vosdroits/F39809>, relevée le 26/12/2026
 - Service-Public, Rupture conventionnelle d'un salarié du secteur privé (F19030) <https://entreprendre.service-public.gouv.fr/vosdroits/F19030>, relevée le 11/12/2026
 
 ## Déposer les comptes annuels au greffe (`depot-comptes-annuels-fr`)
@@ -1672,7 +1673,9 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - BOI-TVA-DED-40-10-10, § 60 : facturation régulière de la TVA <https://bofip.impots.gouv.fr/bofip/1111-PGP.html>, relevée le 25/12/2026
 - BOI-TVA-LIQ-30-20-90-10, travaux dans les logements de plus de deux ans, locaux concernés (version du 09/09/2026) <https://bofip.impots.gouv.fr/bofip/1642-PGP.html>, relevée le 25/12/2026
 - BOI-TVA-LIQ-30-20-90-40, travaux dans les logements de plus de deux ans, modalités d'application (version du 09/09/2026) <https://bofip.impots.gouv.fr/bofip/1742-PGP.html>, relevée le 25/12/2026
+- Banque de France, Virement SEPA <https://www.banque-france.fr/fr/a-votre-service/particuliers/mieux-connaitre-moyens-paiement/virement-sepa>, relevée le 26/12/2026
 - Code des impositions sur les biens et services, art. L. 233-9 (applicable au 1er janvier 2027) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054524566>, relevée le 25/12/2026
+- Code monétaire et financier, D133-2 (heure limite de réception d'un ordre de paiement), traduction anglaise <https://french-business-law.com/rench-legislation-art/article-d133-2-of-the-french-monetary-and-financial-code>, relevée le 26/12/2026
 - Conseil national de l'ordre des experts-comptables <https://www.experts-comptables.fr/>, relevée le 18/07/2026
 - Entreprendre Service-Public - « Documents commerciaux d'une société » (F37371), vérifié le 08/12/2025 <https://entreprendre.service-public.gouv.fr/vosdroits/F37371>, relevée le 11/12/2026
 - Entreprendre Service-Public - « Délais de paiement entre professionnels et pénalités de retard » (F23211), vérifié le 07/08/2026 <https://entreprendre.service-public.gouv.fr/vosdroits/F23211>, relevée le 11/12/2026
@@ -2000,6 +2003,8 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 
 ## Licencier un salarié en CDI (côté employeur) (`licenciement-employeur-fr`)
 
+- CJUE, 22 octobre 2009, Meerts, C-116/08 (congé parental à temps partiel) <https://publications.europa.eu/resource/celex/62008CJ0116>, relevée le 26/12/2026
+- Cass. soc., 14 avril 2021, n° 19-21.508 (texte reproduit par Doctrine) <https://www.doctrine.fr/d/CASS/2021/JURITEXT000043473620>, relevée le 26/12/2026
 - Cass. soc., 18 décembre 2013, n° 12-18.548 (extrait Legisocial) <https://www.legisocial.fr/jurisprudences-sociales/425-quand-une-mise-pied-conservatoire-nest-pas-suivie-dun-licenciement-pour-faute-grave-ou-lourde.html>, relevée le 25/12/2026
 - Code de la sécurité sociale, article L242-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053282401>, relevée le 22/12/2026
 - Code du travail D1233-3 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000022348560>, relevée le 22/12/2026

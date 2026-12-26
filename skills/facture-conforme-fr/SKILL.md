@@ -4,7 +4,7 @@ description: "Vérifier qu'une facture est en règle. Méthode professionnelle f
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/07/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/07/2026 et le 26/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Avant de lire ce qui suit
 
@@ -65,8 +65,8 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Travaux facturés au taux normal faute de certification : une facture rectificative au taux réduit reste possible si le client, de bonne foi, certifie lors du paiement.
 - Réparation ou entretien sous 1 000 EUR TTC à taux réduit : la certification n'est pas exigée, mais le document porte nom et adresse du client, adresse de l'immeuble, nature des travaux et achèvement depuis plus de deux ans.
 - Client professionnel en retard : les pénalités courent dès le lendemain de l'échéance, sans relance.
-- Taux de pénalité choisi par le vendeur : il ne descend pas sous 3 fois le taux légal.
-- Taux de pénalité de référence : c'est celui de la BCE majoré de 10 points.
+- Taux de pénalité : celui de la BCE majoré de 10 points, ou un taux choisi par le vendeur, jamais sous 3 fois le taux légal.
+- Facture entre entreprises, échéance un samedi, un dimanche ou un férié : pas de report d'office ; un virement classique ordonné la veille ouvrée peut arriver après, donc ordre un jour ouvré plus tôt (échéance le dimanche : le jeudi), avant l'heure limite de la banque, ou virement instantané.
 - Facture déjà envoyée : elle se corrige par un avoir ou une facture rectificative, jamais en la modifiant.
 - PDF envoyé par e-mail : ce n'est pas une facture électronique, qui est un fichier structuré transmis par une plateforme agréée.
 - Émetteur pas encore soumis à l'émission électronique : le PDF reste admis jusqu'à sa date d'obligation.
@@ -79,12 +79,10 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Client assujetti facturé sans TVA pour une opération réalisée dès le dépassement du seuil majoré : il reçoit une facture rectificative, acomptes compris.
 - Sortie de franchise : l'entreprise en informe son service des impôts des entreprises, dès l'opération qui entraîne le dépassement si elle sort en cours d'année.
 - Numéro de TVA après la sortie de franchise : il se demande depuis le compte professionnel sur impots.gouv.fr et figure sur les factures.
-- Preneur de travaux autoliquidés : il déclare le montant hors taxes en « Autres opérations imposables ».
-- Preneur qui récupère toute sa TVA : l'effet est nul, car la taxe se déduit.
+- Preneur de travaux autoliquidés : il déclare le montant hors taxes en « Autres opérations imposables » ; effet nul s'il récupère toute sa TVA.
 - Sous-traitant en autoliquidation : il déclare le montant en « Autres opérations non imposables ».
 - Sous-traitant en franchise en base : le preneur n'a rien à reverser.
-- Conservation comptable des factures : dix ans, même quand la durée fiscale est de six ans.
-- Conservation comptable, hors micro-entreprise : le délai part de la clôture de l'exercice, pas de la date de facture.
+- Conservation comptable des factures : dix ans, même quand la durée fiscale est de six ans, depuis la clôture de l'exercice hors micro-entreprise.
 - Facture au mauvais client : l'avoir reprend HT, TVA et TTC en négatif et cite le numéro et la date d'origine.
 - Facture refaite au bon client : elle prend le numéro suivant et la date du jour, jamais l'ancien numéro.
 - Client d'un autre État membre facturé sans TVA : son numéro se vérifie sur VIES avant de facturer.
@@ -127,7 +125,12 @@ date de facture (Entreprendre Service-Public F31808, vérifié le 11/08/2026). P
 commerciale, la mention **RCS suivie de la ville du greffe**, la forme juridique et le capital
 (F37371, vérifié le 08/12/2025, renvoyant à C. com. R123-237). **Pénalités de retard** entre
 professionnels : taux BCE majoré de 10 points, jamais moins de 3 fois le taux légal, dues dès
-le lendemain de l'échéance sans rappel (C. com. L441-10) ; **indemnité forfaitaire de 40 EUR**
+le lendemain de l'échéance sans rappel (C. com. L441-10) ; entre entreprises, une échéance un samedi, un dimanche ou un
+jour férié n'est pas reportée d'office, et la facture est réglée quand l'argent est à la disposition du
+vendeur (L441-9) : un virement classique met jusqu'à un jour ouvré (Banque de France, page mise à jour
+le 15/09/2026), donc pour un dimanche, ordre au plus tard le jeudi, semaine sans férié, avant
+l'heure limite de la banque (après, l'ordre compte comme reçu le jour ouvré suivant, code monétaire et financier, D133-2), ou virement
+instantané ; **indemnité forfaitaire de 40 EUR**
 par facture impayée, hors TVA (D441-5) ; les deux figurent dans les CGV et sur la facture, et
 l'indemnité ne vaut pas contre un particulier (F23211, vérifié le 07/08/2026 ; F31808 ; lus le
 10/10/2026).

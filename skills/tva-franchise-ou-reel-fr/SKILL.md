@@ -202,7 +202,9 @@ franchise cesse ce jour-là.
 
 **Ne pas confondre avec ce qui est taxé ensuite.** L'encaissement dit **quand** le plafond est franchi. La TVA porte alors
 sur les prestations **exécutées** à partir de ce jour : dans l'exemple, les 2 350 € payés le 28/12 pour un travail terminé en
-novembre ne portent pas de TVA ([BOFiP, § 160](https://bofip.impots.gouv.fr/bofip/1079-PGP.html/identifiant=BOI-TVA-DECLA-40-10-20-20260701), lu le 22/12/2026).
+novembre ne portent pas de TVA ([BOFiP, § 160](https://bofip.impots.gouv.fr/bofip/1079-PGP.html/identifiant=BOI-TVA-DECLA-40-10-20-20260701), lu le 22/12/2026). À l'inverse, un acompte reçu
+avant ce jour pour une prestation terminée ce jour-là ou après porte la TVA (§ 170, lu le 26/12/2026) : la fin de la prestation ou
+la livraison décide, ni la facture ni le paiement.
 
 **Ventes et services mêlés.** Il faut tenir les deux conditions : le chiffre d'affaires global sous le plafond des
 ventes, et la part de services sous le plafond des services (le tableau de l'[article 293 B, I](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000052488142) a une colonne
@@ -451,10 +453,10 @@ L'exécution exacte est servie par le connecteur.
 | `tva_franchise_regime` (nom servi : `originskill_tva_franchise_regime`) | À partir du chiffre d'affaires de l'année précédente et de l'année en cours par nature : franchise ou non (plafonds de base et majorés, activité mixte, année de création et prorata), date de bascule (immédiate ou au 1er janvier, date exacte d'un franchissement à partir d'une liste d'opérations), régime d'après (simplifié jusqu'au 31/12/2026, réel normal ensuite, périodicité), dès quand facturer la TVA, mention à retirer et mentions à ajouter, première déclaration et sa date, intérêt chiffré de l'option | Dès qu'il y a un chiffre d'affaires ou une date de début d'activité à examiner |
 
 Entrées : `ca_n_moins_1` et `ca_en_cours` (objets `ventes` et `services`, en euros hors taxes, les deux clés à donner, 0 s'il n'y en a pas : une clé absente
-n'est jamais lue comme 0, le chiffre est refusé et la question est posée ; services : sommes encaissées), `services_encaisses` (true : encaissées ; false : facturées, l'outil demande alors les encaissements), ou `operations_en_cours` (liste de `date` (encaissement d'un service, livraison d'une vente), `montant_ht`, `nature`, `taux_tva` facultatif) ; `date_debut_activite`,
+n'est jamais lue comme 0, le chiffre est refusé et la question est posée ; services : sommes encaissées), `services_encaisses` (true : encaissées ; false : facturées, l'outil demande alors les encaissements), ou `operations_en_cours` (liste de `date` (encaissement d'un service, livraison d'une vente), `montant_ht`, `nature`, `taux_tva` facultatif, `date_execution` : fin de la prestation, à donner sur chaque paiement, acompte compris) ; `date_debut_activite`,
 `activite_saisonniere`, `date_depassement`, `date_reference` (défaut : aujourd'hui) ; `regime_tva`, `option_tva_depuis` (date passée : option en cours, la TVA se facture ; date à venir : option envisagée, effet et engagement comptés depuis cette date), `option_tva_denoncee` (option de plus de deux ans : true si elle est terminée, false si elle court ; régime réel déclaré sans date d'option : true si aucune option ne court),
 `tva_exigible_n_moins_1`, `acquisitions_taxables_n_moins_1`, `ca_annuel_previsionnel` (un objet `{"ventes": nombre, "services": nombre}`, les deux clés, 0 s'il n'y en a pas : un nombre seul est refusé),
-`ca_fin_d_annee_prevu` (même forme : le total prévu de l'année en cours au 31 décembre, ramené à douze mois l'année de création), `factures_sans_tva` (liste de `montant_ht` et `taux_tva` : la TVA à rattraper) ; pour l'option,
+`ca_fin_d_annee_prevu` (même forme : le total prévu de l'année en cours au 31 décembre, ramené à douze mois l'année de création), `factures_sans_tva` (liste de `montant_ht`, `taux_tva` et `date_execution` : la TVA à rattraper, seulement sans `operations_en_cours`) ; pour l'option,
 `investissements_ht`, `achats_ht_annuels`, `taux_tva`, `clientele`. `cas_particulier` (liste parmi `exclusion_293b`, `avocat`, `auteur_artiste`,
 `outre_mer`, `exercice_non_civil`) : à poser dès que l'activité est dans l'un de ces cas, que l'outil ne calcule pas ; il rend alors le calcul de droit
 commun sous une réserve écrite en tête de la réponse, sans le présenter comme une conclusion, et reste à confirmer. Sans cette entrée, `resultat.cas_particuliers_a_verifier`

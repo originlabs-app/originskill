@@ -10,6 +10,11 @@ Une entrée par date de relevé la plus récente.
 - « TVA avec un client de l'Union européenne » : la règle particulière d'un service se vérifie avant de préparer la facture.
 - « Faire financer une formation » : examen payé par le CPF et manqué, qui juge le motif et sur quels justificatifs (décret n° 2026-1250 du 22/12/2026, en vigueur le 27/12/2026).
 - Règles de janvier 2027 dans neuf compétences. Par exemple : une TVA de l'année précédente de 15 000 € pile laisse encore au régime simplifié en 2026 ; un exercice décalé garde ce régime jusqu'à sa clôture ; l'aide exceptionnelle pour un apprenti demande un début de contrat au plus tard le 31/12/2026.
+- « Rendre une facture conforme » et « Calculer un délai » : une facture à payer un samedi, un dimanche ou un jour férié n'est pas reportée d'office ; la date à laquelle donner l'ordre de virement est indiquée.
+- « TVA : franchise ou régime réel » : un acompte reçu avant le dépassement du plafond porte la TVA si la prestation se termine ce jour-là ou après.
+- « Licencier un salarié » : après un entretien un jeudi ou un vendredi, la lettre part au plus tôt le mardi suivant, hors semaine avec un jour férié ; préavis d'un salarié en congé parental à temps partiel calculé sur le temps plein s'il a été engagé ainsi.
+- « Calculer un délai » : un salarié absent le jour de la journée de solidarité n'a pas à la faire un autre jour.
+- Nos tests : second examen en discussion, gain démontré avec Codex, pas avec Claude.
 
 ## 2026-12-25
 

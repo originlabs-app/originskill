@@ -4,7 +4,7 @@ description: "Calculer une date limite et connaître les jours fériés. Méthod
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 04/12/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 04/12/2026 et le 26/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Avant de lire ce qui suit
 
@@ -63,6 +63,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Délai en jours calendaires : les fériés comptent ; seule une échéance qui tombe un férié peut être reportée.
 - Pont accordé par l'entreprise : il ne suspend aucun délai légal, sauf accord ou convention qui le prévoit.
 - Lundi de Pentecôte travaillé (journée de solidarité) : il reste férié, exclu des jours ouvrables et ouvrés.
+- Salarié absent le jour de la journée de solidarité (congé payé, maladie, maternité) : il n'a pas à la faire un autre jour.
 - 1er mai : c'est le seul férié que la loi rend chômé pour tous (L3133-4).
 - Autres fériés : les jours chômés sont fixés par accord d'entreprise ou, à défaut, de branche (L3133-3-1).
 - Fériés en Alsace-Moselle : ils sont tous chômés, sauf métiers exclus comme les professions libérales, l'agriculture ou l'assurance (L3134-1).
@@ -230,7 +231,9 @@ jamais le 3.
   chômés (L3134-13). Pour un délai de procédure, le report vise le jour férié **ou chômé**.
 - **Journée de solidarité.** Le lundi de Pentecôte est souvent la journée de solidarité que
   l'entreprise fait travailler ; il reste un jour férié légal : retiré d'un décompte en jours
-  ouvrables ou ouvrés, compté comme les autres jours dans un délai en jours calendaires.
+  ouvrables ou ouvrés, compté comme les autres jours dans un délai en jours calendaires. Un salarié
+  absent ce jour-là (congé payé, arrêt maladie, congé maternité) n'a pas à faire cette journée un
+  autre jour (Service-Public F39809, vérifié le 11/12/2026, lu le 26/12/2026).
 - **Un délai en mois n'est pas de 30 jours.** Il se compte de quantième à quantième (2 mois depuis
   le 15 juillet finissent le 15 septembre au soir : [Code de procédure civile, 641](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006411002), lu le
   25/12/2026). Sans quantième identique (un mois depuis le 31 janvier), le délai finit le dernier jour du mois.
