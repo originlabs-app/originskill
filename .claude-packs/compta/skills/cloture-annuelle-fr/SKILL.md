@@ -4,7 +4,7 @@ description: "Réussir sa clôture annuelle. Méthode professionnelle française
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 27/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Avant de lire ce qui suit
 
@@ -96,7 +96,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 
 # Réussir sa clôture annuelle
 
-Cette fiche conduit le dirigeant d'une petite société de la fin de l'exercice aux comptes prêts à être arrêtés : quoi vérifier, dans quel ordre, comment calculer chaque écriture de fin d'année, quelles pièces rassembler, et quelles dates courent après la clôture. Elle dit aussi ce qui a changé dans les règles comptables françaises pour les exercices ouverts depuis le 1er janvier 2025. Fiche relue le 18/11/2026.
+Cette fiche conduit le dirigeant d'une petite société de la fin de l'exercice aux comptes prêts à être arrêtés : quoi vérifier, dans quel ordre, comment calculer chaque écriture de fin d'année, quelles pièces rassembler, et quelles dates courent après la clôture. Elle dit aussi ce qui a changé dans les règles comptables françaises pour les exercices ouverts depuis le 1er janvier 2025. Fiche relue le 27/12/2026 pour les règlements comptables et la loi de finances pour 2027.
 
 ## Quand l'utiliser
 
@@ -209,6 +209,8 @@ Les points de départ : le délai de l'IS part de la clôture, celui du dépôt 
 | Produits des ventes (nouvelle section 522) | Règles réparties dans d'autres articles | Étalement linéaire des prestations continues, droits à réduction futurs en produits constatés d'avance (méthode de référence), provision pour droit de retour, remises hors facture au 709. Vaut pour les contrats conclus ou renouvelés après l'entrée en vigueur. Les articles sur le résultat sont renumérotés : 513-4 et 513-5 deviennent 531-4 et 531-5, 515-1 devient 542-1 | Exercices ouverts à compter du 01/01/2027, anticipation possible sur l'exercice en cours au 03/09/2026 | ANC règlement 2026-03 du 06/03/2026, homologué le 12/08/2026, JO du 03/09/2026 (art. 1er et 4) |
 | Crypto-actifs | Section « Jetons émis et détenus » du plan comptable (articles 619-1 et suivants) | Remplacée par une section « Crypto-actifs et assimilés » alignée sur le règlement européen 2023/1114, pour toutes les entreprises | Exercices ouverts à compter du 01/01/2027, anticipation possible sur l'exercice en cours au 03/09/2026 | ANC règlement 2026-01 du 09/01/2026, homologué le 12/08/2026, JO du 03/09/2026 |
 
+**Clôture du 31/12/2026 et loi de finances pour 2027.** Le taux d'impôt à retenir est celui en vigueur à la clôture. La loi, adoptée le 18/12/2026, ne modifie pas l'article 219 du CGI, qui fixe le taux de l'impôt sur les sociétés ; elle n'était pas parue au Journal officiel du 27/12/2026 ([texte adopté n° 413](https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire), lu le 27/12/2026). Son article 55 prolonge d'un an, avec d'autres seuils, une contribution exceptionnelle qui ne vise que les très grandes entreprises : une petite ou moyenne société n'est pas concernée. Ses nouvelles déductions pour investissement (articles 39 decies H et J) visent des biens acquis à partir du 01/01/2027 : ne rien en passer dans les comptes 2026. Exemple : une machine livrée le 20/12/2026 n'y ouvre pas droit, même payée en janvier 2027.
+
 Conséquences pratiques : un logiciel de comptabilité à jour ne propose plus d'écriture de transfert de charges ; une cession de véhicule se passe en 657 et 757 ; la ligne « résultat exceptionnel » de la liasse est vide ou presque pour une petite société, hors provisions réglementées et correction d'erreurs. Si l'expert-comptable demande pourquoi une provision constituée en exceptionnel dans un exercice ancien est reprise en exploitation, la réponse est dans le règlement : à partir de l'exercice d'application, la reprise suit la nouvelle définition sans retraiter l'ancien (commentaire ANC sous l'article 27 du règlement 2022-06). Une société qui a reçu une avance remboursable seulement en cas de succès du projet (avance de l'État ou d'un organisme public) la présente en autres fonds propres à partir de l'exercice ouvert en 2026, pas en dettes.
 
 **Où lire.** Plan comptable général consolidé : anc.gouv.fr, page « Plan comptable général » (version 01/01/2026, page mise à jour le 09/03/2026). Règlements : anc.gouv.fr, rubrique « Règlements de l'ANC ». Un site de formation ou d'éditeur qui commente sans citer l'article ne suffit pas : la règle se lit dans le texte officiel.
@@ -281,6 +283,7 @@ Le calcul est rendu dans la conversation : la fiche ne produit aucun fichier. Si
 ## Ce qui n'est pas relevé
 
 - Taux d'impôt sur les sociétés, acomptes, report des déficits : fiche `is-acomptes-solde-fr`, valeurs à relire sur impots.gouv.fr.
+- Loi de finances pour 2027 : lue dans le texte adopté, à relire après sa parution au Journal officiel.
 - Base du décompte en jours de la première annuité (360 ou 365) : la doctrine dit « en nombre de jours » sans fixer la base ; l'exemple montre les deux résultats.
 - Règles du régime de TVA sur factures non parvenues ou à établir, congés payés (calcul des droits), participation, intéressement, impôts différés, contrats à long terme, opérations en devises, détail des fonds non remboursables (règlement ANC 2024-07, article 315-1) : hors de cette fiche.
 - Quand un expert-comptable devient nécessaire : société en difficulté ou contrôle fiscal en cours, litige important à provisionner, opérations de restructuration, comptes consolidés, plan de comptes ou liasse du régime normal, changement de méthode comptable, correction d'une erreur d'un exercice antérieur.

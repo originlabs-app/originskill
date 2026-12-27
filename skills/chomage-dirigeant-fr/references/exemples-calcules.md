@@ -10,4 +10,4 @@
 
 **Exemple 5. Assurance privée à 900 euros par an, 1 500 euros par mois pendant 12 mois.** Primes de 4 500 euros sur cinq ans (horizon dit), indemnité maximale de 18 000 euros, soit vingt années de primes ; aucun tarif relevé.
 
-**Exemple 6. ARE restante de 400 jours à 60 euros, création le 1er novembre 2026, revenu de 1 500 euros par mois.** ARCE de 14 400 euros bruts en deux versements de 7 200 euros ; maintien de 750 euros par mois ; à 12 mois, ARCE 14 400 euros contre maintien 9 000 euros (règles à reconfirmer : règles des aides à la création non relues en ligne).
+**Exemple 6. ARE restante de 400 jours à 60 euros, création le 1er novembre 2026, revenu de 1 500 euros par mois.** ARCE de 14 400 euros bruts en deux versements de 7 200 euros ; maintien de 780 euros par mois (1 800 - 1 050 = 750 euros, soit 12,5 jours, arrondis à 13 jours payés) ; à 12 mois, ARCE 14 400 euros contre maintien 9 360 euros (à confirmer : date d'entrée en vigueur non relevée pour plusieurs règles).

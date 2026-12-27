@@ -16,7 +16,7 @@
 | Dirigeant du régime général | Dirigeant assimilé salarié : président de SAS ou de SASU, gérant minoritaire ou égalitaire de SARL, directeur général ou président de SA. |
 | Indépendant hors micro | Travailleur indépendant au réel : entreprise individuelle au réel, gérant majoritaire de SARL, gérant associé unique d'EURL. |
 | Plafond de la Sécurité sociale (PASS) | Plafond annuel fixé par arrêté : 48 060 € en 2026, 48 900 € en 2027. Les seuils de l'Acre en sont des parts : 75 % (36 045 € en 2026, 36 675 € en 2027) et 100 %. |
-| Bande d'exonération | Sous 75 % du plafond : 25 % au plus des cotisations concernées ; entre 75 % et 100 % : dégressif ; au plafond et au-delà : nul. |
+| Bande d'exonération | Jusqu'à 75 % du plafond : 25 % des cotisations concernées ; entre 75 % et 100 % : dégressif, calculé sur les cotisations dues pour un revenu de 75 % du plafond ; au plafond et au-delà : nul. |
 | Contrôle effectif | Condition de l'Acre pour une société : détenir assez de capital, seul ou avec ses proches, selon des seuils. |
 | Attestation d'admission à l'Acre | Document de l'Urssaf qui prouve l'admission à l'Acre ; à fournir à France Travail pour l'ARCE. |
 | Différé ARCE | Délai sans indemnisation, appliqué si le créateur reprend ses droits restants après l'échec de l'activité : second versement brut divisé par l'allocation journalière brute. |

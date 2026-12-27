@@ -13,10 +13,10 @@ Hypothèses d'exemple, toutes écrites pour l'exercice 2026, PME au réel, entre
 - Dépenses autres que la sous-traitance : 175 000 + 8 000 + 76 000 = **259 000 EUR**.
 - Sous-traitance à un laboratoire agréé, sans lien de dépendance : 50 000 EUR. Plafond de 3 fois les autres dépenses : 777 000 EUR ; plafond de 10 M EUR : non atteint. Retenue : 50 000 EUR.
 - Assiette brute : 259 000 + 50 000 = **309 000 EUR**.
-- Subvention publique reçue pour ce projet : 30 000 EUR, déduite. Assiette nette : **279 000 EUR**.
+- Subvention publique reçue pour ce projet : 30 000 EUR, déduite. Assiette nette : **279 000 EUR**. Si cette aide était une avance remboursable, chaque somme rendue s'ajouterait à l'assiette de l'année du remboursement.
 - CIR : 279 000 × 30 % = **83 700 EUR**.
 - Avec l'ancien forfait de 43 % : forfait de personnel 75 250 EUR, assiette nette 284 250 EUR, CIR 85 275 EUR. L'écart dû à la baisse du forfait est de 1 575 EUR.
-- Versement : la PME demande le remboursement immédiat sur le 2572-SD ; elle est remboursée de ce qui excède l'IS dû de l'année, en 2027.
+- Versement : la PME inscrit la créance sur le relevé de solde 2572-SD et demande le remboursement immédiat par le formulaire 2573-SD ; elle est remboursée de ce qui excède l'IS dû de l'année, en 2027.
 
 ## Plafond de sous-traitance
 
@@ -40,4 +40,4 @@ CIR 2026 déposé en 2027 : reprise jusqu'au 31/12/2030.
 
 ## Exonération sociale JEI
 
-Plafond annuel par établissement : 5 × 48 060 EUR (plafond annuel de la Sécurité sociale 2026) = 240 300 EUR. Part de salaire exonérée pour un temps plein : 12,31 EUR (Smic horaire du 01/06 au 30/11/2026 ; 12,51 EUR à compter du 01/12/2026, soit 8 538,26 EUR) × 4,5 × 151,67 heures = 8 401,76 EUR par mois (BOSS). Un ingénieur payé 9 000 EUR brut par mois n'est exonéré que sur 8 401,76 EUR ; à mi-temps (75,84 heures payées), la limite tombe à 4 201,16 EUR.
+Plafond annuel par établissement : 5 × 48 060 EUR (plafond annuel de la Sécurité sociale 2026) = 240 300 EUR ; en 2027, 5 × 48 900 EUR = 244 500 EUR. Part de salaire exonérée pour un temps plein : 12,31 EUR (Smic horaire du 01/06 au 30/11/2026 ; 12,51 EUR à compter du 01/12/2026, soit 8 538,26 EUR) × 4,5 × 151,67 heures = 8 401,76 EUR par mois (BOSS). Un ingénieur payé 9 000 EUR brut par mois n'est exonéré que sur 8 401,76 EUR ; à mi-temps (75,84 heures payées), la limite tombe à 4 201,16 EUR.

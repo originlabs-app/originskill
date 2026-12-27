@@ -1,6 +1,6 @@
 # JEI, JEU, JEC, JEII : ordre des vérifications et avantages
 
-Source : BOFiP BOI-BIC-CHAMP-80-20-20-10 et -20 (version du 15/04/2026, lue le 18/11/2026), BOSS rubrique « Jeunes entreprises innovantes » et article 131 de la loi 2003-1311 (lus le 18/11/2026), Service-Public F31188 (vérifié le 01/06/2026), Urssaf (mis à jour le 16/07/2026).
+Source : BOFiP BOI-BIC-CHAMP-80-20-20-10 et -20 (version du 15/04/2026, lue le 22/12/2026), BOSS rubrique « Jeunes entreprises innovantes » et article 131 de la loi 2003-1311 (lus le 22/12/2026 et le 29/11/2026), articles 44 sexies-0 A, 1383 D et 1466 D du CGI (versions applicables au 01/01/2027, lues le 27/12/2026), Service-Public F31188 (vérifié le 01/06/2026), Urssaf (mis à jour le 16/07/2026).
 
 ## Ordre des vérifications
 
@@ -8,7 +8,7 @@ Source : BOFiP BOI-BIC-CHAMP-80-20-20-10 et -20 (version du 15/04/2026, lue le 1
 2. **Âge** : créée à partir du 01/01/2023, moins de 8 ans ; créée avant, moins de 11 ans. Perte définitive l'année de l'anniversaire.
 3. **Capital** : 50 % au moins détenus de façon continue par des personnes physiques ou des entités listées (société elle-même détenue à 50 % par des personnes physiques, structures de recherche, autres JEI, sociétés d'investissement).
 4. **Activité nouvelle** : pas de création dans le cadre d'une concentration, d'une restructuration, d'une extension ou d'une reprise d'activités existantes.
-5. **Condition de recherche** selon la catégorie (voir la fiche). Calcul JEI : dépenses de recherche (natures a à g, au réel, sans plafonds ni forfaits ; fonctionnement au réel ou, par simplification, 75 % et 40 %) divisées par les charges fiscalement déductibles hors pertes de change et charges nettes de cession de valeurs mobilières. Dépenses chez d'autres JEI exclues. Dirigeants d'entreprise individuelle ou de société de personnes : ajout possible du salaire moyen annuel d'un cadre majoré de 1,35 aux deux termes du rapport, dans la limite du résultat attribué.
+5. **Condition de recherche** selon la catégorie (voir la fiche). Calcul JEI : dépenses de recherche (natures a à g et recherche collaborative de l'article 244 quater B bis, au réel, sans plafonds ni forfaits ; fonctionnement au réel ou, par simplification, 75 % et 40 %) divisées par les charges fiscalement déductibles hors pertes de change et charges nettes de cession de valeurs mobilières. Dépenses chez d'autres JEI exclues. Dirigeants d'entreprise individuelle ou de société de personnes : ajout possible du salaire moyen annuel d'un cadre majoré de 1,35 aux deux termes du rapport, dans la limite du résultat attribué.
 
 ## Règle du seuil de recherche
 
@@ -21,14 +21,14 @@ Source : BOFiP BOI-BIC-CHAMP-80-20-20-10 et -20 (version du 15/04/2026, lue le 1
 | --- | --- | --- |
 | Exonération d'impôt sur les bénéfices (100 % puis 50 %) | oui | non |
 | Cotisations patronales (assurances sociales, allocations familiales), jusqu'à la fin de la 7e année suivant la création de l'établissement | oui | oui, sans date limite de création |
-| CFE et taxe foncière (sur délibération), 7 ans | oui | oui, si l'entreprise est créée jusqu'au 31/12/2028 |
+| CFE et taxe foncière (sur délibération), jusqu'à l'année du 7e anniversaire de l'entreprise, dans la limite des aides de minimis | oui, si l'âge le permet encore | oui, si l'entreprise est créée jusqu'au 31/12/2028 |
 | CIR remboursé tout de suite | oui | oui |
 
 Exonération fiscale : exercices bénéficiaires, pas forcément consécutifs ; 12 mois à 100 % puis 12 mois à 50 % ; produits de participations, subventions, produits financiers excédant les frais financiers exclus de l'exonération ; déclaration régulière obligatoire ; option irrévocable en cas de concurrence avec un autre régime (9 mois).
 
 ## Exemple
 
-Société créée le 01/06/2024, clôture au 31/12, 12 salariés, dépenses de recherche de 17 % des charges en 2026 : le seuil de 20 % n'est pas atteint, pas de JEI ni d'exonération sociale pour 2026 (le seuil de 15 % ne s'applique plus). Si elle atteint 22 % en 2027, le statut est apprécié à la clôture 2027 ; aucune exonération d'impôt sur les bénéfices dans les deux cas (création en 2024).
+Société créée le 01/06/2024, clôture au 31/12, 12 salariés, dépenses de recherche de 17 % des charges en 2026 : le seuil de 20 % n'est pas atteint, pas de JEI ni d'exonération sociale pour 2026 (le seuil de 15 % ne s'applique plus). Si elle atteint 22 % en 2027, le statut est apprécié à la clôture 2027 ; aucune exonération d'impôt sur les bénéfices dans les deux cas (création en 2024). CFE et taxe foncière : le 7e anniversaire tombe le 01/06/2031, l'exonération locale cesse donc au plus tard à partir de 2032, même si elle a été demandée tard.
 
 ## Demande d'avis
 

@@ -4,7 +4,7 @@ description: "Être trouvé sur Google : contenu et référencement. Méthode pr
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 25/12/2026 et le 27/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Avant de lire ce qui suit
 
@@ -39,10 +39,11 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 ## Ce qui vient de changer
 - Site en location simple auprès d'une société de financement : rétractation de la location possible aussi sous 14 jours, si elle est signée hors établissement, avec 5 salariés au plus et un objet hors activité principale (Cour de cassation, 10/06/2026, n° 24-22.673, sur un copieur).
 - Première position avec un aperçu IA : taux de clic inférieur de 58 % sur des recherches d'information (Ahrefs, revu le 15/10/2026 ; corrélation, ordinateur, pays non précisé).
+- Réponses IA de Google : le site doit être inclus dans le réglage « IA générative dans la Recherche » de la console (inclus par défaut, à vérifier).
+- Affichages et clics venus des réponses IA : un rapport de la console les donne ; déjà comptés dans les résultats « Web », ne pas additionner.
 - Option « IA » (AEO, GEO) vendue en plus : Google n'exige rien de spécial, ni balisage ni fichier ; ne rien payer sans source qui la justifie.
 - Recherches avec ou sans le nom de l'entreprise : filtre « requêtes de marque » de la console, ouvert à tous les sites éligibles depuis le 11/03/2026.
 - Site à trop peu d'affichages : pas de filtre « requêtes de marque », le tri se fait à la main.
-- Page de Google sur le contenu utile : modifiée le 05/10/2026, à relire.
 
 ## Les pièges
 - « J'arrête de payer ou je téléphone, et c'est annulé » : aucune preuve de rétractation dans le délai.
@@ -99,7 +100,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 
 # Être trouvé sur Google : contenu et référencement
 
-Cette fiche aide à décider quelques pages à écrire, ce qu'il faut régler en local, si une agence vaut son prix, et comment lire des résultats qui portent sur peu de clics. Elle part des demandes réelles des clients et des chiffres de l'entreprise, jamais d'un « volume de recherche » ni d'une position promise. Fiche relue le 18/11/2026.
+Cette fiche aide à décider quelques pages à écrire, ce qu'il faut régler en local, si une agence vaut son prix, et comment lire des résultats qui portent sur peu de clics. Elle part des demandes réelles des clients et des chiffres de l'entreprise, jamais d'un « volume de recherche » ni d'une position promise. Fiche relue le 27/12/2026.
 
 ## Quand l'utiliser
 
@@ -131,19 +132,20 @@ Un fait absent n'entre dans le calcul que comme une hypothèse nommée.
 
 **Le contrôle de réalité d'abord.** Avant toute stratégie, sortir quatre chiffres du passé de l'entreprise : combien de demandes arrivent par mois aujourd'hui depuis Google (le chiffre réel, même petit, fiche d'établissement comprise), combien de signatures en sont issues, la marge d'une signature et la capacité libre. Il n'existe aucun gain attendu connu d'avance.
 
-**Ce que Google dit lui-même, relevé à la source** (pages relues le 18/11/2026, dates en bas de page) :
+**Ce que Google dit lui-même, relevé à la source** (pages relues le 27/12/2026, dates en bas de page) :
 
 - Il n'existe aucune garantie de classement. Google écrit que personne ne peut garantir la première place, et que la publicité ne change rien au classement organique.
 - Pour une petite entreprise locale, Google estime qu'elle peut faire une bonne partie du travail elle-même avec son guide de démarrage. Il recommande, avant de payer, de demander à quel résultat et dans quel délai le prestataire s'attend, comment il le mesure, et, pour un audit, de ne donner qu'un accès en lecture à la console de recherche.
 - Le contenu doit être écrit pour des lecteurs : Google demande d'éviter d'écrire pour un nombre de mots (« nous n'avons pas de nombre de mots préféré »), de produire beaucoup de pages sur des sujets où l'on n'a pas d'expérience, ou de changer les dates pour paraître frais.
 - Pour le local, Google donne trois critères : pertinence, distance, notoriété. La notoriété dépend notamment du nombre d'avis et de liens. On ne peut ni demander ni payer un meilleur classement local. Les gestes à la main du propriétaire : vérifier la fiche, tenir les informations complètes et à jour, répondre aux avis, ajouter des photos.
 - Après un changement, Google annonce de quelques heures à plusieurs mois, et conseille d'attendre quelques semaines avant de juger.
-- Pour les réponses générées (aperçus IA, mode IA), Google dit qu'il n'y a ni exigence technique supplémentaire, ni balisage spécial, ni fichier spécial à ajouter, et que les clics venus de ces pages sont comptés dans la console de recherche, type « Web ».
+- Pour les réponses générées (aperçus IA, mode IA), Google dit qu'il n'y a ni balisage spécial, ni fichier spécial (« llms.txt »), ni découpage du texte à ajouter : le référencement habituel suffit. Deux conditions : la page doit pouvoir s'afficher avec un extrait dans la recherche, et le site doit être **inclus** dans le réglage « IA générative dans la Recherche » de la console (Paramètres), ouvert à tous les sites depuis le 31/08/2026. Il est inclus par défaut : le vérifier, car un site exclu n'a plus ni affichage ni clic dans ces réponses. L'exclusion ne change pas le classement dans les autres résultats.
+- Un rapport de la console, « performances dans l'IA générative », donne depuis le 31/08/2026 les affichages, les clics et le taux de clic venus de ces réponses, par page, pays et appareil. Il ne s'affiche pas si le site y apparaît trop peu ou s'il est exclu. Exemple : 400 affichages et 6 clics sur 28 jours, soit 1,5 % : comparer aux demandes reçues, pas à un taux habituel. Ces affichages et ces clics sont déjà compris dans le rapport habituel des résultats de recherche, type « Web » : ne jamais additionner les deux rapports.
 - La console sépare les requêtes qui contiennent le nom de l'entreprise des autres (filtre « requêtes de marque », annoncé le 20/11/2025, ouvert à tous les sites éligibles le 11/03/2026) ; il n'existe pas pour un site qui a trop peu d'affichages : filtrer alors à la main les requêtes qui contiennent le nom.
 
 **Réponses IA dans Google : les sources ne sont pas d'accord, et cela change où l'on écrit.**
 
-- Google (page Fonctionnalités IA, 10/12/2025) : les aperçus IA ne s'affichent que lorsqu'ils apportent quelque chose et souvent pas ; les clics venus de ces pages sont « de meilleure qualité » (plus de temps passé sur le site).
+- Google (guide sur l'IA générative dans la recherche, 09/12/2026) : ces réponses peuvent amener des personnes « plus enclines à interagir avec votre site » et à y passer du temps. Le guide ne donne aucun chiffre ; il remplace la page de 2025 qui parlait de clics « de meilleure qualité ».
 - Ahrefs (Ryan Law, 04/02/2026, revu le 15/10/2026), « malgré les déclarations de Google » : sur des mots-clés informationnels, la présence d'un aperçu IA va avec un taux de clic de la première position inférieur de 58 % (clics sur ordinateur, décembre 2025, pays non précisé, corrélation).
 - Pew Research Center (Athena Chapekis et Anna Lieb, 22/07/2025 ; 900 adultes américains, mars 2025) : 8 % des visites d'une page de résultats avec résumé IA finissent par un clic sur un résultat, contre 15 % sans résumé ; 1 % cliquent dans le résumé. Les recherches d'un ou deux mots donnent un résumé dans 8 % des cas, celles qui commencent par qui, quoi, quand ou pourquoi dans 60 %.
 - Conséquence pratique : un article qui répond à une question est le plus exposé ; une page trouvée par une recherche courte (« métier + ville », « tarif + service ») l'est moins d'après Pew. Ne jamais prévoir des visites avec un « taux de clic habituel », ni appliquer ces mesures américaines ou de pays non précisé à un autre pays sans le dire : juger sur ses propres demandes, avant et après.
@@ -214,7 +216,7 @@ Un effort de référencement se juge par un test écrit d'avance, avec les chiff
 
 1. Chaque règle ou chiffre vient avec sa **source datée** ; ce qui n'a pas été relu en ligne est donné comme tel (relevé à telle date, texte officiel pas encore relu), jamais comme vérifié.
 2. **Rien d'inventé** : jamais de valeur implicite.
-3. **Prévenir** quand une règle vient de changer : les consignes de Google changent (la page sur le contenu utile a été mise à jour le 05/10/2026).
+3. **Prévenir** quand une règle vient de changer : les consignes de Google changent (guide sur l'IA générative réécrit le 09/12/2026, réglage et rapport de la console ouverts à tous depuis le 31/08/2026).
 
 **Recherche en ligne** : trois faits seulement valent une recherche. (a) Les consignes de Google : à lire sur developers.google.com/search et support.google.com/business, avec leur date « Last updated », jamais sur un blog de vendeur. (b) Le prix public d'une agence ou d'un outil que la personne nomme, sur la page tarifs de l'éditeur. (c) Une étude citée par la personne : ouvrir la page, noter sa date et son échantillon. Ne jamais conclure sur un extrait de résultat de recherche, ni donner une fourchette de « volume de recherche » ou de « taux de clic moyen » tirée d'un article secondaire.
 
@@ -256,7 +258,7 @@ Le calcul est rendu dans la conversation : la fiche ne produit aucun fichier. Un
 - Le prix d'une agence ou d'un outil : à lire sur la page tarifs au moment de la décision, jamais depuis cette fiche.
 - Les publications de vendeurs d'outils et de blogs sur les « facteurs de classement » : non relues ; ce ne sont pas des consignes de Google et elles ne valent pas source.
 - L'étude du Pew est américaine (mars 2025) ; celle d'Ahrefs ne précise pas le pays de ses mots-clés et ne porte que sur des clics sur ordinateur : non transposables telles quelles à une petite entreprise.
-- Les pages officielles ont été relues le 18/11/2026.
+- Les pages officielles ont été relues le 27/12/2026.
 
 ## Annexes
 

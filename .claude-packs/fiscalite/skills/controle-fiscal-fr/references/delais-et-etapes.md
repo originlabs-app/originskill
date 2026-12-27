@@ -1,6 +1,6 @@
 # Délais et étapes d'un contrôle fiscal d'entreprise
 
-Sources : Légifrance (L. 47, L. 47 AA, L. 52, L. 57, L. 57 A, L. 48, L. 59, L. 80 D, L. 257-0 B, L. 277, R*57-1, R*59-1, R*196-1, R*277-1, R277-7), BOFiP BOI-CF-PGR-20-10 (15/11/2023), BOI-CF-PGR-20-30 (20/12/2017), BOI-CF-IOR-10-50-10 (19/05/2021), BOI-CF-IOR-20-10 (21/01/2026), BOI-REC-PREA-10-20 (19/08/2020), impots.gouv.fr (demandes gracieuses, modifiée le 09/10/2026). Lus le 18/11/2026.
+Sources : Légifrance (L. 47, L. 47 AA, L. 52, L. 57, L. 57 A, L. 48, L. 59, L. 80 D, L. 257-0 B, L. 277, R*57-1, R*59-1, R*196-1, R*277-1, R277-7), BOFiP BOI-CF-PGR-20-10 (15/11/2023), BOI-CF-PGR-20-30 (20/12/2017), BOI-CF-IOR-10-50-10 (19/05/2021), BOI-CF-IOR-20-10 (21/01/2026), BOI-REC-PREA-10-20 (19/08/2020), impots.gouv.fr (demandes gracieuses, modifiée le 09/10/2026). Lus le 18/11/2026 ; L. 52, L. 57 A, L. 169, L. 176, L. 47 AA et BOI-CF-IOR-10-50 relus le 27/12/2026 ; pour L. 52 et L. 176, la version de 2026 et celle du 01/01/2027.
 
 ## Table des délais
 
@@ -23,6 +23,17 @@ Sources : Légifrance (L. 47, L. 47 AA, L. 52, L. 57, L. 57 A, L. 48, L. 59, L. 
 | Mise en demeure de payer | 30 jours | Notification de la mise en demeure (pas de lettre de relance après un contrôle) | Paiement | Saisies possibles |
 | Réclamation | Jusqu'au 31 décembre de la 2e année suivante | Mise en recouvrement ou avis de mise en recouvrement | | Irrecevable |
 | Garanties du sursis de paiement (droits contestés au-delà de 4 500 euros) | 15 jours | Réception de l'invitation du comptable (R*277-1) | Offre de garanties | Mesures conservatoires possibles |
+
+## Jusqu'à quand une période reste contrôlable
+
+| Exercice | Impôt sur les bénéfices | TVA |
+| --- | --- | --- |
+| 01/01/2023 au 31/12/2023 | 31/12/2026 | TVA exigible en 2023 : 31/12/2026 |
+| 01/01/2024 au 31/12/2024 | 31/12/2027 | TVA exigible en 2024 : 31/12/2027 |
+| 01/07/2022 au 30/06/2023 | 31/12/2026 | Toute la TVA depuis le 01/07/2022 : 31/12/2026 (L. 176, exercice décalé) |
+| 01/07/2023 au 30/06/2024 | 31/12/2027 | Toute la TVA depuis le 01/07/2023 : 31/12/2027 |
+
+Dates hors exceptions (dix ans, assistance d'un autre État) et sans proposition de rectification reçue avant la fin du délai.
 
 ## Comment compter
 

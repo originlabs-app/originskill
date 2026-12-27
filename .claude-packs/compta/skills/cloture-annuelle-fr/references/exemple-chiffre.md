@@ -1,6 +1,6 @@
 # Exemple chiffré : clôture d'une société à l'IS au 31 décembre 2026
 
-Cas : une société de services avec un petit stock de marchandises, exercice du 01/01/2026 au 31/12/2026 (12 mois). Tous les nombres ont été vérifiés. Les montants sont hors taxes sauf mention ; TVA à 20 % (taux à relire sur impots.gouv.fr avant usage). Les écritures citent les comptes du plan comptable général consolidé au 01/01/2026 (anc.gouv.fr, relu le 18/11/2026).
+Cas : une société de services avec un petit stock de marchandises, exercice du 01/01/2026 au 31/12/2026 (12 mois). Tous les nombres ont été vérifiés. Les montants sont hors taxes sauf mention ; TVA à 20 % (taux à relire sur impots.gouv.fr avant usage). Les écritures citent les comptes du plan comptable général consolidé au 01/01/2026 (anc.gouv.fr, lu le 18/11/2026).
 
 ## 1. Rapprochement bancaire
 

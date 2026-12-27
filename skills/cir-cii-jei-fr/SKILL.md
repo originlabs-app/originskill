@@ -4,7 +4,7 @@ description: "Crédit d'impôt recherche, crédit d'impôt innovation et statut 
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 27/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Avant de lire ce qui suit
 
@@ -99,7 +99,8 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - CIR redressé : crédit repris, plus 0,2 % d'intérêt par mois.
 - CIR redressé, manquement délibéré : majoration de 40 %.
 - CIR redressé, manœuvres frauduleuses : majoration de 80 %.
-- JEI dans une commune qui a délibéré : jusqu'à 7 ans sans CFE ni taxe foncière, sur demande au SIE.
+- JEI dans une commune qui a délibéré : ni CFE ni taxe foncière jusqu'à l'année du 7e anniversaire de l'entreprise, sur demande au SIE.
+- Avance remboursable déduite puis rendue : la somme rendue s'ajoute à l'assiette du CIR de l'année du remboursement.
 - Taxe foncière d'une JEI : demande avant le 1er janvier de la première année concernée.
 - CFE d'une JEI : demande au plus tard le 2e jour ouvré suivant le 1er mai de l'année qui précède la première année concernée.
 
@@ -109,7 +110,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 
 # Crédit d'impôt recherche, crédit d'impôt innovation et statut de jeune entreprise innovante
 
-Cette fiche aide un dirigeant à répondre à trois questions : mon projet relève-t-il de la recherche (CIR), de l'innovation (CII) ou d'aucun des deux ; combien de crédit d'impôt puis-je en attendre ; puis-je prétendre au statut de jeune entreprise innovante (JEI) et à ses exonérations. Elle donne aussi la déclaration, le calendrier, le cumul, la sécurisation et le risque de contrôle. Les règles ont beaucoup bougé en 2025 et 2026 : la section « Les règles qui ont changé » est à lire avant tout chiffre. Fiche relue le 18/11/2026.
+Cette fiche aide un dirigeant à répondre à trois questions : mon projet relève-t-il de la recherche (CIR), de l'innovation (CII) ou d'aucun des deux ; combien de crédit d'impôt puis-je en attendre ; puis-je prétendre au statut de jeune entreprise innovante (JEI) et à ses exonérations. Elle donne aussi la déclaration, le calendrier, le cumul, la sécurisation et le risque de contrôle. Les règles ont beaucoup bougé en 2025 et 2026 : la section « Les règles qui ont changé » est à lire avant tout chiffre. Fiche relue le 27/12/2026 sur les textes applicables au 01/01/2027.
 
 ## Quand l'utiliser
 
@@ -139,7 +140,7 @@ Ni « éligible » ni « JEI » ne se tranche sans le premier fait de la liste.
 
 ## Connaissances du métier
 
-**La réponse courte.** Le CIR rembourse 30 % des dépenses de recherche (5 % au-delà de 100 M EUR) ; le CII rembourse 20 % de dépenses d'innovation plafonnées à 400 000 EUR, soit 80 000 EUR de crédit au plus par an, réservé aux PME. Le statut JEI ne donne plus d'exonération d'impôt sur les bénéfices aux entreprises créées à partir de 2024, mais ouvre l'exonération de cotisations patronales sur les salaires de la recherche, des exonérations locales possibles et le remboursement immédiat du CIR. Sources : article 244 quater B du CGI (Légifrance, lu le 18/11/2026) ; BOFiP BOI-BIC-RICI-10-10-30-10 et BOI-BIC-RICI-10-10-45-20 (lus le 18/11/2026) ; Service-Public F31188 (vérifié le 01/06/2026).
+**La réponse courte.** Le CIR rembourse 30 % des dépenses de recherche (5 % au-delà de 100 M EUR) ; le CII rembourse 20 % de dépenses d'innovation plafonnées à 400 000 EUR, soit 80 000 EUR de crédit au plus par an, réservé aux PME. Le statut JEI ne donne plus d'exonération d'impôt sur les bénéfices aux entreprises créées à partir de 2024, mais ouvre l'exonération de cotisations patronales sur les salaires de la recherche, des exonérations locales possibles et le remboursement immédiat du CIR. Sources : article 244 quater B du CGI (Légifrance, version applicable au 01/01/2027 lue le 27/12/2026) ; BOFiP BOI-BIC-RICI-10-10-30-10 et BOI-BIC-RICI-10-10-45-20 (lus le 18/11/2026) ; Service-Public F31188 (vérifié le 01/06/2026).
 
 ### Recherche (CIR) ou innovation (CII) : les critères
 
@@ -157,16 +158,16 @@ Le CIR porte sur les dépenses de l'année civile (même si l'exercice ne coïnc
 3. **Forfait de fonctionnement** (c) : 75 % des amortissements retenus et **40 %** des dépenses de personnel retenues. Ce forfait remplace les frais réels (loyer, énergie, consommables) : on ne les ajoute pas.
 4. **Sous-traitance de recherche** (d bis, d ter) : uniquement à un organisme ou expert **agréé** par le ministre de la recherche, qui réalise lui-même les travaux (les prestations de sous-sous-traitants non agréés sont écartées). Plafond : 3 fois les autres dépenses éligibles ; 2 M EUR par an avec lien de dépendance, 10 M EUR sans (BOI-BIC-RICI-10-10-20-30 §322 à 325). Une prestation technique ordinaire n'en fait pas partie.
 5. **Normalisation** (g), pour moitié de leur montant.
-6. **À déduire** : subventions publiques et avances remboursables reçues pour ces travaux (III), et honoraires versés à un conseil pour obtenir le crédit, en totalité si calculés en pourcentage du crédit, et pour la part qui dépasse le plus élevé de 15 000 EUR HT ou 5 % des dépenses nettes si forfaitaires (III alinéa 2 ; BOI-BIC-RICI-10-10-30-20).
+6. **À déduire** : subventions publiques et avances remboursables reçues pour ces travaux, et honoraires versés à un conseil pour obtenir le crédit, en totalité si calculés en pourcentage du crédit, et pour la part qui dépasse le plus élevé de 15 000 EUR HT ou 5 % des dépenses nettes si forfaitaires (III ; BOI-BIC-RICI-10-10-30-20). **À rajouter plus tard** : une aide remboursable déduite revient dans l'assiette de l'année où elle est rendue à l'organisme qui l'a versée (III, lu le 27/12/2026). Exemple : avance de 40 000 EUR déduite en 2025, 10 000 EUR rendus en 2027 : l'assiette 2027 augmente de 10 000 EUR, soit 3 000 EUR de CIR à 30 %.
 7. **CII** : amortissements, personnel directement et exclusivement affecté, frais de prise et de maintenance de brevets et de dépôt de dessins et modèles liés au prototype, frais de défense, dépenses confiées à des entreprises **agréées** ; **pas de forfait de fonctionnement** (le 3° du k est abrogé dans le texte en vigueur). Plafond global : 400 000 EUR de dépenses par an, une seule fois quel que soit le nombre de prototypes (k du II).
 
 Calcul pas à pas (CIR) : (1) personnel affecté au prorata du temps ; (2) dotations d'amortissement affectées ; (3) forfait 75 % × amortissements + 40 % × personnel ; (4) sous-traitance agréée après plafonds ; (5) somme, moins subventions et part des honoraires de conseil ; (6) 30 % jusqu'à 100 M EUR, 5 % au-delà. Exemple chiffré : [Exemple chiffré : CIR, CII et ratio JEI](references/exemple-chiffre.md).
 
-### Taux et plafonds en vigueur au 18/11/2026
+### Taux et plafonds en vigueur au 01/01/2027 (lus le 27/12/2026)
 
 | Dispositif | Taux | Plafond ou seuil | Date de valeur | Où le relire |
 | --- | --- | --- | --- | --- |
-| CIR, métropole | 30 % jusqu'à 100 M EUR, 5 % au-delà | 100 M EUR | exercice 2026 | Légifrance, article 244 quater B, I |
+| CIR, métropole | 30 % jusqu'à 100 M EUR, 5 % au-delà | 100 M EUR | dépenses 2026 et 2027 | Légifrance, article 244 quater B, I |
 | CIR, DOM | 50 % puis 5 % | 100 M EUR | idem | idem |
 | CII, métropole | 20 % | 400 000 EUR de dépenses par an (crédit maximal 80 000 EUR) | dépenses depuis le 01/01/2025, jusqu'au 31/12/2027 | idem, I et k du II |
 | CII, DOM / Corse | 60 % / 35 % moyennes entreprises, 40 % petites | 400 000 EUR | idem | idem |
@@ -187,7 +188,7 @@ Conditions cumulatives à la clôture de **chaque** exercice (article 44 sexies-
 
 | Catégorie | Condition de recherche | Précisions |
 | --- | --- | --- |
-| JEI | Dépenses de recherche d'au moins **20 %** des charges fiscalement déductibles | Numérateur : natures a à g du II de l'article 244 quater B, pour leur montant réel et sans les plafonds du CIR ; par simplification, les frais de fonctionnement peuvent être comptés à 75 % des amortissements et 40 % des dépenses de personnel (BOI-BIC-CHAMP-80-20-20-10 §200) ; dénominateur : hors pertes de change et charges nettes de cession de valeurs mobilières ; dépenses chez d'autres JEI exclues |
+| JEI | Dépenses de recherche d'au moins **20 %** des charges fiscalement déductibles | Numérateur : natures a à g du II de l'article 244 quater B et dépenses de recherche collaborative du 1 du A du II de l'article 244 quater B bis, pour leur montant réel et sans les plafonds du CIR ; par simplification, les frais de fonctionnement peuvent être comptés à 75 % des amortissements et 40 % des dépenses de personnel (BOI-BIC-CHAMP-80-20-20-10 §200) ; dénominateur : hors pertes de change et charges nettes de cession de valeurs mobilières ; dépenses chez d'autres JEI exclues |
 | JEU (universitaire) | Valorisation de travaux de recherche, dirigeant ou détenteur de 10 % étudiant, master depuis moins de 5 ans, doctorat ou enseignant-chercheur, convention avec l'établissement | Pas de seuil de dépenses |
 | JEC (croissance) | Dépenses de recherche entre 5 % et 20 % ; effectif au moins doublé et en hausse d'au moins 10 équivalents temps plein par rapport à l'antépénultième exercice ; dépenses de recherche non en baisse | Créée à partir de 2014 ; qualité appréciable pour les exercices clos à compter du 01/06/2024 |
 | JEII (impact) | Dépenses de recherche entre 5 % et 20 % ; entreprise solidaire d'utilité sociale ou société de l'économie sociale et solidaire | Exercices clos du 21/02/2026 au 31/12/2028 (BOI du 15/04/2026) |
@@ -196,7 +197,7 @@ Avantages :
 
 - **Impôt sur les bénéfices** : exonération de 100 % du premier exercice bénéficiaire puis 50 % du suivant, **seulement pour les entreprises créées jusqu'au 31/12/2023** (article 69 de la loi 2023-1322). Pour une entreprise créée en 2024 ou après, il n'y a plus d'exonération d'impôt sur les bénéfices.
 - **Cotisations patronales** d'assurances sociales et d'allocations familiales (taux 2026 au BOSS : maladie 13 %, vieillesse 10,66 %, allocations familiales 5,25 %) sur les rémunérations des salariés (ingénieurs-chercheurs, techniciens, gestionnaires de projet, juristes de la propriété industrielle, testeurs) et mandataires qui consacrent au moins la moitié de leur temps à la R&D (en dessous, il faut prouver que c'est leur activité principale). Elle court jusqu'au dernier jour de la 7e année qui suit celle de la création de l'établissement (établissement créé en 2024 : jusqu'au 31/12/2031), tant que l'entreprise reste JEI ; la loi ne fixe aucune date limite de création (article 131 de la loi 2003-1311, Légifrance, lu le 18/11/2026). Double plafond : seule la part de rémunération inférieure à 4,5 Smic est exonérée (12,31 EUR × 4,5 × heures payées, soit 8 401,76 EUR pour un temps plein de 151,67 heures, valeur au 01/06/2026 ; avec 12,51 EUR à compter du 01/12/2026, la même formule donne 8 538,26 EUR), et l'exonération ne dépasse pas 5 plafonds annuels de la Sécurité sociale par établissement et par an (240 300 EUR en 2026, 244 500 EUR en 2027) (BOSS, rubrique « Jeunes entreprises innovantes », lue le 18/11/2026). Aucune demande à l'Urssaf : on applique l'exonération en DSN (code type de personnel 734 pour JEI et JEII, 735 pour JEC, 402 pour JEU), à condition d'être à jour de ses déclarations et paiements (Urssaf, page mise à jour le 16/07/2026).
-- **Impôts locaux** : exonération possible de taxe foncière et de cotisation foncière des entreprises pendant 7 ans, sur délibération de la commune, pour les entreprises créées jusqu'au 31/12/2028 (articles 1383 D et 1466 D du CGI) ; demande au SIE, la taxe foncière avant le 1er janvier de la première année concernée, la CFE au plus tard le 2e jour ouvré suivant le 1er mai de l'année précédente (Service-Public F31188).
+- **Impôts locaux** : exonération possible de taxe foncière et de cotisation foncière des entreprises, au plus 7 ans, sur délibération de la commune ou de l'intercommunalité, pour les entreprises créées jusqu'au 31/12/2028 (articles 1383 D et 1466 D du CGI, lus le 27/12/2026). Les 7 ans se comptent depuis la **création de l'entreprise**, pas depuis la demande : l'exonération cesse l'année qui suit le 7e anniversaire (société créée le 01/06/2024 : plus d'exonération à partir de 2032), ou plus tôt si une condition n'est plus remplie. Ces exonérations sont des aides de minimis (plafond dans « Cumul et non-cumul ») ; demande au SIE, la taxe foncière avant le 1er janvier de la première année concernée, la CFE au plus tard le 2e jour ouvré suivant le 1er mai de l'année précédente (Service-Public F31188).
 - **CIR** : cumulable, avec remboursement immédiat.
 - **Qualification jamais acquise** : perdre une condition à une clôture fait perdre définitivement l'exonération d'impôt sur les bénéfices (abattement de 50 % l'année de la perte) et les exonérations de CFE et de taxe foncière ; côté social, l'exonération est perdue pour l'année et les suivantes tant que les conditions ne sont pas toutes réunies, et la loi demande, pour la retrouver, un avis de l'administration fiscale (rescrit JEI), exprès ou tacite (article 131, V, de la loi 2003-1311).
 
@@ -205,7 +206,7 @@ Avantages :
 - **CIR et JEI** : cumulables. **CIR et CII** : cumulables sur des dépenses différentes, jamais deux fois la même. Les dépenses du CII ne comptent pas dans le seuil de 100 M EUR du CIR ni dans le ratio de 20 % de la JEI.
 - **JEI et autres régimes d'exonération d'impôt sur les bénéfices** (entreprise nouvelle, zones France ruralités revitalisation, bassins urbains à dynamiser, zones de développement prioritaire, Corse) : exclusifs ; option expresse irrévocable dans les 9 mois du début d'activité ou des 9 premiers mois de l'exercice (BOI-BIC-CHAMP-80-20-20-20 §200 à 230).
 - **Exonération sociale JEI** : pas de cumul, pour le même salarié, avec une aide d'État à l'emploi, une autre exonération de cotisations patronales ou un taux ou une assiette spécifique (Urssaf).
-- **Aides** : subventions publiques déduites de l'assiette ; l'exonération d'impôt de la JEI est plafonnée par le règlement de minimis 2023/2831 (300 000 EUR d'aides de minimis par entreprise unique sur trois ans glissants, article 3, EUR-Lex, lu le 18/11/2026 ; additionner les autres aides de minimis reçues) ; la fraction du CII relève du règlement 651/2014, qui exclut les entreprises en difficulté.
+- **Aides** : subventions publiques déduites de l'assiette ; l'exonération d'impôt sur les bénéfices de la JEI et ses exonérations de CFE et de taxe foncière entrent dans le plafond du règlement de minimis 2023/2831 (300 000 EUR d'aides de minimis par entreprise unique sur trois ans glissants, article 3, lu le 27/12/2026 ; additionner les autres aides de minimis reçues) ; la fraction du CII relève du règlement 651/2014, qui exclut les entreprises en difficulté.
 
 ### Sécuriser
 
@@ -246,7 +247,7 @@ Avantages :
 | Exonérations locales JEI | pour les entreprises créées jusqu'à fin 2025 | prorogées pour les créées **jusqu'au 31/12/2028** | entreprises créées à compter du 01/01/2026 | loi 2026-103, art. 40 ; CGI art. 1383 D en vigueur depuis le 21/02/2026 |
 | Crédit d'impôt recherche collaborative (hors fiche) | échéance 2025 | échéance portée à 2028 | contrats conclus depuis le 01/01/2026 | loi 2026-103, art. 37 |
 
-La loi de finances pour 2026 (loi 2026-103 du 19/02/2026, publiée au Journal officiel du 20/02/2026) **n'a pas modifié** les taux du CIR et du CII ni le forfait de fonctionnement : son article 42 n'ajoute à l'article 244 quater B qu'un renvoi au nouveau régime des quartiers prioritaires (article 44 octies B), et l'article lu le 18/11/2026 donne toujours 30 %, 20 % et 40 %. Le projet de loi de finances pour 2027 (n° 3210, déposé le 01/10/2026) a été adopté définitivement le 18/12/2026 ([texte adopté n° 413](https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire), lu le 27/12/2026) ; ce texte ne modifie pas l'article 244 quater B. La loi n'était pas parue au Journal officiel du 27/12/2026 : vérifier sa parution et relire l'article 244 quater B sur Légifrance avant de conclure pour 2027.
+La loi de finances pour 2026 (loi 2026-103 du 19/02/2026, publiée au Journal officiel du 20/02/2026) **n'a pas modifié** les taux du CIR et du CII ni le forfait de fonctionnement : son article 42 n'ajoute à l'article 244 quater B qu'un renvoi au nouveau régime des quartiers prioritaires (article 44 octies B), et l'article applicable au 01/01/2027, lu le 27/12/2026, donne toujours 30 %, 20 % et 40 %. Le projet de loi de finances pour 2027 (n° 3210, déposé le 01/10/2026) a été adopté définitivement le 18/12/2026 ([texte adopté n° 413](https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire), lu le 27/12/2026) ; ce texte ne modifie ni l'article 244 quater B, ni les articles du statut JEI (44 sexies-0 A, 1383 D et 1466 D). La loi n'était pas parue au Journal officiel du 27/12/2026 : vérifier sa parution et relire l'article 244 quater B sur Légifrance avant de conclure pour 2027.
 
 ## Où chercher (et quoi éviter)
 
@@ -284,7 +285,7 @@ La personne peut ignorer les méthodes, en changer, sauter une étape. Questions
 
 ## Contrat de réponse (3 règles fixes)
 
-1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** (« lu le 18/11/2026 sur ... ») ; ce qui n'a pas été relu dit : « relevé, texte officiel pas encore relu ; à reconfirmer avant d'agir ».
+1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** (« lu le 27/12/2026 sur ... ») ; ce qui n'a pas été relu dit : « relevé, texte officiel pas encore relu ; à reconfirmer avant d'agir ».
 2. **Ne jamais inventer** : dire l'hypothèse retenue faute de fait et ce qui n'est pas relevé ; un fait manquant donne une question, jamais une valeur.
 3. **Prévenir** quand une règle vient de changer, avec sa date d'effet.
 
@@ -318,7 +319,7 @@ La fiche ne produit aucun fichier. Si la personne veut une trame de dossier just
 
 - Plafond de 4,5 Smic : calculé avec le Smic horaire de 12,31 EUR (01/06/2026) puis 12,51 EUR (01/12/2026, décret n° 2026-1082) ; le refaire si le Smic change.
 - Liste des organismes agréés : non relevée ; la lire sur le site du ministère de la recherche, enseignementsup-recherche.gouv.fr avant de déclarer une sous-traitance.
-- Loi de finances pour 2027 : texte adopté lu le 27/12/2026 pour l'article 244 quater B seulement ; elle n'était pas parue au Journal officiel du 27/12/2026.
+- Loi de finances pour 2027 : texte adopté lu le 27/12/2026 pour les articles 244 quater B, 44 sexies-0 A, 1383 D et 1466 D seulement ; elle n'était pas parue au Journal officiel du 27/12/2026.
 - Crédit d'impôt recherche collaborative (CICo) et réduction d'impôt pour souscription au capital d'une JEI : hors périmètre.
 - **Quand un professionnel devient nécessaire** : proposition de rectification ou avis défavorable du ministère de la recherche reçu (délais de 30 jours, comité consultatif) ; sous-traitance de recherche à plusieurs rangs ; groupe de sociétés ; cession de créance ; montants élevés pour lesquels une qualification scientifique doit être défendue. Avant cela, la fiche suffit à cadrer et à documenter.
 

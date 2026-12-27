@@ -71,11 +71,11 @@ Variante par nature d'activité : boutique en ligne, remplacer « signature » p
 
 Exemples : 4 clics puis 9 clics (13 au total) : p = 0,13, on ne conclut pas. 3 puis 10 : p = 0,046, on peut conclure à une hausse, avec prudence (une seule comparaison, un seul sens). Plusieurs comparaisons faites « pour voir » font apparaître des hausses du hasard : en choisir une avant. Un changement de position moyenne sur quelques affichages ne se lit pas : la position moyenne mélange des requêtes différentes (Google la définit comme la position de la première apparition du site).
 
-**Lire une baisse ou une hausse** : étendre à 16 mois et comparer avec la même période de l'an dernier (page de Google sur les baisses de trafic, 10/12/2025) : une saison peut expliquer tout seul le mouvement.
+**Lire une baisse ou une hausse** : étendre à 16 mois et comparer avec la même période de l'an dernier (page de Google sur les baisses de trafic, 10/12/2026) : une saison peut expliquer tout seul le mouvement.
 
 ## Étape 4 : agence ou soi-même
 
-- Demander par écrit : l'indicateur de réussite (demandes et signatures, pas la position), le délai annoncé, ce qu'ils font précisément, la durée d'engagement et la sortie, la propriété du site et des comptes. Pour un audit, ne leur donner qu'un accès en lecture à la console de recherche (page « Do you need an SEO », 05/06/2026).
+- Demander par écrit : l'indicateur de réussite (demandes et signatures, pas la position), le délai annoncé, ce qu'ils font précisément, la durée d'engagement et la sortie, la propriété du site et des comptes. Pour un audit, ne leur donner qu'un accès en lecture à la console de recherche (page « Do you need an SEO », 09/12/2026).
 - Calculer la prestation sur le modèle ci-dessus : signatures nécessaires = coût annuel ÷ marge. Si les visites nécessaires dépassent plusieurs fois ce que le site reçoit en tout, le dire.
 - Refuser : garantie de première place, « relation spéciale avec Google », « soumission » à des milliers de moteurs, mails non sollicités (Google).
 
@@ -83,8 +83,8 @@ Exemples : 4 clics puis 9 clics (13 au total) : p = 0,13, on ne conclut pas. 3 p
 
 | Qui | Position et périmètre | Conséquence |
 | --- | --- | --- |
-| Google (page Fonctionnalités IA, 10/12/2025) | Aucune optimisation spéciale pour les réponses IA ; aperçus IA affichés seulement quand ils apportent quelque chose, souvent pas ; clics venus de ces pages « de meilleure qualité » | Ne pas payer une prestation « IA » distincte sans source officielle |
+| Google (guide sur l'IA générative dans la recherche, 09/12/2026) | Aucune optimisation spéciale pour les réponses IA ; personnes « plus enclines à interagir avec votre site », sans chiffre | Ne pas payer une prestation « IA » distincte sans source officielle ; vérifier que le site est inclus dans le réglage de la console et lire le rapport de l'IA générative, dont les clics sont déjà comptés dans les résultats « Web » |
 | Ahrefs (Ryan Law, 04/02/2026, revu le 15/10/2026) | « Malgré les déclarations de Google » : taux de clic de la première position inférieur de 58 % avec un aperçu IA ; 300 000 mots-clés, moitié avec aperçu IA, moitié informationnels sans ; clics sur ordinateur, décembre 2025 comparé à décembre 2023 ; pays non précisé ; corrélation | Ne pas prévoir de visites depuis un « taux de clic habituel » ; mesurer le sien |
 | Pew (Chapekis et Lieb, 22/07/2025) | 900 adultes américains, navigation de mars 2025 : 8 % des visites avec un clic sur un résultat avec un résumé IA, 15 % sans ; 1 % dans le résumé ; résumé dans 8 % des recherches d'un ou deux mots, 60 % des recherches en question | Les articles qui répondent à des questions sont les plus exposés ; ne pas transposer les États-Unis à son pays sans le dire |
 
-Le désaccord porte sur l'effet des aperçus IA sur les clics : Google parle de la qualité des clics, Ahrefs et Pew mesurent moins de clics. La fiche ne tranche pas : elle fait mesurer les demandes de la personne, avant et après.
+Le désaccord porte sur l'effet des aperçus IA sur les clics : Google parle de visiteurs plus engagés, Ahrefs et Pew mesurent moins de clics. La fiche ne tranche pas : elle fait mesurer les demandes de la personne, avant et après.

@@ -9,8 +9,8 @@
 | Ventes | Ventes de biens, fourniture de logement et ventes à consommer sur place. |
 | Services | Autres prestations de services. |
 | Activité mixte | Ventes et services ensemble : le global reste sous le plafond des ventes et la part de services sous le plafond des services. Un artisan qui réalise des travaux immobiliers en fournissant les matériaux entrant à titre principal dans l'ouvrage est regardé comme ayant une activité mixte (BOFiP BOI-TVA-DECLA-40-10-10, § 170). |
-| Année de création | Année où l'activité commence : les deux plafonds sont ajustés à plafond × jours d'activité / jours de l'année civile (365, ou 366 une année bissextile), et la franchise cesse à la date où le plafond majoré ajusté est dépassé. |
-| Prorata sur 365 jours | Ajustement à la durée d'activité : les plafonds de l'année de création sont multipliés par les jours d'activité et divisés par 365 (366 une année bissextile) ; de façon équivalente, le chiffre d'affaires de l'année de création est ramené à douze mois (× 365 / jours) pour juger l'année suivante. |
+| Année de création | Année où l'activité commence : les deux plafonds sont ajustés à plafond × jours d'activité / 365, et la franchise cesse à la date où le plafond majoré ajusté est dépassé. |
+| Prorata sur 365 jours | Ajustement à la durée d'activité : les plafonds de l'année de création sont multipliés par les jours d'activité et divisés par 365, année bissextile comprise ; de façon équivalente, le chiffre d'affaires de l'année de création est ramené à douze mois (× 365 / jours) pour juger l'année suivante. |
 | Réel simplifié de TVA | Régime d'une déclaration annuelle (CA12) avec deux acomptes, jusqu'au 31/12/2026 ; supprimé au 01/01/2027. À ne pas confondre avec le réel simplifié des bénéfices. |
 | Réel normal | Régime de la déclaration mensuelle ou trimestrielle (CA3). |
 | Mini-réel | Bénéfices au réel simplifié, TVA au réel normal par option. |
@@ -21,5 +21,5 @@
 | SIE | Service des impôts des entreprises, à informer de la sortie de la franchise. |
 | CIBS | Code des impositions sur les biens et services, où la TVA est recodifiée à compter du 01/01/2027 (report du 01/09/2026 par l'ordonnance n° 2026-671) ; la franchise y est reprise aux articles L. 233-3, L. 233-9 et L. 233-10 (lus le 04/10/2026) ; la mention de facture devient « TVA non applicable, article L. 233-3 du Code des impositions sur les biens et services (CIBS) » (impots.gouv.fr, page modifiée le 18/11/2026). |
 | Micro-entreprise | Régime de l'impôt sur le revenu et des cotisations, avec ses propres plafonds ; distinct de la franchise de TVA. |
-| Ramené à douze mois | CA prévu de l'année de création × jours de l'année civile (365, ou 366 une année bissextile) / jours d'activité, comparé au plafond de base : dit si la franchise tient l'an prochain. |
+| Ramené à douze mois | CA prévu de l'année de création × 365 / jours d'activité, comparé au plafond de base : dit si la franchise tient l'an prochain. |
 | TVA à rattraper | TVA due depuis la date de bascule sur des factures émises sans TVA : ajoutée au prix (HT × taux) ou prélevée sur le prix payé (prix × taux / (1 + taux)) ; deux lectures, aucune choisie par l'outil. |

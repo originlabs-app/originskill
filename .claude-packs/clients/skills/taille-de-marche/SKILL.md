@@ -4,7 +4,7 @@ description: "Estimer la taille de son marché. Méthode professionnelle, avec s
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/11/2026 et le 27/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Avant de lire ce qui suit
 
@@ -48,7 +48,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Consentement à prouver : la preuve revient au professionnel.
 - Preuve du consentement : le professionnel la garde au moins trois ans.
 - Professionnels démarchés par téléphone : permis, en rapport avec leur métier, s'ils sont informés de cet usage de leur numéro et peuvent s'y opposer simplement et gratuitement, même pour un fichier acheté.
-- Comptage par code APE : les codes changent au 1er janvier 2027, il ne vaut qu'avec sa nomenclature.
+- Codes APE : nouveaux au 1er janvier 2027, seuls dans les fichiers Sirene dès le 5 ; traduire l'ancien (Insee).
 - Foyers d'une commune : données Insee 2023, parues le 27/08/2026 (Dossier complet).
 - Zone qui ne suit pas les communes : carreaux Insee de 200 mètres, revenus 2021, parus le 16/02/2026 (Filosofi).
 
@@ -142,7 +142,7 @@ Le calcul se fait avec ce que l'on sait ; un fait absent y entre comme une hypot
 
 Détail et table : [Calculs : estimer son marché par le bas, contrôler par le haut, calculer à l'envers](references/calculs-et-exemple.md).
 
-**Les auteurs ne disent pas la même chose** (pages lues le 18/11/2026, détail dans [Auteurs lus (pages ouvertes le 18/11/2026)](references/auteurs.md)) :
+**Les auteurs ne disent pas la même chose** (pages lues entre le 18/11/2026 et le 27/12/2026, détail dans [Auteurs lus (pages ouvertes le 18/11/2026)](references/auteurs.md)) :
 
 - **Le marché d'aujourd'hui est-il le plafond ?** Aswath Damodaran (NYU Stern, blog Musings on Markets, 09/06/2014) chiffre Uber sur le marché existant des taxis et voitures avec chauffeur (100 milliards de dollars) et juge une part de 10 % « à l'extrémité optimiste ». Bill Gurley (investisseur et administrateur d'Uber, Above the Crowd, 11/07/2014) répond que le passé guide mal quand l'offre est nettement différente : elle crée des usages et agrandit le marché. Damodaran (16/07/2014) répond par un tri : tout le possible n'est pas plausible, tout le plausible n'est pas probable ; élargir un marché demande une raison de changer, de vaincre l'habitude et de résister à la riposte des acteurs en place. **Conséquence** : classer chaque segment. Probable : il achète déjà ce service, dans la zone. Plausible : il fait autrement et l'on sait dire sa raison de changer. Possible : il ne le fait pas du tout. Le calcul de base ne compte que le probable ; le plausible n'entre dans le haut de la fourchette qu'avec un geste payant mesuré ; le possible n'entre pas dans le chiffre.
 - **Combien de place laissent les concurrents ?** Damodaran (09/06/2014) plafonne la part d'Uber à cause de la réglementation et des concurrents qui copient ; Gurley répond que les effets de réseau (attente plus courte, couverture plus large, chauffeurs plus souvent en course) font qu'une part prise aide à en prendre d'autres ; Damodaran (16/07/2014) juge ces effets locaux, ville par ville. En 2019 (29/12/2019), il ajoute qu'un grand marché attire les acteurs les plus sûrs d'eux (Uber annonçait plus de 6 000 milliards de dollars de marché) et vérifie en additionnant le chiffre d'affaires que chaque acteur suppose, pour le comparer au marché. **Conséquence** : additionner ce que tous les acteurs de la zone vendent ou peuvent produire, soi compris, et comparer à la demande calculée par le bas ; si la somme la dépasse, quelqu'un restera vide et la part d'un nouvel entrant se prend sur les autres. Ne viser une part supérieure aux parts égales que si l'avantage grandit avec la taille dans la zone même (une tournée plus dense, par exemple).
@@ -170,7 +170,7 @@ Détail et table : [Calculs : estimer son marché par le bas, contrôler par le 
 - **Compter les « intéressés » comme des clients** → seul un geste coûteux (acompte, précommande, contrat signé) compte, avec son nombre de contacts.
 - **Conclure sur peu de contacts** → 2 ventes sur 20 contacts ne disent pas 10 % mais « entre 2,8 % et 30,1 % » (table de l'annexe).
 - **Mélanger hors taxes et toutes taxes comprises** → un marché se calcule en hors taxes ; dire toute conversion faite.
-- **Une donnée officielle ancienne ou en révision** → relever l'année de référence et le statut de la page (la page américaine « County Business Patterns » se dit elle-même « no longer current » le 18/11/2026).
+- **Une donnée officielle ancienne ou en révision** → relever l'année de référence et le statut de la page (la page américaine « County Business Patterns » se dit elle-même « no longer current » le 27/12/2026).
 
 ## Blocs par nature d'activité
 
@@ -207,13 +207,13 @@ Seuls trois faits se cherchent en ligne ; tout le reste (capacité, segments, pa
 
 1. **La population cible de la zone** : foyers (on dit « ménages » dans la statistique) pour un achat de particulier, emplois pour un commerce du midi, entreprises par code d'activité et tranche d'effectif pour une vente aux entreprises.
 2. **Les concurrents en place** : leur nombre dans la zone, dans un registre ou une base officielle, puis les prix publics de ceux que le dirigeant a nommés, sur leur site, avec la date.
-3. **La demande déjà servie** : les comptes publiés des concurrents en société. En France, une petite société peut garder son compte de résultat confidentiel (article L232-25 du code de commerce, fiche du greffe de Paris) et un entrepreneur individuel ne dépose pas de comptes ; en Belgique, l'application Consult de la Banque nationale donne les comptes déposés depuis 1999. Si le chiffre d'affaires n'y figure pas, ne pas l'extrapoler.
+3. **La demande déjà servie** : les comptes publiés des concurrents en société. En France, une petite société peut garder son compte de résultat confidentiel (article L232-25 du code de commerce, fiche du greffe de Paris) et un entrepreneur individuel ne dépose pas de comptes ; en Belgique, l'application Consult de la Banque nationale donne les comptes déposés depuis avril 1978. Si le chiffre d'affaires n'y figure pas, ne pas l'extrapoler.
 
-Où chercher (organismes vérifiés le 18/11/2026) :
+Où chercher (organismes vérifiés entre le 18/11/2026 et le 27/12/2026) :
 
 | Pays | Foyers, emplois | Entreprises et concurrents |
 | --- | --- | --- |
-| France | Insee, « Dossier complet » de la commune (ménages selon leur composition, données 2023, paru le 27/08/2026) ; pour une zone qui ne suit pas les communes, les données carroyées Filosofi (carreaux de 200 mètres, revenus 2021, paru le 16/02/2026), en additionnant les carreaux de la zone | Concurrents de proximité : Insee, base permanente des équipements (235 types d'équipements, commerces et services aux particuliers compris, par commune, édition 2025). Vente aux entreprises : base Sirene de l'Insee sur data.gouv.fr (unités légales et établissements, code d'activité APE, tranche d'effectifs ; mise à jour du 05/11/2026). Les codes APE changent au 1er janvier 2027 : dire la nomenclature du comptage |
+| France | Insee, « Dossier complet » de la commune (ménages selon leur composition, données 2023, paru le 27/08/2026) ; pour une zone qui ne suit pas les communes, les données carroyées Filosofi (carreaux de 200 mètres, revenus 2021, paru le 16/02/2026), en additionnant les carreaux de la zone | Concurrents de proximité : Insee, base permanente des équipements (235 types d'équipements, commerces et services aux particuliers compris, par commune, édition 2025). Vente aux entreprises : base Sirene de l'Insee sur data.gouv.fr (unités légales et établissements, code d'activité APE, tranche d'effectifs ; mise à jour du 02/12/2026). Les codes APE changent au 1er janvier 2027, et les fichiers n'affichent plus que les nouveaux codes à partir du 5 janvier 2027 : traduire l'ancien code avec la table de passage de l'Insee avant de compter, et dire la nomenclature utilisée. Les fichiers du 1er janvier, avec les deux codes, restent en ligne jusqu'au 31 mars 2027 |
 | Belgique | Statbel, page « Ménages » : fichier « Nombre de ménages par commune selon le type » (situation au 01/01/2025, page du 12/06/2025) | Banque-Carrefour des Entreprises, « Public Search » : recherche par code d'activité Nacebel 2025 et par commune ou code postal, unités d'établissement actives |
 | Suisse | Office fédéral de la statistique, ménages privés par commune et taille du ménage (tableau 2010-2020 lu le 29/11/2026 ; une version plus récente existe, à prendre) | Office fédéral de la statistique, STATENT : établissements et emplois par branche NOGA (page lue en partie) |
 | Canada | Statistique Canada, Profil du recensement de 2021, à chercher par localité ou code postal (mis à jour le 15/11/2023) | Statistique Canada, Registre des entreprises, tableau 33-10-1097-01 (décembre 2025, diffusé le 13/02/2026) : entreprises avec employés par tranche d'effectifs et code SCIAN, par région métropolitaine et subdivision de recensement ; le numéro du tableau change à chaque semestre, prendre le plus récent |

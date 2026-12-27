@@ -14,3 +14,4 @@ Une question n'est posée que si la réponse change le résultat, jamais en têt
 | Part de recherche | « Quel est le total de vos charges déductibles et quelle part concerne la recherche ? » | Seuil de 20 % de la JEI |
 | Régime d'impôt | « Êtes-vous à l'impôt sur les sociétés ou à l'impôt sur le revenu, et quelle est votre date de clôture ? » | Date et formulaire |
 | Subventions et conseil | « Avez-vous reçu des subventions ou payé un cabinet à la commission ? » | Déductions de l'assiette |
+| Avance remboursée | « Avez-vous rendu cette année une avance remboursable déduite auparavant ? » | Somme rendue à rajouter à l'assiette de l'année |

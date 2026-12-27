@@ -114,7 +114,7 @@ Fiche mise à jour le 29/11/2026.
 - Un dirigeant veut savoir combien d'argent sortir le premier jour dans chaque option.
 
 Quand **ne pas** l'utiliser : le plan d'amortissement détaillé d'un achat, charge ou immobilisation (fiche `amortir-un-achat-fr`) ; la trésorerie mois par mois (fiche `tresorerie-12-mois-fr`) ; le dossier de prêt bancaire (pas encore de fiche) ;
-un entrepreneur individuel ou une société à l'impôt sur le revenu (coûts avant impôt seulement) ; l'immobilier (crédit-bail immobilier, bail commercial).
+un entrepreneur individuel ou une société à l'impôt sur le revenu (coûts avant impôt seulement) ; l'immobilier (murs, crédit-bail immobilier, bail commercial) : l'outil donne alors l'argent sorti sans désigner d'option, car les frais de notaire, la taxe foncière et la valeur à la fin n'y sont pas ; montants hors taxes tant que la TVA de la vente et celle du bail ne sont pas connues.
 
 Pour le besoin de trésorerie de l'activité, préférer `bfr-besoin-fonds-roulement-fr`. Pour un véhicule plafonné (tourisme et certains utilitaires), voir les limites dans la fiche.
 
@@ -128,7 +128,7 @@ Dans le calcul, chaque fait absent est remplacé par une hypothèse, qui peut ch
 | **Pour un crédit : le taux, la durée, l'apport, les frais de dossier, l'assurance** | Ils donnent l'échéance constante et les intérêts payés. |
 | **Pour un crédit-bail : le loyer, la durée, le premier loyer majoré, le prix de l'option d'achat, la levée de l'option** | Les loyers sont déductibles ; si l'option est levée, le bien entre à l'actif et s'amortit. |
 | **Pour une location longue durée : le loyer, la durée, l'entretien inclus ou non** | Un loyer qui inclut l'entretien doit être comparé à un achat avec l'entretien compté. |
-| **La valeur de revente à la fin de l'usage** | Elle réduit le coût de l'achat ; sans elle le bien est supposé sans valeur et l'achat paraît plus cher. |
+| **La valeur de revente à la fin de l'usage** | Elle réduit le coût de l'achat ; sans elle le bien est supposé sans valeur et l'achat paraît plus cher : ne pas conclure que la location gagne avant de l'avoir demandée. |
 | **L'impôt de l'entreprise et la durée d'amortissement usuelle du bien** | Sans eux, les coûts sont donnés avant impôt. L'économie d'impôt dépend des loyers, des intérêts et de l'amortissement. |
 | **La TVA est-elle récupérable ?** | Sinon elle devient un coût et tous les montants se comptent toutes taxes comprises. |
 | **Quel véhicule exactement ?** | Ne jamais présumer : demander le genre et la catégorie inscrits sur la carte grise et, pour une voiture, son taux d'émission de dioxyde de carbone. Voiture particulière, mais aussi certains utilitaires : loyers et amortissements plafonnés (voir « Véhicule »). Tant que cette réponse manque, les deux cas se chiffrent, sans en choisir un. |
@@ -250,7 +250,7 @@ L'exécution exacte est servie par le connecteur, avec le service de calcul du f
 | --- | --- | --- |
 | `acheter_ou_louer_comparer` (nom servi : `originskill_acheter_ou_louer_comparer`) | Comparer l'achat comptant, le crédit, le crédit-bail et la location longue durée : sortie d'argent du premier jour, coût net avant et après impôt, coût actualisé, coût par mois d'usage, classement | Dès que deux options chiffrées sont données |
 
-Entrées de `acheter_ou_louer_comparer` : `prix_bien_ht_eur`, `duree_utilisation_mois`, `tva_recuperable`, `taux_tva_pct`, `valeur_revente_ht_eur`, `entretien_annuel_ht_eur`, `duree_amortissement_ans`, `impot`, `taux_is_pct`, `taux_actualisation_annuel_pct`, `credit_taux_annuel_pct`, `credit_duree_mois`, `apport_eur`,
+Entrées de `acheter_ou_louer_comparer` : `prix_bien_ht_eur`, `duree_utilisation_mois`, `tva_recuperable`, `taux_tva_pct`, `valeur_revente_ht_eur`, `bien_immobilier` (vrai pour des murs), `entretien_annuel_ht_eur`, `duree_amortissement_ans`, `impot`, `taux_is_pct`, `taux_actualisation_annuel_pct`, `credit_taux_annuel_pct`, `credit_duree_mois`, `apport_eur`,
 `credit_frais_dossier_eur`, `credit_assurance_mensuelle_eur`, `cb_loyer_mensuel_ht_eur`, `cb_duree_mois`, `cb_premier_loyer_ht_eur`, `cb_option_achat_ht_eur`, `cb_frais_dossier_eur`, `cb_lever_l_option`, `lld_loyer_mensuel_ht_eur`, `lld_duree_mois`, `lld_inclut_entretien`, `vehicule_de_tourisme`, `date_reference`.
 Les montants s'écrivent comme la personne les donne (« 30 000 € »). Une entrée non comprise est dite dans `manquant`, jamais ignorée en silence.
 

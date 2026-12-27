@@ -98,7 +98,7 @@ Fiche relue le 03/10/2026 ; les articles cités ont été lus sur Légifrance à
 - **Un montant** est le brut dû au salarié ; la déduction patronale baisse les cotisations de l'employeur, jamais le salaire. La réduction salariale, la déduction patronale et l'exonération d'impôt se déterminent en tenant compte des heures déjà payées dans l'année.
 - **Comité social et économique** : il n'existe pas partout (il n'est obligatoire qu'à partir de onze salariés pendant douze mois consécutifs, apprentis non comptés ; L2311-2 et L1111-3, lus le 25/12/2026).
 - **Au-delà de 48 heures** : seules les dérogations prévues par le Code du travail le permettent (L3121-20), pas la convention collective seule ; leur régime n'est pas relevé ici.
-- **Non relevé ici** (sans valeur inventée) : forfaits en jours ou en heures, aménagement sur plusieurs semaines, durée quotidienne et repos, règles d'une convention collective.
+- **Non relevé ici** (sans valeur inventée) : forfaits en jours ou en heures, calcul d'un temps de travail réparti sur plusieurs semaines, durée quotidienne et repos, règles d'une convention collective.
 
 ## Quand l'utiliser
 
@@ -117,7 +117,7 @@ Ces faits changent le résultat.
 
 | Fait | Pourquoi il compte |
 | --- | --- |
-| **Les heures de chaque semaine** (lundi au dimanche) | Les heures supplémentaires se décomptent par semaine (L3121-29), pas sur le mois en bloc ; un aménagement du temps de travail sur plusieurs semaines (accord collectif, ou décision de l'employeur dans des limites légales) change la période de décompte : il n'est pas relevé ici et se lit dans l'accord ou à la source officielle. |
+| **Les heures de chaque semaine** (lundi au dimanche) | Les heures supplémentaires se décomptent par semaine (L3121-29), pas sur le mois en bloc ; un aménagement du temps de travail sur plusieurs semaines (accord collectif, ou décision de l'employeur dans des limites légales) change la période de décompte (voir plus bas) ; les limites propres à un accord se lisent dans l'accord. |
 | **Le taux horaire brut** | Il donne le montant ; sans lui, les heures sont découpées mais aucun montant n'est calculé. |
 | **La durée du contrat** | Au-dessous de 35 heures, les heures au-delà du contrat sont des heures complémentaires, pas des heures supplémentaires. |
 | **L'accord applicable** (entreprise ou branche) | Il peut fixer des majorations différentes (au moins 10 %), un autre contingent, une limite à un tiers pour les heures complémentaires. Pour cette limite, c'est l'accord d'entreprise ou d'établissement, ou à défaut l'accord de branche étendu ; le taux de majoration des heures complémentaires ne vient que d'un accord de branche étendu. |
@@ -167,7 +167,7 @@ un accord peut fixer un autre taux, jamais en dessous de 10 %. Pour un temps par
 
 ## Pièges fréquents
 
-- **Compter les heures sur le mois.** Les heures supplémentaires se décomptent par semaine (L3121-29) ; 160 heures dans un mois ne disent pas combien sont supplémentaires. Seul un aménagement du temps de travail sur plusieurs semaines change la période (non relevé ici).
+- **Compter les heures sur le mois.** Les heures supplémentaires se décomptent par semaine (L3121-29) ; 160 heures dans un mois ne disent pas combien sont supplémentaires. Seul un temps de travail réparti sur plusieurs semaines change la période : les heures supplémentaires se comptent alors à la fin, au-delà de 35 heures en moyenne ou de 1 607 heures sur l'année (L3121-41, lu le 27/12/2026). Sans accord, celles au-delà de 39 heures dans une semaine restent dues même si la moyenne ne dépasse pas 35 heures (D3121-25, lu le 27/12/2026) : 40 heures puis 30, à 15 € de l'heure, laissent 1 heure due, 18,75 € brut. Demander si un accord ou une décision de l'employeur le prévoit avant d'annoncer une somme.
 - **Appliquer 25 % à toutes les heures.** Sans accord, c'est 25 % pour les huit premières de la semaine, 50 % ensuite.
 - **Traiter les heures d'un temps partiel comme des heures supplémentaires.** Jusqu'à 35 heures ce sont des heures complémentaires, avec une limite (le dixième du contrat) et des majorations propres.
 - **Croire qu'un temps partiel « bascule » en heures supplémentaires à 35 heures.** Les heures complémentaires ne peuvent jamais porter la durée au niveau de 35 heures, ou de la durée conventionnelle si elle est plus basse (L3123-9) : c'est une irrégularité à faire cesser, pas un régime normal ; les heures faites restent payées.
@@ -196,6 +196,8 @@ Articles lus sur Légifrance le 03/10/2026 (articles isolés relus le 07/10/2026
 | À défaut d'accord : limite au dixième, 10 % puis 25 % | L3123-28, L3123-29 |
 | Réduction de cotisations salariales (au plus 11,31 %) | Code de la sécurité sociale, L241-17, D241-21 |
 | Déduction forfaitaire patronale (1,50 € ou 0,50 €), sous réserve du plafond des aides de minimis | L241-18, L241-18-1, D241-24 |
+| Temps de travail réparti sur plusieurs semaines : par accord, ou sans accord par l'employeur (neuf semaines au plus sous cinquante salariés, quatre à partir de cinquante, sauf entreprise qui fonctionne en continu) ; lus le 27/12/2026 | L3121-41, L3121-44, L3121-45, L3121-46, D3121-25 |
+| Temps partiel : 24 heures par semaine au moins, sauf accord de branche étendu, demande du salarié ou cas prévus ; lus le 27/12/2026 | L3123-7, L3123-19, L3123-27 |
 | Exonération d'impôt dans la limite de 7 500 € par an | Code général des impôts, art. 81 quater |
 
 ## Méthodes proposées (jamais imposées)

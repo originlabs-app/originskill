@@ -4,7 +4,7 @@ description: "Dois-je facturer la TVA, et à partir de quand ?. Méthode profess
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/11/2026 et le 26/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 27/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Avant de lire ce qui suit
 
@@ -279,7 +279,7 @@ version du 01/07/2026, lu le 19/11/2026). Exemple du BOFiP : début le 12 juin, 
 (93 500 / 365 × 203) pour des ventes, 22 942 € (41 250 / 365 × 203) pour des services ; si l'un est dépassé, la TVA est due dès
 la date du dépassement. Plafond de base ajusté : 47 274 € (85 000 / 365 × 203) et 20 856 € (37 500 / 365 × 203). L'année suivante :
 sous le plafond de base ajusté, la franchise continue jusqu'aux plafonds majorés non ajustés ; entre le plafond de base ajusté et le
-plafond majoré ajusté, elle est perdue au 1er janvier ; au-delà du plafond majoré ajusté, la TVA était déjà due dès l'opération de l'année de création qui l'a franchi (l'outil le dit avec la limite en euros et demande la date de cette opération). Le dénominateur est le nombre de jours de l'année civile du début d'activité : 365, ou 366 une année bissextile (choix de l'outil, l'exemple du BOFiP porte sur une année de 365 jours). Piège : 22 000 € de services après un début le 12 juin sont sous 22 942 €,
+plafond majoré ajusté, elle est perdue au 1er janvier ; au-delà du plafond majoré ajusté, la TVA était déjà due dès l'opération de l'année de création qui l'a franchi (l'outil le dit avec la limite en euros et demande la date de cette opération). Le dénominateur est toujours 365, année bissextile comprise (règle pratique du BOFiP, § 290) ; un début au 1er janvier garde les plafonds entiers. Piège : 22 000 € de services après un début le 12 juin sont sous 22 942 €,
 donc la franchise tient en 2026, mais au-dessus de 20 856 € : TVA dès le 1er janvier 2027 ; 23 000 € dépassent 22 942 € : TVA dès
 l'opération qui franchit ce plafond. L'outil rend ces plafonds ajustés, la marge restante avant la bascule, et le chiffre d'affaires prévu pour toute l'année (au 31 décembre)
 en tire le verdict de l'an prochain : après un début le 4 mars 2026 (303 jours), 33 000 € de services font 33 000 × 365 / 303 =

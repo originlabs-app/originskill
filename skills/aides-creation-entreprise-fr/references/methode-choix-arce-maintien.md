@@ -6,8 +6,8 @@ cité : aucun avis de praticien sur ce choix n'a été relevé (voir « Ce qui n
 
 ## Principe
 
-Quand le plafond de 60 % est atteint, le maintien a versé exactement le capital de l'ARCE. Ce qui distingue les deux
-options n'est donc pas la somme, mais **quand** elle arrive, **de quoi elle dépend** et **ce qu'il reste si l'activité
+Quand le plafond de 60 % s'applique (fin de contrat depuis le 1er avril 2025, sans licenciement engagé avant) et qu'il est atteint, le maintien a versé
+le capital de l'ARCE, à moins d'une journée d'allocation près. Ce qui distingue alors les deux options n'est pas la somme, mais **quand** elle arrive, **de quoi elle dépend** et **ce qu'il reste si l'activité
 s'arrête**. Les cinq questions servent à le voir pour la personne devant soi.
 
 ## Les cinq questions
@@ -15,11 +15,11 @@ s'arrête**. Les cinq questions servent à le voir pour la personne devant soi.
 1. **Ai-je besoin de l'argent tout de suite ?** Un investissement de départ (matériel, stock, caution) plaide pour
    l'ARCE, qui verse tout en six mois (la moitié au début, l'autre moitié six mois plus tard). Des dépenses étalées
    plaident pour le maintien, qui suit les mois. Le calcul rend les deux montants à l'horizon choisi.
-2. **Ma rémunération sera-t-elle régulière ?** Le maintien suit la rémunération : à 1 000 € par mois, 500 € d'allocation
-   pour une allocation de 40 € par jour (1 200 € par mois) ; au-delà d'environ 1 714 €, plus rien (seuil donné par le calcul). L'ARCE ne dépend pas
+2. **Ma rémunération sera-t-elle régulière ?** Le maintien suit la rémunération : à 1 000 € par mois, 520 € d'allocation (13 jours payés)
+   pour une allocation de 40 € par jour (1 200 € par mois) ; au-delà d'environ 1 685 €, plus rien (seuil donné par le calcul). L'ARCE ne dépend pas
    de la rémunération. Une rémunération nulle les premiers mois rend le maintien plus intéressant qu'il n'en a l'air.
 3. **Quand mon contrat s'est-il terminé ?** La date décide du taux de l'ARCE (45 % avant le 1er juillet 2023, 60 % ensuite)
-   et du plafond du cumul (60 % des droits restants depuis le 1er avril 2025 ; avant cette date, pas de plafond de 60 %, règle d'avant la réforme à confirmer avec France Travail). Sans
+   et du plafond du cumul (60 % des droits restants depuis le 1er avril 2025 ; avant cette date, ou pour un licenciement engagé avant, pas de plafond de 60 %). Sans
    cette date, donner les deux cas.
 4. **Que se passe-t-il si l'activité s'arrête ?** Après l'ARCE, les droits non consommés (40 % pour une ARCE à 60 %) se
    reprennent en se réinscrivant, après un différé d'environ 30 % des jours restants (les allocations journalières

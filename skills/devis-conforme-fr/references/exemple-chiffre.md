@@ -20,25 +20,27 @@ Contrôle : 18 × 62 = 1 116 ; 40 × 28 = 1 120.
 - TVA totale : 175,60 + 61,60 = **237,20**.
 - Total TTC : 2 876,00 + 237,20 = **3 113,20**.
 
-Le devis porte donc : chaque ligne avec quantité, prix unitaire et taux, la ventilation de la TVA par taux, le total HT et le total TTC, plus la mention que les conditions du taux réduit sont remplies (la mention remplace l'attestation depuis le 01/03/2025, page impots.gouv.fr).
+Le devis porte donc : chaque ligne avec quantité, prix unitaire et taux, la ventilation de la TVA par taux, le total HT et le total TTC, plus la mention que les conditions du taux réduit sont remplies (la mention remplace l'attestation depuis le 16/02/2025, BOFiP BOI-TVA-LIQ-30-20-90-40, § 60).
 
 ## 3. Si le logement avait moins de deux ans
 
-Tout passe à 20 % : 2 876,00 × 1,20 = 3 451,20. Écart avec le devis ci-dessus : 3 451,20 − 3 113,20 = **338,00** de TTC en plus. Le fait « logement achevé depuis plus de deux ans ? » change donc le prix de 338,00 : il se demande avant d'écrire la première ligne.
+Tout passe à 20 % : 2 876,00 × 1,20 = 3 451,20. Écart avec le devis ci-dessus : 3 451,20 − 3 113,20 = **338,00** de TTC en plus. Le fait « logement achevé depuis au moins deux ans au début des travaux ? » change donc le prix de 338,00 : il se demande avant d'écrire la première ligne.
 
 ## 4. Acompte de 30 % et solde
 
 - Acompte : 3 113,20 × 30 % = **933,96**. Solde : 3 113,20 − 933,96 = **2 179,24**.
 - Écrit « acompte » : le client est engagé ; s'il se retire, l'entreprise peut exiger le solde de 2 179,24 ou demander l'exécution, et peut réclamer des dommages et intérêts. Si c'est l'entreprise qui se retire, elle rend 933,96 et peut devoir des dommages et intérêts.
-- Écrit « arrhes » (ou rien : sans précision, la somme est présumée être des arrhes pour un consommateur) : le client qui renonce perd 933,96 ; l'entreprise qui renonce rend le double, 2 × 933,96 = **1 867,92**.
-- Les deux hypothèses sont à écrire dans le devis, avec le mot choisi.
+- Écrit « arrhes » : le client qui renonce perd 933,96 ; l'entreprise qui renonce rend le double, 2 × 933,96 = **1 867,92**.
+- Rien d'écrit : la somme est présumée être des arrhes pour un consommateur, sauf pour une commande spéciale sur devis (Code de la consommation L214-3), ce que ce chantier peut être. Le sens du versement serait donc discuté : écrire le mot choisi et sa conséquence.
 
 ## 5. Si le devis est signé chez le client (hors établissement)
 
-- Aucun paiement, chèque postdaté ou autorisation de prélèvement avant 7 jours : l'acompte de 933,96 ne peut être encaissé qu'à partir du 8e jour (signature le 1er du mois : à partir du 8). Sauf réparation urgente demandée par le client.
-- Rétractation de 14 jours : signature le 1er, délai jusqu'au 15 inclus. Si la date tombe un samedi, un dimanche ou un jour férié, elle est reportée au premier jour ouvrable suivant.
-- Le contrat contient le formulaire de rétractation. Sans l'information sur la rétractation, le délai est prolongé jusqu'à 12 mois.
-- Pour commencer les travaux avant le 15, le client le demande expressément par écrit.
+- Aucun paiement, chèque postdaté ou autorisation de prélèvement avant 7 jours : l'acompte de 933,96 ne peut être reçu qu'après 7 jours pleins. Par prudence, ne pas compter le jour de la signature (signature le lundi 1er mars 2027 : à partir du 9). Seules les quatre exceptions de l'article L221-10 y échappent (`acompte-arrhes-et-retractation.md`).
+- Rétractation de 14 jours : ce devis fournit le carrelage et l'isolant **et** les pose. Un contrat qui transfère la propriété d'un bien et comprend un service suit la règle de la vente (Code de la consommation L221-1, II) : les 14 jours partent de la réception du **dernier** bien, pas de la signature (L221-18). Signature le 1er mars 2027, derniers matériaux remis au client le lundi 22 mars 2027 : délai jusqu'au **5 avril 2027** inclus. Le client peut déjà se rétracter dès la signature.
+- Pose seule, avec des matériaux achetés par le client : c'est un service, les 14 jours partent de la signature. Signature le 1er mars 2027 : jusqu'au 15 mars 2027 inclus.
+- Dernier jour un samedi, un dimanche ou un jour férié ou chômé : report au premier jour ouvrable suivant (L221-19).
+- Le contrat contient le formulaire de rétractation. Sans l'information sur la rétractation, le délai est prolongé de 12 mois après la fin des 14 jours (L221-20) : jusqu'au **5 avril 2028** pour ce devis, jusqu'au 15 mars 2028 pour la pose seule. Si l'information arrive pendant ces 12 mois, il reste 14 jours à compter de sa réception.
+- Pour commencer les travaux avant la fin du délai, le client le demande expressément par écrit. Pour une fourniture avec pose, cette demande ne suffit pas à écarter la rétractation : poser avant le 5 avril 2027 est un risque pour l'entreprise. L'exception des biens mélangés de façon indissociable à d'autres (L221-28, 6°) ne se tient pas pour acquise.
 
 ## 6. Avenant pour un travail supplémentaire
 

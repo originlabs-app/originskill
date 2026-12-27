@@ -4,7 +4,7 @@ description: "Préparer et traverser un contrôle fiscal. Méthode professionnel
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/11/2026 et le 27/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Avant de lire ce qui suit
 
@@ -45,9 +45,11 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Limite de trois mois, première intervention le 16 octobre : la dernière a lieu au plus tard le 15 janvier.
 - Chiffre d'affaires inférieur à 1 526 000 € (vente, logement) ou 460 000 € (autres activités) : 60 jours de silence de l'administration valent acceptation des observations, sauf graves irrégularités comptables.
 - Examen de comptabilité : l'administration a six mois pour conclure, à partir de la réception des FEC conformes de tous les exercices.
+- Exercice décalé : la TVA du début d'exercice reste contrôlable aussi longtemps que l'impôt de cet exercice (exercice du 01/07/2022 au 30/06/2023 : jusqu'au 31/12/2026).
 
 ## Ce qui vient de changer
 
+- À partir du 01/01/2027 : l'exercice civil 2023 est prescrit, sauf exception ou proposition déjà reçue ; 2024 reste ouvert jusqu'au 31/12/2027.
 - Logiciel de caisse, à partir du 01/01/2027 : seul le certificat met à l'abri de l'amende de 7 500 € par logiciel.
 - Logiciel de caisse, avant le 01/01/2027 : l'attestation individuelle de l'éditeur vaut de nouveau depuis le 21/02/2026, comme le certificat.
 - Contrôle inopiné des caisses, depuis le 27/06/2026 : il s'étend aux terminaux de paiement, 7 500 € par appareil non présenté.
@@ -104,7 +106,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 
 # Préparer et traverser un contrôle fiscal
 
-Une seule tâche : accompagner le dirigeant d'une petite entreprise depuis le courrier de l'administration jusqu'à la fin du contrôle : comprendre ce qui est ouvert et sur quelles années, tenir chaque délai qui ne se rattrape pas, remettre le bon fichier au bon moment, chiffrer ce que ça peut coûter, et réduire la facture quand c'est possible. Le sujet est réglementé : chaque règle porte sa source et sa date de lecture. Pages relues le 18/11/2026 ; les numéros d'articles sont ceux lus sur Légifrance et sur le BOFiP (la doctrine publiée par l'administration).
+Une seule tâche : accompagner le dirigeant d'une petite entreprise depuis le courrier de l'administration jusqu'à la fin du contrôle : comprendre ce qui est ouvert et sur quelles années, tenir chaque délai qui ne se rattrape pas, remettre le bon fichier au bon moment, chiffrer ce que ça peut coûter, et réduire la facture quand c'est possible. Le sujet est réglementé : chaque règle porte sa source et sa date de lecture. Pages relues entre le 18/11/2026 et le 27/12/2026, articles du livre des procédures fiscales lus dans leur version applicable au 01/01/2027 ; les numéros d'articles sont ceux lus sur Légifrance et sur le BOFiP (la doctrine publiée par l'administration).
 
 ### Forme de la réponse
 
@@ -151,7 +153,9 @@ Chaque papier ouvre une phase et un délai différents :
 
 ## Ce qui peut être contrôlé, jusqu'à quand
 
-**Le principe.** Pour l'impôt sur le revenu et l'impôt sur les sociétés, le droit de reprise s'exerce jusqu'à la fin de la troisième année qui suit celle au titre de laquelle l'impôt est dû (article L. 169, LPF, en vigueur depuis le 01/07/2026). Pour la TVA et les taxes sur le chiffre d'affaires : jusqu'à la fin de la troisième année suivant celle de l'exigibilité de la taxe (article L. 176). Exemple : pour l'exercice clos le 31/12/2023, la reprise va jusqu'au 31/12/2026 ; l'exercice 2022 est prescrit depuis le 31/12/2025 (sauf exceptions ci-dessous). D'où les propositions de rectification qui arrivent juste avant le 31 décembre : pour arrêter la prescription, c'est la date de **première présentation** du pli recommandé à l'adresse qui compte, **même si le pli n'est pas retiré** (BOFiP BOI-CF-IOR-10-50-10, version du 19/05/2021). Le décret n° 2026-563 du 29/06/2026, qui a retouché L. 169 au 01/07/2026, n'a ajouté que le mot « précité » : aucun délai n'a changé.
+**Le principe.** Pour l'impôt sur le revenu et l'impôt sur les sociétés, le droit de reprise s'exerce jusqu'à la fin de la troisième année qui suit celle au titre de laquelle l'impôt est dû (article L. 169, LPF, en vigueur depuis le 01/07/2026). Pour la TVA et les taxes sur le chiffre d'affaires : jusqu'à la fin de la troisième année suivant celle de l'exigibilité de la taxe (article L. 176). Exemple : pour l'exercice clos le 31/12/2023, la reprise va jusqu'au 31/12/2026 ; l'exercice 2022 est prescrit depuis le 31/12/2025 (sauf exceptions ci-dessous). À partir du 01/01/2027, le plus ancien exercice civil ouvert est donc 2024, jusqu'au 31/12/2027, sauf proposition déjà reçue pour 2023. D'où les propositions de rectification qui arrivent juste avant le 31 décembre : pour arrêter la prescription, c'est la date de **première présentation** du pli recommandé à l'adresse qui compte, **même si le pli n'est pas retiré** (BOFiP BOI-CF-IOR-10-50-10, version du 19/05/2021). Le décret n° 2026-563 du 29/06/2026, qui a retouché L. 169 au 01/07/2026, n'a ajouté que le mot « précité » : aucun délai n'a changé.
+
+**Exercice décalé : la TVA reste contrôlable plus longtemps.** Quand l'exercice n'est pas l'année civile, le délai de la TVA suit celui de l'impôt sur les bénéfices : il part du début du premier exercice encore ouvert et finit le 31 décembre de la troisième année qui suit celle où cet exercice se termine (L. 176, version applicable au 01/01/2027, lue le 27/12/2026). Exemple : exercice du 01/07/2022 au 30/06/2023 : la TVA de juillet à décembre 2022 reste contrôlable jusqu'au 31/12/2026, et non jusqu'au 31/12/2025. Demander la date de clôture avant de dire qu'une période de TVA est prescrite.
 
 **La proposition de rectification interrompt la prescription** : un nouveau délai de même durée repart (article L. 189 ; BOFiP BOI-CF-IOR-10-50-10). L'imposition doit ensuite être mise en recouvrement avant la fin de ce nouveau délai.
 
@@ -235,8 +239,11 @@ Aucune statistique officielle de fréquence n'a été relevée : la liste de [Po
 | Justificatif du logiciel de caisse, à partir de 2027 | Certificat ou attestation individuelle de l'éditeur | L'amende de 7 500 euros par logiciel ne vise plus que l'absence du **certificat** : ne pas promettre qu'une attestation de l'éditeur suffira encore, demander le certificat à l'éditeur ; un décret doit préciser les caractéristiques du logiciel | 01/01/2027 | [CGI art. 1770 duodecies, version au 01/01/2027](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054567638) et [code des impositions sur les biens et services, art. L216-40](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054525377), lus le 22/12/2026 |
 | Reprise quand l'administration fait jouer l'assistance d'un autre État | Pas de règle | Pour une procédure de L. 45, II ou III annoncée dans le délai normal, reprise des omissions constatées dans cette procédure jusqu'au 31/12 de la troisième année suivant la fin de ce délai. Distinguer une seconde vérification : le 9° de L. 51 qui visait ce cas ne figure plus dans la [version du 01/01/2027](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054567356), lue le 26/12/2026. Vérifier les autres exceptions, notamment le 6° pour L. 188 A | 27/06/2026 | Loi 2026-534 art. 85 (L. 188 AA, L. 51, 9°) |
 | Numéros des articles de TVA | Code général des impôts | Le contrôle inopiné (L. 80 O) renvoie au L. 216-48, qui traite des données d'encaissement. Pour les caractéristiques du logiciel et le certificat, suivre le renvoi de 1770 duodecies à L. 216-40. Au contrôle inopiné, fournir le justificatif manquant sous 30 jours pour éviter l'amende. Si l'amende est appliquée, les 60 jours pour se mettre en conformité courent dès la remise ou réception du procès-verbal, de la proposition de rectification ou de la notification prévue à L. 76 | 01/01/2027 | [LPF L. 80 O](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054895683), [ordonnance 2026-671, L. 216-40 et L. 216-48](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054497160) et [CGI 1770 duodecies](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054567638), lus le 26/12/2026 |
+| Versions au 01/01/2027 de L. 13, L. 47 A et 1727 | Renvois au seul code général des impôts | Renvois ajoutés au code des impositions sur les biens et services. Le lieu du contrôle, le fichier à remettre au début et le taux de 0,20 % ne changent pas. L'intérêt de retard vise aussi la sortie d'un bien d'un régime d'exonération de TVA dont les conditions n'ont pas été respectées | 01/01/2027 | [L. 13](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054567375), [L. 47 A](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053189274) et [1727](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053188950), comparés aux versions de 2026 le 27/12/2026 |
 | Intérêt de retard | 0,40 % par mois (jusqu'au 31/12/2017) | **0,20 %** par mois, pérennisé | 01/01/2018, pérennisé par la loi de finances pour 2021 | Art. 1727 ; BOFiP BOI-CF-INF-10-10-20 |
 | Régularisation en cours de contrôle | Intérêt plein | **70 %** de l'intérêt | 12/08/2018 ; doctrine mise à jour le 21/01/2026 | L. 62 ; BOFiP BOI-CF-IOR-20-10 |
+| Contrôle informatisé (voté, pas encore publié) | Résultat des traitements informatiques remis sous forme dématérialisée ou non, au choix de l'entreprise | Résultat des traitements qui fondent un redressement communiqué **seulement sous forme dématérialisée**, au plus tard avec la proposition de rectification ; normes des copies de fichiers fixées par arrêté | Attend la publication de la loi de finances pour 2027 | [Texte adopté le 18/12/2026, n° 413](https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire), L. 47 A et L. 47 AB, lu le 27/12/2026 ; loi absente du Journal officiel du 27/12/2026 |
+| Contenus publics en ligne (voté, pas encore publié) | Expérimentation (loi 2019-1479, art. 154) | L'administration pourra collecter automatiquement les contenus rendus publics sur les plateformes en ligne, pour rechercher une activité occulte, des recettes dissimulées ou une fausse domiciliation | Attend la publication de la loi et un décret | Même texte, L. 80 S nouveau |
 
 Les règles de **durée** (trois mois, L. 52 en vigueur depuis le 01/01/2022), de **réponse** (30 jours, L. 57 depuis le 01/05/2010) et d'**administration** (60 jours, L. 57 A depuis le 01/01/2017) n'ont pas changé sur la période lue.
 
@@ -278,9 +285,9 @@ La personne peut ignorer les méthodes, en changer, sauter une étape. Questions
 
 ## Contrat de réponse (3 règles fixes)
 
-1. Chaque règle ou chiffre affirmé a une **source datée** (« lu sur Légifrance le 18/11/2026 ») ; une règle dont le texte officiel n'a pas été relu en ligne est signalée comme telle (« relevée le 18/11/2026, texte officiel pas encore relu ; à reconfirmer avant d'agir »).
+1. Chaque règle ou chiffre affirmé a une **source datée** (« lu sur Légifrance le 27/12/2026 ») ; une règle dont le texte officiel n'a pas été relu en ligne est signalée comme telle (« relevée le 18/11/2026, texte officiel pas encore relu ; à reconfirmer avant d'agir »).
 2. **Ne jamais inventer** : ni fait, ni chiffre, ni règle ; un fait absent est soit une hypothèse déclarée comme telle, soit une question à la personne, et ce qui n'est pas relevé est dit non relevé. Un délai est toujours calculé avec la date de réception, jamais avec celle du courrier.
-3. **Prévenir** quand une règle vient de changer : seuils 2026 à 2028 et renvoi de L. 52 au 01/01/2027, lieu de contrôle, loi du 25/06/2026, attestation de caisse rétablie le 21/02/2026 puis certificat seul visé au 01/01/2027, articles de TVA renumérotés au 01/01/2027 (ordonnance du 17/12/2025).
+3. **Prévenir** quand une règle vient de changer : seuils 2026 à 2028 et renvoi de L. 52 au 01/01/2027, lieu de contrôle, loi du 25/06/2026, attestation de caisse rétablie le 21/02/2026 puis certificat seul visé au 01/01/2027, articles de TVA renumérotés au 01/01/2027 (ordonnance du 17/12/2025), loi de finances pour 2027 votée le 18/12/2026 et pas encore publiée au 27/12/2026.
 
 
 ## Pas d'outil de calcul
@@ -311,6 +318,7 @@ La fiche ne produit aucun fichier. Si la personne veut une trame de réponse à 
 ## Ce qui n'est pas relevé
 
 - Pages **service-public.fr** et **entreprendre.service-public.gouv.fr** : refusées au robot de lecture le 18/11/2026 ; les règles viennent de Légifrance, du BOFiP et de impots.gouv.fr.
+- **Charte 2024 et outil de test des fichiers** (economie.gouv.fr) : pages refusées le 27/12/2026, dernière lecture le 18/11/2026.
 - **Délais de saisine du tribunal** après rejet de la réclamation : non relevés.
 - **Délai de réponse à une demande de renseignements** (L. 10) : écrit sur la lettre, non relevé dans le texte de loi.
 - **Valeur appliquée en 2027 aux seuils de L. 52** : le texte à venir écrit 840 000 / 254 000 euros actualisés tous les trois ans, le BOFiP du 19/08/2026 annonce 945 000 / 286 000 euros pour 2026 à 2028 ; relire BOI-BAREME-000044 en 2027.

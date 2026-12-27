@@ -66,7 +66,7 @@ pour la mensuelle, première période le premier trimestre 2027, dépôt entre l
 
 ## 8. Prévoir l'an prochain l'année de la création
 
-Activité commencée le 4 mars 2026 (303 jours jusqu'au 31 décembre), 26 800 € de services facturés et 6 200 € de missions prévues : 33 000 € au 31/12/2026, sous le plafond majoré ajusté (41 250 × 303 / 365 = 34 243,15 €, marge restante de 7 443,15 € depuis les 26 800 €). Ramené à douze mois, 33 000 × 365 / 303 = 39 752,48 €, au-dessus de 37 500 € : la franchise cesse au 1er janvier 2027. Sans les 6 200 € décalés, 26 800 × 365 / 303 = 32 283,83 € : la franchise tient, avec 4 330,14 € de marge sur le plafond équivalent (31 130,14 €).
+Activité commencée le 4 mars 2026 (303 jours jusqu'au 31 décembre), 26 800 € de services facturés et 6 200 € de missions prévues : 33 000 € au 31/12/2026, sous le plafond majoré ajusté (41 250 × 303 / 365 = 34 243,15 €, marge restante de 7 443,15 € depuis les 26 800 €). Ramené à douze mois, 33 000 × 365 / 303 = 39 752,48 €, au-dessus de 37 500 € : la franchise cesse au 1er janvier 2027. Sans les 6 200 € décalés, 26 800 × 365 / 303 = 32 283,83 € : la franchise tient, avec 4 330,13 € de marge sur le plafond équivalent (31 130,13 €).
 
 ## 9. La TVA à rattraper après la sortie
 

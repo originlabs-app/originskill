@@ -11,5 +11,6 @@
 | Intention d'achat | Ce que la personne cherche à faire : demander un prix, un devis, trouver près de chez soi. |
 | Fiche d'établissement | Fiche Google (Business Profile) d'un lieu ou d'une zone de service : horaires, catégorie, photos, avis. |
 | Aperçu IA, mode IA | Réponse générée par Google au-dessus ou à la place des résultats, avec des liens. |
+| Réglage « IA générative dans la Recherche » | Choix dans les paramètres de la console : inclure le site dans ces réponses (par défaut) ou l'en exclure. |
 | Intervalle de Wilson | Fourchette à 95 % d'un taux observé sur peu de cas. |
 | Règle 3/n | Si 0 succès sur n essais, le vrai taux est probablement inférieur à 3/n (95 %, unilatéral). |

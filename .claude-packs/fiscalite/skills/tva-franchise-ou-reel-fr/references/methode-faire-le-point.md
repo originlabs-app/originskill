@@ -7,7 +7,7 @@ cet ordre, puis un verdict daté. La personne peut sauter une étape ou répondr
 
 Hors taxes, ventes et services séparés. S'il est inconnu parce que l'activité a commencé cette année, passer à la
 question 3. Si l'activité a commencé en cours d'année dernière, demander la date : le chiffre d'affaires est alors
-ramené à douze mois avant d'être comparé (multiplié par les jours de l'année civile, 365 ou 366, divisé par les jours d'activité).
+ramené à douze mois avant d'être comparé (multiplié par 365, divisé par les jours d'activité).
 
 ## 2. Le chiffre d'affaires de cette année
 

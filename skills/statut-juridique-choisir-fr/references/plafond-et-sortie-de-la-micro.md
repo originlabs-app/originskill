@@ -13,7 +13,8 @@ on reste dans la micro ; un euro de plus le dépasse (comparaison stricte).
 
 - Le régime de la micro-entreprise est perdu au 1er janvier de l'année suivante **si le plafond est dépassé deux années civiles
   consécutives**. Un dépassement isolé ne fait pas sortir.
-- L'année de création, le plafond est proratisé au nombre de jours d'activité sur 365 : commencer le 01/07/2026 en BNC donne 184 jours
+- L'année de création, le plafond est proratisé au nombre de jours d'activité rapporté à 365, année bissextile comprise
+  (BOFiP BOI-BIC-DECLA-10-10-20, § 30, et BOI-BNC-DECLA-20-10, § 132) : commencer le 01/07/2026 en BNC donne 184 jours
   dans l'année et un plafond de 42 143,56 €.
 - Le dépassement du plafond majoré et le cas d'une première année très au-dessus du plafond ne sont pas relevés en détail : vérifier la
   page officielle avant d'agir.

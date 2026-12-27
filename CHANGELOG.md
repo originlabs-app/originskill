@@ -31,6 +31,14 @@ Une entrée par date de relevé la plus récente.
 - « Congés payés » : les périodes complètes de quatre semaines valent aussi pour un arrêt maladie (48 semaines donnent 24 jours) ; quatre semaines font 20 jours quand l'établissement travaille cinq jours par semaine. Un congé posé après la date limite de prise compte sur la période suivante.
 - « Facturer la bonne TVA en Europe » : date limite d'inscription au guichet unique précisée, au plus tard le 10 du mois qui suit la première vente concernée.
 - « Préparer ma retraite de dirigeant » : l'exemple part le premier jour d'un mois, comme une vraie pension.
+- « Toucher les aides à la création » : un début d'activité en 2027 suit les textes publiés au 27/12/2026 ; une baisse de l'Acre est envisagée, sans décret paru. L'allocation maintenue se compte en jours entiers : 1 000 € de rémunération par mois pour 40 € par jour laissent 13 jours, soit 520 €. Un licenciement engagé avant le 01/04/2025 échappe au plafond de 60 %.
+- « Payer les heures supplémentaires » : quand le temps de travail est réparti sur plusieurs semaines sans accord, les heures au-delà de 39 dans une semaine restent dues, puis celles au-delà de 35 en moyenne.
+- « Faire un devis avec les mentions obligatoires » : pour une fourniture avec pose signée chez le client, les 14 jours partent de la réception du dernier bien ; aucun paiement avant 7 jours ; sanctions relues article par article ; nouveaux numéros d'articles de TVA au 01/01/2027, mêmes taux.
+- « Savoir si je facture la TVA » : les plafonds de l'année de création se rapportent toujours à 365 jours, même une année bissextile.
+- « Préparer un contrôle fiscal » : tableau des périodes encore contrôlables ; avec un exercice décalé, la TVA reste contrôlable aussi longtemps que l'impôt.
+- « Savoir si j'ai droit au crédit d'impôt recherche ou innovation » : une avance remboursable rendue s'ajoute aux dépenses de l'année ; exonérations locales des jeunes entreprises innovantes et leur plafond d'aides.
+- « Acheter ou louer un équipement » : pour des murs, l'argent sorti est donné sans désigner la meilleure option, car les frais de notaire et la taxe foncière n'y sont pas.
+- « Préparer ma clôture annuelle », « Être trouvé sur Google » et « Estimer la taille de mon marché » : sources relues le 27/12/2026.
 
 ## 2026-12-26
 

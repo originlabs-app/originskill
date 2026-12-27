@@ -10,6 +10,8 @@ Sources : S1 à S5, S13 à S17, relevées le 11/10/2026 ; arrêtés du 24 janvie
 
 Aucun seuil de montant pour le devis (S20, article 4 ; S4). Métiers visés (S20, annexe 1) : maçonnerie, chauffage et énergies renouvelables, ramonage, isolation, menuiserie, serrurerie, toiture, étanchéité, plomberie, plâtrerie, peinture, vitrerie, revêtements, électricité, débouchage, alarmes, plates-formes élévatrices, dératisation, vide-ordures, extincteurs. Hors champ : contrats d'entretien, de garantie ou de service après-vente au forfait, raccordement à un réseau public (article 1er).
 
+Travaux d'économies d'énergie ou d'énergie renouvelable avec une aide soumise à un label : dire avant la signature si l'entreprise détient le label, ce que son absence change pour l'aide, et annexer le justificatif (C. conso. L224-114, S72).
+
 ## B. Déménagement
 
 Devis gratuit et conditions générales avant le contrat ; mentions : références de l'entreprise, identité et adresse du client, date ou période, lieux de chargement et de livraison, distance, volume du mobilier, type de voyage, procédure de réserves, responsabilité, prix HT et TTC définitifs (arrêté du 27 avril 2010, cité par S1).
@@ -24,7 +26,7 @@ Location de voiture de moins de 3,5 tonnes, optique médicale et appareillage au
 
 ## E. Prestation hors liste, client particulier
 
-Pas de devis imposé, mais un devis détaillé est dû sur demande lorsque le prix ne peut être connu d'avance (R111-3, S2). Rien n'empêche, ni n'oblige, d'appliquer le modèle A.
+Pas de devis imposé. Quand le prix n'est pas fixé d'avance, l'entreprise donne au client qui le demande : le prix, ou à défaut d'un prix exact la méthode de calcul qui permet de le vérifier, ou un devis suffisamment détaillé (R111-3, S73). Rien n'empêche, ni n'oblige, d'appliquer le modèle A.
 
 ## F. Client professionnel
 
@@ -36,4 +38,4 @@ Assurance obligatoire avant les travaux (C. assur. L241-1) ; attestation d'assur
 
 ## H. TVA
 
-Particulier : prix TTC obligatoire à côté du HT. Taux : voir exemple chiffré. Mention que les conditions du taux réduit sont remplies sur le devis ou la facture depuis le 01/03/2025 (S13, S15). Franchise en base de TVA : mention d'exonération (CGI 293 B, S53, lu le 29/11/2026 ; la formule exacte de la mention n'est pas dans cet article).
+Particulier : prix TTC obligatoire à côté du HT. Taux : voir exemple chiffré. Mention que les conditions du taux réduit sont remplies sur le devis ou la facture depuis le 16/02/2025 (S15 ; BOFiP BOI-TVA-LIQ-30-20-90-40, § 60). Au 01/01/2027, ces taux passent du CGI au code des impositions sur les biens et services (L213-244 à L213-248, lus le 27/12/2026) : ne plus citer les articles 278-0 bis A et 279-0 bis sur un devis de 2027. Franchise en base de TVA : « TVA non applicable, art. 293 B du CGI » jusqu'au 31/12/2026, puis « TVA non applicable, article L. 233-3 du Code des impositions sur les biens et services (CIBS) » ([impots.gouv.fr](https://www.impots.gouv.fr/professionnel/questions/en-tant-que-micro-entrepreneur-puis-je-etre-redevable-de-la-tva), lu le 22/12/2026 pour la fiche facture ; CGI 293 B, S53).
