@@ -213,8 +213,8 @@ CNIL du 10/06/2026 (« communications par voie électronique ») et du 16/10/202
 - **Croire qu'un fichier acheté transmet le droit de prospecter.** Il faut la provenance, les
   consentements quand ils sont requis, donnés au nom de l'acheteur pour l'e-mail et le SMS, et un fichier dont le vendeur a retiré les refus avant de le remettre.
 - **Habiller une offre personnelle en offre professionnelle** pour éviter le consentement.
-- **Continuer d'appeler des particuliers « comme avant »** : depuis le 11 août 2026, Bloctel ne
-  suffit plus, il faut le consentement.
+- **Continuer d'appeler des particuliers « comme avant »** : depuis le 11 août 2026, il faut leur
+  consentement, sauf appel lié à un contrat en cours ou offre de presse ; Bloctel n'existe plus.
 - **Oublier les oppositions entre deux campagnes** : tenir une liste repoussoir.
 - **Régulariser après coup l'exception client** : sans opposition offerte à la vente, elle
   n'existe pas.
@@ -266,7 +266,7 @@ décision.
 | Question simple (« faut-il un consentement en B2B ? ») | La règle et sa source suffisent | aucun, ou `contact_verifier` sur un cas type |
 | Objectif précis (« puis-je appeler ce client ? ») | Faire passer l'outil : il rend la décision et les conditions | `contact_verifier` |
 | Suivre une méthode (« je prépare une campagne ») | Proposer le contrôle avant campagne, au rythme de la personne | à chaque cible type |
-| Explorer (« pourquoi Bloctel ne suffit plus ? ») | Conversation libre, faits justes et sourcés | seulement s'il aide |
+| Explorer (« pourquoi Bloctel n'existe plus ? ») | Conversation libre, faits justes et sourcés | seulement s'il aide |
 
 ## Sans abonnement
 

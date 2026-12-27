@@ -23,6 +23,10 @@ Une entrée par date de relevé la plus récente.
 - « Déposer mes comptes annuels » : le dépôt vaut approbation pour l'associé unique d'une EURL seulement s'il est aussi le seul gérant.
 - « Savoir si j'aurai droit au chômage » : déjà inscrit à France Travail, c'est la demande d'allocation qui doit tomber dans les douze mois.
 - « Faire financer une formation » : un contrat de professionnalisation part à l'OPCO au plus tard cinq jours après son début.
+- « Congés payés » : 48 semaines travaillées dans l'année donnent déjà les 30 jours ouvrables. Les périodes complètes de 24 jours se comptent sur toute l'année quand c'est plus favorable au salarié.
+- « Ai-je le droit de contacter ce prospect ? » : Bloctel a pris fin le 11/08/2026 ; appeler un particulier demande son accord, sauf appel lié à un contrat en cours ou offre de presse. « Registre des traitements » mis à jour de même.
+- « Signer ou quitter un bail commercial » : une clause d'indexation oubliée joue sans demande ; l'arriéré n'est pas calculé, et la fiche le dit.
+- « Publicité en ligne » : un seuil de rentabilité s'arrondit toujours au centième supérieur.
 
 ## 2026-12-26
 

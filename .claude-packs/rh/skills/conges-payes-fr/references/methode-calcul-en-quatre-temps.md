@@ -14,7 +14,7 @@ Dire l'hypothèse retenue pour chaque fait absent (période 1er juin-31 mai, jou
 
 ## Temps 2 : faire calculer l'acquisition et le solde
 
-Le calcul range chaque mois de la période : travail, absence assimilée, maladie, absence non assimilée. Un mois vaut 24 jours lundi-samedi ; 2,5 jours ouvrables par mois de travail, 2 par mois de maladie (24 au plus), 30 au plus, arrondi à l'entier supérieur. Il rend les jours acquis à ce jour et, si la période n'est pas finie, en fin de période, puis le solde après les congés pris décomptés sur le calendrier.
+Le calcul range chaque mois de la période : travail, absence assimilée, maladie, absence non assimilée. Un mois vaut 24 jours lundi-samedi, et toute période complète de 24 jours compte pour un mois quand c'est plus favorable au salarié ; 2,5 jours ouvrables par mois de travail, 2 par mois de maladie (24 au plus), 30 au plus, arrondi à l'entier supérieur. Il rend les jours acquis à ce jour et, si la période n'est pas finie, en fin de période, puis le solde après les congés pris décomptés sur le calendrier.
 
 ## Temps 3 : dater
 

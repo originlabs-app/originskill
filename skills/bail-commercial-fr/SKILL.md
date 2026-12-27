@@ -52,7 +52,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Tous les salariés ont dit ne pas vouloir faire d'offre : la vente peut se signer sans attendre la fin du délai.
 - Salariés non informés de la vente : sanction jusqu'à 0,5 % du montant de la vente.
 - Clause tunnel sur l'ILC, bail conclu ou renouvelé depuis la loi du 26 mai 2026 : admise si elle joue dans les mêmes proportions à la hausse et à la baisse (L145-38-1).
-- Dernier ILC, publié le 16 décembre 2026 : 138,50 au 3e trimestre 2026, +1,03 % sur un an.
+- Dernier ILC, publié le 16/12/2026 : 138,50 au 3e trimestre 2026, +1,03 % sur un an.
 
 ## Les pièges
 
@@ -62,12 +62,13 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Bail conclu pour plus de 9 ans : le loyer n'est plus plafonné au renouvellement.
 - Hausse au-delà du plafond pour évolution du quartier : il faut un changement notable (transports, stationnement, urbanisme) favorable à l'activité du locataire.
 - Chiffre d'affaires stable dans un quartier qui change : cela n'écarte pas la hausse (Cass. 3e civ., 18/09/2025, n° 24-13.288).
-- Quartier invoqué par le bailleur : le locataire peut lui réclamer les changements précis et datés.
+- Quartier invoqué : réclamer au bailleur les changements précis et datés.
 - Loyer proposé au-dessus du plafond : une clause du bail peut exclure le plafonnement, à vérifier avant de contester.
 - Plafond de renouvellement calculé avant la date d'effet : provisoire, à refaire avec le dernier indice connu au renouvellement et celui connu à la conclusion du bail (F22854).
 - Renouvellement après la publication de l'ILC fin mars 2027 : le plafond peut baisser.
-- Révision simple à l'ILC : le plafond de 10 % par an ne joue pas, l'exemple officiel atteint +15,46 % en trois ans (F31925).
-- Révision demandée tard : elle prend effet au jour de la demande, pas à la date anniversaire (L145-38).
+- Révision à l'ILC : pas de plafond de 10 % par an, +15,46 % en trois ans dans l'exemple (F31925).
+- Révision triennale : elle part du jour de la demande (L145-38).
+- Clause d'indexation oubliée : elle joue sans demande (F31925) ; arriéré non calculé ici.
 - Bail dérogatoire fini, locataire resté : sans demande écrite de départ du bailleur dans le mois, un bail soumis au statut naît (L145-5).
 - Cession sans clause de garantie : seul l'accord exprès du bailleur libère sûrement le cédant (article 1216-1 du Code civil).
 - Renouvellement refusé : le bailleur peut se raviser jusqu'à 15 jours après la décision définitive (L145-58).
@@ -264,7 +265,7 @@ Une clause de résiliation de plein droit ne joue qu'**un mois après un command
 
 ## Pas d'outil de calcul
 
-Fiche sans calcul dédié : la méthode suffit. Les dates et les révisions se posent à la main dans la conversation. Un congé, une indemnité ou un loyer renouvelé dépendent du texte du bail et de l'appréciation du juge.
+Fiche sans calcul dédié : la méthode suffit. Les dates et les révisions se posent à la main dans la conversation. L'arriéré d'une clause d'indexation restée plusieurs années sans être appliquée n'est pas calculé, et la fiche ne dit pas jusqu'où il peut être réclamé. Un congé, une indemnité ou un loyer renouvelé dépendent du texte du bail et de l'appréciation du juge.
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 

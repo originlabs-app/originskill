@@ -3,8 +3,8 @@
 Chiffres de démonstration, calculés à la main puis rejoués par le calcul de la fiche. Aucun n'est une moyenne de marché. Base : prix de vente 100 € hors taxes, coût 60 €.
 
 **1. Les seuils.** Marge : 100 - 60 = 40 €, soit 40 % du prix. Coût par vente maximal avant de perdre de l'argent sur la première vente : 40 €. ROAS de rentabilité : 100 / 40 = 2,5 (250 % dans l'écriture de Google).
-Avec 20 % de TVA et des ventes comptées toutes taxes comprises : 2,5 x 1,2 = 3. Avec 3 achats par client : 40 x 3 = 120 € de marge sur la relation, donc jusqu'à 120 € par client acquis ; ROAS de première vente toléré : 100 / 120 = 0,83.
-Pour garder 25 % de la marge en bénéfice : CPA de 40 x 0,75 = 30 €, ROAS de 100 / 30 = 3,33.
+Avec 20 % de TVA et des ventes comptées toutes taxes comprises : 2,5 x 1,2 = 3. Avec 3 achats par client : 40 x 3 = 120 € de marge sur la relation, donc jusqu'à 120 € par client acquis ; ROAS de première vente toléré : 100 / 120, soit 0,84 au moins (un minimum s'arrondit au-dessus).
+Pour garder 25 % de la marge en bénéfice : CPA de 40 x 0,75 = 30 €, ROAS de 100 / 30, soit 3,34 au moins.
 
 **2. Estimer la campagne.** Clic à 1,20 €, 4 % de visiteurs qui achètent : 1,20 / 0,04 = 30 € par vente. ROAS : 100 / 30 = 3,33. Bénéfice par vente : 40 - 30 = 10 €. Clic maximal rentable : 40 x 0,04 = 1,60 €. Conversion minimale à 1,20 € le clic : 1,20 / 40 = 3 %.
 À 2 € le clic et 2 % de conversion avec 60 € de marge (coût de 40 €) : CPA de 100 €, bénéfice de 60 - 100 = - 40 € par vente.

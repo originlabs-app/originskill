@@ -67,6 +67,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Notification de tout arrêt maladie : le salarié prévient l'employeur sans délai, par tout moyen ; l'usage est de 48 heures, sauf délai fixé par la convention ou un accord (Service-Public F303).
 - Licenciement pour faute lourde : l'indemnité compensatrice reste due, comme pour toute rupture (décision 2015-523 QPC).
 - Mois incomplet : il se compte sur 24 jours de travail, pas en jours calendaires (L3141-4).
+- Absence non payée de quatre semaines dans l'année : les 48 semaines restantes donnent encore les 30 jours (L3141-4).
 - Total de jours non entier : il s'arrondit à l'entier supérieur (L3141-7).
 - Mois partagé entre travail et maladie non professionnelle : sans règle dans la loi, on peut compter le travail d'abord (jours du lundi au samedi sur 24), puis le reste en maladie, dans la limite d'un mois.
 - Maladie non professionnelle du 5 janvier au 31 mars 2026 : 9,125 mois × 2,5 + 2,875 mois × 2, soit 29 jours acquis sur la période.
@@ -137,7 +138,7 @@ Le calcul se fait avec ce que l'on sait ; l'hypothèse retenue pour chaque fait 
 ouvrables (cinq semaines) (Code du travail, L3141-3). La période de référence va, à défaut de convention ou d'accord, du 1er juin de l'année précédente au
 31 mai de l'année en cours (Service-Public F2258 ; L3141-11). Les jours ouvrables sont tous les jours sauf le dimanche et les jours fériés chômés ; en jours
 ouvrés (lundi au vendredi), la même année donne 25 jours. Un mois de travail effectif vaut quatre semaines, soit 24 jours de travail (L3141-4) : un mois
-incomplet compte au prorata de ces 24 jours, et quand le total n'est pas entier il est arrondi au nombre entier supérieur (L3141-7). Un salarié embauché le jeudi
+incomplet compte au prorata de ces 24 jours, ou par périodes complètes de 24 jours sur l'année si c'est plus favorable (48 semaines de travail donnent déjà 30 jours), et quand le total n'est pas entier il est arrondi au nombre entier supérieur (L3141-7). Un salarié embauché le jeudi
 15 janvier 2026 a ainsi, au 31 mai, 4,625 mois, soit 11,5625 jours, donc 12 jours.
 
 **Ce que le calcul apporte que le texte seul ne donne pas.** Il range chaque mois de la période, sépare travail, absences assimilées, maladie et absences

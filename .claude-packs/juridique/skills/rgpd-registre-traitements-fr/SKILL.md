@@ -296,8 +296,9 @@ par canal et par cible quand les règles diffèrent.
   hors de ces règles. Le démarchage téléphonique à des professionnels n'est pas soumis au
   consentement de L223-1, qui vise le consommateur.
 - **Courrier postal** : information et droit d'opposition.
-- Cette fiche ne donne ni le sort de la liste d'opposition au démarchage téléphonique (Bloctel) ni
-  les autres sanctions ; rien ne s'en affirme de mémoire, ils se lisent à la page CNIL et au Code de la consommation.
+- Bloctel, la liste d'opposition au démarchage téléphonique, a pris fin le 11 août 2026
+  ([bloctel.gouv.fr](https://www.bloctel.gouv.fr/), lu le 27/12/2026). Cette fiche ne donne pas les autres
+  sanctions : elles se lisent à la page CNIL et au Code de la consommation.
 
 **Réforme européenne (état relevé le 22/12/2026 sur les pages officielles).** Deux procédures
 distinctes, souvent confondues. (1) Omnibus IV, procédure 2025/0130(COD) : règlement voté par le
