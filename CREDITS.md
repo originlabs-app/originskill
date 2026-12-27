@@ -1067,8 +1067,12 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Code du travail, art. R3243-4 (mentions interdites) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018533800>, relevée le 04/12/2026
 - Code du travail, art. R3243-5 (invitation à conserver le bulletin) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018533798>, relevée le 04/12/2026
 - Code du travail, art. R3243-6 (exception du salarié d’un particulier employeur à domicile) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018533796>, relevée le 04/12/2026
+- Code du travail, article R3262-10 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046346263>, relevée le 27/12/2026
+- Code du travail, article R3262-5 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000028699414>, relevée le 27/12/2026
+- Décret n° 2026-1037 du 6 novembre 2026 (réduction générale, branches dont le minimum est sous le SMIC) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055075486>, relevée le 26/12/2026
 - Décret n° 2026-1082 du 25 novembre 2026 portant relèvement du salaire minimum de croissance (12,51 € brut de l'heure et 1 897,35 € pour 35 heures par semaine à compter du 1er décembre 2026 ; minimum garanti de 4,39 €) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055143987>, relevée le 29/11/2026
 - Décret n° 2026-1196 du 17 décembre 2026 portant relèvement du salaire minimum de croissance à Mayotte <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055279332>, relevée le 25/12/2026
+- Loi n° 2026-1238 du 23 décembre 2026 (titres-restaurant) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055332798>, relevée le 26/12/2026
 - Légifrance, Code du travail, article L2253-1 (LEGIARTI000036761771, version en vigueur depuis le 01/04/2018) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036761771>, relevée le 22/12/2026
 - Mes aides publiques (Infogreffe), déduction forfaitaire patronale <https://mesaidespubliques.infogreffe.fr/ec/aides/deduction-forfaitaire-cotisations-patronales-au-titre-remunerations-relatives-heures-supplementaires>, relevée le 25/12/2026
 - Service-Public Entreprendre, Prélèvement à la source de l'impôt sur le revenu : obligations de l'employeur (F34732) <https://entreprendre.service-public.gouv.fr/vosdroits/F34732?profil=societe>, relevée le 23/12/2026
@@ -3026,6 +3030,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Déclaration de revenus 2026 des indépendants - notice <https://www.urssaf.fr/files/live/sites/urssaffr/files/outils-documentation/formulaires-modeles/independant-notice-revenus-2026.pdf>, relevée le 22/12/2026
 - Décret n° 2025-1228 du 17 décembre 2025 (SMIC au 1er janvier 2026) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053042520>, relevée le 22/12/2026
 - Décret n° 2026-1082 du 25 novembre 2026 portant relèvement du salaire minimum de croissance (12,51 € brut de l'heure et 1 897,35 € pour 35 heures par semaine à compter du 1er décembre 2026 ; minimum garanti de 4,39 €) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055143987>, relevée le 29/11/2026
+- Décret n° 2026-1179 du 15 décembre 2026 (indemnités journalières des professions libérales) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055260043>, relevée le 26/12/2026
 - Fiscalité de la société par actions simplifiée unipersonnelle (SASU) : ce qu'il faut savoir (F36215) <https://entreprendre.service-public.gouv.fr/vosdroits/F36215>, relevée le 22/12/2026
 - France Travail, « Retraite » (protection sociale du demandeur d'emploi) <https://www.francetravail.fr/candidat/vos-droits-et-demarches/ma-protection-sociale/retraite.html>, relevée le 25/12/2026
 - Hausse de la CSG sur les revenus du capital : ce qui change en 2026 <https://legea-avocat.fr/hausse-de-la-csg-sur-les-revenus-du-capital-lfss-2026/>, relevée le 22/12/2026
@@ -3474,6 +3479,8 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 ## Vérifier le SMIC et le minimum de la convention collective (`smic-minimum-conventionnel-fr`)
 
 - Arrêté du 22 mai 2026 relatif au relèvement du salaire minimum de croissance (12,31 € brut de l'heure et 1 867,02 € pour 35 heures par semaine à compter du 1er juin 2026 ; minimum garanti de 4,35 €) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054126589>, relevée le 22/12/2026
+- Code de la sécurité sociale, article D241-6 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000055077218>, relevée le 26/12/2026
+- Code de la sécurité sociale, article D241-7, II bis <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000055077174>, relevée le 26/12/2026
 - Code du travail, art. D3231-3 <https://code.travail.gouv.fr/code-du-travail/d3231-3>, relevée le 25/12/2026
 - Code du travail, art. D3231-6 (le salaire horaire comparé au SMIC est celui d'une heure de travail effectif, avec les avantages en nature et les majorations ayant le caractère d'un complément de salaire ; sont exclus les remboursements de frais, les majorations pour heures supplémentaires prévues par la loi et la prime de transport) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018533876>, relevée le 22/12/2026
 - Code du travail, art. L1242-16 et L1243-10 <https://code.travail.gouv.fr/code-du-travail/l1242-16>, relevée le 25/12/2026
@@ -3482,6 +3489,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Code du travail, art. L3231-2 (le salaire minimum de croissance assure aux salariés les plus faiblement rémunérés la garantie de leur pouvoir d'achat et une participation au développement économique de la nation) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006902832>, relevée le 22/12/2026
 - Code du travail, art. L3245-1 (prescription de trois ans de l'action en paiement du salaire ; les sommes dues des trois dernières années, ou des trois années précédant la rupture du contrat) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000027566295>, relevée le 22/12/2026
 - Compte rendu du Conseil des ministres du 17 décembre 2026 <https://www.elysee.fr/emmanuel-macron/2026/12/17/compte-rendu-du-conseil-des-ministres-du-17-decembre-2026>, relevée le 25/12/2026
+- Décret n° 2026-1037 du 6 novembre 2026 (réduction générale, branches dont le minimum est sous le SMIC) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055075486>, relevée le 26/12/2026
 - Décret n° 2026-1082 du 25 novembre 2026 portant relèvement du salaire minimum de croissance (12,51 € brut de l'heure et 1 897,35 € pour 35 heures par semaine à compter du 1er décembre 2026 ; minimum garanti de 4,39 €) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055143987>, relevée le 22/12/2026
 - GHR, durée du travail dans les HCR (avenant n° 2 du 5 février 2007) <https://www.ghr.fr/social/les-obligations-liees-a-l-execution-du-contrat-de-travail/l-encadrement-de-la-duree-du-travail/les-notions-generales>, relevée le 25/12/2026
 - GHR, extension de l'avenant n° 36 HCR <https://www.ghr.fr/social/actualites/salaires-minimas-dans-la-branche-hcr-extension-de-l-avenant-no-36>, relevée le 25/12/2026
@@ -3500,6 +3508,10 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Choisir votre statut juridique (Urssaf) <https://www.urssaf.fr/accueil/choisir-forme-juridique/creer-societe.html>, relevée le 29/11/2026
 - Code de la sécurité sociale, art. L311-3, 11° (applicable au 01/01/2027) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053151645>, relevée le 04/12/2026
 - Code de la sécurité sociale, art. L311-3, 11° (en vigueur jusqu’au 31/12/2026) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051284232>, relevée le 04/12/2026
+- Code de la sécurité sociale, article D621-3 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000055271346>, relevée le 26/12/2026
+- Code de la sécurité sociale, article L133-10 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029956107>, relevée le 27/12/2026
+- Code de la sécurité sociale, article L756-2 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037063476>, relevée le 27/12/2026
+- Code de la sécurité sociale, article R613-17 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038750258>, relevée le 27/12/2026
 - Code général des impôts, article 278 (en vigueur jusqu'au 31/12/2026) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000026950057>, relevée le 23/12/2026
 - Contribution à la formation professionnelle (CFP) des entrepreneurs individuels (Service-Public Entreprendre F23459) <https://entreprendre.service-public.gouv.fr/vosdroits/F23459>, relevée le 25/12/2026
 - Cotisation foncière des entreprises (CFE) (Service-Public Entreprendre F23547) <https://entreprendre.service-public.gouv.fr/vosdroits/F23547>, relevée le 25/12/2026
@@ -3508,6 +3520,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Coût de création d'entreprise : les frais à prévoir en 2026 <https://www.indy.fr/guide/creation-entreprise/cout/>, relevée le 29/11/2026
 - Coût de la création d'une entreprise individuelle (F23282) <https://entreprendre.service-public.gouv.fr/vosdroits/F23282>, relevée le 23/12/2026
 - Coût des formalités de création d'entreprise (F37688) <https://entreprendre.service-public.gouv.fr/vosdroits/F37688>, relevée le 23/12/2026
+- Décret n° 2026-1179 du 15 décembre 2026 (indemnités journalières des professions libérales) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055260043>, relevée le 26/12/2026
 - Formalités : découvrez le tarif 2026 des annonces légales (A18724) <https://entreprendre.service-public.gouv.fr/actualites/A18724>, relevée le 23/12/2026
 - Greffe du tribunal de commerce de Brive, Immatriculation d'une SAS : pièces et coût <https://www.greffe-tc-brive.fr/index.php/procedure_download/sas-imma>, relevée le 23/12/2026
 - L'essentiel du statut (autoentrepreneur.urssaf.fr) <https://www.autoentrepreneur.urssaf.fr/portail/accueil/sinformer-sur-le-statut/lessentiel-du-statut.html>, relevée le 23/12/2026
@@ -3526,6 +3539,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Un artiste peut-il être micro-entrepreneur ? (Service-Public Entreprendre F22428, vérifié le 01/06/2026) <https://entreprendre.service-public.gouv.fr/vosdroits/F22428>, relevée le 25/12/2026
 - Unédic : Je suis dirigeant(e) et salarié(e) de mon entreprise, ai-je droit aux allocations chômage ? <https://www.unedic.org/l-assurance-chomage-et-vous/demandeur-d-emploi-ou-salarie/mes-droits-en-fonction-de-mon-statut-professionnel/je-suis-dirigeant-et-salarie-de-mon-entreprise-ai-je-droit-aux-allocations-chomage>, relevée le 23/12/2026
 - Unédic, créer son entreprise et assurance chômage <https://www.unedic.org/l-assurance-chomage-et-vous/demandeur-d-emploi-ou-salarie/mes-droits-en-fonction-de-mon-parcours/je-veux-creer-mon-entreprise-comment-l-assurance-chomage-peut-elle-m-aider->, relevée le 25/12/2026
+- Urssaf, taux de cotisations des professions libérales réglementées relevant de la Cipav <https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/taux-cotisations-plr-cipav.html>, relevée le 27/12/2026
 - Versement libératoire 2026 : seuil RFR, plafond et taux <https://www.lentreprisefacile.fr/blog/versement-liberatoire-micro-entreprise-2026/>, relevée le 29/11/2026
 - Évolution des taux de cotisations sociales des auto-entrepreneurs <https://www.urssaf.fr/accueil/actualites/taux-cotisations-autoentrepeneur.html>, relevée le 22/12/2026
 

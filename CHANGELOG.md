@@ -8,6 +8,9 @@ Une entrée par date de relevé la plus récente.
 - « Répondre à un appel d'offres » et « DUME, DC1 et DC2 » : pour des travaux de 100 000 à moins de 140 000 € HT en 2027, la publicité n'est plus obligatoire, mais mieux vaut déposer par voie électronique : la liberté de format n'est pas établie.
 - Montants 2027 ajoutés : plafond du cumul emploi-retraite (3 035,76 € bruts par mois) et seuils du versement libératoire (29 579 € pour une part, 59 158 € pour deux).
 - « Vérifier un client ou un fournisseur » : article L8222-2 du Code du travail dans sa version du 26/12/2026.
+- « Contrôler une fiche de paie » : les titres-restaurant paient tout produit alimentaire jusqu'au 31/12/2027 ; un titre de 2026 reste valable jusqu'à fin février 2027, puis s'échange dans la quinzaine.
+- « Vérifier le SMIC et le minimum de la convention collective » : dans une branche dont le minimum est resté sous le SMIC toute l'année 2026, la réduction de cotisations de l'employeur peut baisser dès janvier 2027 ; les cas où l'entreprise y échappe sont donnés. La liste des branches n'était pas parue le 26/12/2026.
+- « Choisir son statut juridique » et « Rémunération du dirigeant » : la cotisation d'indemnités journalières des professions libérales réglementées passe de 0,30 % à 0,40 % au 01/01/2027.
 
 ## 2026-12-26
 
