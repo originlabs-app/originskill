@@ -26,7 +26,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 ## Le fait qui décide
 - SARL, EURL, SA ou SASU : comptes à approuver dans les six mois de la clôture (30 juin pour un 31 décembre).
 - SAS à plusieurs associés ou SCI : seuls les statuts fixent le délai pour approuver les comptes.
-- SASU, associé unique personne physique et président : déposer les comptes signés dans les six mois vaut approbation.
+- SASU, associé unique personne physique et président : déposer l'inventaire et les comptes signés dans les six mois vaut approbation.
 - Dépôt des comptes au greffe : un mois après la date réelle de l'approbation, deux mois s'il est fait en ligne.
 - Clôture au 31 décembre : liasse fiscale due le deuxième jour ouvré suivant le 1er mai.
 - Société à l'IS, autre date de clôture : liasse due trois mois après la clôture.

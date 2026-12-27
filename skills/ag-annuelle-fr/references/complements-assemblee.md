@@ -80,7 +80,7 @@ quantième, ramené au dernier jour du mois quand ce jour n'existe pas) :
   capital (1 000 €) n'en laisse que 600 € à doter ; bénéfice distribuable
   48 000 − 3 000 − 600 = 44 400 € ; dividendes mis en paiement au plus tard le 30/09/2026.
 - EURL dont l'associé unique, personne physique, est le seul gérant, clôture au 31/12/2025 :
-  comptes signés déposés au greffe au plus tard le 30/06/2026, le dépôt vaut approbation.
+  inventaire et comptes signés déposés au greffe au plus tard le 30/06/2026, le dépôt vaut approbation.
 
 ## Pièges fréquents
 

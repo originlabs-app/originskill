@@ -31,7 +31,7 @@ Méthode sans auteur : c'est la lecture du Code de commerce (articles L145-1 et 
 
 ## D. Renouveler ou être évincé
 
-1. **Dans les 6 derniers mois**, le locataire demande le renouvellement (lettre recommandée ou acte, avec la mention de l'alinéa 4 de L145-10). Le bailleur a 3 mois ; silence = accord.
+1. **Dans les 6 derniers mois, ou à tout moment pendant la prolongation tacite**, le locataire demande le renouvellement (lettre recommandée avec demande d'avis de réception ou acte, avec la mention de l'alinéa 4 de L145-10). Le bailleur a 3 mois ; silence = accord sur le principe, pas sur le loyer. En prolongation, le nouveau bail part au trimestre civil suivant (L145-12) : demander assez tôt pour que cette date ne dépasse pas les 12 ans du bail.
 2. **Si le bailleur refuse** : lire le congé (motifs, mention du délai de 2 ans). Sans motif grave, l'indemnité d'éviction est due ; le locataire reste jusqu'à son paiement.
 3. **Faire chiffrer l'indemnité** par un expert ou un avocat (valeur du fonds ou déplacement, accessoires). Saisir le tribunal avant 2 ans.
 4. **Loyer du renouvellement** : plafonné par l'ILC ou l'ILAT sauf déplafonnement ; faire le calcul avant d'accepter une hausse.

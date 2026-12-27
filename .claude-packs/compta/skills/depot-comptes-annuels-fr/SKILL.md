@@ -133,7 +133,7 @@ l'enjeu est important.
 | Délai d'approbation | SARL, EURL et SA : dans les **6 mois de la clôture** ; SAS et SASU : délai fixé par les statuts, 6 mois le plus souvent | Entreprendre Service-Public F31214 (vérifié le 11/06/2025, lu le 10/10/2026) |
 | Délai de dépôt | 1 mois après l'approbation sur papier, 2 mois par voie électronique ; en cas de refus d'approbation, la décision de refus se dépose dans le même délai | C. com. L232-22, L232-23 (version du 01/01/2025) |
 | EURL dont l'associé unique, personne physique, est le seul gérant | le dépôt de l'inventaire et des comptes signés dans les 6 mois de la clôture vaut approbation ; sinon (associé personne morale, gérant tiers, ou délai de 6 mois passé), l'associé unique approuve par une décision répertoriée au registre, à prendre avant de déposer | C. com. L223-31 (EURL seulement) |
-| SASU dont l'associé unique, personne physique, est le président | même règle : le dépôt des comptes signés dans les 6 mois vaut approbation ; sinon, décision de l'associé unique avant le dépôt | C. com. L227-9 (SAS et SASU seulement, version du 01/10/2025) |
+| SASU dont l'associé unique, personne physique, est le président | même règle : le dépôt de l'inventaire et des comptes signés dans les 6 mois vaut approbation ; sinon, décision de l'associé unique avant le dépôt | C. com. L227-9 (SAS et SASU seulement, version du 01/10/2025) |
 | Pièces | bilan, compte de résultat, annexe (Une société relevant de la catégorie micro-entreprise est dispensée d'annexe si son activité ne consiste pas à gérer des titres de participations et de valeurs mobilières et si elle ne relève pas de l'article L123-16-2. La catégorie se lit sur le dernier exercice clos et, en cas de franchissement des seuils, sur les chiffres de l'exercice précédent et la catégorie alors applicable. Le franchissement de deux des trois seuils, à la hausse ou à la baisse, ne change la catégorie que s'il se répète pendant deux exercices consécutifs.), proposition et résolution d'affectation du résultat, rapport du commissaire aux comptes s'il y en a un, comptes et rapports consolidés s'ils sont requis, déclaration de confidentialité si l'option est prise ; le rapport de gestion ne se dépose pas, il est tenu à disposition au siège, sauf société par actions cotée ou tenue de publier des informations de durabilité, qui le dépose | C. com. [L232-22](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048535223) pour une SARL ou une EURL (version du 01/01/2025), [L232-23](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051559583) pour une société par actions (version du 03/05/2025), lus le 25/12/2026 ; L123-16-1 (version du 02/02/2014) et L123-16-2 (version du 03/07/2021), lues le 11/12/2026 |
 | Canal | guichet unique des formalités (formalites.entreprises.gouv.fr) | C. com. L232-21 |
 | Catégorie de taille (ne pas dépasser 2 des 3 seuils, apprécié sur 2 exercices consécutifs ; exercices ouverts depuis le 01/01/2024) | micro : 450 000 € de bilan, 900 000 € de chiffre d'affaires net, 10 salariés en moyenne sur l'année ; petite, mêmes mesures : 7 500 000 €, 15 000 000 €, 50 salariés ; moyenne, mêmes mesures : 25 000 000 €, 50 000 000 €, 250 salariés | C. com. D123-200 (version du 01/03/2024), L123-16, L123-16-1 |
@@ -152,7 +152,7 @@ l'enjeu est important.
 - SAS, bilan 3 000 000 €, chiffre d'affaires 5 000 000 €, 30 salariés : les trois dépassent
   la micro, aucun ne dépasse la petite (7 500 000 €, 15 000 000 €, 50) : petite, seul le
   compte de résultat peut rester confidentiel.
-- EURL, associé unique gérant personne physique, clôture au 31/12/2025 : comptes déposés au
+- EURL, associé unique personne physique et seul gérant, clôture au 31/12/2025 : comptes déposés au
   plus tard le 30/06/2026, le dépôt vaut approbation.
 
 ## À connaître aussi (lu à la source le 25/12/2026)
@@ -168,7 +168,7 @@ l'enjeu est important.
 ## Pièges fréquents
 
 - **Compter le délai depuis la clôture** au lieu de l'approbation (sauf dépôt valant
-  approbation de l'associé unique dirigeant : 6 mois après la clôture).
+  approbation de l'associé unique, seul gérant ou président : 6 mois après la clôture).
 - **Conclure « hors délai » sur un jour de fin de mois.** Un délai en mois qui part d'une clôture au
   dernier jour d'un mois de 30 jours (30 juin, 30 septembre, 30 avril, 30 novembre) ne se compte pas
   pareil selon la convention : au même quantième (30 décembre pour une clôture au 30 juin) ou au dernier
@@ -219,7 +219,7 @@ L'exécution exacte est servie par le connecteur, avec le service de calcul pour
 
 Entrées utiles : `forme`, `date_approbation`, `canal` (`electronique` ou `papier`),
 `total_bilan`, `chiffre_affaires`, `effectif`, `cac`, `associe_unique`, et pour une EURL
-ou une SASU dont l'associé unique, personne physique, dirige : `approbation_par_depot` avec
+ou une SASU dont l'associé unique, personne physique, est seul gérant ou président : `approbation_par_depot` avec
 `cloture` (le dépôt vaut alors approbation, dans les six mois de la clôture). Réponse sous la
 forme unique `resultat` / `regles` / `manquant` / `prudence` / `garanti`.
 

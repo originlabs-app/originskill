@@ -75,7 +75,7 @@ tribunal judiciaire sur requête du gérant.
 
 ### Associé unique (EURL, SASU)
 Pas d'assemblée : décision de l'associé unique consignée au registre. Si l'associé unique
-est une personne physique et le dirigeant, le dépôt des comptes signés dans les six mois
+est une personne physique et le dirigeant, le dépôt de l'inventaire et des comptes signés dans les six mois
 vaut approbation (`ag_regles` le dit quand les deux conditions sont données).
 
 ### Majorité en SAS

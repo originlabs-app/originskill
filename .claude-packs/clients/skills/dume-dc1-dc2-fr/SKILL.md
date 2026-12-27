@@ -26,7 +26,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 ## Le fait qui décide
 
 - Candidat pressenti, attestation fiscale ou sociale exigée et non fournie à temps : candidature irrecevable, candidat éliminé (R2144-7).
-- Renseignement ou document faux : candidature irrecevable, candidat éliminé.
+- Renseignement ou document faux : même sanction.
 - Dette fiscale ou sociale exigible et impayée quand l'acheteur se prononce : exclusion du marché (L2141-2).
 - Dette payée, garantie de façon jugée suffisante par l'organisme de recouvrement, ou couverte par un accord contraignant respecté, avant que l'acheteur se prononce et sans mesure d'exécution : pas d'exclusion.
 - RC qui exige le DUME : DUME obligatoire.
@@ -37,8 +37,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Travaux de 100 000 à moins de 140 000 € HT dès 2027 : liberté non établie, déposer en ligne.
 - Marché de travaux selon l'avis : assurance décennale, distincte de la responsabilité civile professionnelle, à déclarer dans le DC2.
 - Groupement : un DC2 ou un DUME par membre.
-- DC1 en groupement : rempli par le mandataire.
-- DC1 en groupement : conjoint si chacun répond de sa part, solidaire si chacun répond de tout le marché.
+- DC1 en groupement : rempli par le mandataire ; conjoint si chacun répond de sa part, solidaire si chacun répond de tout le marché.
 - Plusieurs lots, RC muet : un DC2 par membre et par lot, par prudence.
 - Sous-traitant présenté avec l'offre : un DC4 par sous-traitant.
 - Sous-traitant présenté après la notification : un acte spécial.
@@ -47,16 +46,16 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 ## Ce qui vient de changer
 
 - Avis envoyé à compter du 01/01/2026 : chiffre d'affaires exigé plafonné à 1,5 fois le montant estimé du marché ou du lot, sauf justification (R2142-7).
-- Avis envoyé avant le 01/01/2026 : le plafond reste de 2 fois le montant estimé (décret n° 2025-1383, art. 4).
+- Avis envoyé avant : 2 fois (décret n° 2025-1383, art. 4).
 
 ## Les pièges
 
 - Attestations fiscale et sociale au dépôt : la déclaration sur l'honneur suffit, seul le candidat pressenti les doit (R2144-4).
 - Pièce oubliée : l'acheteur peut la réclamer sans y être obligé, et l'oubli peut suffire à être écarté (R2144-2).
-- Chiffre d'affaires sous le minimum exigé : groupement ou capacités d'une autre entreprise possibles, preuve à l'appui (R2143-12).
+- Chiffre d'affaires sous le minimum exigé : groupement ou capacités d'une autre entreprise possibles, avec preuve (R2143-12).
 - Chiffre d'affaires exigé au-delà du plafond, sans justification dans la consultation ni le rapport de présentation : contestable, en interrogeant d'abord l'acheteur.
 - Candidature en DUME : l'acheteur ne peut ni la refuser ni imposer DC1 et DC2 (R2143-4).
-- Signature de la candidature : obligatoire seulement si le RC l'exige.
+- Signature de la candidature : seulement si le RC l'exige.
 - DC4 : signature du candidat, du sous-traitant et de l'acheteur.
 - Sous-traitant du titulaire à partir de 600 € TTC (pas HT), hors défense ou sécurité : l'acheteur le paie directement s'il l'a accepté et a agréé ses conditions de paiement (R2193-10).
 - Sous-traitant sous 600 € TTC : caution personnelle et solidaire ou délégation de paiement due par le titulaire, à peine de nullité du sous-traité (loi n° 75-1334, art. 14).
@@ -66,37 +65,34 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 
 - Dette Urssaf étalée : attestation de vigilance délivrée si les revenus sont déclarés, le plan conclu avec l'Urssaf respecté et les cotisations courantes à jour.
 - Échéance du plan Urssaf impayée à sa date, même après la signature : l'attestation de vigilance n'est plus due.
-- Majorations et pénalités seules encore dues, revenus déclarés : attestation de vigilance délivrée.
-- Dette Urssaf contestée par recours contentieux, revenus déclarés : attestation de vigilance délivrée.
+- Majorations et pénalités seules dues, ou dette Urssaf contestée par recours contentieux, revenus déclarés : attestation de vigilance délivrée.
 - Travail dissimulé verbalisé : attestation de vigilance refusée jusqu'au paiement des cotisations correspondantes.
-- Attestation de vigilance de six mois ou plus : à remplacer dans l'espace Urssaf en ligne ; si elle n'y est pas, Urssaf à contacter sans attendre.
-- Titulaire d'un marché d'au moins 5 000 € HT : nouvelle attestation de vigilance tous les six mois jusqu'à la fin, à demander avant l'expiration.
+- Attestation de vigilance de six mois ou plus : à remplacer dans l'espace Urssaf en ligne ; absente, contacter l'Urssaf sans attendre.
+- Titulaire d'un marché d'au moins 5 000 € HT : nouvelle attestation de vigilance tous les six mois jusqu'à la fin.
 - Société à l'IS et assujettie à la TVA : attestation fiscale à éditer en ligne dans le compte fiscal professionnel.
-- Entreprise à l'impôt sur le revenu, entreprise nouvelle ou entreprise en difficulté : attestation fiscale par formulaire n° 3666-SD, plus long ; feuillet 1 au SIE, feuillet 2 au SIP si impôt sur le revenu.
+- Entreprise à l'impôt sur le revenu, nouvelle ou en difficulté : attestation fiscale par formulaire n° 3666-SD, plus long ; feuillet 1 au SIE, feuillet 2 au SIP si impôt sur le revenu.
 - Retard fiscal au dernier jour du mois précédant la demande : attestation délivrée si tout est régularisé au jour de la demande.
 - Plan de la CCSF ou du comptable public : attestation fiscale délivrée si ses échéances sont respectées au dernier jour du mois précédant la demande, ou régularisées au jour de la demande.
 - Dettes fiscales et sociales : plan commun possible auprès de la CCSF si les déclarations et la part salariale des cotisations sont à jour.
-- Demande à la CCSF sans réponse au bout de 2 mois : elle est rejetée.
-- Demande à la CCSF en cours : pas encore un accord, l'exclusion reste possible.
-- Éviction à tort : référé précontractuel au tribunal administratif, seulement avant la signature du marché.
-- Procédure adaptée : pas de délai de 11 jours avant la signature, le référé est donc urgent.
-- Marché déjà signé : recours contre le contrat dans les 2 mois de la publicité complète de sa conclusion ; sinon 1 an au plus après en avoir eu connaissance.
-- Aucune référence de même nature : ce seul motif ne peut éliminer le candidat (R2142-14).
-- Références exigées : liées et proportionnées à l'objet du marché, au choix du candidat.
-- Entreprise récente : chiffres d'affaires dus seulement s'ils sont disponibles.
-- Entreprise récente, contenu de la rubrique : date de création, premier exercice en cours, chiffre HT à ce jour.
+- Demande à la CCSF : l'exclusion reste possible tant qu'elle n'est pas acceptée ; sans réponse au bout de 2 mois, elle est rejetée.
+- Éviction à tort : référé précontractuel au tribunal administratif, avant la signature du marché ; urgent en procédure adaptée, sans délai de 11 jours.
+- Marché signé trop tôt ou sans la publicité obligatoire : référé contractuel, 31 jours après l'avis d'attribution au JOUE ou, sur accord-cadre ou système d'acquisition dynamique, après notification du titulaire et des motifs ; sinon 6 mois à compter du lendemain de la conclusion (R551-7).
+- Référé contractuel fermé dans certains cas : conditions précises dans la méthode (L551-14, L551-15, R551-7-1).
+- Marché déjà signé, autre motif : recours contre le contrat dans les 2 mois de la publicité complète de sa conclusion ; sinon 1 an après en avoir eu connaissance.
+- Références exigées : liées et proportionnées au marché, au choix du candidat ; leur absence ne peut l'éliminer à elle seule (R2142-14).
+- Entreprise récente : chiffres d'affaires dus seulement s'ils sont disponibles ; indiquer date de création, premier exercice en cours, chiffre HT à ce jour.
 - Bilans : exigibles seulement des entreprises tenues d'en établir.
 - Pièce financière impossible à produire pour une raison justifiée : autre preuve possible, que l'acheteur juge appropriée ou non ; son accord préalable n'est pas exigé.
 - DUME rempli sur Chorus Pro : ni attestation fiscale ni attestation de vigilance à transmettre.
 - Justificatif déjà transmis au même acheteur et encore valable : pas à refournir.
 - DC4 avec une rubrique vide : acceptation et paiement direct retardés.
 - Silence de l'acheteur 21 jours après réception des documents : sous-traitant accepté, conditions de paiement agréées.
-- Demande de paiement du sous-traitant sur Chorus Pro : le titulaire a 15 jours pour l'accepter ou la refuser.
+- Demande de paiement du sous-traitant sur Chorus Pro : le titulaire a 15 jours pour répondre.
 - Sous-traitant payé directement : avance sur demande si le marché total dépasse 50 000 € HT et deux mois, même refusée par le titulaire.
 - Avance : 5 % à 30 % du montant TTC, au moins 30 % pour une PME sur un marché de l'État.
 - Sous-traitant de travaux immobiliers : facture hors taxes, mention « autoliquidation », TVA déclarée par le donneur d'ordre assujetti ; sauf sous-traitant en franchise en base de TVA, nettoyage sous contrat séparé, études, location de matériel de chantier et fabrication livrée comme un bien.
 - Pli reçu hors délai : éliminé, sauf dépôt commencé à temps et copie de sauvegarde reçue à temps, ou blocage prouvé sans faute du candidat.
-- Offre à corriger avant l'heure limite : redéposer le dossier entier, seul le dernier pli reçu à temps est ouvert.
+- Offre à corriger à temps : redéposer le dossier entier, seul le dernier pli reçu à temps est ouvert.
 
 ---
 
@@ -259,7 +255,7 @@ l'acheteur, ne pas le deviner.
 ## À connaître aussi (lu à la source le 25/12/2026)
 
 - TVA du sous-traitant de travaux : pour des travaux de construction, de réfection, d'entretien ou de réparation d'immeubles sous-traités pour un preneur assujetti, la facture du sous-traitant ne porte pas de TVA mais indique que la TVA est due par le preneur, avec la mention « autoliquidation » ; en paiement direct, l'acheteur verse au sous-traitant le montant hors taxes et l'entreprise principale déclare la TVA. Si le sous-traitant est en franchise en base de TVA, il n'y a pas d'autoliquidation : sa facture porte la mention « TVA non applicable, article 293 B du CGI » et l'entreprise principale ne déclare pas de TVA sur cette facture ([BOI-RES-TVA-000269, version du 09/09/2026](https://bofip.impots.gouv.fr/bofip/15082-PGP.html/identifiant=BOI-RES-TVA-000269-20260909), lu le 25/12/2026). Autres exceptions : les prestations intellectuelles (bureaux d'études, économistes, ingénieurs), la location de matériel de chantier, le nettoyage sous-traité par contrat séparé et la fabrication de matériaux ou d'ouvrages livrés comme des biens sont hors du dispositif (CGI, art. 283, 2 nonies ; [BOI-TVA-DECLA-10-10-20, § 531 à 538, version du 09/09/2026](https://bofip.impots.gouv.fr/bofip/3218-PGP.html), lu le 25/12/2026).
-- Le candidat qui s'estime écarté à tort peut saisir le tribunal administratif d'un référé précontractuel tant que le marché n'est pas signé : la saisine oblige l'acheteur à suspendre la signature et le juge a 20 jours pour statuer ; l'avocat est recommandé, pas obligatoire. En procédure formalisée, l'acheteur attend au moins 11 jours entre l'envoi du rejet et la signature (16 jours si l'envoi n'est pas électronique, R2182-1) ; ce délai ne s'applique ni en procédure adaptée (MAPA), ni quand un seul candidat a participé, ni dans un système d'acquisition dynamique, où le marché peut donc être signé très vite. Après la signature, deux recours restent ouverts : le référé contractuel, pour quelques manquements seulement, dans les 31 jours de la publication de l'avis d'attribution en procédure formalisée, ou dans les 6 mois de la conclusion du contrat sans avis ni notification ; et le recours contre la validité du contrat, que le concurrent évincé forme dans les deux mois de la publicité de la conclusion du contrat si elle indique l'objet, les parties et le service où consulter le contrat, sinon dans un délai d'un an en règle générale à compter du jour où il a su que le contrat était conclu ([service-public F32213, vérifiée le 01/04/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F32213) ; [Conseil d'État, 19/07/2023, n° 465308](https://www.conseil-etat.fr/fr/arianeweb/CE/analyse/2023-07-19/465308), lu le 25/12/2026).
+- Le candidat qui s'estime écarté à tort peut saisir le tribunal administratif d'un référé précontractuel tant que le marché n'est pas signé : la saisine oblige l'acheteur à suspendre la signature et le juge a 20 jours pour statuer ; l'avocat est recommandé, pas obligatoire. En procédure formalisée, l'acheteur attend au moins 11 jours entre l'envoi du rejet et la signature (16 jours si l'envoi n'est pas électronique, R2182-1) ; ce délai ne s'applique ni en procédure adaptée (MAPA), ni quand un seul candidat a participé, ni dans un système d'acquisition dynamique, où le marché peut donc être signé très vite. Après la signature, deux recours restent ouverts : le référé contractuel, pour quelques manquements seulement, au plus tard le 31e jour suivant la publication de l'avis d'attribution au Journal officiel de l'Union européenne ; pour un marché fondé sur un accord-cadre ou un système d'acquisition dynamique, le 31e jour suivant la notification de la conclusion du contrat, si elle donne le nom du titulaire et les motifs du choix ; sans cet avis ni cette notification, dans les 6 mois à compter du lendemain de la conclusion ([code de justice administrative, R551-7](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032308765), lu le 27/12/2026). Ce référé est fermé au candidat qui a déjà formé un référé précontractuel, si l'acheteur a respecté la suspension et la décision du juge ([L551-14](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000020602074)). Il l'est aussi, pour un marché sans publicité préalable obligatoire ou sans obligation d'informer les candidats écartés, si l'acheteur a publié son intention de conclure puis attendu 11 jours ; sur accord-cadre ou système d'acquisition dynamique, s'il a envoyé la décision aux titulaires ou participants, avec le nom du retenu et les motifs, puis attendu 16 jours, ou 11 par voie électronique ([L551-15](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000020602072), [R551-7-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032301183), lus le 27/12/2026) ; et le recours contre la validité du contrat, que le concurrent évincé forme dans les deux mois de la publicité de la conclusion du contrat si elle indique l'objet, les parties et le service où consulter le contrat, sinon dans un délai d'un an en règle générale à compter du jour où il a su que le contrat était conclu ([service-public F32213, vérifiée le 01/04/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F32213) ; [Conseil d'État, 19/07/2023, n° 465308](https://www.conseil-etat.fr/fr/arianeweb/CE/analyse/2023-07-19/465308), lu le 25/12/2026).
 - Pour tout contrat de sous-traitance d'au moins 5 000 € HT (code du travail, D8254-1), le titulaire se fait remettre par le sous-traitant, à la conclusion du contrat puis tous les six mois jusqu'à la fin de son exécution (D8254-4), la liste nominative de ses salariés étrangers soumis à autorisation de travail, avec date d'embauche, nationalité, type et numéro du titre ([code du travail, D8254-2](https://code.travail.gouv.fr/code-du-travail/d8254-2) ; L8254-1). À défaut, il est tenu solidairement avec le sous-traitant des salaires, des indemnités de rupture, des frais d'envoi des rémunérations impayées et de l'amende administrative dus pour l'emploi d'un étranger non autorisé à travailler (L8254-2), lu le 25/12/2026.
 - Contrat de sous-traitance d'un marché public inférieur au seuil de paiement direct de 600 € TTC : l'acheteur ne paie pas le sous-traitant directement, c'est le titre III de la loi de 1975 qui s'applique (art. 11 ; code de la commande publique, L2193-10, 2°). Le titulaire garantit les sommes dues par une caution personnelle et solidaire d'un établissement qualifié et agréé, à peine de nullité du sous-traité, sauf s'il délègue l'acheteur au sous-traitant pour le paiement, à concurrence des prestations exécutées (art. 14). Le sous-traitant impayé un mois après mise en demeure du titulaire, copie adressée à l'acheteur, a une action directe contre l'acheteur (art. 12), limitée aux prestations dont l'acheteur bénéficie et à ce qu'il doit encore au titulaire au jour où il reçoit cette copie (art. 13) ([loi n° 75-1334, art. 11 à 14, texte consolidé reproduit par marche-public.fr](https://www.marche-public.fr/Marches-publics/Textes/Lois/loi-75-1334-sous-traitance.htm), lu le 25/12/2026).
 - Une entreprise commerciale, artisanale, libérale ou agricole peut demander à la commission des chefs des services financiers (CCSF) un plan de règlement pour une ou plusieurs dettes fiscales et sociales, si elle est à jour de ses déclarations fiscales et sociales et de la part salariale des cotisations. La commission a 2 mois à compter de la réception du dossier pour répondre, son silence vaut rejet, et le plan établi suspend les poursuites des créanciers publics ([service-public F38326, vérifiée le 22/07/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F38326), lu le 25/12/2026). Une demande en cours n'est pas un accord conclu au sens de L2141-2 : le dossier se dépose assez tôt pour avoir la réponse avant que l'acheteur se prononce.

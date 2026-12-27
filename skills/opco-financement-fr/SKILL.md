@@ -61,13 +61,13 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 ## Les pièges
 
 - Contrat d'apprentissage qui débute : il part à l'OPCO, avec la convention de formation du CFA, au plus tard 5 jours ouvrables après le début.
+- Contrat de professionnalisation qui débute : il part à l'OPCO au plus tard 5 jours après le début du contrat (D6325-1).
 - Contrat d'apprentissage non transmis à l'OPCO dans les 6 mois après sa signature : l'aide à l'embauche est perdue.
 - Fin de ces 6 mois un samedi, un dimanche ou un jour férié : la limite est le dernier jour ouvré qui précède.
 - OPCO muet 20 jours après réception du contrat d'apprentissage et de la convention : son silence vaut refus, d'où l'intérêt de le relancer avant.
 - Prise en charge annoncée au CFA : rien n'est acquis sans accord exprès de l'OPCO.
 - Avance de frais : la trésorerie doit couvrir toute la facture TTC jusqu'au remboursement.
-- Avance de frais chez AKTO : le remboursement se limite au hors taxe ou au forfait.
-- TVA avancée chez AKTO : elle ne se récupère que si l'entreprise y a droit.
+- Avance de frais chez AKTO : le remboursement se limite au hors taxe ou au forfait ; la TVA avancée ne se récupère que si l'entreprise y a droit.
 - Organisme certifié Qualiopi : sans certificat pour la catégorie d'action visée, pas de financement.
 - OPCO deviné d'après le métier : c'est la convention collective (IDCC) qui le fixe, l'activité principale ne compte qu'à défaut.
 - Demande chez AKTO : elle se fait 30 jours calendaires avant le démarrage.
@@ -87,8 +87,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Rupture de ce contrat dans les 45 premiers jours : les 750 € sont ramenés à 50 %, au prorata.
 - Services de l'automobile, entreprise à jour de ses contributions : le programme ProPulsion (2026-2028) peut payer 100 % du coût pédagogique, dans la limite de plafonds, pour les salariés seulement. Le dirigeant non salarié n'y a pas droit.
 - Session ProPulsion : aucune demande à l'OPCO, mais l'éligibilité est à faire confirmer par l'organisme.
-- Moins de 11 salariés : la contribution formation est de 0,55 % de la masse salariale.
-- 11 salariés et plus : la contribution formation est de 1 % de la masse salariale.
+- Contribution formation : 0,55 % de la masse salariale sous 11 salariés, 1 % à partir de 11.
 - Salariés en CDD : la contribution formation augmente de 1 % de leurs salaires.
 - Taxe d'apprentissage : 0,68 % de la masse salariale, mais 0,44 % en Alsace-Moselle.
 - Dossier de demande : convention, programme, devis et attestation Qualiopi.
@@ -137,9 +136,10 @@ début ; les niveaux de prise en charge ont changé pour les contrats conclus de
 | Les OPCO | 11 depuis le 01/04/2019 : Afdas, Akto, Atlas, Constructys, L'Opcommerce, Ocapiat, OPCO 2i, OPCO EP, OPCO Mobilités, OPCO Santé, Uniformation ; rattachement par la convention collective (IDCC), à défaut l'activité principale ; recherche sur quel-est-mon-opco.francecompetences.fr | C. trav. L6332-1 (07/10/2026) ; France compétences (27/09/2026) |
 | Qualiopi | obligatoire pour la catégorie d'action, pour tout financement par un OPCO, Transitions Pro, l'État, une région, la Caisse des dépôts (CPF), France Travail ou l'Agefiph ; pas pour un financement sur les fonds propres de l'entreprise | C. trav. L6316-1 (07/10/2026) |
 | Plan de développement des compétences | fonds mutualisés de l'OPCO pour les entreprises de moins de 50 salariés ; au-delà, fonds propres, versements volontaires ou fonds conventionnels | C. trav. L6332-3 ; pages OPCO (27/09/2026) |
-| Délai de la demande | avant le début de la formation ; aucun délai national : chaque OPCO fixe le sien (exemple : AKTO, 30 jours calendaires avant le démarrage, réponse sous 20 jours en alternance) | page AKTO (27/09/2026) |
+| Délai de la demande (plan de développement des compétences) | avant le début de la formation ; aucun délai national : chaque OPCO fixe le sien (exemple : AKTO, 30 jours calendaires avant le démarrage, réponse sous 20 jours en alternance) | page AKTO (27/09/2026) |
 | Qui paie l'organisme | pour les accords émis à partir du 01/10/2026, l'entreprise paie l'organisme puis se fait rembourser (contrat de professionnalisation, période de reconversion, actions cofinancées, entreprises de 50 salariés et plus) ; paiement direct par l'OPCO maintenu pour l'apprentissage et le plan des moins de 50 hors cofinancement ; exceptions propres à chaque OPCO | rescrits fiscaux non publiés et pages Atlas, L'Opcommerce, AKTO (27/09/2026) |
 | Transmission du contrat d'apprentissage | au plus tard 5 jours ouvrables après le début de son exécution, avec la convention de formation conclue avec le CFA | C. trav. D6224-1 (en vigueur depuis le 01/01/2020) |
+| Envoi du contrat de professionnalisation | au plus tard 5 jours après le début du contrat, sans attendre la formation | [C. trav. D6325-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049854565) (en vigueur depuis le 01/08/2024, lu le 27/12/2026) |
 | Niveaux de prise en charge (apprentissage) | pour les contrats conclus depuis le 01/09/2026 : référentiel unique de France compétences, fixé par les branches (modulation de ±30 %), valeur de carence du décret n° 2026-832 à défaut ; niveau moyen pondéré 7 735 € ; les contrats antérieurs gardent leur niveau | décret n° 2026-832 du 29/08/2026 ; France compétences (27/09/2026) |
 | Participation de l'employeur (apprentissage) | 750 € versés au CFA pour un diplôme de niveau 6 ou plus, contrats conclus depuis le 01/07/2025 ; 50 % au prorata en cas de rupture dans les 45 premiers jours | décret n° 2025-585 du 27/06/2025 (27/09/2026) |
 | Aide unique à l'embauche d'un apprenti | contrats conclus depuis le 01/11/2025, y compris du 01/11/2025 au 07/03/2026 et pour un début en 2027 : moins de 250 salariés, 5 000 € au plus en première année jusqu'au niveau 4 (bac). Jusqu'au niveau 5 en Guadeloupe, en Guyane, en Martinique, à Mayotte, à La Réunion, à Saint-Barthélemy, à Saint-Martin et à Saint-Pierre-et-Miquelon. Pour un niveau 5, vérifier le lieu avant de retenir le montant du calcul, qui ne tient pas compte du territoire. | C. trav. [D6243-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041461005), [D6243-2](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000052476041) et [L6522-4](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038983745), lus le 26/12/2026 |
@@ -225,7 +225,7 @@ Entrées utiles : `dispositif` (`plan_developpement`, `contrat_apprentissage`,
 `date_demande`, `date_debut_formation`, `cofinancement`, `masse_salariale`,
 `masse_salariale_cdd`, `alsace_moselle`, et pour l'apprentissage `niveau_diplome`,
 `date_debut_contrat` et `date_conclusion_contrat` (date de signature, qui fixe les niveaux de
-prise en charge et la participation, le début compte aussi pour l'aide exceptionnelle) et `travailleur_handicape`, pour le CPF `abondement_employeur`,
+prise en charge et la participation, le début compte aussi pour l'aide exceptionnelle ; pour un contrat de professionnalisation, donner aussi `date_debut_contrat`) et `travailleur_handicape`, pour le CPF `abondement_employeur`,
 `demandeur_emploi`, `compte_prevention` et `incapacite_permanente`. Formats : dates `AAAA-MM-JJ`, réponses oui/non en `true` ou `false`, montants en nombres. Réponse sous la forme unique `resultat` / `regles` / `manquant` / `prudence` / `garanti`.
 
 ## Quatre usages

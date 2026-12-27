@@ -64,8 +64,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Chiffre d'affaires stable dans un quartier qui change : cela n'écarte pas la hausse (Cass. 3e civ., 18/09/2025, n° 24-13.288).
 - Quartier invoqué par le bailleur : le locataire peut lui réclamer les changements précis et datés.
 - Loyer proposé au-dessus du plafond : une clause du bail peut exclure le plafonnement, à vérifier avant de contester.
-- Plafond de renouvellement calculé avant la date d'effet : il est provisoire, car le dernier indice connu au renouvellement décide (F22854).
-- Nouvel indice paru avant le renouvellement : le calcul se refait avec cet indice et celui connu à la conclusion du bail.
+- Plafond de renouvellement calculé avant la date d'effet : provisoire, à refaire avec le dernier indice connu au renouvellement et celui connu à la conclusion du bail (F22854).
 - Renouvellement après la publication de l'ILC fin mars 2027 : le plafond peut baisser.
 - Révision simple à l'ILC : le plafond de 10 % par an ne joue pas, l'exemple officiel atteint +15,46 % en trois ans (F31925).
 - Révision demandée tard : elle prend effet au jour de la demande, pas à la date anniversaire (L145-38).
@@ -76,8 +75,10 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 
 ## Ce qu'on oublie de lui dire
 
-- Fin de bail proche : le renouvellement se demande dans les 6 mois avant l'expiration, par lettre recommandée ou commissaire de justice, avec la mention de l'alinéa 4 de L145-10.
-- Demande de renouvellement sans réponse : 3 mois de silence du bailleur valent acceptation.
+- Fin de bail proche : le renouvellement se demande dans les 6 mois avant l'expiration, par lettre recommandée avec demande d'avis de réception ou commissaire de justice, avec la mention de l'alinéa 4 de L145-10.
+- Terme du bail passé sans congé ni demande : le bail se prolonge, et le renouvellement se demande encore à tout moment, dans les mêmes formes (L145-10).
+- Demande de renouvellement sans réponse : 3 mois de silence du bailleur valent accord sur le principe du renouvellement, pas sur le loyer (L145-10).
+- Demande en prolongation tacite : le nouveau bail part au premier jour du trimestre civil suivant (L145-12) ; si ce jour fait passer le bail au-delà de 12 ans, le loyer n'est plus plafonné, même demandé avant.
 - Hausse voulue par le bailleur en réponse : il lui faut un acte de commissaire de justice.
 - Congé du bailleur sans motifs ou sans rappel du délai de 2 ans : il est nul (L145-9).
 - Congé reçu : 2 ans à compter de sa date d'effet pour saisir le tribunal judiciaire.
@@ -175,7 +176,7 @@ Le bail dérogatoire (ou de courte durée) écarte le statut : durée **totale d
 ### Renouvellement, refus, indemnité d'éviction
 
 - **À l'initiative du bailleur** : congé avec offre de renouvellement par acte de commissaire de justice, au moins 6 mois avant l'expiration, avec les motifs et le rappel du délai de 2 ans (F22854). Réponse du locataire : acceptation expresse ou tacite (payer la hausse), ou refus.
-- **À l'initiative du locataire** : demande de renouvellement par lettre recommandée ou acte de commissaire de justice **dans les 6 mois précédant l'expiration**, avec la mention légale de l'alinéa 4 de l'article L145-10. Le bailleur répond dans les **3 mois** ; le silence vaut acceptation ; pour demander une hausse de loyer il doit répondre par acte de commissaire de justice (F22854).
+- **À l'initiative du locataire** : demande de renouvellement par lettre recommandée avec demande d'avis de réception ou acte de commissaire de justice **dans les 6 mois précédant l'expiration**, ou à tout moment pendant la prolongation tacite ([L145-10](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031012837), lu le 27/12/2026), avec la mention légale de l'alinéa 4 de l'article L145-10. Le bailleur répond dans les **3 mois** ; son silence vaut accord sur le principe du renouvellement, pas sur le loyer. Demande faite pendant la prolongation : le nouveau bail prend effet le premier jour du trimestre civil qui suit ([L145-12](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031012832), lu le 27/12/2026). Si cette date porte la durée du bail au-delà de 12 ans, le loyer n'est plus plafonné ([L145-34](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029108759), lu le 27/12/2026). Exemple : bail du 01/02/2015, demande du 15/01/2027, effet le 01/04/2027, après les 12 ans du 01/02/2027 ; pour demander une hausse de loyer il doit répondre par acte de commissaire de justice (F22854).
 - **Refus avec indemnité d'éviction** (art. L145-14) : le bailleur n'a pas à justifier d'un motif grave s'il propose l'indemnité, mais l'acte doit dire pourquoi le congé est donné et rappeler le délai de 2 ans, **à peine de nullité** ([L145-9](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031012840)) ; congé par commissaire de justice 6 mois avant l'expiration au plus tard ; le locataire dispose de **2 ans** pour saisir le tribunal judiciaire à compter de la date d'effet du congé ; il reste dans les lieux jusqu'au paiement de l'indemnité en versant une indemnité d'occupation, et libère les locaux dans les 3 mois du paiement (F36537, 15/04/2025).
 - **Refus sans indemnité** (art. L145-17 et suivants) : motifs graves et légitimes (loyers impayés, sous-location dissimulée, changement d'usage, cessation d'exploitation), avec mise en demeure par commissaire de justice et délai d'un mois pour régulariser, sauf abandon d'exploitation ou violences ; reprise pour démolition d'un immeuble insalubre ; local d'habitation accessoire (art. L145-22) avec conditions strictes. Sans la mise en demeure, le congé reste valable mais l'indemnité est due.
 - **Droit de repentir du bailleur** (art. L145-58) : jusqu'à **15 jours après que la décision est devenue définitive** (« passée en force de chose jugée », [L145-58](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006222179)), donc après l'appel s'il y en a un, si le locataire est encore dans les lieux **et n'a pas déjà loué ou acheté un autre immeuble pour se réinstaller** : un nouveau bail signé suffit à fermer ce droit, même avant le déménagement ; le bail est alors renouvelé et les frais de procédure sont à la charge du bailleur.

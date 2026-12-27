@@ -783,6 +783,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Code du travail, art. D5424-76 (point de départ de la période d'ATI : inscription sur la liste des demandeurs d'emploi) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039122263>, relevée le 22/12/2026
 - Code du travail, art. L5424-25 (allocation des travailleurs indépendants : liquidation judiciaire, redressement judiciaire avec remplacement du dirigeant, cessation totale et définitive d'une activité non viable) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045180455>, relevée le 22/12/2026
 - Code du travail, art. L5424-27 (mesures d'application de l'ATI : montant forfaitaire, réduction au revenu moyen antérieur, durée) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045178306>, relevée le 22/12/2026
+- Code du travail, art. L5424-29 (pas d'allocation des travailleurs indépendants pendant cinq ans à compter de la fin de la précédente), lu dans les données ouvertes de la DILA <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045175840>, relevée le 27/12/2026
 - Code du travail, art. R. 5424-71 (version du 01/04/2022) <https://code.travail.gouv.fr/code-du-travail/r5424-71>, relevée le 25/12/2026
 - Code du travail, art. R. 5424-72 <https://code.travail.gouv.fr/code-du-travail/r5424-72>, relevée le 25/12/2026
 - Code du travail, art. R. 5424-72-2 (version du 01/04/2022) <https://code.travail.gouv.fr/code-du-travail/r5424-72-2>, relevée le 25/12/2026
@@ -1059,7 +1060,9 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Agirc-Arrco, Cotisations au régime Agirc-Arrco en 2027 (circulaire 2026-4-SG-DRJ du 19 novembre 2026) <https://reglementation.agirc-arrco.fr/home/baremes/listes-area/baremes/cotisations-au-regime-agirc-arrco-en-2027.html>, relevée le 27/12/2026
 - Arrêté du 11 août 2025 modifiant le modèle de bulletin de paie <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052097236>, relevée le 25/12/2026
 - Arrêté du 25 février 2016 fixant les libellés, l'ordre et le regroupement des informations du bulletin de paie, art. 1er (version du 30/06/2024) <https://www.legifrance.gouv.fr/loda/id/LEGITEXT000036902113>, relevée le 25/12/2026
+- Arrêté du 25 février 2025 relatif à l'évaluation des avantages en nature, articles 3, 6 et 8 <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000051254024>, relevée le 27/12/2026
 - Bulletin officiel de la sécurité sociale (Boss), Allègements généraux, Réduction générale dégressive unique (version en vigueur au 01/08/2026, §§ 10, 160, 210 et 670) et actualité du Boss du 01/12/2026 (revalorisation du SMIC) <https://boss.gouv.fr/portail/accueil/allegements-et-exonerations/allegements-generaux.html>, relevée le 04/12/2026
+- Bulletin officiel de la sécurité sociale (Boss), Avantages en nature, chapitre 4 : mise à disposition d'un véhicule <https://boss.gouv.fr/portail/accueil/autres-elements-de-remuneration/avantages-en-nature.html>, relevée le 27/12/2026
 - Code de la sécurité sociale, art. L242-1 (assiette des cotisations : rémunérations versées au salarié) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053282401>, relevée le 22/12/2026
 - Code du travail, L1226-1 et D1226-3 ; Service-Public F3053 <https://code.travail.gouv.fr/code-du-travail/l1226-1>, relevée le 25/12/2026
 - Code du travail, L8221-5, L8223-1 et R3243-1 <https://code.travail.gouv.fr/code-du-travail/l8221-5>, relevée le 25/12/2026
@@ -1070,6 +1073,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Code du travail, art. R3243-6 (exception du salarié d’un particulier employeur à domicile) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018533796>, relevée le 04/12/2026
 - Code du travail, article R3262-10 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046346263>, relevée le 27/12/2026
 - Code du travail, article R3262-5 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000028699414>, relevée le 27/12/2026
+- Code général des impôts, article 54 bis <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044873799>, relevée le 27/12/2026
 - Décret n° 2026-1037 du 6 novembre 2026 (réduction générale, branches dont le minimum est sous le SMIC) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055075486>, relevée le 26/12/2026
 - Décret n° 2026-1082 du 25 novembre 2026 portant relèvement du salaire minimum de croissance (12,51 € brut de l'heure et 1 897,35 € pour 35 heures par semaine à compter du 1er décembre 2026 ; minimum garanti de 4,39 €) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055143987>, relevée le 29/11/2026
 - Décret n° 2026-1129 du 2 décembre 2026 (montant net social) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055194799>, relevée le 27/12/2026
@@ -1086,6 +1090,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Service-Public F3053 et A18779 ; Code du travail, D1226-1 et D1226-5 <https://www.service-public.gouv.fr/particuliers/vosdroits/F3053>, relevée le 25/12/2026
 - Service-Public, bulletin de paie (F559) <https://www.service-public.gouv.fr/particuliers/vosdroits/F559>, relevée le 04/12/2026
 - Urssaf, Assurance chômage et AGS <https://www.urssaf.fr/accueil/employeur/cotisations/liste-cotisations/assurance-chomage-ags.html>, relevée le 23/12/2026
+- Urssaf, Avantages en nature : taux et barèmes 2026 <https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/avantages-en-nature.html>, relevée le 27/12/2026
 - Urssaf, La réduction générale dégressive unique (conditions : rémunération inférieure à 3 Smic applicable au 1er janvier 2026, soit 2,9293 Smic applicable au 1er juin 2026) <https://www.urssaf.fr/accueil/employeur/beneficier-exonerations/reduction-generale-cotisation.html>, relevée le 04/12/2026
 - Urssaf, Taux de cotisations du secteur privé 2026 <https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/taux-cotisations-secteur-prive.html>, relevée le 22/12/2026
 
@@ -2279,7 +2284,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - BOFiP, BOI-TVA-DED-30-30-10 (exclusions du droit à déduction : dépenses de logement des dirigeants et du personnel, CGI annexe II art. 206, IV-2-2°) <https://bofip.impots.gouv.fr/bofip/1190-PGP>, relevée le 22/12/2026
 - BOFiP, BOI-TVA-DED-30-30-40 (exclusions du droit à déduction : produits pétroliers, fractions de TVA déductible sur les carburants, CGI art. 298, 4-1°) <https://bofip.impots.gouv.fr/bofip/1194-PGP>, relevée le 23/12/2026
 - BOFiP, BOI-TVA-DED-40-40, § 330 (droits à déduction, régimes particuliers : situation des usagers des péages ; version du 12/09/2012, seule version, en vigueur) <https://bofip.impots.gouv.fr/bofip/1109-PGP.html/identifiant=BOI-TVA-DED-40-40-20120912>, relevée le 23/12/2026
-- BOSS, avantages en nature, § 560 et véhicules <https://boss.gouv.fr/portail/accueil/autres-elements-de-remuneration/avantages-en-nature.html>, relevée le 25/12/2026
+- BOSS, avantages en nature, § 560 et véhicules <https://boss.gouv.fr/portail/accueil/autres-elements-de-remuneration/avantages-en-nature.html>, relevée le 27/12/2026
 - BOSS, communiqué du 30/10/2026 sur l'évolution du traitement social des frais de trajet domicile-travail <https://boss.gouv.fr/portail/accueil/actualites-boss-et-rescrits/actualites-boss/2026/octobre/evolution-du-traitement-social-1.html>, relevée le 03/12/2026
 - BOSS, frais professionnels, § 90, 120, 130, 140, 270, 400, 415, 820 et 1300 (version au 01/01/2026) <https://boss.gouv.fr/portail/accueil/autres-elements-de-remuneration/frais-professionnels.html>, relevée le 22/12/2026
 - Code de commerce, art. L123-22 (documents comptables et pièces justificatives conservés dix ans) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006219327>, relevée le 22/12/2026
@@ -4006,6 +4011,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Code général des impôts, art. 787 B (pacte Dutreil : exonération de 75 % de la valeur des titres transmis, engagement collectif de deux ans, engagement individuel de six ans, fonction de direction) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053542700>, relevée le 22/12/2026
 - Code général des impôts, art. 790 (réduction de 50 % des droits sur les donations en pleine propriété de titres remplissant les conditions de l'article 787 B, donateur de moins de soixante-dix ans) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000024430025>, relevée le 22/12/2026
 - Code général des impôts, art. 790 B (abattement de 31 865 euros sur les donations aux petits-enfants) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000026292596>, relevée le 22/12/2026
+- Code général des impôts, article 1417 (version du 01/07/2026), lu dans les données ouvertes de la DILA <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054373249>, relevée le 27/12/2026
 - Conseil d'État, 8 juillet 2016, n° 386792 <https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2016-07-08/386792>, relevée le 25/12/2026
 - Entreprendre.service-public.gouv.fr, fiche F37195 « Information des salariés en cas de vente de l'entreprise » (vérifiée le 22/07/2026) <https://entreprendre.service-public.gouv.fr/vosdroits/F37195>, relevée le 02/12/2026
 - Impôts.gouv.fr, imposition de la plus-value du dirigeant partant à la retraite <https://www.impots.gouv.fr/particulier/questions/dirigeant-de-pme-partant-la-retraite-comment-sera-imposee-la-plus-value-que-je>, relevée le 04/12/2026

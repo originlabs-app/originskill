@@ -109,7 +109,7 @@ Quand **ne pas** l'utiliser : remplir la candidature administrative (fiche
 `dume-dc1-dc2-fr`) ; rédiger le mémoire technique (fiche
 `memoire-technique-marche-public-fr`) ; marché privé, concession, défense ou sécurité,
 dialogue compétitif ou procédure avec négociation, exécution après attribution,
-recours contentieux : le dire et orienter vers un juriste de la commande publique.
+recours contentieux (délais et recours d'un candidat écarté dans la fiche `dume-dc1-dc2-fr`) : le dire et orienter vers un juriste de la commande publique.
 
 ## Connaissances du métier
 

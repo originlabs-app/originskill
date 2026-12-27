@@ -114,7 +114,7 @@ Fiche relue le 02/10/2026, sources officielles relues le 29/11/2026. Restent à 
 - Vous comparez le net que le salarié touche à ce que le calcul donne : net imposable, net avant impôt, prélèvement à la source, net payé.
 
 Quand **ne pas** l'utiliser : calculer le coût complet d'une embauche et les démarches (fiche `premiere-embauche-fr`) ; les congés payés et leur indemnité (fiche `conges-payes-fr`) ; la rémunération du dirigeant
-(fiche `remuneration-dirigeant-fr`) ; une rupture de contrat et ses indemnités ; la déclaration sociale nominative (DSN) ; le calcul des cotisations propres aux apprentis, mineurs, intermittents et régimes spéciaux.
+(fiche `remuneration-dirigeant-fr`, sauf sa voiture de fonction, traitée ici) ; une rupture de contrat et ses indemnités ; la déclaration sociale nominative (DSN) ; le calcul des cotisations propres aux apprentis, mineurs, intermittents et régimes spéciaux.
 
 Pour rédiger le contrat, préférer `contrat-travail-fr`.
 
@@ -128,6 +128,31 @@ Demander la correction du dossier et des bulletins concernés avec un décompte 
 **Récupération.** Pour une période payée à tort, appliquer la fraction saisissable. Le dixième vise les avances en espèces. Vérifier la nature du versement et les limites dans « Récupérer un salaire versé en trop ». Avant tout étalement, demander « Le salarié reste-t-il au moins jusqu’à la fin du remboursement ? » En cas de départ possible, aucune projection sur des paies incertaines. Le dernier bulletin, congés payés compris, reste protégé. Proposer un virement volontaire du net restant avec un écrit. Ne jamais conditionner une rupture ou la poursuite du contrat au remboursement.
 
 **Apprenti.** Avant le contrat, la seule présence au centre de formation sans employeur sous statut de stagiaire ne crée pas de salaire chez le futur employeur. Vérifier le début d’exécution du contrat et tout travail antérieur. Sous contrat, inclure les cours obligatoires dans les heures rémunérées, mais les exclure des 45 jours de pratique. Voir [L6222-12-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037385961) et [L6222-24](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006904020). Pour la « période d’essai », consulter la fiche apprentissage et compter la pratique avec `originskill_delais_rh_calculer`, calcul `apprentissage`. Fournir aussi l’ancienne date en paie et le planning correspondant pour mesurer le risque de contestation. Sources de cette section consultées le 16/12/2026.
+
+## Voiture de fonction : le montant à ajouter au bulletin
+
+**Pour qui.** Un salarié, un président de SAS ou de SASU, un gérant minoritaire ou égalitaire de SARL. Pas un gérant majoritaire ni un entrepreneur individuel : ils n'ont pas ce bulletin.
+
+**Au forfait.** Appeler `controle_fiche_de_paie` avec `voiture_de_fonction`. Pour 30 000 € TTC, voiture achetée depuis cinq ans au plus et remise depuis le 1er février 2025 : 375 € par mois si la personne paie son carburant privé, 500 € si l'entreprise le paie. Ce montant s'ajoute au brut, supporte cotisations et impôt, puis se retire du net à payer : la voiture est déjà reçue. Le barème dépend de la date où la voiture est remise à la personne, pas de la date du bulletin. Une participation versée par la personne se déduit : 375 € moins 125 € versés, il reste 250 €.
+
+**En location, demander deux prix au loueur** : le prix TTC qu'il a payé et le prix conseillé par le constructeur au début du contrat. L'avantage ne dépasse jamais celui d'un achat, mais le rabais du loueur ne compte que jusqu'à 30 % du prix conseillé. Exemple : loyer de 7 200 € par an, voiture à 30 000 € payée 18 000 € par le loueur. Le plafond se calcule sur 21 000 € : 262,50 € par mois, et non 225 €. Sans prix conseillé, le montant est provisoire.
+
+**Au réel, si les trajets privés sont peu nombreux.** (20 % du prix d'achat TTC + assurance + entretien) x kilomètres privés / kilomètres totaux, plus le carburant privé payé par l'entreprise. Au-delà de cinq ans depuis la première mise en circulation : 10 % du prix. Exemple : 30 000 € d'achat, 1 500 € d'assurance et d'entretien, 3 000 km privés sur 15 000. (6 000 + 1 500) x 20 % = 1 500 € par an, soit 125 € par mois, contre 375 € au forfait. En location, remplacer les 20 % du prix par les loyers. L'outil ne fait pas ce calcul. Le choix se fait salarié par salarié, pour l'année entière, au plus tard à la dernière déclaration de l'année. Sans relevé des kilomètres, garder le forfait.
+
+**Rien à ajouter** dans trois cas :
+- la voiture est rendue à chaque repos hebdomadaire et pendant les congés, ou un écrit (règlement intérieur, courrier, courriel) interdit de s'en servir ces jours-là. Un utilitaire suit la même règle : c'est l'usage permis qui compte, pas le modèle ;
+- elle ne sert en plus qu'aux trajets entre le domicile et le travail : l'employeur doit prouver qu'elle est nécessaire au travail et que les transports en commun ne conviennent pas ;
+- plusieurs salariés se la partagent et un document la réserve à l'usage professionnel.
+
+**Ce qu'il faut pouvoir prouver** : la facture TTC, remise déduite, ou le contrat de location et le prix payé par le loueur ; la date de remise, par écrit ; qui paie le carburant privé. Pour ce dernier point, comparer les litres payés par l'entreprise aux kilomètres professionnels du carnet de bord. Bloquer la carte le week-end ne suffit pas. L'avantage s'inscrit aussi, nature et valeur, dans la comptabilité ([CGI, article 54 bis](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044873799)).
+
+**Voiture 100 % électrique.** La recharge payée par l'entreprise ne compte pas. L'abattement de 70 % vaut pour une voiture remise du 1er février 2025 au 31 décembre 2027 et inscrite sur la liste officielle de l'éco-score. Demander la version exacte de la voiture et la date où elle est entrée sur la liste. Hors de la liste, aucun abattement ; entrée après la remise, l'abattement compte à partir de cette date. Au 27/12/2026, ni le Boss ni l'Urssaf n'affichaient les plafonds de 2027 : un montant de 2027 qui atteint celui de 2026 est une simulation.
+
+**SMIC.** L'avantage en nature entre dans la comparaison au SMIC. Quand le salaire seul est en dessous, l'outil ne conclut pas : il faut la valeur réelle de l'avantage, et le forfait de la voiture ne suffit pas.
+
+**Non traité ici** : borne de recharge installée hors du travail, électricité d'une hybride rechargeable, changement de voiture en cours de mois, restitution définitive.
+
+Sources : [Boss, Avantages en nature, §§ 540 à 950](https://boss.gouv.fr/portail/accueil/autres-elements-de-remuneration/avantages-en-nature.html) et [Urssaf, barèmes 2026](https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/avantages-en-nature.html), lus le 27/12/2026 ; [arrêté du 25 février 2025](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000051254024), articles 3, 6 et 8, lu le 27/12/2026 dans une copie archivée : le forfait annuel s'arrondit à la dizaine de centimes. La part de l'achat que la société peut déduire se calcule avec `amortir-un-achat-fr`.
 
 ## Les faits du calcul
 
@@ -230,7 +255,7 @@ L'exécution exacte est servie par le connecteur, avec le service de calcul de l
 Entrées de `controle_fiche_de_paie` : `periode` (AAAA-MM), `salaire_base`, `heures_supplementaires`, `primes` (total ou liste avec `entre_dans_le_smic`), `avantages_en_nature`, `brut_indique`, `lignes` (80 au plus ; chacune : `code` ou `libelle`, `base`, `taux_salarial_pct`, `montant_salarial`, `taux_patronal_pct`, `montant_patronal`),
 `statut`, `effectif`, `alsace_moselle`, `taux_at_mp_pct`, `versement_mobilite_taux_pct`, `mutuelle_part_salariale`, `mutuelle_part_patronale`, `prevoyance_part_salariale`, `prevoyance_part_patronale`, `remboursement_transport`, `indemnites_non_soumises`, `autres_retenues`, `acomptes`, `taux_pas_pct`,
 les totaux indiqués sur la fiche (`net_imposable_indique`, `net_avant_impot_indique`, `pas_indique`, `net_a_payer_indique`, `total_cotisations_salariales_indique`), `duree_hebdo_heures`, `heures_payees_mois`, `contrat_special`, `minimum_conventionnel_mensuel_brut`, `mentions_presentes`, `conges_pris_dans_la_periode`,
-`allegement_applique`, `salarie_au_forfait`, `base_salaire_hors_duree_travail`, `activite_partielle`, `mois_incomplet`, `plafond_mensuel_applique`, `mentions_interdites_constatees`, `date_reference`. Les montants s'écrivent comme la personne les donne (« 2 500 € », « 172,50 »). L'assistant range chaque ligne imprimée sous le code de la liste
+`allegement_applique`, `salarie_au_forfait`, `base_salaire_hors_duree_travail`, `activite_partielle`, `mois_incomplet`, `plafond_mensuel_applique`, `mentions_interdites_constatees`, `date_reference`. Appel séparé pour une voiture : `voiture_de_fonction`. Les montants s'écrivent comme la personne les donne (« 2 500 € », « 172,50 »). L'assistant range chaque ligne imprimée sous le code de la liste
 (`VIEILLESSE_PLAFONNEE`, `RETRAITE_T1`, `CSG_DEDUCTIBLE`, `AT_MP`...) ; à défaut, le libellé est reconnu quand il est clair, sinon la ligne est dite non reconnue. Une entrée non comprise est dite dans `manquant`, jamais ignorée en silence.
 
 Lire la réponse : `resultat.reponse` porte la synthèse en quelques phrases ; `controle_des_lignes` donne pour chaque ligne le statut (conforme, écart, absente, non due, à confirmer, non contrôlée), l'attendu et l'indiqué ; `totaux` les montants attendus ; `ecarts` la liste des écarts nommés ;

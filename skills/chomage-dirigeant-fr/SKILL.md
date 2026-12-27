@@ -4,7 +4,7 @@ description: "Chômage du dirigeant : ARE, ATI, assurance perte d'emploi. Métho
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 11/12/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 11/12/2026 et le 27/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Avant de lire ce qui suit
 
@@ -132,7 +132,7 @@ un gérant minoritaire de SARL ou un directeur général de SA le sont s'ils cum
 **Ce que le calcul apporte que le texte seul ne donne pas.**
 
 - *L'ATI.* Ouverte à celui qui était indépendant quand son entreprise fait l'objet d'une liquidation judiciaire, d'un redressement judiciaire dont le plan impose de remplacer le dirigeant, ou d'une cessation totale d'activité non viable attestée. Conditions : deux ans d'activité ininterrompue dans une seule entreprise,
-  10 000 euros de revenus l'année retenue, ressources sous le RSA d'une personne seule (651,69 euros par mois, page Service-Public vérifiée le 1er avril 2026), inscription à France Travail dans les douze mois suivant la fin d'activité, cinq ans depuis la fin d'une ATI précédente.
+  10 000 euros de revenus l'année retenue, ressources sous le RSA d'une personne seule (651,69 euros par mois, page Service-Public vérifiée le 1er avril 2026), inscription à France Travail dans les douze mois suivant la fin d'activité (déjà inscrit : c'est le premier jour du mois de la demande qui doit tomber dans ces douze mois, [R5424-73](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038876694)), cinq ans entre la fin d'une ATI précédente et la nouvelle demande (une inscription plus ancienne ne compte pas).
 - *Le montant et la durée.* 26,30 euros par jour au plus, 19,73 euros au moins (métropole), pendant 182 jours, soit 4 786,60 euros au plus et 3 590,86 euros au moins ; le montant exact est réduit au revenu moyen antérieur s'il est plus faible : le simulateur de France Travail le donne.
   Valable jusqu'à un nouveau décret ; ensuite, la nouvelle valeur est dans le service ou sur la source officielle.
 - *Les dates.* Une inscription le 1er octobre 2026 donne une période du 1er octobre 2026 au 31 mars 2027 ; une fin d'activité le 15 septembre 2026 laisse jusqu'au 16 septembre 2027 pour s'inscrire.
@@ -160,7 +160,7 @@ un gérant minoritaire de SARL ou un directeur général de SA le sont s'ils cum
 - **Prendre un contrat de travail de complaisance pour une protection.** Les fonctions doivent être techniques et distinctes du mandat, la rémunération distincte, la subordination réelle ; France Travail peut refuser, et l'employeur peut devoir régulariser des contributions.
 - **Oublier que le gérant majoritaire de SARL n'est jamais affilié**, même avec un contrat de travail, et que l'associé unique d'EURL non plus.
 - **Compter sur l'ATI sans liquidation, redressement avec remplacement ou cessation non viable attestée.** Fermer volontairement son entreprise n'ouvre pas l'ATI.
-- **Laisser passer le délai d'inscription** de douze mois après la fin d'activité.
+- **Laisser passer le délai de douze mois** après la fin d'activité : pour s'inscrire ou, si l'on est déjà inscrit, pour demander l'allocation. Fin le 31/12/2025, déjà inscrit : demande au plus tard le 31/12/2026.
 - **Cumuler ATI et ARE.** C'est exclu : l'ARE s'impose si son montant et sa durée sont supérieurs ; sinon, une option irrévocable est ouverte.
 - **Choisir l'ARCE ou le maintien sans chiffrer.** Le capital de l'ARCE est versé en deux fois et suppose l'Acre ; le maintien suit le revenu.
 

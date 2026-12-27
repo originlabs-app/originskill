@@ -120,7 +120,7 @@ une SA, une SCI, une société d'exercice libéral ; le calcul détaillé des di
 de leur déclaration (fiche `affectation-resultat-dividendes-fr`) ; la décision en assemblée (fiche
 `pv-decisions-associes-fr`) ; le conseil patrimonial (épargne retraite, assurance vie). Orienter en le disant.
 
-Pour les échéances de l'entreprise, préférer `calendrier-obligations-fr`.
+Pour les échéances de l'entreprise, préférer `calendrier-obligations-fr`. Pour la voiture de la société utilisée aussi à titre privé par un président de SAS ou de SASU ou un gérant minoritaire ou égalitaire, voir `controle-fiche-de-paie-fr` : elle s'ajoute à son brut.
 
 ## Les faits qui décident
 

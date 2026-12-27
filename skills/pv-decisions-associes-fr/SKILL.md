@@ -140,6 +140,8 @@ Repères clés en SARL (détail plus bas ; majorités en lecture courante, le te
 - Décisions ordinaires (nommer, révoquer un gérant) : plus de la moitié de toutes les parts,
   puis majorité des votes émis en seconde consultation ; des statuts plus exigeants
   s'appliquent ; le gérant associé vote.
+- Siège déplacé en France : plus de la moitié de toutes les parts ; décidé par le gérant, il se ratifie
+  comme une décision ordinaire.
 - Modifier les statuts, SARL créée après le 03/08/2005 : deux tiers des parts des associés
   présents ou représentés ; quorum d'un quart des parts sur première convocation, d'un
   cinquième sur seconde ; les statuts peuvent exiger plus, sans imposer l'unanimité. SARL d'avant et restée à l'ancien régime : trois quarts de toutes
@@ -160,12 +162,12 @@ relevée : une clause ne peut pas permettre d'adopter une décision sans la majo
 (Cass., ass. plén., 15/11/2024, n° 23-16.670, point 13 relu le 14/12/2026). L'outil demande
 donc la clause lue dans les statuts ; sans elle, il rend tous les cas usuels.
 
-**En SARL, la règle relevée est la règle ordinaire.** Pour les décisions ordinaires (L223-29) : en première
-consultation, plus de la moitié de toutes les parts ; à défaut, seconde consultation à la majorité des
-votes émis, sauf clause statutaire contraire. Ce que la fiche n'a **pas** relevé : quel type de décision
-relève de cette majorité et lesquelles exigent une majorité renforcée. L'outil ne devine pas : il rend
-la règle ordinaire en référence, tous les cas, et calcule exactement dès qu'on lui donne la majorité lue
-dans l'article de ce type de décision ou dans les statuts.
+**En SARL, la majorité dépend de la décision.** Pour les décisions ordinaires, dont nommer ou révoquer un
+gérant (L223-29) : en première consultation, plus de la moitié de toutes les parts ; à défaut, seconde
+consultation à la majorité des votes émis, sauf clause statutaire contraire. Cette seconde consultation ne
+vaut pas pour modifier les statuts (L223-30, tableau ci-dessous) : y contrôler d'abord le quorum, puis la
+majorité (19 parts présentes sur 100 en deuxième convocation : rien n'est adopté, il en faut 20). L'outil dit la majorité légale de la
+décision et calcule exactement dès qu'on lui donne la majorité lue dans les statuts ou l'article.
 
 **SARL : la lecture courante par type de décision.** Cette lecture n'est pas relevée : l'article n'a pas été relu ici. Elle donne au dirigeant un repère chiffré et le vote se calcule sur elle ;
 le texte de l'article, à lire sur Légifrance, fait foi. Quand un fait de
@@ -176,11 +178,12 @@ trancher sur ce régime au lieu de laisser deux lectures ouvertes.
 | --- | --- | --- |
 | Nommer un gérant | conditions des décisions ordinaires (L223-29) : plus de la moitié de toutes les parts, puis majorité des votes émis en seconde consultation, sauf clause contraire | C. com. L223-18 |
 | Révoquer un gérant | mêmes conditions, sauf statuts qui exigent une majorité plus forte (la clause plus forte s'applique) ; le gérant associé vote ; sans juste motif, il peut obtenir des dommages-intérêts ; tout associé peut aussi demander au tribunal sa révocation pour cause légitime | C. com. L223-25 |
-| Modifier les statuts (objet, dénomination, siège, capital en numéraire), SARL créée après le 03/08/2005 | deux tiers des parts détenues par les associés présents ou représentés ; quorum : un quart des parts sur première convocation, un cinquième sur seconde ; les statuts peuvent relever ces seuils, sans exiger l'unanimité | C. com. L223-30 |
+| Modifier les statuts (objet, dénomination, capital en numéraire), SARL créée après le 03/08/2005 | deux tiers des parts détenues par les associés présents ou représentés ; quorum : un quart des parts sur première convocation, un cinquième sur seconde ; les statuts peuvent relever ces seuils, sans exiger l'unanimité | C. com. L223-30 |
 | Modifier les statuts, SARL créée avant le 03/08/2005 et restée à l'ancien régime | trois quarts de toutes les parts (présents ou non), sans quorum ; le nouveau régime ne s'applique que si les associés l'ont adopté dans les conditions de l'article | C. com. L223-30 |
 | Augmenter le capital par incorporation de réserves ou de bénéfices | au moins la moitié des parts sociales (égalité exacte suffisante), par dérogation aux modifications ordinaires | C. com. L223-30 |
 | Augmenter les engagements des associés, changer la nationalité | unanimité | C. com. L223-30 |
-| Transférer le siège en France | le gérant peut le décider sur tout le territoire, sous réserve de ratification par les associés aux conditions de L223-29 ; sinon, modification des statuts votée par les associés | C. com. L223-18 |
+| Transférer le siège en France, décidé par les associés | plus de la moitié de toutes les parts, sans second vote aux votes émis | C. com. L223-30 |
+| Ratifier un transfert de siège décidé par le gérant | conditions des décisions ordinaires (L223-29) : plus de la moitié de toutes les parts, puis, sauf statuts contraires, majorité des votes émis en seconde consultation (45 pour, 20 contre, 5 abstentions et 30 absents : non ratifié au premier vote, ratifié au second) | C. com. L223-18 |
 
 Remplacer un gérant de SARL nommé dans les statuts suit la même règle : plus de la moitié de toutes
 les parts au premier vote ; à défaut, majorité des votes émis au second. Les statuts peuvent exiger
@@ -274,7 +277,7 @@ L'exécution exacte est servie par le connecteur, avec le service de calcul pour
 | Outil | Sert à | Appeler quand |
 | --- | --- | --- |
 | `decision_associes` (nom servi : `originskill_decision_associes`) | Majorité requise et atteinte d'après les voix (entiers exacts, les trois bases), modes de décision, mentions du PV, formalités relevées, projet de PV rempli, augmentation de capital chiffrée (capital après, titres nouveaux) ; entrées : forme, type de décision, société, associés avec parts et vote, `majorite_lue`, faits du type | La personne décide, veut savoir si un vote est acquis, ou veut le projet de PV |
-| `article_texte` (nom servi : `originskill_article_texte`) | Lire à la demande le texte officiel d'un article sur Légifrance, à une date donnée | La majorité d'un type de décision en SARL n'est pas relevée : lire l'article puis donner `majorite_lue` à l'outil ; ou un texte vient de changer |
+| `article_texte` (nom servi : `originskill_article_texte`) | Lire à la demande le texte officiel d'un article sur Légifrance, à une date donnée | Relire l'article du type de décision en SARL avant de donner `majorite_lue` à l'outil ; ou un texte vient de changer |
 | `entreprise_profil` (nom servi : `originskill_entreprise_profil`) | Forme juridique, siège, dirigeants publiés d'après le SIREN | Pré-remplir la société ou vérifier le dirigeant actuel |
 
 L'outil rend toujours la forme `resultat` / `regles` / `manquant` / `prudence` / `garanti`. Une entrée mal

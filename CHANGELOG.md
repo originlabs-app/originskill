@@ -15,6 +15,14 @@ Une entrée par date de relevé la plus récente.
 - « Contrôler une fiche de paie » : pour toute paie versée dès le 01/01/2027, le net social comprend ce que paie l'employeur pour la complémentaire santé et la prévoyance collectives ; le code APE du bulletin suit la nomenclature 2025.
 - « Faire financer une formation » : la participation de 150 € du compte personnel de formation, et ce que la loi votée demanderait à un employeur qui complète le compte.
 - « Vérifier le SMIC et le minimum de la convention collective » : ouvrir le texte de salaires le plus récent qui vise le lieu de travail du salarié ; sans cette grille, aucun minimum conventionnel n'est donné, seul le SMIC est vérifié.
+- « Contrôler une fiche de paie » : voiture de fonction, montant à ajouter au salaire brut selon la date de remise, l'achat ou la location et le carburant, avec les preuves à garder. Exemple : pour une voiture achetée 30 000 €, 375 € par mois si le salarié paie son carburant privé, 500 € si l'entreprise le paie.
+- « Avoir des CGV qui tiennent » : une clause de rétractation trouvée se relit toujours en entier (délai, point de départ, exceptions) avant de la dire correcte.
+- « Préparer une décision d'associés » : majorité et quorum d'une SARL précisés pour révoquer un gérant, déplacer le siège et modifier les statuts.
+- « Signer ou quitter un bail commercial » : renouvellement demandé après la fin du bail, trois mois de silence du bailleur, effet sur le loyer au-delà de douze ans.
+- « DUME, DC1 et DC2 » : recours d'un candidat écarté et leurs délais, avant et après la signature du marché ; attestations sociale et fiscale.
+- « Déposer mes comptes annuels » : le dépôt vaut approbation pour l'associé unique d'une EURL seulement s'il est aussi le seul gérant.
+- « Savoir si j'aurai droit au chômage » : déjà inscrit à France Travail, c'est la demande d'allocation qui doit tomber dans les douze mois.
+- « Faire financer une formation » : un contrat de professionnalisation part à l'OPCO au plus tard cinq jours après son début.
 
 ## 2026-12-26
 

@@ -299,12 +299,13 @@ s'applique, une fois confirmé par la personne, ou `aucun`), `date` (le taux d'i
 dépend du semestre). Ce qu'on ignore, on ne le met pas : l'outil
 demande seulement ce qui change le verdict. Sans texte, il rend les clauses exigées.
 
-Sortie : `verdict` (`a_corriger`, `incomplet`, `conforme_sur_les_points_controles` : jamais
-« conforme » tout court), `clauses`, `signaux` (clauses à risque, à lire dans leur contexte),
+Sortie : `verdict` (`a_corriger`, `a_confirmer` : rien à corriger, des clauses restent à lire,
+`incomplet` : client visé inconnu, `conforme_sur_les_points_controles` : jamais « conforme » tout court), `clauses`, `signaux` (clauses à risque, à lire dans leur contexte),
 `ne_controle_pas`, et la forme unique `resultat` / `regles` / `manquant` / `prudence` /
 `garanti`. La détection est lexicale : « présent » veut dire formulation reconnue, pas
 suffisance juridique. Une clause « à confirmer » se traite avec l'extrait et la question
-fournis : c'est le travail du modèle, pas celui de l'outil.
+fournis : c'est le travail du modèle, pas celui de l'outil. Une clause de rétractation trouvée est
+toujours « à confirmer » : lire tous ses extraits, puis conclure sur le délai, son départ et les exceptions.
 
 ## Quatre usages
 

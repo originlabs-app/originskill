@@ -13,7 +13,7 @@ de l'article du type de décision, ni un juriste.
    les statuts.
 3. **À quelle majorité, lue où ?** SAS : la clause des statuts (règle, base, source). SARL : lire l'article
    du type de décision (ou la clause renforcée des statuts) et la donner à l'outil ; sans elle, l'outil
-   rend la règle ordinaire en référence et tous les cas. Toujours dire la **base** (voix exprimées,
+   dit la majorité légale de la décision et rend tous les cas. Toujours dire la **base** (voix exprimées,
    présentes ou totales).
 4. **Quel vote, quel procès-verbal ?** Associés, parts, voix et sens du vote de chacun ; l'outil calcule les
    voix requises et l'atteinte, puis remplit le projet de PV. Relire les mentions marquées « à compléter »
