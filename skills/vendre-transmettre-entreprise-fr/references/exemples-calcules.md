@@ -1,8 +1,8 @@
 # Exemples chiffrés
 
-**Exemple 1. Cession à 1 500 000 euros, conditions du départ à la retraite remplies.** Prix 1 500 000 euros, frais 10 000 euros, prix d'acquisition 100 000 euros : gain net de 1 390 000 euros. Abattement fixe de 500 000 euros : 890 000 euros imposables, soit 113 920 euros d'impôt à 12,8 %. Avec des prélèvements sociaux à 18,6 % donnés par la personne : 258 540 euros, soit 372 460 euros au total.
+**Exemple 1. Vente de titres à 1 500 000 euros, conditions du départ à la retraite remplies.** Prix 1 500 000 euros, frais 10 000 euros, prix d'acquisition 100 000 euros : gain net de 1 390 000 euros. Abattement fixe de 500 000 euros : 890 000 euros imposables, soit 113 920 euros d'impôt à 12,8 %. Avec des prélèvements sociaux à 18,6 % donnés par la personne : 258 540 euros, soit 372 460 euros au total.
 
-**Exemple 2. Conditions du départ à la retraite non données.** Prix 1 000 000 euros, acquisition 200 000 euros : gain de 800 000 euros, 102 400 euros d'impôt. Si l'abattement s'appliquait : 38 400 euros, soit 64 000 euros de moins.
+**Exemple 2. Conditions du départ à la retraite non données.** Titres vendus 1 000 000 euros, acquisition 200 000 euros : gain de 800 000 euros, 102 400 euros d'impôt. Si l'abattement s'appliquait : 38 400 euros, soit 64 000 euros de moins.
 
 **Exemple 3. Option pour le barème.** Gain de 400 000 euros sur des titres acquis en 2012 et cédés fin 2026 : 51 200 euros au prélèvement forfaitaire. Sur option pour le barème, abattement de 65 % pour durée de détention : 140 000 euros de base, 15 400 euros d'impôt à un taux marginal de 11 %. Pour des titres acquis en 2020, aucun abattement : 120 000 euros à 30 %.
 

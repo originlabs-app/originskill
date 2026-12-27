@@ -4,7 +4,7 @@
 Âge légal 64 ans (le 15 mars 2034), 172 trimestres pour le taux plein, taux plein automatique à 67 ans (le 15 mars 2037). Seuil de 1 803 € par trimestre (150 fois 12,02 €) : 4 trimestres validés en 2026.
 
 **Exemple 2. Né le 12 mai 1968, 120 trimestres, départ à l'âge légal.**
-Âge légal 63 ans et 9 mois (le 12 février 2032), 172 trimestres. Avec quatre trimestres par an, 141 trimestres au départ : il en manque 31. Le taux plein automatique est à 67 ans, soit 13 trimestres après l'âge légal : le plus petit de 31 et de 13 est retenu, décote de 13 trimestres, soit 13 x 0,625 = 8,125 points, taux de 41,875 % au lieu de 50 %.
+Âge légal 63 ans et 9 mois (le 12 février 2032), 172 trimestres. Une pension part le premier jour d'un mois : départ le 1er mars 2032. Avec quatre trimestres par an, 141 trimestres au départ : il en manque 31. Le taux plein automatique est à 67 ans, soit 13 trimestres après ce départ : le plus petit de 31 et de 13 est retenu, décote de 13 trimestres, soit 13 x 0,625 = 8,125 points, taux de 41,875 % au lieu de 50 %.
 
 **Exemple 3. Gérant majoritaire d'EURL, 1 000 € de cotisations de base en 2026.** 967 € valident trois trimestres, 1 289 € quatre : 3 trimestres.
 

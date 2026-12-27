@@ -27,6 +27,10 @@ Une entrée par date de relevé la plus récente.
 - « Ai-je le droit de contacter ce prospect ? » : Bloctel a pris fin le 11/08/2026 ; appeler un particulier demande son accord, sauf appel lié à un contrat en cours ou offre de presse. « Registre des traitements » mis à jour de même.
 - « Signer ou quitter un bail commercial » : une clause d'indexation oubliée joue sans demande ; l'arriéré n'est pas calculé, et la fiche le dit.
 - « Publicité en ligne » : un seuil de rentabilité s'arrondit toujours au centième supérieur.
+- « Vendre ou transmettre mon entreprise » : dire d'abord si vous vendez les titres de la société ou le fonds. Sans cette réponse, aucun impôt n'est calculé ; pour un fonds, les exonérations à vérifier et la date limite pour prévenir les salariés sont données.
+- « Congés payés » : les périodes complètes de quatre semaines valent aussi pour un arrêt maladie (48 semaines donnent 24 jours) ; quatre semaines font 20 jours quand l'établissement travaille cinq jours par semaine. Un congé posé après la date limite de prise compte sur la période suivante.
+- « Facturer la bonne TVA en Europe » : date limite d'inscription au guichet unique précisée, au plus tard le 10 du mois qui suit la première vente concernée.
+- « Préparer ma retraite de dirigeant » : l'exemple part le premier jour d'un mois, comme une vraie pension.
 
 ## 2026-12-26
 

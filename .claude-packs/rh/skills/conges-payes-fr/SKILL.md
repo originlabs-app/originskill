@@ -138,7 +138,7 @@ Le calcul se fait avec ce que l'on sait ; l'hypothèse retenue pour chaque fait 
 ouvrables (cinq semaines) (Code du travail, L3141-3). La période de référence va, à défaut de convention ou d'accord, du 1er juin de l'année précédente au
 31 mai de l'année en cours (Service-Public F2258 ; L3141-11). Les jours ouvrables sont tous les jours sauf le dimanche et les jours fériés chômés ; en jours
 ouvrés (lundi au vendredi), la même année donne 25 jours. Un mois de travail effectif vaut quatre semaines, soit 24 jours de travail (L3141-4) : un mois
-incomplet compte au prorata de ces 24 jours, ou par périodes complètes de 24 jours sur l'année si c'est plus favorable (48 semaines de travail donnent déjà 30 jours), et quand le total n'est pas entier il est arrondi au nombre entier supérieur (L3141-7). Un salarié embauché le jeudi
+incomplet compte au prorata de ces 24 jours, ou par périodes complètes de quatre semaines sur l'année si c'est plus favorable (48 semaines de travail donnent déjà 30 jours, 48 semaines de maladie 24). Quatre semaines font 20 jours quand un temps plein de l'établissement travaille cinq jours par semaine, 22 pour cinq jours et demi : le calcul demande ce rythme seulement quand il change le résultat. Un salarié à temps partiel a la même durée de congé qu'un temps plein (Service-Public F33927, vérifié le 17/08/2026) : ses propres jours de présence ne comptent pas ici. Quand le total n'est pas entier il est arrondi au nombre entier supérieur (L3141-7). Un salarié embauché le jeudi
 15 janvier 2026 a ainsi, au 31 mai, 4,625 mois, soit 11,5625 jours, donc 12 jours.
 
 **Ce que le calcul apporte que le texte seul ne donne pas.** Il range chaque mois de la période, sépare travail, absences assimilées, maladie et absences
@@ -151,7 +151,7 @@ les mois de maladie valorisés à 80 %, dixième de 1 388,14 € contre maintien
 paternité et d'adoption, et l'arrêt pour accident du travail ou maladie professionnelle, à 2,5 jours par mois (L3141-5). Depuis la loi n° 2024-364 du 22 avril 2024,
 les périodes d'arrêt pour maladie ou accident non professionnel comptent aussi, mais à **2 jours ouvrables par mois, dans la limite de 24 jours ouvrables par période
 de référence** (L3141-5 et L3141-5-1). Une absence non assimilée (congé sans solde, absence injustifiée) ne donne aucun jour et retranche ses jours du travail effectif.
-Le texte ne dit pas comment répartir un mois qui mêle travail et maladie : le calcul donne le travail d'abord et le reste en maladie, dans la limite d'un mois, et le dit.
+Le texte ne dit pas comment répartir un mois qui mêle travail et maladie : le calcul donne le travail d'abord et le reste en maladie, dans la limite d'un mois, et le dit. Quand un arrêt maladie et une absence qui ne donne pas de congé tombent sur la même période, la loi ne règle pas ce cumul : le nombre de jours reste à confirmer.
 
 **Le solde et la prise.** Les congés se prennent dans une période qui comprend dans tous les cas le 1er mai au 31 octobre (L3141-13) ; une convention ou un accord collectif en fixe les bornes ; à défaut, l'employeur les fixe après avis du CSE, s'il existe (L3141-15 et L3141-16 ; Service-Public F2258, lus le 25/12/2026). L'employeur
 en informe les salariés au moins deux mois avant l'ouverture (article D3141-5, vu par résultat de recherche). À défaut d'une date donnée, le calcul retient un 30 avril suivant la période de référence (du 1er mai

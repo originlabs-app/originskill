@@ -149,7 +149,7 @@ la vente qui le dépasse et toutes les suivantes sont taxées dans le pays du cl
 Le montant se donne pays par pays et taux par taux. Un résultat de recherche donnait le 30 juillet pour le deuxième trimestre : la fiche officielle du guichet unique (impots.gouv.fr, avril 2022, lue le 29/11/2026) donne le 31 juillet ;
 elle donne ces quatre dates et ne prévoit aucun report quand elles tombent un samedi, un dimanche ou un jour férié (le 31 octobre 2026 est un samedi, le 31 janvier 2027 un dimanche) : déposer quelques jours ouvrés avant, puis ordonner aussitôt le virement avec le numéro de référence communiqué après le dépôt, car le paiement ne compte qu'à l'arrivée des fonds sur le compte de l'administration ; l'outil rend la date avec le jour de la semaine et la veille ouvrée.
 
-**Ce qui est relevé et ce qui ne l'est pas.** La fiche le dit dans [Points sur lesquels les sources ne concordent pas, ou ne sont pas relues](references/divergences-des-sources.md) : le délai d'inscription au guichet unique, le plafond de franchise de chaque pays.
+**Ce qui est relevé et ce qui ne l'est pas.** La fiche le dit dans [Points sur lesquels les sources ne concordent pas, ou ne sont pas relues](references/divergences-des-sources.md) : le plafond de franchise de chaque pays.
 
 **Taux par pays.** La table de l'outil suit le [tableau de la Commission européenne](https://europa.eu/youreurope/business/taxation/vat/vat-rules-rates/index_fr.htm), vérifié le 13/07/2026, et sa base TEDB, lus le 22/12/2026.
 - *Le taux est celui du jour de la vente*, depuis le 01/01/2025. Ont changé : l'Estonie (22 puis 24 % au 01/07/2025), la Roumanie (19 puis 21 %, et 5 et 9 % remplacés par 11 %, au 01/08/2025), la Lituanie (9 puis 12 %) et la Finlande (14 puis 13,5 %) au 01/01/2026,
