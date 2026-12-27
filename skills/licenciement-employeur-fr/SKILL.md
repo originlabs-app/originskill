@@ -254,7 +254,7 @@ sans elle, il la demande dès que l'ancienneté de fin de préavis est proche du
 **Cotisations sur l'indemnité** : exonération de la seule part non imposable à l'impôt sur le revenu
 (Code général des impôts, art. 80 duodecies), dans la limite de **2 PASS**, indemnité supérieure à
 **10 PASS** entièrement soumise (Code de la sécurité sociale, L242-1). PASS 2026 : **48 060 €** (arrêté du
-22/12/2025), soit 96 120 € et 480 600 € en 2026, 97 800 € et 489 000 € en 2027 ; ensuite, la
+22/12/2025), soit 96 120 € et 480 600 € en 2026, 97 800 € et 489 000 € en 2027, selon l'année du premier versement ; ensuite, la
 nouvelle valeur est dans le service ou sur la source officielle. La part exonérée exacte se fait valider
 par la paie.
 

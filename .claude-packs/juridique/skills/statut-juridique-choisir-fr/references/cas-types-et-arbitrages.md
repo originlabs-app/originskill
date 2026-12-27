@@ -9,7 +9,7 @@ d'exemple** (45 % de la rémunération nette), non officielle, jamais un taux re
 
 60 000 € de chiffre d'affaires hors taxes, 8 000 € de charges, foyer d'une part sans autre revenu, capital de 1 000 €, hypothèse
 d'exemple de 45 % de cotisations pour l'indépendant. Micro au barème : 15 360 € de cotisations (25,6 %), abattement de 20 400 €, impôt de
-4 983,99 €, net de 31 656,01 €. Si le revenu fiscal de référence de l'avant-dernière année est sous 29 315 €, le versement libératoire
+4 983,99 €, net de 31 656,01 €. Si le revenu fiscal de référence de l'avant-dernière année ne dépasse pas 29 315 € (application en 2026 ; 29 579 € en 2027), le versement libératoire
 (2,2 % du chiffre d'affaires, 1 320 €) porte le net à 35 320 €. Entreprise au réel : 31 999,46 €. EURL tout en salaire : 33 075,32 € ;
 SASU tout en dividendes : 33 874,96 € (8 750 € d'impôt sur les sociétés, 0 € de cotisations mais 8 025,90 € de prélèvements sociaux sur les dividendes). Arbitrage : la micro avec versement libératoire gagne ici tant
 que le chiffre d'affaires reste sous 83 600 € et que le revenu fiscal le permet ; la société ne vaut que si le chiffre d'affaires monte ou
@@ -26,7 +26,7 @@ avec des honoraires de comptable à ajouter, peut laisser plus du double. Toute 
 
 40 000 € de chiffre d'affaires, 5 000 € de charges, autres revenus du foyer de 15 000 €, revenu fiscal de référence de 20 000 € pour une
 part. Versement libératoire de 1,7 % : 680 €, contre 3 229,99 € au barème ; cotisations de 8 480 € ; net de 25 840 €. Arbitrage : avec un
-revenu fiscal de référence de 30 000 €, l'option serait fermée (seuil de 29 315 € pour une part) ; avec deux parts le seuil est de 58 630 €.
+revenu fiscal de référence de 30 000 €, l'option serait fermée (seuil de 29 315 € pour une part en 2026, 29 579 € en 2027) ; avec deux parts le seuil est de 58 630 € en 2026, 59 158 € en 2027.
 Le revenu fiscal de référence compte, pas le revenu du jour.
 
 ## Cas 4 : le plafond est dépassé (services BIC à 90 000 €)

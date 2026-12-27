@@ -33,7 +33,8 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - RC qui n'exige pas le DUME : choix libre entre DUME et DC1 + DC2, jamais les trois.
 - Marché à partir de 60 000 € HT : dépôt sur le profil d'acheteur, courriel impossible et papier irrecevable.
 - Marché sous 60 000 € HT : l'acheteur choisit le moyen de dépôt ; s'il n'a rien prévu, le format est libre.
-- Marché sans publicité ni mise en concurrence, sous les seuils de procédure formalisée : dépôt électronique non imposé par le code, le RC décide (R2132-12).
+- Marché sans publicité ni mise en concurrence, sous les seuils formalisés : dépôt en ligne facultatif, le RC décide.
+- Travaux de 100 000 à moins de 140 000 € HT dès 2027 : liberté non établie, déposer en ligne.
 - Marché de travaux selon l'avis : assurance décennale, distincte de la responsabilité civile professionnelle, à déclarer dans le DC2.
 - Groupement : un DC2 ou un DUME par membre.
 - DC1 en groupement : rempli par le mandataire.
@@ -167,7 +168,9 @@ est irrecevable ; seuls maquettes, prototypes et échantillons échappent au dé
 60 000 € HT, l'acheteur choisit le moyen (boîte mail dédiée avec accusé de réception, ou profil d'acheteur) ;
 s'il n'a rien prévu, le format est libre (service-public F32106, vérifiée le 01/04/2026). Exception : pour un
 marché passé sans publicité ni mise en concurrence et sous les seuils de procédure formalisée, le code
-n'impose pas l'échange électronique à l'acheteur (R2132-12, 1°) : le RC décide. Le mode de dépôt ne décide
+n'impose pas l'échange électronique à l'acheteur (R2132-12, 1°) : le RC décide. Pour des travaux de 100 000 à
+moins de 140 000 € HT en 2027, dispensés de publicité par la loi n° 2026-403 (art. 13), rien n'établit que
+cette liberté s'applique : déposer par voie électronique. Le mode de dépôt ne décide
 pas du support : DUME ou DC1 et DC2 se déposent de la même façon.
 
 **Groupement** : chaque membre présente sa candidature (un DC1 et un DC2, ou un DUME) ; le DC1 est rempli par

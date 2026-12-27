@@ -328,9 +328,11 @@ est obligatoirement dématérialisé. À 60 000 € HT et plus, la réponse se d
 le courriel est impossible et le papier irrecevable ; en dessous, l'acheteur définit le moyen
 (le courriel est possible s'il l'a prévu) et, sans précision de sa part, le format est libre
 (Service-Public F32106, vérifiée le 01/04/2026, lue le 19/11/2026). Pour un marché de travaux entre
-60 000 € HT et le seuil de dispense de publicité des travaux, l'outil ne tranche pas : le code n'impose pas
+60 000 et moins de 100 000 € HT, l'outil ne tranche pas : le code n'impose pas
 l'échange électronique à l'acheteur (R2132-12, 1°, et R2122-8, lus le 19/11/2026) et le règlement de la
-consultation décide. Rendre ce résultat tel quel, sans dire
+consultation décide. Travaux de 100 000 à moins de 140 000 € HT, consultation engagée à compter du 01/01/2027 :
+la loi n° 2026-403 dispense de publicité, mais R2132-12, 1° ne vise que R2122-1 à R2122-11 et R2122-8 garde
+100 000 € ; la liberté de format n'est pas établie, donc déposer par voie électronique, sauf indication écrite contraire. Rendre ce résultat tel quel, sans dire
 que le courriel est exclu sous 60 000 € ni qu'il serait seulement « hors voie normale » au-dessus.
 
 Chaque outil répond sous la forme unique `resultat` / `regles` / `manquant` / `prudence` /

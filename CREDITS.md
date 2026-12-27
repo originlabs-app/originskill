@@ -4028,7 +4028,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Légifrance, article L243-15 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044627403>, relevée le 02/12/2026
 - Légifrance, article L441-16 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043750778>, relevée le 29/11/2026
 - Légifrance, article L622-26 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044052612>, relevée le 29/11/2026
-- Légifrance, article L8222-2 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006904824>, relevée le 29/11/2026
+- Légifrance, article L8222-2 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054335516>, relevée le 26/12/2026
 - Légifrance, article L8222-3 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006904825>, relevée le 29/11/2026
 - Légifrance, décret n° 2026-1213 du 18/12/2026 (prélèvement par les plateformes, lutte contre la fraude aux cotisations sociales) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055298054>, relevée le 22/12/2026
 - Légifrance, décret n° 2026-1253 du 25/12/2026 (vigilance du maître de l'ouvrage, travail dissimulé) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346401>, relevée le 26/12/2026

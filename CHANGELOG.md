@@ -2,6 +2,13 @@
 
 Une entrée par date de relevé la plus récente.
 
+## 2026-12-27
+
+- « Rupture conventionnelle » : la limite d'exonération se lit selon l'année du premier versement (97 800 € pour un versement en 2027, même si le contrat finit le 31/12/2026) ; tout est soumis au-delà de 5 plafonds annuels en cas de cumul avec une fin de mandat social.
+- « Répondre à un appel d'offres » et « DUME, DC1 et DC2 » : pour des travaux de 100 000 à moins de 140 000 € HT en 2027, la publicité n'est plus obligatoire, mais mieux vaut déposer par voie électronique : la liberté de format n'est pas établie.
+- Montants 2027 ajoutés : plafond du cumul emploi-retraite (3 035,76 € bruts par mois) et seuils du versement libératoire (29 579 € pour une part, 59 158 € pour deux).
+- « Vérifier un client ou un fournisseur » : article L8222-2 du Code du travail dans sa version du 26/12/2026.
+
 ## 2026-12-26
 
 - 114 compétences publiées, règles datées entre le 26/06/2026 et le 26/12/2026.
