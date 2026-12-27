@@ -352,8 +352,8 @@ TVA (un sixième du prix à 20 %) est prélevée sur la marge. L'outil chiffre l
   l'article 293 D, III du CGI et le BOFiP, plus précis et plus récents, et le dit dans sa prudence.
 - *Le plafond unique de 25 000 €* voté par la loi de finances pour 2025 est supprimé par la loi n° 2025-1044 du
   03/11/2025 : les plafonds ci-dessus sont maintenus. Un article ou une vidéo qui parle encore de 25 000 € est périmé.
-- *Un projet de loi de finances pour 2027* est annoncé pour la fin septembre 2026 (source secondaire) ; son contenu sur la
-  franchise n'est pas connu. Revérifier les plafonds après son dépôt.
+- *La loi de finances pour 2027*, adoptée le 18/12/2026 ([texte adopté n° 413](https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire), lu le 27/12/2026), ne modifie pas
+  les plafonds de la franchise. Elle n'était pas parue au Journal officiel du 27/12/2026 : vérifier sa parution avant de conclure pour 2027.
 - *La recodification de la TVA au code des impositions sur les biens et services (CIBS)* renumérote l'article
   293 B à droit constant. Elle entre en vigueur le 01/01/2027, et non le 01/09/2026 : l'ordonnance n° 2026-671 du
   27/07/2026 (art. 17, texte lu le 03/10/2026) a reporté la date. Jusqu'au 31/12/2026, l'article 293 B du CGI
@@ -442,7 +442,7 @@ l'option : [Sortir de la franchise, ou y renoncer par option](references/sortie-
 1. Toute règle et tout chiffre a sa **source datée** : les plafonds, leur date d'effet et leur état de relevé (relus en ligne le 19/11/2026 ; une règle non relue est « non relue en ligne à ce jour ») ; l'article 293 B du CGI pour la franchise, l'article 293 F pour l'option.
 2. **Rien d'inventé ni avancé de mémoire** : un fait manquant (chiffre d'affaires, date du dépassement, nature de l'activité) ne se suppose pas ; ce qui n'est pas relevé ici (cas d'exclusion, outre-mer, exercice décalé) se lit à la source officielle ou se demande au service des impôts des entreprises.
 3. **Prévenir** quand une règle vient de changer ou reste incertaine (champ `prudence` : plafond unique supprimé,
-   régime simplifié supprimé en 2027, recodification au CIBS, projet de loi de finances pour 2027).
+   régime simplifié supprimé en 2027, recodification au CIBS, loi de finances pour 2027).
 
 ## Outils (description ouverte)
 

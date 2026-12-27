@@ -4,7 +4,7 @@ description: "Faire financer une formation par l'OPCO. Méthode professionnelle 
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 04/08/2026 et le 26/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 04/08/2026 et le 27/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Avant de lire ce qui suit
 
@@ -37,9 +37,8 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Formation payée sur les fonds propres de l'entreprise : Qualiopi n'est pas exigé.
 - Contrat d'apprentissage : la signature fixe la prise en charge et la participation. Le début compte aussi pour l'aide exceptionnelle.
 - Salarié qui utilise son CPF : 150 € par formation à sa charge depuis le 02/04/2026.
-- Employeur qui abonde le CPF du salarié : les 150 € ne sont pas dus.
-- Demandeur d'emploi qui utilise son CPF : les 150 € ne sont pas dus.
-- Compte professionnel de prévention utilisé, ou incapacité permanente d'au moins 10 % : les 150 € du CPF ne sont pas dus.
+- Les 150 € ne sont pas dus : demandeur d'emploi, abondement de l'employeur, compte professionnel de prévention, incapacité permanente d'au moins 10 %.
+- Loi votée, non parue le 27/12/2026 : abondement au moins égal à la participation, même pour une demande faite depuis le 01/10/2026. Vérifier.
 
 ## Ce qui vient de changer
 
@@ -145,7 +144,7 @@ début ; les niveaux de prise en charge ont changé pour les contrats conclus de
 | Participation de l'employeur (apprentissage) | 750 € versés au CFA pour un diplôme de niveau 6 ou plus, contrats conclus depuis le 01/07/2025 ; 50 % au prorata en cas de rupture dans les 45 premiers jours | décret n° 2025-585 du 27/06/2025 (27/09/2026) |
 | Aide unique à l'embauche d'un apprenti | contrats conclus depuis le 01/11/2025, y compris du 01/11/2025 au 07/03/2026 et pour un début en 2027 : moins de 250 salariés, 5 000 € au plus en première année jusqu'au niveau 4 (bac). Jusqu'au niveau 5 en Guadeloupe, en Guyane, en Martinique, à Mayotte, à La Réunion, à Saint-Barthélemy, à Saint-Martin et à Saint-Pierre-et-Miquelon. Pour un niveau 5, vérifier le lieu avant de retenir le montant du calcul, qui ne tient pas compte du territoire. | C. trav. [D6243-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041461005), [D6243-2](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000052476041) et [L6522-4](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038983745), lus le 26/12/2026 |
 | Aide exceptionnelle à l'embauche d'un apprenti | signature à partir du 08/03/2026 et début effectif au plus tard le 31/12/2026. Sans date de début, ne pas la compter comme acquise. Moins de 250 salariés : 4 500 € (niveau 5), 2 000 € (niveau 6 ou 7). Dès 250 salariés : 2 000 € (niveau 3 ou 4), 1 500 € (niveau 5), 750 € (niveau 6 ou 7). Plafonds de première année, sans cumul avec l'aide unique. Pour chacune des deux aides, plafond porté à 6 000 € si l'apprenti est reconnu travailleur handicapé. | [Décret n° 2026-168 du 06/03/2026, art. 1 et 2](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053634597), lu le 26/12/2026 |
-| CPF : reste à charge du salarié | 150 € par formation depuis le 02/04/2026 (103,20 € du 01/01 au 01/04/2026) ; aucun reste à charge pour un demandeur d'emploi, en cas d'abondement de l'employeur, avec le compte professionnel de prévention ou une incapacité permanente d'au moins 10 % | décret n° 2026-234 du 30/03/2026 (sources professionnelles concordantes relevées le 27/09/2026) |
+| CPF : reste à charge du salarié | 150 € par formation depuis le 02/04/2026 (103,20 € du 01/01 au 01/04/2026) ; aucun reste à charge pour un demandeur d'emploi, en cas d'abondement de l'employeur, avec le compte professionnel de prévention ou une incapacité permanente d'au moins 10 %. La loi de finances pour 2027 (article 179), votée le 18/12/2026, n'était pas parue au Journal officiel du 27/12/2026 : pour les demandes faites depuis le 01/10/2026, elle demanderait un abondement au moins égal à la participation, limiterait la dispense du demandeur d'emploi à certaines formations et majorerait la participation pour d'autres. Vérifiez sa parution avant de conclure | décret n° 2026-234 du 30/03/2026 (sources professionnelles concordantes relevées le 27/09/2026) ; [texte adopté n° 413](https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire) (S24) |
 | Contribution à la formation professionnelle | 0,55 % de la masse salariale brute sous 11 salariés, 1 % à partir de 11 (effectif moyen de l'année précédente) ; plus 1 % sur les salaires des CDD ; collectée par l'Urssaf chaque mois en DSN | C. trav. L6331-1 et suivants ; Service-Public F22570 (27/09/2026) |
 | Taxe d'apprentissage | 0,68 % de la masse salariale (0,59 % + solde de 0,09 %) ; 0,44 % en Alsace-Moselle | loi de finances pour 2026, art. 135 ; page Urssaf (27/09/2026) |
 

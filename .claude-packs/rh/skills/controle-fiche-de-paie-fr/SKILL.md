@@ -32,7 +32,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Départ possible avant la fin du remboursement : le dernier bulletin reste protégé, congés payés compris.
 - Solde dû par un salarié qui part : il se règle par virement volontaire.
 - Date d'entrée du bulletin différente du contrat signé : dossier, congés, exonérations, DSN, mutuelle et prévoyance sont à reprendre, même si le net paraît juste.
-- Date d'entrée fausse : elle ne prouve pas à elle seule une dette du salarié.
+- Date d'entrée fausse : ce n'est pas la preuve d'une dette du salarié.
 - Arrêt maladie : l'employeur doit le complément légal si le salarié a un an d'ancienneté, justifie l'arrêt sous 48 heures, est pris en charge par la Sécurité sociale et soigné en France ou dans l'Espace économique européen.
 - Salarié à domicile, saisonnier, intermittent ou temporaire : ce complément légal n'est pas dû.
 - Maladie courte en Moselle, Bas-Rhin ou Haut-Rhin : le salaire est maintenu dès le premier jour, sans condition d'ancienneté.
@@ -47,16 +47,18 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 
 ## Ce qui vient de changer
 
-- Paie de décembre 2026, temps plein sur un mois complet, hors Mayotte : une base restée à 1 867 €, sans prime ni avantage en nature qui compte, est 30,35 € trop basse.
+- Paie de décembre 2026, mois complet à temps plein, hors Mayotte : une base restée à 1 867 €, sans prime ni avantage qui compte, est 30,35 € trop basse.
 - SMIC depuis le 1er décembre 2026, hors Mayotte : 12,51 € brut de l'heure, soit 1 897,35 € par mois à 35 heures.
-- SMIC à Mayotte, brut par mois à 35 heures : 1 472,68 € en décembre 2026, 1 521,22 € à compter du 1er janvier 2027.
+- SMIC à Mayotte, brut par mois à 35 heures : 1 472,68 € en décembre 2026, 1 521,22 € dès le 1er janvier 2027.
 - SMIC horaire brut avant décembre 2026, hors Mayotte : 12,02 € de janvier à mai, 12,31 € de juin à novembre.
 - Retenue depuis le 1er avril 2026 : il doit rester au moins 651,69 € au salarié, contre 646,52 € avant.
-- Paie à partir de janvier 2027 : le plafond mensuel de la Sécurité sociale passe à 4 075 €, contre 4 005 € en 2026.
-- Bulletins de 2027 : le modèle provisoire n'est plus admis ; cotisations obligatoires et facultatives séparées, bloc « Remboursements et déductions diverses ».
-- Arrêt maladie, indemnité brute par jour au plus : 42,97 € s'il est prescrit du 1er juillet au 31 décembre 2026, 43,67 € à compter de janvier 2027.
-- Réduction générale dégressive, à temps plein : jusqu'à 65 629,08 € par an, seuil calé sur le SMIC du 1er janvier 2026.
-- Branche restée sous le SMIC toute l'année 2026 : cette réduction peut baisser dès janvier 2027, liste attendue au plus tard le 31 janvier.
+- Paie dès janvier 2027 : le plafond mensuel de la Sécurité sociale passe à 4 075 €, contre 4 005 € en 2026.
+- Bulletins de 2027 : modèle provisoire fini ; cotisations obligatoires et facultatives séparées, bloc « Remboursements et déductions diverses ».
+- Paie versée dès le 1er janvier 2027, même celle de décembre : le net social comprend ce que paie l'employeur pour la complémentaire santé collective obligatoire, options comprises, le versement santé, la prévoyance et la retraite supplémentaire collectives.
+- Bulletins de 2027 : code APE NAF 2025.
+- Arrêt maladie, indemnité brute par jour au plus : 42,97 € s'il est prescrit du 1er juillet au 31 décembre 2026, 43,67 € dès janvier 2027.
+- Réduction générale, à temps plein : jusqu'à 65 629,08 € par an, selon le SMIC du 1er janvier 2026.
+- Branche sous le SMIC toute l'année 2026 : cette réduction peut baisser dès janvier 2027, liste au 31 janvier.
 - Titres-restaurant : tout aliment, même à cuisiner, jusqu'au 31 décembre 2027.
 - Titre-restaurant de 2026 : valable jusqu'à fin février 2027, puis à échanger.
 - Titres-restaurant de 2027 : 25 € par jour ; plus de remise sous leur valeur.
@@ -65,15 +67,13 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 
 - Trop-versé : la somme à réclamer est le net en trop, lu sur le bulletin refait après prélèvement à la source, pas l'écart de brut.
 - Salarié d'accord pour rembourser : cet accord n'autorise pas à lui seul une retenue au-delà du plafond.
-- Heures supplémentaires payées en prime, en inscrivant intentionnellement moins d'heures que celles faites : c'est du travail dissimulé.
-- Écart d'heures issu d'une convention ou d'un accord collectif d'aménagement du temps de travail : ce n'est pas du travail dissimulé.
+- Heures supplémentaires payées en prime, en inscrivant intentionnellement moins d'heures que celles faites : c'est du travail dissimulé, sauf accord collectif d'aménagement du temps de travail.
 - Rupture du contrat après ce travail dissimulé : le salarié a droit à une indemnité forfaitaire de six mois de salaire.
-- Heures supplémentaires payées en prime : le salarié perd leur exonération d'impôt, jusqu'à 7 500 € nets imposables par an.
-- Heures supplémentaires payées en prime : le salarié perd la réduction de cotisations vieillesse, jusqu'à 11,31 % de leur rémunération.
+- Heures supplémentaires payées en prime : le salarié perd leur exonération d'impôt (7 500 € nets imposables par an au plus) et la réduction de cotisations vieillesse (11,31 % de leur rémunération au plus).
 - Entrée en cours de mois : le salaire se compte en heures réelles, soit 1 000 € brut pour 2 200 € et 70 heures dues sur 154.
 - Comparaison au SMIC : majorations pour heures supplémentaires, remboursements de frais, primes d'ancienneté et d'assiduité ne comptent pas.
 - Heures supplémentaires et SMIC : leur paiement au taux normal compte, rapporté à toutes les heures payées.
-- Prime de fin d'année : elle ne compte pour le SMIC que si elle est versée par acomptes mensuels.
+- Prime de fin d'année : elle ne compte pour le SMIC que versée par acomptes mensuels.
 - Net qui paraît juste : les lignes de mutuelle et de prévoyance peuvent manquer.
 
 ## Ce qu'on oublie de lui dire
@@ -90,9 +90,9 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Ancienneté : chaque durée du complément gagne 10 jours par cinq ans entiers après la première année, jusqu'à 90 jours, soit 40 + 40 jours de 6 à 10 ans.
 - Plusieurs arrêts : les jours déjà indemnisés par l'employeur dans les douze mois précédents se déduisent de ces durées.
 - Indemnité journalière : 50 % des trois derniers bruts divisés par 91,25, bruts retenus jusqu'à 1,4 SMIC du mois précédant l'arrêt. Activité saisonnière : calcul sur les douze derniers mois.
-- Retenue sur salaire : sa nature et son montant figurent sur le bulletin.
-- Date de paiement et montant net social : mentions obligatoires, souvent absentes.
-- Bulletin faux : la correction se demande à l'éditeur du logiciel ou à l'expert-comptable, avec les écarts et un décompte avant et après.
+- Retenue sur salaire : nature et montant figurent au bulletin.
+- Date de paiement et net social : obligatoires, souvent absents.
+- Bulletin faux : la correction se demande à l'éditeur du logiciel ou à l'expert-comptable, avec les écarts chiffrés.
 - Erreur de l'employeur sur la base ou le taux du prélèvement à la source, DSN déjà envoyée : elle se corrige dans une DSN suivante. Pour une paie de 2026, la dernière possible est celle de janvier 2027, transmise en février.
 
 ---
@@ -149,7 +149,7 @@ Demander la correction du dossier et des bulletins concernés avec un décompte 
 
 **La réponse courte.** Une fiche de paie se refait dans l'ordre : brut, bases (le plafond mensuel de la Sécurité sociale sépare la tranche 1 et la tranche 2), chaque cotisation avec son taux de l'année, net avant impôt,
 net imposable, prélèvement à la source, net payé. En 2026 le plafond mensuel est de 4 005 € (4 075 € à partir du 1er janvier 2027, arrêté du 18/11/2026, Journal officiel du 28/11/2026) et le SMIC horaire brut de 12,02 €, puis de 12,31 € à partir du 1er juin et de 12,51 € à partir du 1er décembre (table datée des paramètres sociaux ; décret n° 2026-1082 pour décembre).
-Les taux de cotisations viennent de l'Urssaf (pages lues le 29/11/2026) et d'Agirc-Arrco (dépliant des chiffres clés lu le 29/11/2026 pour les taux de calcul, la CEG et la CET ; la répartition entre salarié et employeur ne s'y lit pas, non relue).
+Les taux de cotisations viennent de l'Urssaf (pages lues le 29/11/2026) et d'Agirc-Arrco (dépliant des chiffres clés lu le 29/11/2026 pour les taux de calcul, la CEG et la CET ; répartition entre salarié et employeur lue sur le barème 2027). Pour 2027, le [barème Agirc-Arrco](https://reglementation.agirc-arrco.fr/home/baremes/listes-area/baremes/cotisations-au-regime-agirc-arrco-en-2027.html), lu le 27/12/2026, garde les taux de 2026 avec le plafond de 4 075 €.
 
 **Ce que le calcul apporte que le texte seul ne donne pas.**
 
@@ -172,7 +172,9 @@ il écrit « à confirmer ». Le taux de chômage patronal est de 4,00 % (4,05 %
 
 L’invitation à conserver le bulletin sans limitation de durée relève de R3243-5. Les mentions sur l’exercice du droit de grève et l’activité de représentant du personnel sont interdites par R3243-4. Pour le salarié d’un particulier employeur à domicile, la classification, le brut et les cotisations patronales peuvent ne pas figurer (R3243-6).
 
-L’outil contrôle la présence des mentions de R3243-1. L’ordre et les libellés relèvent du modèle fixé par arrêté (R3243-2) : l’outil ne les contrôle pas. Jusqu’au 1er janvier 2027, un modèle provisoire est admis ([arrêté du 31 janvier 2023, modifié par l’arrêté du 11 août 2025](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052097236)). Ensuite, seul vaut le modèle de l’[arrêté du 25 février 2016, article 1er](https://www.legifrance.gouv.fr/loda/id/LEGITEXT000036902113) : cotisations obligatoires et cotisations facultatives dans deux blocs séparés, ligne « CSG/CRDS sur les revenus non imposables », montant net social, puis un bloc « Remboursements et déductions diverses » (frais de transports, titres-restaurant, chèques vacances, autres) avant le net à payer. Faire confirmer par l’éditeur du logiciel de paie que les bulletins de janvier 2027 suivent ce modèle. Textes lus le 25/12/2026 ; aucun report paru au Journal officiel jusqu’au 24/12/2026.
+L’outil contrôle la présence des mentions de R3243-1. L’ordre et les libellés relèvent du modèle fixé par arrêté (R3243-2) : l’outil ne les contrôle pas. Jusqu’au 1er janvier 2027, un modèle provisoire est admis ([arrêté du 31 janvier 2023, modifié par l’arrêté du 11 août 2025](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052097236)). Ensuite, seul vaut le modèle de l’[arrêté du 25 février 2016, article 1er](https://www.legifrance.gouv.fr/loda/id/LEGITEXT000036902113) : cotisations obligatoires et cotisations facultatives dans deux blocs séparés, ligne « CSG/CRDS sur les revenus non imposables », montant net social, puis un bloc « Remboursements et déductions diverses » (frais de transports, titres-restaurant, chèques vacances, autres) avant le net à payer. Faire confirmer par l’éditeur du logiciel de paie que les bulletins de janvier 2027 suivent ce modèle. Textes lus le 25/12/2026 ; aucun report paru au Journal officiel jusqu’au 27/12/2026.
+
+**Deux changements au 1er janvier 2027.** Le montant net social des sommes versées à partir de cette date, paie de décembre versée en janvier comprise, intègre les contributions de l’employeur à la complémentaire santé collective obligatoire, options individuelles comprises, au versement santé (ou chèque santé) et aux garanties collectives de prévoyance et de retraite supplémentaire, même exonérées de cotisations, ainsi que la prise en charge par le CSE d’une partie de la cotisation du salarié à la mutuelle obligatoire ; la part du salarié reste déduite. C’est la date de versement qui compte, pas le mois travaillé : demander quand la paie de décembre 2026 est versée. Exemple : 40 € de mutuelle payés par l’employeur ajoutent 40 € au net social, sans changer le net payé ; la prime d’activité ou le RSA du salarié peuvent baisser ([décret n° 2026-1129 du 2 décembre 2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055194799) ; [net-entreprises, 15/12/2026](https://www.net-entreprises.fr/montant-net-social-evolution-de-son-mode-de-calcul-au-1er-janvier-2027/)). Le code APE du bulletin devient celui de la NAF 2025, attribué d’office par l’Insee à chaque établissement ([Service-Public Entreprendre, A19192](https://entreprendre.service-public.gouv.fr/actualites/A19192), 18/12/2026). L’outil ne calcule ni l’un ni l’autre : les faire confirmer par l’éditeur du logiciel de paie. Lus le 27/12/2026.
 
 ## À connaître aussi (lu à la source le 25/12/2026)
 

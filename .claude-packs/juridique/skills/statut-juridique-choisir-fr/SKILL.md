@@ -218,7 +218,7 @@ dividendes ne verse aucune cotisation de retraite et son président ne valide au
 | Coûts de formalités | micro gratuit ; entreprise individuelle commerciale 21,74 € ; société commerciale 33,83 €, plus 19,33 € de déclaration obligatoire des bénéficiaires effectifs ; annonce légale 2026 en métropole : 148,80 € (EURL), 177,60 € (SARL), 170,40 € (SASU), 238,80 € (SAS), soit 124 €, 148 €, 142 € et 199 € hors taxes. Tout en TTC, une EURL revient à 201,96 € | Service-Public Entreprendre F37688, F23282, A18724 ; greffe du tribunal de commerce de Brive |
 | Impôt sur les sociétés, flat tax, barème | 15 % jusqu'à 42 500 € puis 25 % ; 31,4 % sur les dividendes payés depuis le 01/01/2026 ; barème des revenus de 2025 | fiche `remuneration-dirigeant-fr` |
 
-Le barème des revenus perçus en 2026 est voté depuis le 18 décembre 2026, mais pas encore paru au Journal officiel au 25/12/2026 : l'estimation prend celui des revenus de 2025, sans décote
+Le barème des revenus perçus en 2026 est voté depuis le 18 décembre 2026, mais n'était pas paru au Journal officiel du 27/12/2026 : l'estimation prend celui des revenus de 2025, sans décote
 ni plafonnement du quotient familial.
 
 ## À connaître aussi (lu à la source le 25/12/2026)

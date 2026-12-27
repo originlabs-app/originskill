@@ -11,6 +11,10 @@ Une entrée par date de relevé la plus récente.
 - « Contrôler une fiche de paie » : les titres-restaurant paient tout produit alimentaire jusqu'au 31/12/2027 ; un titre de 2026 reste valable jusqu'à fin février 2027, puis s'échange dans la quinzaine.
 - « Vérifier le SMIC et le minimum de la convention collective » : dans une branche dont le minimum est resté sous le SMIC toute l'année 2026, la réduction de cotisations de l'employeur peut baisser dès janvier 2027 ; les cas où l'entreprise y échappe sont donnés. La liste des branches n'était pas parue le 26/12/2026.
 - « Choisir son statut juridique » et « Rémunération du dirigeant » : la cotisation d'indemnités journalières des professions libérales réglementées passe de 0,30 % à 0,40 % au 01/01/2027.
+- Budget et loi de financement de la Sécurité sociale pour 2027 : textes votés relus le 27/12/2026, non parus au Journal officiel à cette date. Une quinzaine de compétences disent ce qu'ils changeraient et demandent de vérifier leur parution. Par exemple, l'exonération d'une indemnité de rupture conventionnelle passerait de deux plafonds annuels à un seul (48 900 € en 2027).
+- « Contrôler une fiche de paie » : pour toute paie versée dès le 01/01/2027, le net social comprend ce que paie l'employeur pour la complémentaire santé et la prévoyance collectives ; le code APE du bulletin suit la nomenclature 2025.
+- « Faire financer une formation » : la participation de 150 € du compte personnel de formation, et ce que la loi votée demanderait à un employeur qui complète le compte.
+- « Vérifier le SMIC et le minimum de la convention collective » : ouvrir le texte de salaires le plus récent qui vise le lieu de travail du salarié ; sans cette grille, aucun minimum conventionnel n'est donné, seul le SMIC est vérifié.
 
 ## 2026-12-26
 

@@ -1056,6 +1056,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 ## Vérifier ma fiche de paie, ligne par ligne (`controle-fiche-de-paie-fr`)
 
 - Agirc-Arrco, Chiffres clés (dépliant, paramètres 2026 : taux de calcul des points, CEG, CET) <https://www.agirc-arrco.fr/storage/2025/04/Chiffres-cles_2025.pdf>, relevée le 29/11/2026
+- Agirc-Arrco, Cotisations au régime Agirc-Arrco en 2027 (circulaire 2026-4-SG-DRJ du 19 novembre 2026) <https://reglementation.agirc-arrco.fr/home/baremes/listes-area/baremes/cotisations-au-regime-agirc-arrco-en-2027.html>, relevée le 27/12/2026
 - Arrêté du 11 août 2025 modifiant le modèle de bulletin de paie <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052097236>, relevée le 25/12/2026
 - Arrêté du 25 février 2016 fixant les libellés, l'ordre et le regroupement des informations du bulletin de paie, art. 1er (version du 30/06/2024) <https://www.legifrance.gouv.fr/loda/id/LEGITEXT000036902113>, relevée le 25/12/2026
 - Bulletin officiel de la sécurité sociale (Boss), Allègements généraux, Réduction générale dégressive unique (version en vigueur au 01/08/2026, §§ 10, 160, 210 et 670) et actualité du Boss du 01/12/2026 (revalorisation du SMIC) <https://boss.gouv.fr/portail/accueil/allegements-et-exonerations/allegements-generaux.html>, relevée le 04/12/2026
@@ -1071,10 +1072,13 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Code du travail, article R3262-5 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000028699414>, relevée le 27/12/2026
 - Décret n° 2026-1037 du 6 novembre 2026 (réduction générale, branches dont le minimum est sous le SMIC) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055075486>, relevée le 26/12/2026
 - Décret n° 2026-1082 du 25 novembre 2026 portant relèvement du salaire minimum de croissance (12,51 € brut de l'heure et 1 897,35 € pour 35 heures par semaine à compter du 1er décembre 2026 ; minimum garanti de 4,39 €) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055143987>, relevée le 29/11/2026
+- Décret n° 2026-1129 du 2 décembre 2026 (montant net social) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055194799>, relevée le 27/12/2026
 - Décret n° 2026-1196 du 17 décembre 2026 portant relèvement du salaire minimum de croissance à Mayotte <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055279332>, relevée le 25/12/2026
 - Loi n° 2026-1238 du 23 décembre 2026 (titres-restaurant) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055332798>, relevée le 26/12/2026
 - Légifrance, Code du travail, article L2253-1 (LEGIARTI000036761771, version en vigueur depuis le 01/04/2018) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036761771>, relevée le 22/12/2026
 - Mes aides publiques (Infogreffe), déduction forfaitaire patronale <https://mesaidespubliques.infogreffe.fr/ec/aides/deduction-forfaitaire-cotisations-patronales-au-titre-remunerations-relatives-heures-supplementaires>, relevée le 25/12/2026
+- Net-entreprises, Montant net social : évolution de son mode de calcul au 1er janvier 2027 <https://www.net-entreprises.fr/montant-net-social-evolution-de-son-mode-de-calcul-au-1er-janvier-2027/>, relevée le 27/12/2026
+- Service-Public Entreprendre, Bulletins de paie : changements à anticiper au 1er janvier 2027 (A19192) <https://entreprendre.service-public.gouv.fr/actualites/A19192>, relevée le 27/12/2026
 - Service-Public Entreprendre, Prélèvement à la source de l'impôt sur le revenu : obligations de l'employeur (F34732) <https://entreprendre.service-public.gouv.fr/vosdroits/F34732?profil=societe>, relevée le 23/12/2026
 - Service-Public Entreprendre, Quelle revalorisation pour le Smic à compter du 1er décembre ? <https://entreprendre.service-public.gouv.fr/actualites/A17008?lang=fr>, relevée le 25/12/2026
 - Service-Public Entreprendre, Réduction générale dégressive unique (RGDU) de cotisations patronales (F24542) <https://entreprendre.service-public.gouv.fr/vosdroits/F24542>, relevée le 23/12/2026
@@ -2381,6 +2385,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Communiqué Mobilians du 12/03/2026 sur ProPulsion <https://www.mobilians.fr/presse/communiques-de-presse/propulsion-le-nouveau-programme-triennal-de-formation-continue-au-service-des-entreprises-des-services-de-l-automobile/>, relevée le 25/12/2026
 - Décret n° 2026-1250 du 22 décembre 2026, article 1 (D6323-1 B) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055345909>, relevée le 26/12/2026
 - France competences - Trouver mon OPCO <https://www.francecompetences.fr/ameliorer/trouver-mon-opco/>, relevée le 11/12/2026
+- Loi de finances pour 2027, texte adopté n° 413 (18/12/2026), article 179, non paru au Journal officiel du 27/12/2026 <https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire>, relevée le 27/12/2026
 - Loi n° 2026-534 du 25 juin 2026, article 59, I (L6323-6) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054309429>, relevée le 26/12/2026
 - Monde de la propreté : budget conventionnel 2026 géré par l'entreprise <https://www.monde-proprete.com/demandes-conventionnelle>, relevée le 25/12/2026
 - OPCO EP - Criteres de financement 2026, branche Librairie 184 <https://www.opcoep.fr/criteres-de-financement?branche=184>, relevée le 04/08/2026
@@ -2993,10 +2998,12 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 ## Combien me verser en salaire et en dividendes (`remuneration-dirigeant-fr`)
 
 - Abattement 10 % frais professionnels : plafonds 2026 <https://simulateur-gratuit.fr/guide/abattement-10-pourcent-frais-professionnels-2026/>, relevée le 22/12/2026
+- Agirc-Arrco, Cotisations au régime Agirc-Arrco en 2027 (circulaire 2026-4-SG-DRJ du 19 novembre 2026) <https://reglementation.agirc-arrco.fr/home/baremes/listes-area/baremes/cotisations-au-regime-agirc-arrco-en-2027.html>, relevée le 27/12/2026
 - Arrêté du 18 novembre 2026 portant fixation du plafond de la sécurité sociale pour l'année 2027 <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159295>, relevée le 25/12/2026
 - Arrêté du 22 décembre 2025 portant fixation du plafond de la sécurité sociale pour 2026 <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053143451>, relevée le 22/12/2026
 - Arrêté du 22 mai 2026 relatif au relèvement du SMIC et Service-Public F2300 <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054126589>, relevée le 29/11/2026
 - Assemblée nationale, dossier législatif du projet de loi de finances pour 2027 <https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027>, relevée le 25/12/2026
+- Assemblée nationale, loi de finances pour 2027, texte adopté n° 413 du 18 décembre 2026 <https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire>, relevée le 27/12/2026
 - BOFiP, BOI-RPPM-RCM-10-20-20-20, avances, prêts ou acomptes aux associés <https://bofip.impots.gouv.fr/bofip/2429-PGP.html>, relevée le 25/12/2026
 - Bpifrance Création, statut social du dirigeant <https://bpifrance-creation.fr/encyclopedie/statut-du-dirigeant-son-conjoint/regime-social-du-dirigeant/statut-social-du-dirigeant>, relevée le 25/12/2026
 - Charges sociales SARL 2026 : règles, cotisations et cas pratiques pour le gérant <https://www.keobiz.fr/le-mag/charges-sociales-sarl/>, relevée le 22/12/2026

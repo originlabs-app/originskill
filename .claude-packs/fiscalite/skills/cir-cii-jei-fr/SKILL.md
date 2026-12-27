@@ -246,7 +246,7 @@ Avantages :
 | Exonérations locales JEI | pour les entreprises créées jusqu'à fin 2025 | prorogées pour les créées **jusqu'au 31/12/2028** | entreprises créées à compter du 01/01/2026 | loi 2026-103, art. 40 ; CGI art. 1383 D en vigueur depuis le 21/02/2026 |
 | Crédit d'impôt recherche collaborative (hors fiche) | échéance 2025 | échéance portée à 2028 | contrats conclus depuis le 01/01/2026 | loi 2026-103, art. 37 |
 
-La loi de finances pour 2026 (loi 2026-103 du 19/02/2026, publiée au Journal officiel du 20/02/2026) **n'a pas modifié** les taux du CIR et du CII ni le forfait de fonctionnement : son article 42 n'ajoute à l'article 244 quater B qu'un renvoi au nouveau régime des quartiers prioritaires (article 44 octies B), et l'article lu le 18/11/2026 donne toujours 30 %, 20 % et 40 %. Le projet de loi de finances pour 2027 (n° 3210, déposé le 01/10/2026) a été **rejeté par l'Assemblée nationale** en première lecture le 04/11/2026 (dossier législatif de l'Assemblée nationale, lu le 18/11/2026) : une mesure annoncée ou votée en cours de débat n'est pas du droit. Rien de ce projet ne s'applique tant que la loi n'est pas promulguée ; relire l'article 244 quater B sur Légifrance après la promulgation.
+La loi de finances pour 2026 (loi 2026-103 du 19/02/2026, publiée au Journal officiel du 20/02/2026) **n'a pas modifié** les taux du CIR et du CII ni le forfait de fonctionnement : son article 42 n'ajoute à l'article 244 quater B qu'un renvoi au nouveau régime des quartiers prioritaires (article 44 octies B), et l'article lu le 18/11/2026 donne toujours 30 %, 20 % et 40 %. Le projet de loi de finances pour 2027 (n° 3210, déposé le 01/10/2026) a été adopté définitivement le 18/12/2026 ([texte adopté n° 413](https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire), lu le 27/12/2026) ; ce texte ne modifie pas l'article 244 quater B. La loi n'était pas parue au Journal officiel du 27/12/2026 : vérifier sa parution et relire l'article 244 quater B sur Légifrance avant de conclure pour 2027.
 
 ## Où chercher (et quoi éviter)
 
@@ -318,7 +318,7 @@ La fiche ne produit aucun fichier. Si la personne veut une trame de dossier just
 
 - Plafond de 4,5 Smic : calculé avec le Smic horaire de 12,31 EUR (01/06/2026) puis 12,51 EUR (01/12/2026, décret n° 2026-1082) ; le refaire si le Smic change.
 - Liste des organismes agréés : non relevée ; la lire sur le site du ministère de la recherche, enseignementsup-recherche.gouv.fr avant de déclarer une sous-traitance.
-- Projet de loi de finances pour 2027 : contenu et suite au Sénat non relus ; seul son rejet par l'Assemblée nationale le 04/11/2026 est relevé.
+- Loi de finances pour 2027 : texte adopté lu le 27/12/2026 pour l'article 244 quater B seulement ; elle n'était pas parue au Journal officiel du 27/12/2026.
 - Crédit d'impôt recherche collaborative (CICo) et réduction d'impôt pour souscription au capital d'une JEI : hors périmètre.
 - **Quand un professionnel devient nécessaire** : proposition de rectification ou avis défavorable du ministère de la recherche reçu (délais de 30 jours, comité consultatif) ; sous-traitance de recherche à plusieurs rangs ; groupe de sociétés ; cession de créance ; montants élevés pour lesquels une qualification scientifique doit être défendue. Avant cela, la fiche suffit à cadrer et à documenter.
 

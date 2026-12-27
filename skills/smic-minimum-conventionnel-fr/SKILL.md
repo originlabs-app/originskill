@@ -179,7 +179,7 @@ souvent en retard sur le SMIC : une grille dont le premier échelon est sous le 
 ## Méthodes proposées (jamais imposées)
 
 1. **Vérifier un salaire en deux temps** : le SMIC d'abord (mois, heures, primes qualifiées), puis la grille de la convention (niveau, minimum, durée de référence) ; lire le plancher et l'écart. Détails : [Méthode : vérifier un salaire en deux temps](references/methode-verifier-un-salaire.md).
-2. **Lire la grille de la convention** : identifier la convention (SIREN ou numéro), lire l'article des salaires minima à jour, relever le minimum du niveau. Détails : [Méthode : lire la grille de salaires de la convention collective](references/methode-lire-la-grille.md).
+2. **Lire la grille de la convention** : identifier la convention (SIREN ou numéro), ouvrir le texte de salaires le plus récent qui vise le salarié, relever le minimum du niveau. Détails : [Méthode : lire la grille de salaires de la convention collective](references/methode-lire-la-grille.md).
 
 La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir en arrière. Questions à poser : [Questions à poser](references/questions-a-poser.md). Vocabulaire : [Glossaire](references/glossaire.md).
 
@@ -198,7 +198,7 @@ L'exécution exacte est servie par le connecteur, avec le service de calcul de l
 | --- | --- | --- |
 | `smic_minimum_verifier` (nom servi : `originskill_smic_minimum_verifier`) | Comparer un salaire au SMIC du mois (à l'heure) et au minimum conventionnel donné, qualifier les primes, dire de combien relever et estimer le rappel | Dès qu'un salaire de base est donné |
 | `convention_collective` (nom servi : `originskill_convention_collective`) | Identifier la convention collective d'une entreprise à partir de son SIREN | Il faut la convention pour trouver la grille |
-| `convention_article` (nom servi : `originskill_convention_article`) | Lire les articles de la convention sur le thème des salaires minima, avec leur date de version | La convention est connue et la grille doit être lue (quand l'outil est ouvert) |
+| `convention_article` (nom servi : `originskill_convention_article`) | Trouver les textes de salaires les plus récents de la convention : titre, date de signature et lien de trois d'entre eux, territoires qui ont le leur ; lire aussi ses règles sans chiffre pouvant être un montant (primes exclues du minimum, par exemple) | La convention est connue et il faut savoir quelle grille ouvrir (quand l'outil est ouvert) |
 | `parametres_sociaux` (nom servi : `originskill_parametres_sociaux`) | Lire le SMIC et le plafond de la Sécurité sociale à une date, avec leur source | Une date autre que le mois contrôlé |
 
 Entrées de `smic_minimum_verifier` : `periode`, `salaire_base_mensuel_brut`, `primes` (total, ou liste avec `compte_pour_le_smic` et `compte_pour_le_minimum_conventionnel`), `duree_hebdo_heures` ou `heures_payees_mois`,

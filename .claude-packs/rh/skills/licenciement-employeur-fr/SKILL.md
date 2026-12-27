@@ -41,11 +41,11 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Inaptitude professionnelle : indemnité légale doublée, sans condition d'ancienneté, plus une indemnité égale au préavis.
 - Inaptitude non professionnelle : préavis non payé, mais compté dans l'ancienneté.
 - Mise à pied conservatoire sans faute grave ou lourde retenue : son salaire est dû, en plus du préavis et de l'indemnité.
-- Mise à pied impayée sans faute grave ou lourde : elle vaut sanction et en interdit une autre pour ces faits.
+- Mise à pied impayée sans faute grave ou lourde : elle interdit une autre sanction pour ces faits.
 - Avertissement déjà donné : les mêmes faits ne peuvent plus être sanctionnés.
 - Insuffisance professionnelle : les délais disciplinaires (deux mois, un mois) ne s'appliquent pas.
 - Maladie ordinaire : licenciement possible pour une autre cause réelle et sérieuse, jamais pour la maladie.
-- Absences maladie longues ou répétées : licenciement possible si elles désorganisent l'entreprise et imposent un remplacement définitif en CDI.
+- Absences maladie longues ou répétées : licenciement si elles désorganisent l'entreprise et imposent un remplacement définitif en CDI.
 - Arrêt maladie non professionnelle : sa durée ne compte ni pour les 8 mois ni pour le montant, sauf convention plus favorable.
 - Arrêt maladie ou temps partiel thérapeutique : le salaire de référence se calcule sur les 12 ou 3 mois d'avant.
 - Aucun représentant du personnel : la convocation mentionne le conseiller du salarié et les adresses de la mairie et de l'inspection du travail.
@@ -58,6 +58,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Depuis le 23/12/2026 : l'« attestation France Travail » s'appelle « document d'assurance chômage ».
 - Dès le 01/07/2027 : l'employeur devra dire au salarié comment obtenir ce document.
 - Indemnité versée jusqu'au 31/12/2026 : sa part non imposable est exonérée de cotisations jusqu'à 96 120 € ; en 2027, 97 800 €.
+- Rupture en 2027 : 48 900 € si la loi votée paraît (non parue au 27/12/2026).
 
 ## Les pièges
 - Entretien préalable : il a lieu après cinq jours ouvrables pleins suivant la présentation de la convocation.
@@ -72,9 +73,9 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Salarié absent à l'entretien : la procédure peut continuer, sans le lui reprocher.
 
 ## Ce qu'on oublie de lui dire
-- Rupture notifiée : le salarié a 12 mois pour la contester.
+- Rupture notifiée : 12 mois pour la contester.
 - Exécution du contrat : 2 ans pour agir, dès le jour où les faits sont connus ou auraient dû l'être.
-- Salaires réclamés : le salarié a 3 ans pour agir.
+- Salaires réclamés : 3 ans pour agir.
 - Discrimination ou harcèlement moral : 5 ans pour agir.
 - Licenciement sans cause réelle et sérieuse, à 5 ans d'ancienneté : 3 à 6 mois de salaire brut.
 - Sans cause réelle et sérieuse à 5 ans, sous 11 salariés : minimum de 1,5 mois.
@@ -85,13 +86,13 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Motif économique : offres de reclassement écrites et précises avant tout licenciement.
 - Motif économique, moins de 1 000 salariés : contrat de sécurisation professionnelle (CSP) proposé à l'entretien ou, si la procédure n'en prévoit pas, après la dernière réunion du CSE.
 - CSP non proposé : 2 mois de salaire brut à payer, 3 si le salarié y adhère ensuite via France Travail.
-- CSP proposé : le salarié a 21 jours calendaires pour répondre.
+- CSP proposé : 21 jours calendaires pour répondre.
 - CSP accepté dès un an d'ancienneté : préavis versé à France Travail, 3 mois de salaire au plus, cotisations en plus.
 - Lettre économique : envoi au plus tôt 7 jours ouvrables après l'entretien, 15 pour un cadre.
 - CSP accepté : pas de lettre de licenciement, mais motif économique remis par écrit au plus tard à l'acceptation.
 - Lettre économique : elle mentionne la priorité de réembauche d'un an.
 - Lettre économique envoyée : administration informée par écrit sous 8 jours.
-- Reçu pour solde de tout compte signé : le salarié peut le dénoncer pendant 6 mois.
+- Reçu pour solde de tout compte signé : dénonçable pendant 6 mois.
 - Salarié qui ne vient plus, contrat non rompu : CDD de remplacement possible, sauf grève.
 - CDD de remplacement : écrit avec motif, nom et qualification de l'absent.
 - CDD de remplacement : transmis sous 2 jours ouvrables, sinon amende de 3 750 €.
@@ -256,7 +257,11 @@ sans elle, il la demande dès que l'ancienneté de fin de préavis est proche du
 **10 PASS** entièrement soumise (Code de la sécurité sociale, L242-1). PASS 2026 : **48 060 €** (arrêté du
 22/12/2025), soit 96 120 € et 480 600 € en 2026, 97 800 € et 489 000 € en 2027, selon l'année du premier versement ; ensuite, la
 nouvelle valeur est dans le service ou sur la source officielle. La part exonérée exacte se fait valider
-par la paie.
+par la paie. La loi de financement de la sécurité sociale pour 2027, votée le 18/12/2026, n'était pas parue au Journal
+officiel du 27/12/2026 : vérifier sa parution avant de conclure. Le texte voté ramène la limite de 2 PASS à **1 PASS**
+(48 900 € en 2027) pour les ruptures prenant effet à partir du 01/01/2027, sauf celles de 2027 dans un plan de sauvegarde
+de l'emploi validé ou homologué avant le 31/12/2026 ([texte adopté n° 412](https://www.assemblee-nationale.fr/dyn/17/textes/l17t0412_texte-adopte-provisoire),
+art. 8, lu le 27/12/2026).
 
 **Après la rupture** : solde de tout compte, dont le reçu peut être dénoncé dans les **6 mois** de sa
 signature (L1234-20) ; certificat de travail (dates d'entrée et de sortie, emplois occupés, D1234-6) ;
@@ -415,7 +420,7 @@ fiches `contrat-travail-fr`, `rupture-periode-essai-fr` et `rupture-conventionne
 | `delais_rh_calculer` (`licenciement`) | Entretien au plus tôt, envoi de la lettre au plus tôt, limite de la sanction disciplinaire, préavis et sa fin, limite de contestation | Une date de convocation ou d'entretien est connue |
 | `indemnites_calculer` (`indemnite_legale`, `preavis`) | Seuil de 8 mois à l'envoi de la lettre (`date_envoi_lettre`), ancienneté (jusqu'à `date_fin_contrat`, **dernier jour du préavis inclus**), salaire de référence, indemnité légale (doublée en cas d'inaptitude professionnelle), indemnité de préavis | Les salaires sont connus |
 | `convention_collective` (nom servi : `originskill_convention_collective`) | Retrouver la convention collective de l'employeur (IDCC) et lire le texte daté de la clause d'indemnité de licenciement ou de préavis (`theme`), pour comparer avec le Code du travail. IDCC lu en direct (DSN, en retard de plusieurs mois) ou fourni par le client ; intitulé et texte ne sortent qu'une fois vérifiés par la veille sur KALI, sinon IDCC, lien KALI et manquant, jamais devinés | Une clause conventionnelle s'applique ou peut s'appliquer, ou le client ne sait pas quelle convention le lie |
-| `convention_article` (nom servi : `originskill_convention_article`) | Lire dans LA convention collective du client (IDCC connu) le texte des articles d'un thème (`theme` : `periode_essai`, `preavis`, `indemnite_licenciement`, `rupture_conventionnelle`, `salaires_minima`, `duree_travail`, `conges`, `depart_retraite`, `maladie`), cité tel quel avec son identifiant KALIARTI, son numéro et sa date de version, jamais résumé comme une règle ; articles repérés par l'intitulé des sections, applicabilité non jugée (avenants, version à la date des faits, comparaison avec le Code du travail à faire avec le client) | Après `convention_collective`, quand une clause conventionnelle doit être lue. **Outil ouvert progressivement : il n'existe que s'il figure dans la liste `outils` rendue par `originskill_fiche` ; sinon, le texte de la convention se lit sur Légifrance (liste des IDCC).** |
+| `convention_article` (nom servi : `originskill_convention_article`) | Lire dans LA convention collective du client (IDCC connu) le texte des articles d'un thème (`theme` : `periode_essai`, `preavis`, `indemnite_licenciement`, `rupture_conventionnelle`, `salaires_minima`, `duree_travail`, `conges`, `depart_retraite`, `maladie`), cité tel quel avec son identifiant KALIARTI, son numéro et sa date de version, jamais résumé comme une règle ; pour `salaires_minima`, le titre, la date et le lien des textes de salaires les plus récents, à ouvrir pour lire la grille, un article qui porte un chiffre pouvant être un montant étant cité sans son texte ; articles repérés par l'intitulé des sections, applicabilité non jugée (avenants, version à la date des faits, comparaison avec le Code du travail à faire avec le client) | Après `convention_collective`, quand une clause conventionnelle doit être lue. **Outil ouvert progressivement : il n'existe que s'il figure dans la liste `outils` rendue par `originskill_fiche` ; sinon, le texte de la convention se lit sur Légifrance (liste des IDCC).** |
 | `parametres_sociaux` (nom servi : `originskill_parametres_sociaux`) | Lire le SMIC et le plafond de la Sécurité sociale (PASS) à la date de la rupture, et chiffrer 2 ou 10 PASS (`multiples_pass`) pour les seuils de cotisations sur l'indemnité. Seule une valeur vérifiée sort un chiffre (SMIC 2026 et PASS 2026, avec la date de vérification que rend l'outil) ; une valeur non vérifiée sort en manquant avec le lien officiel, sans chiffre ; ne rend ni taux de cotisation ni coût employeur | Un seuil ou un plancher exprimé en SMIC ou en PASS doit être chiffré |
 
 Chaque outil répond sous la forme unique `resultat` / `regles` / `manquant` / `prudence` /

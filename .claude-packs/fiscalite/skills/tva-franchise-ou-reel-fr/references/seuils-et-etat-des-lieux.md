@@ -35,7 +35,7 @@ donne le jour de lecture. Relire la page avant une décision importante si cette
 | 19/02/2026 | Loi n° 2026-103 de finances pour 2026 | Aucun changement des plafonds de la franchise relevé ; un projet de plafond de 25 000 € pour les travaux du bâtiment, écarté pendant les débats selon des sources secondaires | sources secondaires seulement |
 | 17/12/2025 | Ordonnance n° 2025-1247 | Recodifie la TVA dans le code des impositions sur les biens et services (CIBS) ; art. 15 : les dispositions du CGI de la première colonne du tableau restent en vigueur jusqu'à leur reprise par des mesures réglementaires | relevé du 20/07/2026 (veille) ; art. 15, 46 et 49 relus le 04/10/2026 |
 | 27/07/2026 | Ordonnance n° 2026-671 portant divers ajustements du CIBS | Art. 17 : reporte du 01/09/2026 au 01/01/2027 l'entrée en vigueur de la recodification de la TVA dans le CIBS (ordonnance n° 2025-1247, art. 49) et du 31/12/2027 au 30/06/2028 l'admission des références du CGI | texte lu sur Légifrance le 03/10/2026 |
-| fin 09/2026 | Projet de loi de finances pour 2027 | Annoncé ; son contenu sur la franchise n'est pas connu | source secondaire seulement |
+| 18/12/2026 | Loi de finances pour 2027, adoptée | Ne modifie pas les plafonds de la franchise ; n'était pas parue au Journal officiel du 27/12/2026 | [texte adopté n° 413](https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire), lu le 27/12/2026 |
 
 ## Les désaccords et les incertitudes entre les sources
 
