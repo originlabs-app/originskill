@@ -1,6 +1,6 @@
 # Questions à poser
 
-Une seule question, à la fin de la réponse : le fait décisif du cas, celui dont la réponse change le plus la décision (voir le tableau du fait décisif dans la fiche). Ce tableau-ci sert à le choisir ; ne pas poser plusieurs questions. Commencer par lire la mémoire d'entreprise (couche « tout ») et ne poser que ce qui manque. Donner d'abord ce que l'on peut avec ce que la personne a dit.
+Le tableau relie chaque fait à la décision qu'il change. Vérifier d'abord ce que la personne a déjà dit et, si elle est accessible, la mémoire d'entreprise (couche « tout »). Les questions utiles portent sur les lacunes qui changent les idées ou leur faisabilité.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

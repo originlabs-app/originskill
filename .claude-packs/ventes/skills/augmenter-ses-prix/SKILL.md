@@ -4,7 +4,7 @@ description: "Augmenter ses prix. Méthode professionnelle, avec ses pièges et 
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 29/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 27/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Avant de lire ce qui suit
 
@@ -30,33 +30,34 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Vente à venir, ou devis non signé à validité passée : le nouveau tarif est libre.
 - Particulier engagé pour une durée fixe : le prix tient jusqu'au terme.
 - Particulier sans engagement : hausse possible si le contrat la prévoit et si le client est averti à temps pour résilier.
-- Client professionnel ancien, relation rompue sans préavis écrit suffisant : il faut réparer ; le préavis se proportionne à l'ancienneté.
+- Client professionnel ancien, relation rompue sans préavis écrit suffisant, proportionné à l'ancienneté : il faut réparer.
 - Client professionnel ancien, forte hausse soudaine sans ce préavis : elle peut valoir rupture partielle, à réparer aussi.
-- Gros client dont le départ efface le résultat : sa hausse se négocie à part.
-- Devis signé par un particulier en présence du professionnel hors de ses locaux, même s'il a demandé la visite : aucun paiement pendant 7 jours (sauf exceptions), sinon 2 ans de prison, 150 000 € d'amende et contrat non valable. Commencer avant la fin de la rétractation : sur sa demande expresse écrite, sinon il ne doit rien s'il se rétracte.
-- Réparation urgente demandée par le client chez lui : paiement immédiat permis, pour les seuls pièces et travaux strictement nécessaires.
+- Client dont le départ efface le résultat : sa hausse se négocie à part.
+- Devis signé par un particulier en présence du professionnel hors de ses locaux, même s'il a demandé la visite : aucun paiement pendant 7 jours (sauf quatre cas), sinon 2 ans de prison, 150 000 € d'amende et contrat non valable. Commencer avant la fin de la rétractation : sur sa demande expresse écrite, sinon il ne doit rien s'il se rétracte.
+- Exception à ces 7 jours, presse : abonnement pris à domicile à un quotidien ou un hebdomadaire local d'information assimilé.
+- Exception, garde d'enfants, aide ou ménage à domicile : dans la durée, pas ponctuel, par un organisme agréé ou relevant d'une décision administrative.
+- Exception, réunion organisée par le vendeur : chez lui, ou chez un consommateur qui l'a accepté avant et expressément.
+- Exception, urgence : entretien ou réparation chez le client, à sa demande expresse, pièces et travaux strictement nécessaires.
+- Exceptions presse et aide à domicile : résiliation à tout moment sans préavis ni frais, durée restante remboursée sous 15 jours.
 - Somme versée par un particulier, contrat muet : elle est présumée arrhes ; le professionnel qui renonce rend le double.
 - Acompte d'un particulier : le professionnel qui renonce peut devoir des dommages et intérêts.
 - Transport routier de marchandises : la révision selon le coût de l'énergie s'impose au client, même à « prix ferme » ou s'il refuse.
-- Cette révision du transport : la part carburant seule, à la hausse comme à la baisse.
+- Cette révision du transport : la part carburant seule, à la hausse comme à la baisse ; le surplus se négocie.
 - Transport routier, contrat muet sur le carburant : les indices et pondérations du CNR pour ce carburant et ce véhicule s'appliquent par défaut (selon un député, non repris par le ministre).
 - Supplément carburant du transport : appliquer l'indice et la part gazole convenus ; à défaut, prix de base × part gazole × (indice CNR de la période du transport ÷ indice à la date du contrat − 1).
-- Transport, surplus au-delà de cette formule : il se négocie.
 - Contrat déficitaire conclu depuis le 01/10/2016 : un changement imprévisible qui rend l'exécution excessivement onéreuse permet de demander à renégocier (Code civil, art. 1195).
-- Contrat conclu avant le 01/10/2016 : pas d'imprévision.
-- Contrat qui écarte l'article 1195 ou met le risque de coût à la charge du vendeur : pas d'imprévision.
+- Contrat conclu avant le 01/10/2016, ou qui écarte l'article 1195 ou met le risque de coût à la charge du vendeur : pas d'imprévision.
 
 ## Ce qui vient de changer
 - Rupture brutale : l'article L442-1 du Code de commerce a changé le 20/08/2026 (loi n° 2026-796) ; les commentaires antérieurs visent l'ancien texte.
-- Client qui se soustrait à la révision carburant du transport : amende de 15 000 €.
-- Amende carburant du transport : une proposition de loi du 13/11/2026 veut la rendre administrative ; le texte en vigueur fait foi.
+- Client qui se soustrait à la révision carburant du transport : amende de 15 000 €, qu'une proposition de loi du 13/11/2026 veut rendre administrative.
 - Clause « tarifs modifiables à tout moment » avec un consommateur : interdite, elle ne lie pas le client.
 - Clause interdite avec un consommateur : amende jusqu'à 15 000 € (personne physique) ou 75 000 € (société) depuis le 28/05/2022.
 
 ## Les pièges
 - « Il a payé, donc il accepte » : ni le paiement ni le silence ne valent accord sur un nouveau prix.
 - « La reconduction tacite ou les nouvelles CGV font entrer le nouveau prix » : non, il faut une clause ou un avenant signé.
-- « Un mois de prévenance suffit entre professionnels » : c'est un usage ; aucun délai légal n'existe pour les ventes à venir.
+- « Un mois de prévenance suffit entre professionnels » : un usage ; aucun délai légal pour les ventes à venir.
 - « Il faut 18 mois de préavis » : 18 mois respectés protègent d'une rupture brutale, sans être un minimum.
 - « L'imprévision autorise à suspendre » : non, l'exécution continue pendant la renégociation.
 - « Coûts +10 %, donc prix +10 % » : cela garde le taux de marge ; pour garder la marge en euros, la hausse vaut surcoût ÷ ventes.
@@ -64,33 +65,30 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - « Tout indice de salaires est interdit » : non, celui d'un secteur ou le minimum de branche est admis.
 - « Le syndicat peut diffuser un barème indicatif » : c'est une entente, sanctionnable aussi pour l'organisme.
 - « Se taire en réunion protège » : non, il faut sortir et faire noter l'heure au compte rendu.
-- « Même prix que le confrère, donc entente » : non, si la décision est prise seul.
+- « Même prix que le confrère, donc entente » : non, si décidé seul.
 - « Toute part gazole convient » : celle d'un porteur régional est bien plus faible que celle d'un ensemble longue distance.
 
 ## Ce qu'on oublie de lui dire
 - Reconduction tacite, particulier ou non-professionnel : information écrite entre 3 mois et 1 mois avant la date limite de refus.
 - Information absente ou hors délai : le client résilie gratuitement à tout moment après la reconduction.
 - Client qui résilie ainsi : ce qu'il a payé de la résiliation à la prochaine reconduction est remboursé sous 30 jours, puis porte intérêt au taux légal.
-- Information de reconduction, forme : lettre nominative ou courriel dédié, date limite de refus encadrée ; affiche, newsletter ou facture ne suffisent pas.
-- Information de reconduction envoyée : la preuve se garde pour chaque client.
+- Information de reconduction, forme : lettre nominative ou courriel dédié, date limite de refus encadrée ; affiche, newsletter ou facture ne suffisent pas ; preuve à garder pour chaque client.
 - Entente sur les prix : jusqu'à 10 % du chiffre d'affaires mondial hors taxes.
 - Hausse voulue avant le terme : un même courrier peut demander l'accord pour cette date et, à défaut, pour l'échéance.
 - Courrier qui ne vise que l'échéance : il perd la hausse mensuelle × les mois d'écart.
 - Copropriété, contrat au-dessus du seuil voté : le syndic doit d'abord consulter le conseil syndical.
-- Copropriété, vote en assemblée : convocation au moins 21 jours calendaires avant, sauf urgence ou règlement plus long ; compter dès le lendemain de l'envoi électronique ou de la première présentation du recommandé postal, ou dès le jour de la remise contre émargement.
-- Copropriété, dates de réponse et d'effet : elles se calent sur la réunion qui décide, donnée par le syndic.
+- Copropriété, vote en assemblée : convocation au moins 21 jours calendaires avant, sauf urgence ou règlement plus long ; délai compté du lendemain de l'envoi électronique ou de la première présentation du recommandé, ou du jour de la remise contre émargement.
+- Copropriété : caler réponse et effet sur la réunion qui décide, donnée par le syndic.
 - CGV existantes refusées à un client professionnel : jusqu'à 15 000 € (entreprise individuelle) ou 75 000 € (société).
-- Prix de revente minimum imposé : amende de 15 000 € ; un prix conseillé ou maximum reste permis.
 - Promotion dans les 30 jours après la hausse : le prix barré est le plus bas des 30 derniers jours, donc l'ancien prix.
 - Remise retirée en même temps qu'une hausse : la hausse réelle est (1 + hausse) ÷ (1 − remise) − 1.
 - Tarifs entre professionnels : ils peuvent différer par catégories de clients clairement identifiées.
 - Clause d'indexation : réputée non écrite si la période de variation de l'indice dépasse l'intervalle entre deux révisions.
-- Prix fixés d'avance en euros par année (100 ; 103 ; 106,09) : ce n'est pas une indexation.
+- Prix fixés d'avance par année (100 ; 103 ; 106,09) : pas une indexation.
 - Facture de transport routier : la part carburant figure en pied, en montant ou en pourcentage.
 - Supplément carburant d'un mois : il ne se fige pas avant la publication de l'indice de ce mois.
-- Transporteur face à un refus : il peut saisir le service concurrence de la DREETS ou le Médiateur des entreprises.
-- Litige entre entreprises : le Médiateur des entreprises est gratuit, confidentiel et saisi en ligne.
-- Prix de revente minimum imposé : amende jusqu'à 15 000 € (personne physique), 75 000 € (société) ; prix seulement conseillé permis.
+- Litige entre entreprises : le Médiateur des entreprises est gratuit, confidentiel et saisi en ligne ; un transporteur peut aussi saisir la DREETS.
+- Prix de revente minimum imposé : amende jusqu'à 15 000 € (personne physique), 75 000 € (société) ; prix conseillé ou maximum permis.
 
 ---
 
@@ -217,7 +215,7 @@ Marché public : lire la clause de prix du marché, s'adresser à l'acheteur. Ho
 
 ## À connaître aussi (lu à la source le 25/12/2026)
 
-- Devis signé par un particulier hors des locaux du professionnel, en présence des deux (chez le client, sur son lieu de travail), même si le client a lui-même demandé la visite : le professionnel ne peut recevoir aucun paiement ni contrepartie (acompte, chèque, autorisation de prélèvement) avant 7 jours à compter de la conclusion du contrat. Un paiement reçu trop tôt rend le contrat non valable. Ne pas respecter ce délai de paiement expose à 2 ans de prison et 150 000 € d'amende. La prestation, elle, peut commencer avant la fin du délai de rétractation (14 jours en principe) si le client le demande expressément, sur papier ou support durable, et reconnaît qu'il perdra son droit de rétractation une fois le contrat entièrement exécuté. Sans cette demande, il ne doit rien s'il se rétracte ([Code de la consommation, article L221-25, version du 28/05/2022](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044563179)). Service-Public et justice.fr écrivent encore que toute prestation est interdite pendant 7 jours : l'article L242-7 ne le prévoit plus depuis le 23/02/2017. Exceptions, pour le paiement : abonnement à un journal d'information politique, services à la personne fournis par un organisme agréé, contrat conclu lors d'une réunion organisée par le vendeur chez lui ou chez un client, travaux d'entretien ou de réparation à réaliser en urgence au domicile du client à sa demande expresse, dans la seule limite des pièces de rechange et travaux strictement nécessaires pour répondre à l'urgence. Le client qui a lui-même demandé la visite est couvert : le contrat hors établissement est celui conclu en présence des deux parties hors du lieu où le professionnel exerce habituellement, « y compris à la suite d'une sollicitation ou d'une offre faite par le consommateur » ([Code de la consommation, article L221-1, version du 28/05/2022](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044563164)). Les deux pages ci-après ne le précisent pas ; autres textes de référence : articles L221-10 et L242-7 ([Service-Public F23224, vérifié le 11/08/2026](https://www.service-public.gouv.fr/particuliers/vosdroits/F23224?lang=fr) ; [justice.fr, mis à jour le 01/01/2026](https://www.justice.fr/fiche/demarchage-domicile-regles-respecter)), lu le 25/12/2026.
+- Devis signé par un particulier hors des locaux du professionnel, en présence des deux (chez le client, sur son lieu de travail), même si le client a lui-même demandé la visite : le professionnel ne peut recevoir aucun paiement ni contrepartie (acompte, chèque, autorisation de prélèvement) avant 7 jours à compter de la conclusion du contrat. Un paiement reçu trop tôt rend le contrat non valable. Ne pas respecter ce délai de paiement expose à 2 ans de prison et 150 000 € d'amende. La prestation, elle, peut commencer avant la fin du délai de rétractation (14 jours en principe) si le client le demande expressément, sur papier ou support durable, et reconnaît qu'il perdra son droit de rétractation une fois le contrat entièrement exécuté. Sans cette demande, il ne doit rien s'il se rétracte ([Code de la consommation, article L221-25, version du 28/05/2022](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044563179)). Service-Public et justice.fr écrivent encore que toute prestation est interdite pendant 7 jours : l'article L242-7 ne le prévoit plus depuis le 23/02/2017. Quatre exceptions seulement à cette interdiction de paiement ([Code de la consommation, article L221-10](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032226864), en vigueur depuis le 01/07/2016, lu le 27/12/2026) : 1. abonnement, souscrit à domicile, à un quotidien ou à une publication assimilée : presse départementale ou régionale consacrée surtout à l'information politique et générale, paraissant au moins une fois par semaine, au prix encadré par le texte ([CGI, article 39 bis, 1 bis B](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000028434561)) ; 2. services à la personne (garde d'enfants, aide aux personnes âgées, handicapées ou fragiles, tâches ménagères ou familiales à domicile : [Code du travail, article L7231-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006904693)) fournis dans la durée (contrat à exécution successive, pas une intervention ponctuelle), proposés par un organisme agréé ou relevant d'une décision administrative ; 3. contrat conclu pendant une réunion organisée par le vendeur chez lui, ou chez un consommateur qui l'a accepté avant et expressément ; 4. entretien ou réparation à réaliser en urgence au domicile du client, à sa demande expresse, dans la limite des pièces et travaux strictement nécessaires à l'urgence. Dans les cas 1 et 2, le client peut résilier à tout moment, sans préavis, frais ni indemnité, et se fait rembourser sous 15 jours les sommes versées, au prorata de la durée restant à courir. Le client qui a lui-même demandé la visite est couvert : le contrat hors établissement est celui conclu en présence des deux parties hors du lieu où le professionnel exerce habituellement, « y compris à la suite d'une sollicitation ou d'une offre faite par le consommateur » ([Code de la consommation, article L221-1, version du 28/05/2022](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044563164)). Les deux pages ci-après ne le précisent pas ; autres textes de référence : articles L221-10 et L242-7 ([Service-Public F23224, vérifié le 11/08/2026](https://www.service-public.gouv.fr/particuliers/vosdroits/F23224?lang=fr) ; [justice.fr, mis à jour le 01/01/2026](https://www.justice.fr/fiche/demarchage-domicile-regles-respecter)), lu le 25/12/2026.
 - Client copropriété : le syndic doit consulter le conseil syndical avant de conclure un contrat ou un marché qui dépasse le seuil voté en assemblée générale ([Service-Public F2610, vérifié le 25/09/2026](https://www.service-public.gouv.fr/particuliers/vosdroits/F2610)). Si la hausse doit passer en assemblée, celle-ci se tient au moins 1 fois par an et sa convocation est notifiée au moins 21 jours calendaires avant, délai compté à partir du lendemain de la première présentation de la lettre recommandée ou de l'envoi électronique, ou du jour de la remise contre émargement, sauf urgence ou délai plus long prévu par le règlement de copropriété ([Service-Public F2615, vérifié le 18/02/2026](https://www.service-public.gouv.fr/particuliers/vosdroits/F2615?lang=fr) ; [justice.fr, mis à jour le 18/02/2026](https://www.justice.fr/fiche/convocation-assemblee-generale-coproprietaires)), lu le 25/12/2026. Demander au syndic qui doit décider et la date de la prochaine réunion, puis caler dessus l'envoi, la date de réponse et la date d'effet.
 - Un prix qui tient jusqu'au terme peut changer plus tôt si le client l'accepte par écrit : le courrier peut donc demander l'accord pour la date souhaitée et, à défaut, proposer le nouveau prix pour l'échéance, l'ancien prix restant appliqué tant que le client n'a pas accepté. Enjeu de la première date : hausse mensuelle × nombre de mois entre cette date et l'échéance (raisonnement de gestion, sans source officielle, posé le 25/12/2026). Le repli sur l'échéance demande lui aussi une clause ou un accord, et le respect du préavis.
 - Transport routier de marchandises : la révision du prix selon le coût de l'énergie (Code des transports, articles L3222-1 et L3222-2) est obligatoire et s'impose à tous les cocontractants, donc malgré un « prix ferme » ou le refus du client ; elle ne porte que sur la part carburant, joue à la hausse comme à la baisse, et cette part figure en pied de facture, en montant ou en pourcentage ([ministère chargé des transports, communiqué sur le guide du 26/11/2026](https://www.ecologie.gouv.fr/presse/plan-daction-carburants-publication-du-guide-reference-lindexation-prix-du-transport-routier) ; [DREETS Centre-Val de Loire, mise à jour le 18/11/2026](https://centre-val-de-loire.dreets.gouv.fr/Transport-routier-de-marchandises-controle-de-l-indexation-des-prix-du)), lu le 25/12/2026. Le client qui s'y soustrait encourt une amende de 15 000 € (article L3242-3, cité par la [question écrite n° 746, réponse au JO du 11/02/2025](https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE746) ; article non rouvert sur Légifrance) ; une [proposition de loi déposée au Sénat le 13/11/2026](https://www.senat.fr/leg/ppl26-171.html) veut en faire une amende administrative, donc relire le texte en vigueur avant de citer le montant. Le transporteur peut saisir le service concurrence de la DREETS ou le Médiateur des entreprises.
@@ -307,7 +305,7 @@ Cette fiche n'a pas de calcul à part : la méthode ci-dessus est son contenu.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Votre taux de marge est connu, et la page de chaque client dit ce qui a été convenu avec lui : prix ferme, remise accordée, date de la dernière hausse.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

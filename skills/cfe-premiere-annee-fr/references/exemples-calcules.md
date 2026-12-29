@@ -8,7 +8,7 @@ Règles relevées le 30/09/2026, textes officiels relus du 18/11/2026 au 22/12/2
 - 297 jours d'activité sur 365 : 12 000 x 365 / 297 = 14 747,47 € de chiffre d'affaires de référence (hors taxes).
 - Au-dessus de 5 000 € : pas d'exonération. Tranche 2 (de 10 000 à 32 600 €), fourchette de la base 2026 de 250 à 1 194 €.
 - 2025 : pas de CFE. 2026 et 2027 : base minimum entière, 500 € x 28,5 % = 142,50 € chaque année (base et taux supposés inchangés). La réduction de moitié ne s'applique pas à la base minimum (BOFiP, BOI-IF-CFE-20-20-40-10, § 180).
-- Dates : 1447-C avant le mercredi 31 décembre 2025 ; solde le mardi 15 décembre 2026 (142,50 €), puis le mercredi 15 décembre 2027 (142,50 €) ; aucun acompte (CFE précédente sous 3 000 €).
+- Dates : 1447-C avant le mercredi 31 décembre 2025 ; solde le mardi 15 décembre 2026 (142,50 €), puis le mercredi 15 décembre 2027 (142,50 €) ; aucun acompte sans local (CFE précédente sous 3 000 €). Avec un local, la cotisation peut être plus élevée : acompte le 15 juin 2027 si l'avis de 2026 atteint 3 000 €.
 - Hors taxes additionnelles et frais de gestion de l'avis.
 
 ## 2. Création le 10 décembre 2026, 2 000 € facturés en 22 jours

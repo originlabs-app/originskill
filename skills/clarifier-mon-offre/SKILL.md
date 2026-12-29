@@ -4,7 +4,7 @@ description: "Clarifier mon offre. Méthode professionnelle, avec ses pièges et
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 06/08/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 19/09/2026 et le 27/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Avant de lire ce qui suit
 
@@ -219,7 +219,7 @@ pour zéro geste) ; table prête à citer dans l'annexe [Lire un petit test](ref
 2. **Rien d'inventé** : ce qui manque ou ce qui est incertain est dit comme tel.
 3. **Prévenir** quand une règle vient de changer.
 
-Tout ce qui manque d'un fait est marqué « hypothèse ». Si la mémoire OriginSkill est disponible (outil originskill_memoire), lire d'abord les
+Tout ce qui manque d'un fait est marqué « hypothèse ». Si la mémoire OriginSkill est disponible (outil originskill_memoire_lire), lire d'abord les
 faits commerciaux validés au lieu de les redemander.
 
 ## Pas d'outil de calcul
@@ -265,7 +265,7 @@ Cette fiche n'a pas de calcul à part : la méthode ci-dessus est son contenu.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). L'offre et la clientèle que vous aurez arrêtées serviront ensuite à vos devis, vos messages et le choix de vos prospects, sans les redécrire.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

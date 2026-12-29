@@ -4,7 +4,7 @@ description: "Franchir 11 et 50 salariés. Méthode professionnelle française, 
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/11/2026 et le 27/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/11/2026 et le 28/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Avant de lire ce qui suit
 
@@ -71,7 +71,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Avant toute rupture : vérifier si un syndicat a demandé ou accepté l'élection, et si le salarié est candidat ou sur le point de l'être.
 - Délégué syndical : il peut être désigné dès 12 mois consécutifs à 50.
 - Négociations obligatoires sans accord de méthode : elles sont annuelles, pas tous les quatre ans.
-- Passage à 50 : budget du CSE de 0,20 % et réunions tous les deux mois sont dus après 12 mois consécutifs, la base de données après 24 mois au plus tôt.
+- Passage à 50 : budget du CSE de 0,20 % et réunions tous les deux mois, sauf accord (6 par an au moins), sont dus après 12 mois consécutifs, la base de données après 24 mois au plus tôt.
 - Apprentis, passage à 11 : la taxe d'apprentissage est due aussitôt sur leurs salaires, sans les cinq ans.
 - Travailleurs handicapés à 20, local de restauration à 50 : effet après cinq années civiles seulement.
 - Pic saisonnier qui fait passer un seuil : il ouvre le compteur de cinq ans, pas les cotisations.
@@ -96,6 +96,8 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - 11 à 20 salariés : les syndicats ne sont invités au protocole préélectoral que si un salarié se porte candidat sous 30 jours.
 - CSE non constitué après les deux tours : le procès-verbal de carence est porté aux salariés et transmis sous 15 jours à l'inspection du travail et au prestataire du ministère du travail.
 - Effectif moyen officiel : il figure à la mi-mars dans l'espace Urssaf, rubrique Effectifs, pour l'année précédente.
+- CSE élu, dès 11 salariés : il désigne en son sein un référent harcèlement sexuel (L2314-1).
+- Élus du CSE, dès 11 salariés : formation santé-sécurité payée par l'employeur, 5 jours au moins au premier mandat, 3 au renouvellement (L2315-18).
 
 ---
 
@@ -252,6 +254,12 @@ Une valeur datée se lit sur ces pages officielles ; des blogs de cabinets, des 
 - Une demande d'élection du CSE ne suspend pas le pouvoir disciplinaire : L2411-6 ne soumet à autorisation que le licenciement. Une faute reste sanctionnable si les poursuites sont engagées dans les deux mois du jour où l'employeur en a eu connaissance, sauf poursuites pénales dans ce délai ([L1332-4](https://code.travail.gouv.fr/code-du-travail/l1332-4)). Pour une sanction lourde, laisser passer deux jours ouvrables entiers après l'entretien, puis notifier au plus tard un mois après celui-ci. Entretien le lundi : envoi dès le jeudi. Entretien le jeudi : envoi dès le mardi suivant, car un délai qui finit un samedi, un dimanche ou un jour férié ou chômé est prolongé jusqu'au premier jour ouvrable suivant ([Service-Public F2234](https://www.service-public.gouv.fr/particuliers/vosdroits/F2234), vérifiée le 20/11/2026 ; lu le 25/12/2026).
 - Un CDD, un saisonnier ou un intérimaire compte au prorata de sa présence sur les douze mois précédents. S'il est à temps partiel, il compte aussi au prorata de ses horaires. Exception : s'il remplace un salarié absent ou dont le contrat est suspendu, il ne compte pas ([L1111-2](https://code.travail.gouv.fr/code-du-travail/l1111-2), 2°). Pour les autres, le poids reste dans l'effectif après le départ, puis en sort mois après mois. Près de 11, projeter l'effectif de chaque mois avec et sans reprise de ces contrats, et conserver le calcul : en posant l'effectif mois par mois (hypothèse, aucune page officielle ne détaillant la méthode), un seul mois sous 11 interrompt les 12 mois consécutifs de [L2311-2](https://code.travail.gouv.fr/code-du-travail/l2311-2). Lu le 25/12/2026.
 
+## À connaître aussi (lu à la source le 28/12/2026)
+
+- Dès qu'un CSE existe, quel que soit l'effectif, il désigne parmi ses membres un référent en matière de lutte contre le harcèlement sexuel et les agissements sexistes, pour la durée du mandat ([L2314-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037389707)).
+- Tous les élus du CSE, et ce référent, ont droit à une formation en santé, sécurité et conditions de travail : 5 jours au moins au premier mandat, 3 jours au moins en cas de renouvellement (5 jours pour les membres de la commission santé, sécurité et conditions de travail à partir de 300 salariés). L'employeur la finance ([L2315-18](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043894249)).
+- Réunions du CSE à partir de 50 salariés et sous 300 : au moins une tous les 2 mois ([L2315-28](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035624857)). Un accord d'entreprise ou, sans délégué syndical, un accord avec le CSE peut fixer un autre nombre, jamais moins de 6 par an ([L2312-19](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036262394)).
+
 ## Pièges fréquents
 
 - **Appliquer la règle des cinq ans au CSE.** Le CSE se met en place après 12 mois consécutifs à 11, pas après cinq ans. À l'inverse, ne pas dire « douze mois » pour le FNAL ou la participation.
@@ -307,6 +315,7 @@ La fiche ne produit aucun fichier. Si la personne veut un tableau de suivi des s
 ## Ce qui n'est pas relevé
 
 - Mode exact de calcul mois par mois du « 12 mois consécutifs » du CSE : L2311-2 renvoie à L1111-2 et L1251-54 ; aucune page officielle lue ne détaille la méthode mois par mois : poser l'effectif de chaque mois avec L1111-2 et le dire comme hypothèse.
+- Date de départ du budget de fonctionnement et des réunions tous les 2 mois : L2312-2 et la question 55 du ministère du travail ne repoussent de 12 mois de plus que les consultations récurrentes ; aucune page officielle lue ne fixe celle du budget, 12 mois consécutifs à 50 est la lecture retenue.
 - Rémunération des heures de délégation, budget des activités sociales et culturelles, commissions du CSE, élection de représentants de proximité, seuil de 300 : non relevés.
 - Déduction forfaitaire des heures supplémentaires au-dessus de 20 salariés (L241-18-1), montant de la contribution pour l'obligation d'emploi des travailleurs handicapés, règles de transition de l'entretien de parcours professionnel, moment exact de la pénalité égalité de L2242-8 : non relevés.
 - Quand un professionnel devient nécessaire : un protocole préélectoral contesté, un plan de sauvegarde de l'emploi, un contrôle de l'inspection du travail ou de l'Urssaf, une négociation de participation avec un délégué syndical, un doute sur l'effectif d'un groupe ou d'une UES.
@@ -334,7 +343,7 @@ Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de ca
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). L'effectif et la date d'embauche de chaque salarié se complètent à chaque arrivée : vous situez le seuil avant de signer le contrat suivant.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

@@ -4,15 +4,14 @@ Checklist d'auto-vérification **avant** de rendre la réponse. Ce n'est pas un 
 
 ## 0. Réponse complète
 
-- La préparation complète de la situation est donnée d'abord, à sa longueur normale, dans le métier du dirigeant ; la méthode s'ajoute, elle ne remplace rien.
 - Les fondamentaux sont là : objectif, recherche, qui décide, questions ouvertes, budget et échéance, pas de chiffrage, reformulation, étape datée, compte rendu écrit.
-- Aucun chiffre d'hypothèse posé à la place du dirigeant. Aucun nom d'auteur ni date de billet sans comparaison demandée.
-- Question fermée : un oui ou un non en première phrase, sans reprise contraire. Une issue écrite d'avance termine la réponse.
+- Aucun chiffre d'hypothèse posé à la place du dirigeant.
+- Le critère de poursuite ou d'arrêt se définit avant le rendez-vous.
 
 ## 1. Faits
 
 - Les faits de la conversation courante priment. Un fait déjà dit n'est pas redemandé. La mémoire consentie ne sert que si le dossier est silencieux, jamais contre lui.
-- Une seule question décisive, **factuelle**, à la fin (qui sera présent et qui décide, sinon le temps réel, sinon le déclencheur du contact), s'il en reste. Jamais un SIREN.
+- Les rôles des participants, le temps réel et le déclencheur du contact changent la préparation. Le SIREN n'est pas nécessaire pour préparer l'échange.
 - Pas de menu d'écoles à cocher. Pas de liste fermée récitée au client.
 - Aucun nom de personne n'est proposé à la mémoire.
 
@@ -45,6 +44,5 @@ Checklist d'auto-vérification **avant** de rendre la réponse. Ce n'est pas un 
 ## 6. Sortie
 
 - Aucun script d'interview, aucune proposition, aucun tarif.
-- Valeur utile ou question en premier.
 - Pas de coulisses techniques exposées au client.
 - Hors périmètre (prix, closing, copie) : aiguillage + question, pas une trame fictive.

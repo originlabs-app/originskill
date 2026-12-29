@@ -4,7 +4,7 @@ description: "Remplir les formulaires de candidature d'un marché public. Métho
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/07/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/07/2026 et le 28/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Le compte gratuit liste les pièces de candidature exigées ou non, et contrôle avant dépôt la signature, la sous-traitance et le chiffre d'affaires réclamé par l'acheteur.
 
 # Avant de lire ce qui suit
 
@@ -25,12 +25,12 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 
 ## Le fait qui décide
 
+- L'acheteur doit accepter le DUME conforme (R2143-4) et peut l'exiger dans le règlement de la consultation (RC), seul cas où le DUME est obligatoire.
+- Si le RC laisse le choix, le DUME remplace DC1 et DC2.
 - Candidat pressenti, attestation fiscale ou sociale exigée et non fournie à temps : candidature irrecevable, candidat éliminé (R2144-7).
 - Renseignement ou document faux : même sanction.
 - Dette fiscale ou sociale exigible et impayée quand l'acheteur se prononce : exclusion du marché (L2141-2).
 - Dette payée, garantie de façon jugée suffisante par l'organisme de recouvrement, ou couverte par un accord contraignant respecté, avant que l'acheteur se prononce et sans mesure d'exécution : pas d'exclusion.
-- RC qui exige le DUME : DUME obligatoire.
-- RC qui n'exige pas le DUME : choix libre entre DUME et DC1 + DC2, jamais les trois.
 - Marché à partir de 60 000 € HT : dépôt sur le profil d'acheteur, courriel impossible et papier irrecevable.
 - Marché sous 60 000 € HT : l'acheteur choisit le moyen de dépôt ; s'il n'a rien prévu, le format est libre.
 - Marché sans publicité ni mise en concurrence, sous les seuils formalisés : dépôt en ligne facultatif, le RC décide.
@@ -54,7 +54,6 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Pièce oubliée : l'acheteur peut la réclamer sans y être obligé, et l'oubli peut suffire à être écarté (R2144-2).
 - Chiffre d'affaires sous le minimum exigé : groupement ou capacités d'une autre entreprise possibles, avec preuve (R2143-12).
 - Chiffre d'affaires exigé au-delà du plafond, sans justification dans la consultation ni le rapport de présentation : contestable, en interrogeant d'abord l'acheteur.
-- Candidature en DUME : l'acheteur ne peut ni la refuser ni imposer DC1 et DC2 (R2143-4).
 - Signature de la candidature : seulement si le RC l'exige.
 - DC4 : signature du candidat, du sous-traitant et de l'acheteur.
 - Sous-traitant du titulaire à partir de 600 € TTC (pas HT), hors défense ou sécurité : l'acheteur le paie directement s'il l'a accepté et a agréé ses conditions de paiement (R2193-10).
@@ -100,6 +99,8 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 
 # Remplir les formulaires de candidature d'un marché public
 
+L'acheteur doit accepter le **document unique de marché européen (DUME)** conforme à la place de DC1 et DC2 et peut l'exiger dans le règlement de la consultation (RC), seul cas où le DUME est obligatoire ([Service-Public, 01/04/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F32144), [article R2143-4, en vigueur depuis le 01/04/2019](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037730617), lus le 28/12/2026).
+
 ## Ce qu'une réponse complète contient
 
 Les points qui comptent sur ce sujet, dont les règles sont données plus bas :
@@ -139,8 +140,6 @@ services, fournitures) décide de l'assurance et des pièces ; (3) le **RC** pri
 La candidature répond à trois questions de l'acheteur : **qui êtes-vous**, **pouvez-vous
 concourir** (aucun motif d'exclusion), **en êtes-vous capable** (capacités économiques,
 financières, techniques et professionnelles demandées par le RC).
-
-**Règle du DUME** : l'acheteur doit toujours accepter un DUME et ne peut jamais le refuser (R2143-4 : « l'acheteur accepte »), et il peut en plus l'exiger dans le RC (service-public F32144, vérifiée le 01/04/2026). Sont donc fausses les formules « le DUME n'est jamais obligatoire », « l'acheteur peut accepter le DUME » et « si le RC accepte le DUME ».
 
 Deux supports possibles. Les formulaires du ministère de l'Économie (DAJ) : **DC1**,
 lettre de candidature avec la déclaration sur l'honneur, et **DC2**, déclaration du
@@ -204,11 +203,11 @@ renvoyer au RC pour l'attestation exacte demandée. Le DC2 demande aussi les chi
 trois derniers exercices disponibles et les moyens humains et techniques.
 
 **Chiffre d'affaires exigé** : depuis le décret n° 2025-1383 du 29/12/2025, au plus **1,5 fois** le montant
-estimé du marché ou du lot, sauf justifications liées à son objet ou à ses conditions d'exécution ; ces
+estimé du marché ou du lot, sauf justification de l'acheteur liée à son objet ou à ses conditions d'exécution, par exemple des risques particuliers inhérents aux travaux. Ces
 raisons figurent dans les documents de la consultation ou, à défaut, dans le rapport de présentation de
 l'acheteur (R2142-7, version en vigueur depuis le 01/01/2026). **Date d'application** : les dispositions du
 code issues de ce décret s'appliquent aux marchés dont la consultation est engagée ou l'avis envoyé à compter du
-01/01/2026 (article 4 du décret) ; pour un avis envoyé avant, le plafond était **2 fois**.
+01/01/2026 (article 4 du décret). Du 01/04/2019 au 31/12/2025, le plafond était **2 fois**, avec la même exception. Retenir la date d'envoi à la publication ou, sans avis, d'engagement de la consultation. Ne la demander que si elle change la conclusion.
 Au-delà sans
 justification, l'exigence est contestable : interroger l'acheteur avant de renoncer. **Seul le minimum lu dans le RC** (page des niveaux minimaux) permet de savoir si le candidat passe : le plafond légal, auquel on peut comparer sans lui, n'est qu'un plafond. Un candidat sous l'exigence n'est pas forcément écarté : il peut se grouper ou s'appuyer sur les capacités d'autres entreprises
 en prouvant qu'il en disposera (R2143-12) ; l'appréciation reste à un juriste.
@@ -238,10 +237,10 @@ l'acheteur, ne pas le deviner.
 
 **Exemples chiffrés** (à refaire à la main) :
 
-- *Chiffre d'affaires.* Marché estimé à 100 000 € HT : plafond 1,5 × 100 000 = 150 000 € ; une exigence de
-  150 000 € tient, une exigence de 200 000 € (2 fois) doit être justifiée par le RC. Marché à 160 000 € HT,
+- *Chiffre d'affaires, avis envoyés en 2026.* Marché estimé à 100 000 € HT : plafond 1,5 × 100 000 = 150 000 € ; une exigence de
+  150 000 € tient, une exigence de 200 000 € (2 fois) doit être justifiée par l'acheteur. Marché à 160 000 € HT,
   exigence de 300 000 €, candidat à 250 000 € : le candidat dépasse le plafond légal de 240 000 €, l'exigence
-  est contestable tant que le RC ne la justifie pas ; si le RC la justifie, le candidat est éliminé (sauf
+  est contestable tant que l'acheteur ne la justifie pas. Si elle est justifiée, le candidat seul n'atteint pas le minimum (sauf
   groupement ou capacités d'un tiers, à faire apprécier par un juriste).
 - *Date de l'avis.* Deux marchés d'une même commune, avis du 15/12/2025 (plafond 2 fois) et du 20/01/2026
   (plafond 1,5 fois) : un même chiffre d'affaires exigé peut être régulier pour le premier et excessif pour le
@@ -272,7 +271,7 @@ l'acheteur, ne pas le deviner.
 
 ## Pièges fréquents
 
-- **Remplir à la fois DC1, DC2 et un DUME**, ou croire que l'acheteur peut refuser le DUME : on dépose l'un ou l'autre.
+- **Cumuler les formulaires**. Le DUME remplace DC1 et DC2. Si le RC exige le DUME, DC1 et DC2 seuls ne suffisent pas.
 - **Joindre ou exiger des attestations dès la candidature** : elles ne sont exigées qu'au candidat retenu,
   mais doivent alors être à jour ; garder un dossier de pièces tenu.
 - **Oublier un membre du groupement** : chacun fournit sa déclaration ; le mandataire
@@ -350,15 +349,15 @@ Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous
 
 Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de calcul et les données officielles en accès libre, dans un quota mensuel. Les lectures supplémentaires (texte officiel d'un article de loi ou d'une convention collective, comptes et dirigeants déposés au registre, disponibilité d'un nom de société) sont réservées aux offres payantes, selon disponibilité des sources. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
-- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
 - **Connaître les seuils et les délais d'un marché public** (outil `originskill_marche_delais`) : Situe un montant par rapport aux seuils, contrôle le délai minimal de remise d'une offre et donne le compte à rebours jusqu'à la date limite.
 - **Lister les pièces d'une réponse à un marché public** (outil `originskill_marche_pieces`) : Liste les pièces de la candidature et de l'offre, chacune exigée, non exigée ou à confirmer, avec la règle qui la fonde.
 - **Contrôler un dossier de réponse avant de le déposer** (outil `originskill_marche_dossier_verifier`) : Contrôle un dossier de réponse à un marché public avant dépôt : pièces absentes, date limite, signature, sous-traitance, critères.
+- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
 - **Chercher les avis de marchés publics** (outil `originskill_boamp_avis`) : Lit les avis de marchés publics publiés au bulletin officiel selon vos mots-clés, votre département et la date limite de réponse.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). SIREN, effectif et chiffre d'affaires des dernières années, que chaque formulaire redemande, sont notés une fois pour toutes les candidatures.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

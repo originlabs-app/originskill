@@ -1,8 +1,8 @@
-# Questions à poser, dans l'ordre
+# Questions à poser
 
-Donner d'abord le résultat avec les hypothèses retenues, puis poser une seule question, la plus discriminante, en fin de réponse. Ne poser une question que si la réponse change le résultat.
+Le maintien de salaire peut déjà être chiffré si les données correspondantes sont connues. Sans le brut de la période de référence, la comparaison avec le dixième reste ouverte. Distinguer les hypothèses des montants établis.
 
-| Ordre | Question | Pourquoi elle change le résultat |
+| Repère | Question | Pourquoi elle change le résultat |
 | --- | --- | --- |
 | 1 | Quelle est la rémunération brute totale versée sur la période de référence (primes et heures supplémentaires comprises) ? | Sans elle, pas de méthode du dixième : seul le maintien est chiffré, et la plus favorable ne peut pas être choisie. |
 | 2 | Quel est le salaire mensuel brut habituel, primes régulières comprises ? | Sans lui, pas de maintien de salaire et pas de valeur des mois d'absence dans la base du dixième. |

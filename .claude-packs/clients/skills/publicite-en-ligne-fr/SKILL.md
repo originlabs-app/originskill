@@ -4,7 +4,7 @@ description: "Lancer une publicité en ligne rentable et conforme. Méthode prof
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 18/11/2026 et le 25/12/2026, sauf une sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : sources datées entre le 18/11/2026 et le 25/12/2026, sauf une sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Avant de payer, le compte gratuit calcule ce que vous pouvez dépenser par vente, le budget par jour pour votre objectif et à partir de combien de ventes vous gagnez.
 
 # Avant de lire ce qui suit
 
@@ -121,7 +121,7 @@ Quand **ne pas** l'utiliser : choisir ses canaux et chiffrer ce que coûte un cl
 savoir si l'on a le droit de contacter une personne par courriel, téléphone ou message (fiche `droit-de-contacter-fr`) ; les données personnelles et le ciblage (fiche `rgpd-registre-traitements-fr` pour le registre ; le reste n'est pas relevé) ; relire une annonce avant diffusion (avocat ou service juridique) ;
 les secteurs encadrés comme la santé, l'alcool, les jeux d'argent ou la finance (non relevés).
 
-## Réponse complète d'abord
+## Budget, canal et résultat attendu
 
 Sans les chiffres de la personne, rien ne permet de dire qu'un budget suffit ni quel résultat attendre. Les outils prêts à fournir sont dans [Outils prêts à l'emploi](references/outils-prets.md) (messages rédigés, grille de suivi, plan de test).
 
@@ -182,7 +182,7 @@ le ROAS qui ne fait ni gagner ni perdre est l'inverse du taux de marge. Avant di
 
 - *Les seuils.* Marge de 40 € (40 %) : au-delà de 40 € de publicité par vente, on perd de l'argent sur la première vente. ROAS de rentabilité : 100 / 40 = 2,5, soit 250 % dans l'écriture de Google. Si la régie compte les ventes toutes taxes comprises à 20 % de TVA : 3. Avec 3 achats par client, jusqu'à 120 € par client acquis ; en visant de garder 25 % de la marge, un CPA de 30 € et un ROAS de 3,33.
 - *La campagne.* Clic à 1,20 € et 4 % de conversion : CPA de 30 € (1,20 / 0,04), ROAS de 3,33, 10 € de bénéfice par vente. Clic maximal rentable : 40 x 4 % = 1,60 €. Conversion minimale à 1,20 € le clic : 1,20 / 40 = 3 %.
-- *Le budget.* 50 ventes en 30 jours : 50 x 30 = 1 500 € de budget, soit 50 € par jour, 1 250 clics. Avec 500 € de frais fixes, il faut 50 ventes pour couvrir 1 500 € de publicité et 500 € de frais ((1 500 + 500) / 40). Un budget de 2 000 € permet 66 ventes au plus.
+- *Le budget.* 50 ventes en 30 jours : 50 x 30 = 1 500 € de budget, soit 50 € par jour, environ 1 250 clics. C'est une moyenne : sur quelques ventes, le résultat réel peut s'en écarter nettement. Avec 500 € de frais fixes, il faut 50 ventes (500 / 10 € de bénéfice par vente). Un budget de 2 000 € permet 66 ventes au plus.
 - *Une campagne déjà faite.* 900 € pour 30 ventes : CPA de 30 €, 3 000 € de ventes, 1 200 € de marge, 200 € de bénéfice après 100 € de frais ; seuil : 25 ventes.
 - *Google Ads.* 10 ventes en 30 jours sont sous les 15 conversions que Google demande pour les enchères au ROAS cible (et sous les 30 qu'il recommande pour le CPA cible) : le budget par jour qui y arriverait est de 15 € pour 15 conversions, 30 € pour 30, au CPA de 30 €.
 - *Le prix barré.* Annoncé 80 €, barré 120 €, prix le plus bas des 30 derniers jours 100 € : la réduction affichée est de 33,33 %, la réduction calculée sur le prix antérieur que le texte désigne est de 20 %, et le prix barré dépasse de 20 € ce prix antérieur.
@@ -306,12 +306,12 @@ Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous
 
 Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de calcul et les données officielles en accès libre, dans un quota mensuel. Les lectures supplémentaires (texte officiel d'un article de loi ou d'une convention collective, comptes et dirigeants déposés au registre, disponibilité d'un nom de société) sont réservées aux offres payantes, selon disponibilité des sources. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
-- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
 - **Savoir combien une publicité peut coûter par vente et quel budget prévoir** (outil `originskill_publicite_rentabilite_calculer`) : À partir de votre prix, de votre marge et d'un objectif de ventes, donne le coût maximal par vente, le retour minimal à viser, le budget par jour, le seuil de rentabilité, et rappelle les règles de la loi qui s'appliquent à l'annonce.
+- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Taux de marge, panier moyen et résultats notés de la dernière campagne donnent un point de comparaison à la nouvelle.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

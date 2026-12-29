@@ -1,4 +1,4 @@
-# Questions à poser (une seule d'abord, la plus décisive)
+# Questions à poser selon la décision
 
 1. Quelle est la marge par vente, hors taxes, une fois payés le produit, l'emballage, les frais de paiement, le port et les retours ?
 2. Combien de ventes et de personnes exposées au dernier lancement ou sur le dernier canal essayé ?

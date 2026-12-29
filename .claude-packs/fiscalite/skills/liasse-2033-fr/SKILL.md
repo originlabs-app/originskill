@@ -4,7 +4,7 @@ description: "Remplir et relire la déclaration de résultats 2033. Méthode pro
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 11/12/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 11/12/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Le compte gratuit dit quels tableaux joindre et avant quelle date, puis repère dans une liasse remplie les totaux et les reports qui ne concordent pas.
 
 # Avant de lire ce qui suit
 
@@ -284,13 +284,13 @@ Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous
 
 Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de calcul et les données officielles en accès libre, dans un quota mensuel. Les lectures supplémentaires (texte officiel d'un article de loi ou d'une convention collective, comptes et dirigeants déposés au registre, disponibilité d'un nom de société) sont réservées aux offres payantes, selon disponibilité des sources. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
-- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
 - **Contrôler une liasse fiscale simplifiée** (outil `originskill_liasse_2033`) : Dit si l'entreprise relève du régime simplifié, quels tableaux joindre, à quelle date déposer, et contrôle la cohérence d'une liasse remplie.
 - **Dates de la CFE, des acomptes d'impôt sur les sociétés et des cotisations mensuelles** (outil `originskill_echeances_diverses`) : Donne les dates et montants de trois échéances régulières : solde de la cotisation foncière, acomptes d'impôt sur les sociétés, cotisations sociales mensuelles.
+- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Régime d'imposition, clôture et impôt de l'entreprise sont acquis pour la liasse de l'an prochain.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

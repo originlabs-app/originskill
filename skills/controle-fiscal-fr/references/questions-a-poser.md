@@ -1,6 +1,6 @@
 # Questions à poser
 
-Une question n'est posée que si la réponse change le résultat, jamais en tête de réponse, une seule d'abord (la plus décisive). Le début de réponse est rendu avant, avec l'hypothèse dite.
+Le document reçu détermine la procédure. Sans la date de réception, le délai peut être connu sans que la date limite soit établie.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

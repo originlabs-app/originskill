@@ -201,9 +201,9 @@ Chaque bloc donne l'unité, ce qui consomme la capacité, la façon de compter l
 
 La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir en arrière. Questions à poser : [Questions à poser](references/questions-a-poser.md). Vocabulaire : [Glossaire](references/glossaire.md). Lecture des auteurs : [Auteurs lus (pages ouvertes le 18/11/2026)](references/auteurs.md).
 
-## Chercher en ligne : au plus trois faits
+## Chercher des données sur le marché
 
-Seuls trois faits se cherchent en ligne ; tout le reste (capacité, segments, paniers, fréquences, coûts, zone réelle) vient du dirigeant. Pour chacun : l'organisme officiel, ce qu'on y lit, l'année de référence et le niveau géographique.
+La capacité, les segments, les paniers, les fréquences, les coûts et la zone réelle viennent du dirigeant. Pour chaque donnée publique, relever l'organisme officiel, ce qu'on y lit, l'année de référence et le niveau géographique.
 
 1. **La population cible de la zone** : foyers (on dit « ménages » dans la statistique) pour un achat de particulier, emplois pour un commerce du midi, entreprises par code d'activité et tranche d'effectif pour une vente aux entreprises.
 2. **Les concurrents en place** : leur nombre dans la zone, dans un registre ou une base officielle, puis les prix publics de ceux que le dirigeant a nommés, sur leur site, avec la date.
@@ -287,7 +287,7 @@ Cette fiche n'a pas de calcul à part : la méthode ci-dessus est son contenu.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Zone, cible et panier moyen sont connus, et vos hypothèses restent datées : l'estimation se corrige au lieu de se recommencer.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

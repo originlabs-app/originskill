@@ -4,7 +4,7 @@ description: "Rembourser des notes de frais et des kilomètres. Méthode profess
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 09/10/2026 et le 27/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 09/10/2026 et le 27/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Kilomètres, repas, hôtel, péages : le compte gratuit calcule ligne par ligne la part exonérée de cotisations, la TVA à récupérer et ce qui dépasse.
 
 # Avant de lire ce qui suit
 
@@ -63,8 +63,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Trajets ou kilomètres non prouvés : l'Urssaf peut soumettre les indemnités à cotisations, même au barème.
 - Preuve des kilomètres : carte grise et relevé daté avec trajet, motif et kilomètres.
 - Puissance fiscale : ligne P.6 de la carte grise.
-- Voiture personnelle 100 % électrique : barème majoré de 20 %.
-- Voiture hybride : pas de majoration de 20 %.
+- Voiture personnelle 100 % électrique : barème majoré de 20 %, pas pour une hybride.
 - Deux voitures : un calcul par voiture, sans additionner les kilomètres.
 - Indemnités sous le barème : l'employeur doit quand même rembourser les frais réels engagés.
 - Hôtel du personnel ou d'un dirigeant : TVA non récupérable.
@@ -77,26 +76,24 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Hausse de 3,2 % des indemnités, du 1er juin au 31 décembre 2026 : réservée aux agents de l'État.
 
 ## Ce qu'on oublie de lui dire
+- Abonnement domicile-travail éligible de 90 € par mois, salarié au moins à mi-temps : remboursement minimum de 45 €. Sous le mi-temps, prorata par rapport au mi-temps. Les tickets à l’unité sont exclus.
 - Président de SAS qui retrouve ses tickets : 145 € exonérés au lieu de 0 € pour un repas de 25 € et une nuit de 120 €.
 - Péages et stationnement : ils s'ajoutent au barème, sur justificatif.
-- Note de restaurant sans le nom de l'entreprise, jusqu'à 150 € hors taxes : le client peut y inscrire nom et adresse de l'entreprise, dans l'espace prévu, et garder la TVA.
-- Note de restaurant au-delà de 150 € hors taxes : la TVA exige une facture complète du restaurateur.
+- Note de restaurant sans le nom de l'entreprise, jusqu'à 150 € hors taxes : le client y inscrit nom et adresse de l'entreprise, dans l'espace prévu ; au-delà, facture complète du restaurateur.
 - TVA d'un repas : le justificatif porte aussi la TVA, les participants et l'objet du repas.
+- Ticket de carte bancaire seul : aucune TVA récupérable, il faut la facture du commerçant.
 - Péage professionnel, même avec la voiture personnelle du salarié : TVA déductible.
-- Reçu de péage pris à la barrière : TVA perdue si l'usager n'y inscrit pas nom et adresse de l'entreprise.
-- Reçu de péage, preuve du trajet : immatriculation, conducteur et objet du déplacement à y noter.
+- Reçu de péage pris à la barrière : TVA perdue sans nom et adresse de l'entreprise ; y noter aussi immatriculation, conducteur et objet du déplacement.
 - Péage par abonnement ou badge : la TVA exige une facture complète.
 - Véhicule d'un membre du foyer fiscal : accepté au barème.
 - Part requalifiée : à déclarer en DSN dans la paie du mois de versement, avec cotisations et CSG-CRDS.
 - Moins de 50 salariés, ou paie versée après le mois travaillé : cotisations dues le 15 du mois suivant la période travaillée.
-- Prime carburant : facultative, fixée par accord ou, à défaut, par décision de l'employeur.
-- Montant de la prime carburant : mêmes règles pour tous les éligibles, selon la distance domicile-travail.
-- Prime carburant versée : l'employeur doit détenir les justificatifs de chaque bénéficiaire.
+- Prime carburant : facultative, fixée par accord ou, à défaut, par l'employeur ; mêmes règles pour tous les éligibles, selon la distance domicile-travail ; justificatifs de chaque bénéficiaire à détenir.
 - Véhicule fourni en permanence avec carburant ou recharge payés, logement sans frais de trajet ou transport gratuit par l'employeur : pas de prime carburant ou recharge.
 - Prime carburant, même exonérée : elle figure sur la fiche de paie avec son montant.
 - Toutes les pièces : les garder dix ans couvre l'Urssaf, le fisc et la comptabilité.
 - Frais dus à un salarié : 2 ans pour agir dès qu'il a connu ou aurait dû connaître les faits, pas 3 ; saisir les prud'hommes l'interrompt.
-- Frais dus à un salarié : reconnaître la dette ou verser un acompte avant la fin des 2 ans fait repartir un délai entier de 2 ans.
+- Reconnaître cette dette ou verser un acompte avant la fin des 2 ans fait repartir un délai entier.
 
 ---
 
@@ -138,11 +135,13 @@ Chaque fait absent oblige le calcul à retenir une hypothèse, qui peut changer 
 | Justificatif (ticket, facture) de chaque frais | Avec lui, le remboursement réel est exonéré à hauteur de la dépense ; sans lui, seul le plafond forfaitaire l'est, et pour un salarié seulement : rien pour un président ou dirigeant de SAS ou de SASU au titre de son mandat |
 | Repas : au restaurant par contrainte, hors restaurant, sur le lieu de travail, en grand déplacement | Le plafond est de 21,40 €, 10,40 €, 7,50 € ou dégressif |
 | Hébergement : Paris et petite couronne ou non, rang du mois de séjour | Le plafond de la nuit en dépend |
-| Facture au nom de l'entreprise avec la TVA | Condition de la TVA récupérable |
+| Facture, note ou reçu au nom de l'entreprise avec la TVA | Condition de la TVA récupérable ; un ticket de carte bancaire seul ne suffit pas |
 | Régime de TVA de l'entreprise (franchise en base ou non) | En franchise en base, aucune TVA n'est récupérable |
 | Mois de paie et effectif | Pour dater le paiement des cotisations sur la part requalifiée |
 
 ## Règles de réponse à appliquer avant de calculer
+
+**Abonnement de transport entre domicile et travail.** Vérifier qu’il s’agit d’un abonnement justifié et le temps de travail du salarié. Les billets à l’unité sont exclus. L’employeur rembourse au moins 50 % du tarif de seconde classe du trajet le plus rapide, soit 45 € pour un abonnement éligible de 90 €. Dès le mi-temps, le minimum est le même qu’à temps plein. En dessous, multiplier la prise en charge par les heures travaillées divisées par les heures d’un mi-temps. Le montant inscrit dans une note de frais ne détermine pas ce minimum ([Service Public Entreprendre, frais de transports publics](https://entreprendre.service-public.gouv.fr/vosdroits/F37900), lu le 28/12/2026).
 
 1. **Un chiffre ou une règle absents de la fiche se lisent à la source.** Un taux, un plafond, un calendrier ou une règle que cette fiche ne donne pas (taux de cotisations, barème 2027, texte d'une loi de finances, convention collective) ne s'affirme pas comme un fait : il n'est pas relevé et se lit à la source officielle (urssaf.fr, service-public.gouv.fr, texte de la convention). Une mesure en discussion au Parlement (projet ou amendement de loi de finances) n'est pas en vigueur : ne pas
    conseiller d'attendre son vote pour calculer ; calculer avec le barème et les plafonds en vigueur aujourd'hui, en le disant.
@@ -236,11 +235,11 @@ le 5 au plus tard si l'entreprise a au moins 50 salariés et paie dans le mois t
 un dimanche ou un jour férié, elle passe au jour ouvrable suivant (Urssaf, « Déclarer en DSN », lu le 22/12/2026) : le dimanche 15 novembre 2026 devient
 le lundi 16 novembre, date que fixe aussi le calendrier officiel des déclarations de net-entreprises (lu le 09/10/2026). Il ne calcule pas le montant des cotisations, seulement la base réintégrée.
 
-**La TVA suit la facture, pas le remboursement.**
+**La TVA suit la facture, pas le remboursement.** Un ticket de carte bancaire ou un relevé de banque ne suffit pas à lui seul, même au nom du titulaire de la carte : il prouve le paiement, mais ne porte ni la TVA, ni ce qui a été acheté, ni l'adresse de l'entreprise. Repas de 55 € au taux de 10 %, payé par carte : 5 € de TVA récupérables avec la note du restaurant au nom de l'entreprise, 0 € avec le seul ticket de carte. (CGI, art. 271, II ; [BOFiP, BOI-TVA-DED-40-10-10, § 30 et 55](https://bofip.impots.gouv.fr/bofip/1111-PGP.html/identifiant=BOI-TVA-DED-40-10-10-20250108) ; [réponse ministérielle n° 23202, JO AN du 17/02/2004](https://www.assemblee-nationale.fr/dyn/12/questions/QANR5L12QE23202) ; lus le 27/12/2026). Si la note manque, en demander une copie au commerçant.
 
 - *Indemnités kilométriques* : aucune TVA récupérable, l'indemnité est forfaitaire, sans facture ; le carburant d'un véhicule personnel n'ouvre pas droit à déduction.
 - *Hébergement* (nuit d'hôtel) du personnel et des dirigeants : TVA exclue du droit à déduction (CGI, annexe II, art. 206, IV) ; elle reste déductible pour des tiers (clients).
-- *Restaurant* : TVA déductible si la dépense est engagée dans l'intérêt de l'entreprise et justifiée par une facture ou un ticket au nom de l'entreprise, avec la TVA, le nom
+- *Restaurant* : TVA déductible si la dépense est engagée dans l'intérêt de l'entreprise et justifiée par une facture ou une note au nom de l'entreprise, avec la TVA, le nom
   des participants et l'objet du repas. Le taux de TVA se lit sur le justificatif.
 - *Carburant d'un véhicule de l'entreprise jusqu'au 31/12/2026* : 80 % de la TVA déductible pour un véhicule de tourisme (essence ou gazole), 100 % pour un utilitaire ; la recharge d'un véhicule de tourisme 100 %
   s'il est exclusivement électrique, aucune TVA s'il est hybride rechargeable : 120 € de recharge, 20 € récupérables dans le premier cas, 0 € dans le second. Sans savoir lequel, demander
@@ -250,7 +249,7 @@ le lundi 16 novembre, date que fixe aussi le calendrier officiel des déclaratio
   remboursée en plus des indemnités kilométriques, utilitaire), pour un déplacement utile à l'activité, sur un reçu portant l'identification complète de
   l'entreprise, inscrite par l'usager ; il y note aussi l'immatriculation, le conducteur et l'objet du déplacement, pour justifier le trajet. Abonnement ou carte accréditive : il faut une facture portant toutes les mentions obligatoires (BOFiP, BOI-TVA-DED-40-40, § 260 et 330, lu le 25/12/2026). Aucune
   exclusion ne vise le péage : celle des voitures de tourisme porte sur le véhicule et les services qui le concernent (location, réparation, entretien).
-- *Stationnement* : TVA déductible sur justificatif au nom de l'entreprise.
+- *Stationnement* : TVA déductible sur justificatif au nom de l'entreprise ; un ticket d'automate suffit s'il porte les autres mentions d'une facture et un espace où l'usager inscrit le nom et l'adresse de l'entreprise ; y noter aussi l'immatriculation, le conducteur et l'objet du déplacement (BOFiP, BOI-TVA-DECLA-30-20-20-20, § 90, 100 et 120, lu le 27/12/2026).
 - *Franchise en base de TVA* : aucune TVA déductible, donc aucune TVA récupérable (règle de TVA d'OriginSkill).
 
 **Le dirigeant non salarié.** Un entrepreneur individuel ou un gérant majoritaire n'est pas un salarié : les limites d'exonération ne lui sont pas applicables. Le barème sert à
@@ -302,7 +301,7 @@ Détail : [Pratiques de notes de frais et désaccords](references/pratiques-et-d
    professionnel) avec les chiffres de la personne, comparer. Détails : [Méthode : indemnités kilométriques ou frais réels du véhicule](references/methode-ik-ou-frais-reels.md).
 
 La première convient à toute note de frais ; la seconde, à un dirigeant qui hésite sur son véhicule. La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir en arrière.
-Exemples chiffrés : [Six calculs chiffrés](references/exemples-calcules.md). Questions à poser : [Questions à poser (une seule d'abord)](references/questions-a-poser.md). Vocabulaire : [Glossaire](references/glossaire.md).
+Exemples chiffrés : [Six calculs chiffrés](references/exemples-calcules.md). Questions à poser : [Questions à poser](references/questions-a-poser.md). Vocabulaire : [Glossaire](references/glossaire.md).
 
 ## Contrat de réponse (3 règles fixes)
 
@@ -374,7 +373,7 @@ est compté pour sa dépense réelle s'il est justifié, reste à confirmer sans
 - [Méthode : indemnités kilométriques ou frais réels du véhicule](references/methode-ik-ou-frais-reels.md)
 - [Méthode : la note de frais en cinq temps](references/methode-note-de-frais-en-cinq-temps.md)
 - [Pratiques de notes de frais et désaccords](references/pratiques-et-desaccords.md)
-- [Questions à poser (une seule d'abord)](references/questions-a-poser.md)
+- [Questions à poser](references/questions-a-poser.md)
 
 ## Aller plus loin avec OriginSkill
 
@@ -388,7 +387,7 @@ Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de ca
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Régime de TVA et forme juridique sont connus, comme la règle de remboursement que vous avez décidée : la note suivante s'y compare directement.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

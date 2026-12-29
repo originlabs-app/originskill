@@ -1,6 +1,6 @@
 # Questions à poser
 
-Une question n'est posée que si la réponse change le résultat, jamais en tête de réponse, une seule d'abord.
+La date de clôture et la durée de l'exercice déterminent les échéances. Pour une régularisation, la période couverte par le contrat peut changer le montant.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

@@ -4,7 +4,7 @@ description: "Amortir un achat : sur combien d'années, et combien par an. Méth
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 29/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 27/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Cet achat passe-t-il en charge tout de suite ? Sinon, le compte gratuit calcule ce que vous déduisez chaque année et ce que le bien vaut encore dans vos comptes.
 
 # Avant de lire ce qui suit
 
@@ -33,19 +33,17 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Micro-BIC ou micro-BNC : l'achat ne se déduit pas et ne s'amortit pas, l'abattement forfaitaire en tient compte ; à la revente, la plus-value se calcule comme si le bien avait été amorti en linéaire.
 - Franchise en base de TVA : l'amortissement se calcule sur le prix TTC, soit 1 440 € pour un ordinateur à 1 200 € HT.
 - TVA de l'achat récupérable : l'amortissement se calcule sur le prix HT.
-- Voiture de tourisme à moins de 20 g/km de CO2 WLTP (carte grise) : amortissement déductible limité à 30 000 € TTC.
-- Voiture de tourisme de 20 g/km pile à moins de 50 g/km : amortissement déductible limité à 20 300 € TTC.
-- Voiture de tourisme de 50 à 160 g/km : amortissement déductible limité à 18 300 € TTC.
-- Voiture de tourisme au-delà de 160 g/km : amortissement déductible limité à 9 900 € TTC.
+- Voiture de tourisme, CO2 WLTP de la carte grise : amortissement déductible limité à 30 000 € TTC sous 20 g/km, 20 300 € de 20 g/km pile à moins de 50.
+- Voiture plus émettrice : limite de 18 300 € TTC de 50 à 160 g/km, 9 900 € au-delà.
 - Camionnette N1 de moins de trois rangs de sièges, sans ancrages accessibles pour un troisième : un assujetti récupère la TVA.
-- Camionnette N1 de moins de trois rangs, sans ancrages accessibles pour un troisième : pas de plafond CO2.
+- Même camionnette N1 : pas de plafond CO2.
 - Pick-up d'au moins deux rangs de sièges, strapontins non comptés : la TVA ne se récupère pas.
 - Pick-up d'au moins cinq places : le plafond CO2 s'applique, sauf usage exclusif pour des remontées mécaniques ou un domaine skiable.
 - Bien facturé avant d'être prêt à servir : l'amortissement linéaire part de la mise en service, pas de la facture.
 - Bien neuf de la liste de l'article 39 A du CGI (dont la micro-informatique), amorti sur 3 ans au moins : le dégressif est ouvert.
 - Bien d'occasion : seul le linéaire est possible.
 - Petite entreprise : elle peut retenir dans ses comptes la durée d'usage fiscale.
-- Entreprise qui n'est pas petite : elle amortit dans ses comptes sur la durée d'utilisation.
+- Autre entreprise : elle amortit dans ses comptes sur la durée d'utilisation.
 
 ## Ce qui vient de changer
 - Voiture de tourisme en 2027 : les plafonds et les bornes de CO2 restent ceux de 2026.
@@ -53,14 +51,13 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Seuils de petite entreprise franchis, à la hausse ou à la baisse : la catégorie ne change qu'après deux exercices consécutifs.
 
 ## Les pièges
-- Voiture de tourisme : la TVA ne se récupère pas, même pour un assujetti.
-- Voiture de tourisme à TVA non récupérable : l'amortissement se calcule sur le prix TTC.
+- Voiture de tourisme : TVA non récupérable, même pour un assujetti ; l'amortissement se calcule sur le prix TTC.
 - Taxi, VTC ou auto-école, véhicule affecté exclusivement à cette activité soumise à la TVA : la TVA se récupère.
 - Voiture au-dessus du plafond : la comptabilité garde l'amortissement complet, seul le résultat fiscal réintègre l'écart.
 - Voiture de 32 000 € TTC à 110 g/km, amortie sur 5 ans : 2 740 € à réintégrer chaque année, 13 700 € au total.
 - Achat de 1 200 € HT sur 3 ans en linéaire, mis en service le 15/03/2026, clôture au 31/12 : quatre exercices, 317,78 €, 400 €, 400 € et 82,22 €.
 - Dégressif, commande passée avant la clôture : aucune annuité si le bien n'est pas fabriqué et nettement individualisé à la clôture.
-- Dégressif, bien individualisé mais pas livré à la clôture : garder une preuve du transfert de propriété, par exemple un écrit du fournisseur.
+- Dégressif, bien individualisé mais pas livré à la clôture : garder un écrit du fournisseur sur le transfert de propriété.
 - Dégressif, bien déjà fabriqué et individualisé : l'accord sur la chose et le prix vaut acquisition, même livré et payé après la clôture.
 - Dégressif, modèle de série : l'acquisition date le plus souvent de la livraison ou de la remise des documents représentatifs.
 - Dégressif, première annuité : elle se compte en mois entiers depuis le premier jour du mois d'acquisition.
@@ -68,9 +65,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Acomptes versés avant l'achèvement d'un matériel commandé : ils ne s'amortissent jamais.
 - Dégressif sans passage au linéaire en fin de plan : le reste se solde d'un coup au dernier exercice.
 - Voiture de tourisme ou mobilier de bureau : le dégressif est exclu.
-- Matériel de bureau : le taux de 10 à 20 % par an est indicatif.
-- Mobilier : le taux de 10 % par an est indicatif.
-- Véhicule automobile : le taux de 20 à 25 % par an est indicatif.
+- Taux annuels indicatifs : matériel de bureau 10 à 20 %, mobilier 10 %, véhicule automobile 20 à 25 %.
 
 ## Ce qu'on oublie de lui dire
 - Micro-BNC, gros achat l'année N : l'option pour déduire frais réels et amortissements de N reste ouverte jusqu'au deuxième jour ouvré qui suit le 1er mai N+1.
@@ -79,19 +74,24 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Micro-BIC créé en N : option pour le réel dès N encore possible en N+1, pendant le dépôt des déclarations de résultats.
 - Option pour sortir du micro : elle vaut un an et se reconduit seule.
 - Renoncer à l'option prise pour N : à notifier au plus tard au dépôt de la déclaration de résultats de N, sinon réel encore en N+1.
-- Sortie du micro par option : fin du micro-social et de ses cotisations sur le chiffre d'affaires.
-- Sortie du micro par option : le versement libératoire s'arrête aussi.
+- Sortie du micro par option : fin du micro-social, de ses cotisations sur le chiffre d'affaires et du versement libératoire.
+- Revente d'un bien : gain ou perte = prix hors taxes moins valeur nette, amortissement compté en jours jusqu'à la vente.
+- Machine de 20 000 € HT sur 5 ans, revendue 7 000 € HT après deux ans : valeur nette 12 000 €, moins-value 5 000 €.
+- Revente, impôt sur les sociétés : gain ou perte dans le résultat ordinaire.
+- Revente à perte, impôt sur le revenu : court terme.
+- Revente avec gain, impôt sur le revenu : court terme avant deux ans comptés depuis l'achat ; après, long terme au-delà des amortissements.
+- Durée fiscale différente de celle des comptes : gain ou perte fiscal à recalculer à part.
+- Gain net à court terme, impôt sur le revenu : étalable sur trois ans.
+- Impôt sur le revenu, activité exercée depuis cinq ans : gain parfois exonéré selon les recettes (CGI, art. 151 septies).
 - Revente d'une voiture plafonnée : la part d'amortissement jamais déduite compte quand même dans la plus-value.
 - Voiture de 25 000 € TTC plafonnée à 18 300 €, amortie de 15 000 € puis revendue 15 000 € : 5 000 € de plus-value à court terme.
 - Achat dans le seuil de 500 € HT : l'immobiliser reste un droit, pour lisser la dépense.
 - Ordinateur neuf à 1 200 € HT sur 3 ans, acquis et mis en service le 15/03/2026, clôture au 31/12 : 416,67 € en dégressif la première année, 98,89 € de plus qu'en linéaire.
-- Dégressif sur 3 à 4 ans : coefficient de 1,25.
-- Dégressif sur 5 à 6 ans : coefficient de 1,75.
-- Dégressif sur plus de 6 ans : coefficient de 2,25.
+- Coefficient du dégressif : 1,25 sur 3 à 4 ans, 1,75 sur 5 à 6 ans, 2,25 au-delà de 6 ans.
 - Livraison et installation d'un bien immobilisé : elles entrent dans son coût.
 - Honoraires, commissions et frais d'actes d'un achat : au choix, dans le coût ou en charges.
 - Choix pour les frais d'acquisition : il ne se fait pas achat par achat.
-- Frais de constitution passés en charges (méthode de référence) : ce choix est définitif.
+- Frais de constitution passés en charges (méthode de référence) : choix définitif.
 - Frais de constitution inscrits à l'actif : ils s'amortissent en 5 ans au plus.
 - Entreprise qui cesse d'être petite : elle peut garder le plan des biens déjà inscrits à son bilan.
 - Dégressif fiscal et linéaire comptable de même durée : l'écart annuel est un amortissement dérogatoire, inscrit au compte 145.
@@ -117,6 +117,7 @@ centimes qui ne se fait pas de tête. Fiche relue le 30/09/2026, sources officie
 - Comparer un amortissement constant chaque année (linéaire) et un amortissement plus rapide au début
   (dégressif), pour un bien qui y a droit.
 - Un véhicule de tourisme : quel plafond, quelle part de l'amortissement n'est pas déductible.
+- Revendre un bien : sa valeur nette au jour de la vente, la plus-value ou la moins-value, et son régime d'imposition.
 - Répondre à une question précise : « mon PC à 1 200 € mis en service le 15 mars, combien la première année ? »,
   « ma voiture à 32 000 € est-elle entièrement déductible ? »
 
@@ -211,6 +212,23 @@ plafond de 18 300 €, 42,8125 % de chaque annuité. Le plafond se lit sur le ta
 **En micro-BIC, rien à amortir.** L'abattement forfaitaire est réputé tenir compte des amortissements (CGI, art. 50-0, lu le
 29/11/2026) : pas de charge à passer, pas de plan fiscal à tenir chaque année. À la revente, la plus-value se calcule pourtant comme si le bien avait été amorti en linéaire ([BOFiP, BOI-BIC-PVMV-20-10, § 175, version du 02/11/2022](https://bofip.impots.gouv.fr/bofip/5769-PGP.html), lu le 25/12/2026).
 
+**La revente d'un bien amorti** (textes lus le 27/12/2026).
+
+- Calcul : prix de vente hors taxes moins valeur nette au jour de la vente. Un résultat positif est une plus-value, négatif une moins-value.
+- Valeur nette : coût du bien moins les amortissements jusqu'à la vente. L'année de la vente s'amortit en jours, jusqu'à cette date ([BOFiP, BOI-BIC-AMT-20-10, § 250](https://bofip.impots.gouv.fr/bofip/4543-PGP.html)).
+- Dispense : l'entreprise peut ne pas amortir l'année de la vente, sauf pour un bien visé au 4 de l'article 39 du CGI, dont le véhicule de tourisme plafonné (même § 250).
+- Exemple : machine de 20 000 € HT mise en service le 01/01/2025, amortie sur 5 ans, vendue 7 000 € HT le 01/01/2027. Amortissements 8 000 €, valeur nette 12 000 €, moins-value 5 000 €.
+- Société à l'impôt sur les sociétés : le résultat de la vente d'un matériel entre dans le résultat ordinaire, sans régime de long terme ([CGI, article 219, I, a quater](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053542939)).
+- Impôt sur le revenu, moins-value : court terme, quelle que soit la durée de détention ([CGI, article 39 duodecies, 4](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051203546)).
+- Durée de détention : elle se compte depuis l'achat, pas depuis la mise en service. Quand les deux ans en dépendent, l'outil demande la date d'achat.
+- Durée d'amortissement fiscale différente de celle des comptes : le résultat ci-dessus est seulement comptable. Le résultat fiscal se recalcule avec les amortissements déduits pour l'impôt et peut changer de sens ; l'outil ne le qualifie ni ne le chiffre.
+- Impôt sur le revenu, plus-value, bien détenu depuis moins de deux ans : court terme en entier (même article, 2, a).
+- Impôt sur le revenu, plus-value, bien détenu depuis deux ans au moins : court terme dans la limite des amortissements, long terme au-delà (même article, 2, b, et 3). Même machine vendue 23 000 € : 11 000 € de plus-value, dont 8 000 € à court terme et 3 000 € à long terme.
+- Plus-value nette à court terme, impôt sur le revenu : elle peut se répartir par parts égales sur l'année de la vente et les deux suivantes ([CGI, article 39 quaterdecies, 1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046860376)).
+- Petite entreprise à l'impôt sur le revenu : exonération possible après cinq ans d'activité professionnelle, selon les recettes annuelles ([CGI, article 151 septies](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051216302)). À vérifier avant de provisionner l'impôt.
+- Bien passé en charges à l'achat : sa valeur nette est nulle, tout le prix de vente est un gain.
+- Bien amorti en dégressif : l'outil ne calcule pas la revente, la valeur nette se lit dans les comptes.
+
 **Comptable et fiscal.** Le plan comptable général demande un plan d'amortissement fondé sur la durée d'utilité et le mode propres
 au bien, le linéaire à défaut de mode mieux adapté ; le fisc a ses règles (prorata, plafond des véhicules, dégressif). Quand les deux
 diffèrent (le plafond du véhicule, par exemple), la comptabilité garde l'amortissement complet et le résultat fiscal réintègre
@@ -263,7 +281,7 @@ l'écart se calcule entre deux plans de durées différentes : l'outil, qui ne p
 
 La première convient à tout achat courant ; la seconde, dès qu'il y a un plan à tenir. La personne peut ignorer les méthodes, en
 changer, sauter une étape ou revenir en arrière. Exemples chiffrés : [Exemples chiffrés](references/exemples-calcules.md). Questions à poser :
-[Questions à poser (une seule d'abord)](references/questions-a-poser.md). Vocabulaire : [Glossaire](references/glossaire.md).
+[Questions à poser](references/questions-a-poser.md). Vocabulaire : [Glossaire](references/glossaire.md).
 
 ## Contrat de réponse (3 règles fixes)
 
@@ -279,17 +297,17 @@ L'exécution exacte est servie par le connecteur, avec le service de calcul des 
 
 | Outil | Sert à | Appeler quand |
 | --- | --- | --- |
-| `amortissement_plan` (nom servi : `originskill_amortissement_plan`) | La décision charge ou immobilisation, la base amortissable, le plan linéaire exercice par exercice (jours sur 360, dotation, cumul, valeur nette), le plan dégressif et le comparatif pour un bien éligible, le plafond et la réintégration d'un véhicule de tourisme | Dès qu'il y a un montant, une date de mise en service et une durée, ou un prix à comparer au seuil de 500 € ou au plafond d'un véhicule |
+| `amortissement_plan` (nom servi : `originskill_amortissement_plan`) | La décision charge ou immobilisation, la base amortissable, le plan linéaire exercice par exercice (jours sur 360, dotation, cumul, valeur nette), le plan dégressif et le comparatif pour un bien éligible, le plafond et la réintégration d'un véhicule de tourisme ; pour un bien revendu, la valeur nette au jour de la vente, la plus-value ou la moins-value et son régime | Dès qu'il y a un montant, une date de mise en service et une durée, ou un prix à comparer au seuil de 500 € ou au plafond d'un véhicule |
 
 Entrées principales : `montant_ht` ou `montant_ttc` (et `taux_tva_pct`), `nature`, `date_mise_en_service`, `duree_ans` ou `duree_mois`,
 `date_cloture_exercice` (MM-JJ, ou AAAA-MM-JJ pour une première clôture plus longue), `regime_tva`, `regime_benefices`, `forme_juridique`,
-`plan_souhaite`, `bien_neuf`, `date_acquisition`, `taux_co2_g_km`. Une entrée non comprise ou mal formée est dite dans `manquant`, jamais ignorée
+`plan_souhaite`, `bien_neuf`, `date_acquisition`, `duree_fiscale_ans` si elle diffère, `taux_co2_g_km` ; pour une revente `date_cession`, `prix_cession_ht`, `impot` (`is` ou `ir`) et `date_acquisition` (un achat postérieur à la vente ou à la mise en service suspend le calcul). Une entrée non comprise ou mal formée est dite dans `manquant`, jamais ignorée
 en silence.
 
 Lire la réponse : `resultat.reponse` porte la synthèse en quelques phrases ; `decision` dit charge possible, immobilisation ou sans effet, avec le
 seuil ; `calcul_de_la_base` donne la base ligne par ligne ; `plan_lineaire.lignes` donne, pour chaque exercice, les jours sur 360, le calcul, la
 dotation, le cumul et la valeur nette comptable ; `plan_degressif` et `comparaison` le dégressif quand il est disponible (sinon la raison) ;
-`vehicule_de_tourisme` le plafond, la tranche de CO2 et la réintégration de chaque exercice ; `exercices` les clôtures retenues ; `alertes` ce qui
+`vehicule_de_tourisme` le plafond, la tranche de CO2 et la réintégration de chaque exercice ; `revente` la valeur nette au jour de la vente, le résultat de la vente et, à l'impôt sur le revenu, sa part à court et à long terme ; `exercices` les clôtures retenues ; `alertes` ce qui
 demande attention (clôture un jour férié, premier exercice long, mise en service future) ; `hypotheses` ce qui a été retenu faute de fait ;
 `question_decisive` ce qu'il faut demander. Chaque appel répond sous la forme unique `resultat` / `regles` / `manquant` / `prudence` / `garanti`.
 
@@ -334,8 +352,8 @@ avoir créé un fichier.
 Les durées d'usage du matériel informatique, des logiciels, de la manutention et du petit équipement, que le BOFiP ne cite pas (la durée est donnée par la personne) ; le montant du dérogatoire né d'une durée fiscale plus courte que la durée d'utilisation ; les biens en crédit-bail ou en
 location longue durée (loyers du véhicule compris) ; la décomposition d'un bien en composants ; les immeubles et agencements de locaux loués ;
 les amortissements exceptionnels ; les véhicules acquis avant 2021 (barème non relevé) ; les véhicules utilitaires et leurs règles propres ;
-la liste complète de l'article 39 A (seule une liste d'éligibilité prudente est retenue) ; le traitement d'une cession ou d'une mise au rebut
-(plus-value, dotation de sortie) ; la liasse fiscale et ses lignes de réintégration. Ces points se lisent dans le texte officiel ou se voient avec le
+la liste complète de l'article 39 A (seule une liste d'éligibilité prudente est retenue) ; l'impôt dû sur une plus-value
+et les écritures de sortie du bien ; la liasse fiscale et ses lignes de réintégration. Ces points se lisent dans le texte officiel ou se voient avec le
 comptable ou un professionnel.
 
 ## Annexes
@@ -346,7 +364,7 @@ comptable ou un professionnel.
 - [Glossaire](references/glossaire.md)
 - [Méthode : charge ou immobilisation en quatre questions](references/methode-charge-ou-immobilisation.md)
 - [Méthode : le plan d'amortissement en cinq temps](references/methode-plan-d-amortissement.md)
-- [Questions à poser (une seule d'abord)](references/questions-a-poser.md)
+- [Questions à poser](references/questions-a-poser.md)
 - [Le véhicule de tourisme : plafond et réintégration](references/vehicule-de-tourisme.md)
 
 ## Aller plus loin avec OriginSkill
@@ -361,7 +379,7 @@ Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de ca
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Clôture, régime de TVA et impôt de l'entreprise ne sont pas à redire à chaque nouvel achat.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

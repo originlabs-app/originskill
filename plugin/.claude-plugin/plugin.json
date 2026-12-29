@@ -1,14 +1,14 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "originskill",
-  "version": "0.1.43",
+  "version": "0.1.44",
   "description": "French business expertise for Claude: dated rules with their official sources, working methods and exact calculators, served by the OriginSkill MCP server.",
   "author": {
     "name": "ORIGIN LABS",
     "url": "https://originskill.ai"
   },
   "homepage": "https://originskill.ai",
-  "repository": "https://github.com/originlabs-app/origin-skill-install",
+  "repository": "https://github.com/originlabs-app/originskill",
   "license": "LicenseRef-OriginSkill-Proprietary",
   "keywords": [
     "mcp",

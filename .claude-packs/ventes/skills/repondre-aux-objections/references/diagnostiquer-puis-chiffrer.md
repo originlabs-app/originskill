@@ -5,7 +5,7 @@ But : sortir avec un choix de réponse chiffré et un test écrit d'avance.
 ## Déroulé
 
 1. Noter la phrase exacte du client et la situation (étape, montant, ancienneté de l'affaire, interlocuteur).
-2. Donner le fait décisif du tableau de la fiche et poser la question qui le lève. Rien n'est tranché avant.
+2. Repérer dans le tableau le fait qui change la décision. S'il manque, comparer les options sans présumer la réponse du client.
 3. Poser une question qui isole : « Si ce point était réglé, qu'est-ce qui resterait ? » Une réponse « rien » appelle un geste daté ; une nouvelle objection montre que la première était un prétexte.
 4. Remplir le tableau des réponses possibles, y compris « ne rien céder » :
 

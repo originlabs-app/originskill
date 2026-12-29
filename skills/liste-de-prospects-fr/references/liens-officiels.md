@@ -6,7 +6,7 @@
 | NAF 2025 | https://www.insee.fr/fr/information/8181066 | mis à jour le 12/02/2026 ; tables de passage éditées en octobre 2026 |
 | Nouveau code APE au 01/01/2027 | https://www.insee.fr/fr/information/8727948 | 14/01/2026 |
 | Nomenclature d'activités française | https://www.insee.fr/fr/information/2406147 | 30/07/2025 |
-| Tranches d'effectif (description des listes Sirene) | https://insee.fr/fr/statistiques/fichier/3711695/Description-liste-sirene-fr.pdf | 01/12/2018 |
+| Tranches d'effectif de l'unité légale (API Entreprise) | https://entreprise.api.gouv.fr/catalogue/insee/unites_legales_diffusibles | nomenclature des listes Sirene du 01/12/2018 |
 | Base Sirene en données ouvertes | https://www.data.gouv.fr/datasets/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret | mise à jour le 02/12/2026 |
 | Consulter et télécharger Sirene | https://www.insee.fr/fr/information/3591226 | 17/10/2024 |
 | API Recherche d'entreprises | https://www.data.gouv.fr/dataservices/api-recherche-dentreprises | page sans date |

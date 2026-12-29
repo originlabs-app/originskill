@@ -1,6 +1,6 @@
 # Questions à poser
 
-Une question n'est posée que si la réponse change le résultat, jamais en tête de réponse, une seule d'abord. Si un avis grave vient d'être publié, la preuve et le délai passent avant toute question.
+Le texte exact de l'avis aide à distinguer opinion, fait précis et insulte. Si un avis grave vient d'être publié, la preuve et le délai passent avant toute question.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

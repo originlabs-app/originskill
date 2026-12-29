@@ -4,7 +4,7 @@ description: "Faire un devis conforme et qui protège. Méthode professionnelle 
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 11/10/2026 et le 27/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 11/10/2026 et le 29/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Avant de lire ce qui suit
 
@@ -49,6 +49,9 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Client professionnel : pas de rétractation en principe.
 - Professionnel de cinq salariés au plus, achat hors activité principale, contrat hors établissement, pas à distance : information, rétractation et délai de paiement du consommateur.
 - Services à la personne : devis gratuit obligatoire dès 100 EUR TTC par mois, sur demande en dessous.
+- Devis de particulier sans date ni délai : exécution due sans retard injustifié, 30 jours au plus après la signature.
+- Ce délai dépassé : le client met en demeure d'exécuter dans un délai supplémentaire raisonnable. Si l'entreprise ne s'exécute toujours pas, il peut annuler par écrit et être remboursé sous 14 jours.
+- Entreprise qui refuse d'exécuter, ou date essentielle dépassée : résolution immédiate, remboursement sous 14 jours.
 
 ## Ce qui vient de changer
 
@@ -65,8 +68,8 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 
 - Commande spéciale sur devis : pas de présomption d'arrhes, seul le mot écrit, « acompte » ou « arrhes », compte.
 - Fenêtres, volets ou portes sur mesure vendus avec la pose : une rétractation reste possible.
-- Couleur ou finition de gamme : ce n'est pas du sur-mesure, la rétractation demeure.
 - Bien confectionné à la demande du client : pas de rétractation.
+- Simple choix dans une gamme standard, comme la couleur d'une cuisine : ce n'est pas du sur-mesure, la rétractation reste possible.
 - Devis payant : déplacement, étude approfondie ou usage de la profession exigé, et prix annoncé avant.
 - Bâtiment ou dépannage : taux horaire TTC, forfaits et déplacement s'affichent en local client et sur le site.
 
@@ -76,11 +79,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Coordonnées du médiateur de la consommation non données au particulier avant le contrat, puis après une réclamation restée sans suite : amende jusqu'à 3 000 EUR (individuel) ou 15 000 EUR (société).
 - Chantier soumis à la décennale : attestation jointe aux devis et factures, avec assureur et zone couverte.
 - Revêtement de façade, réparation de fissures ou isolation extérieure : décennale obligatoire, sauf pour le sous-traitant.
-- Peinture intérieure décorative : décennale facultative, à confirmer par écrit par l'assureur.
 - Client qui renonce après un acompte, hors rétractation : solde ou exécution exigibles, plus dommages et intérêts.
-- Client qui renonce après des arrhes, hors rétractation : il perd la somme.
-- Entreprise qui renonce après des arrhes : elle rend le double.
-- Entreprise qui renonce après un acompte : elle le rend, avec dommages et intérêts possibles.
 - Taux de TVA corrigé avant signature et facture d'acompte : devis entier réédité, daté, « annule et remplace le devis du [date] ».
 - Taux de TVA corrigé après signature : un nouvel accord signé du client est nécessaire.
 - Mentions de taux réduit faussées par le client : il doit la différence solidairement avec l'entreprise.
@@ -92,7 +91,6 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Dépannage, réparation, entretien listés : le devis demande si le client garde les pièces remplacées, avec « Lu et approuvé » manuscrit et signature.
 - Taux réduit : le client garde devis et facture jusqu'au 31 décembre de la cinquième année ; l'entreprise, 10 ans.
 - Isolation, chauffage ou solaire avec une aide soumise à un label : dire par écrit avant la signature si l'entreprise le détient, justificatif annexé.
-- Dépannage terminé : une note est due à partir de 25 EUR TTC.
 - Devis renvoyé signé à distance par un particulier : 14 jours si système organisé de vente à distance ; dans le doute, formulaire remis.
 - Devis renvoyé par courrier ou courriel : cela ne prouve pas que tout s'est négocié à distance, sans rencontre.
 - Devis signé après sa date de validité : pas de contrat, sauf si l'entreprise accepte l'ancien prix, même par ses actes. Nouveau prix : à faire signer avant d'encaisser, de facturer l'acompte, de confirmer une date ou de démarrer.
@@ -199,6 +197,7 @@ Bâtiment soumis : assurance avant les travaux (Code des assurances L241-1), att
 - Fourniture avec pose vendue à un particulier hors établissement ou à distance : la « réception du bien » qui lance les 14 jours est la livraison au client ou à un tiers qu'il désigne, autre que le transporteur, et non la fin de la pose ni la réception des travaux (Code civil 1792-6, acte distinct). Le décompte part du lendemain de la livraison, ou du lendemain de la réception du dernier bien si la commande est livrée en plusieurs fois (C. conso. L221-18). Un bon de livraison daté et signé du client sert de preuve de ce jour ([Service-Public F10485](https://www.service-public.gouv.fr/particuliers/vosdroits/F10485), vérifiée le 01/01/2026, lu le 25/12/2026).
 - Devis envoyé à un particulier puis renvoyé signé par courrier ou courriel : c'est un contrat à distance, avec 14 jours de rétractation, seulement s'il est conclu dans un système organisé de vente ou de prestation à distance et sans rencontre jusqu'à la conclusion (C. conso. L221-1). La Cour de cassation l'a écarté pour des travaux d'aménagement d'appartement où ce système n'était ni soutenu ni établi ([1re civ., 31/08/2022, n° 21-13.080](https://juricaf.org/arret/FRANCE-COURDECASSATION-20220831-2113080)) et l'a retenu pour une formation dont le dossier, reçu par courriel, avait été rapporté signé dans les locaux (1re civ., 05/11/2025, n° 23-22.883, [commentaire d'avocat](https://www.eyschen-avocat.fr/2025/11/18/le-contrat-conclu-a-distance-quelques-rares-precisions/)). Exception : le contrat est hors établissement, même signé à distance, s'il est conclu immédiatement après une sollicitation personnelle du client, en présence des deux parties, hors des locaux de l'entreprise ; il ne l'est pas si le client se décide de lui-même après réflexion ([INC](https://www.inc-conso.fr/content/la-vente-hors-etablissement-ou-demarchage-domicile), fiche du 25/04/2019). Le Code ne définit pas le système organisé : dans le doute, remettre l'information et le formulaire de rétractation évite la prolongation de 12 mois (L221-20). Sources lues le 25/12/2026.
 - Devis signé après sa durée de validité : l'offre est caduque (Code civil 1117), la signature tardive ne forme pas le contrat et vaut au plus offre nouvelle du client, que l'entreprise peut accepter à l'ancien prix, refuser ou remplacer par un nouveau devis daté, avec son prix et sa validité. Exception fréquente : encaisser ou facturer l'acompte, confirmer une date ou démarrer le chantier sans réserve peut valoir acceptation à l'ancien prix, car l'accord peut résulter d'un comportement non équivoque (1113) ; un nouveau prix se fait donc signer avant ([commentaire d'avocat sur l'article 1117](https://kohenavocats.fr/2026/10/17/caducite-offre-contracter-droit-affaires-delai-raisonnable-1117/) ; articles 1113, 1117 et 1118 en vigueur sur Légifrance ; lu le 25/12/2026).
+- **Aucune date ni délai d'exécution sur le devis d'un particulier** : le professionnel doit exécuter la prestation sans retard injustifié et au plus tard **30 jours** après la conclusion du contrat. Passé ce délai, sauf force majeure, le client peut exiger par écrit l'exécution dans un délai supplémentaire raisonnable, puis annuler le contrat ; la résolution est immédiate, sans mise en demeure, si l'entreprise refuse d'exécuter ou si la date dépassée était une condition essentielle pour lui ; l'entreprise rend alors toutes les sommes sous 14 jours, avec des majorations ensuite (C. conso. L216-1 et suivants, cités par l'[INC, Les devis](https://www.inc-conso.fr/content/les-devis) ; même délai à distance, [Service-Public F10037](https://www.service-public.gouv.fr/particuliers/vosdroits/F10037), vérifiée le 05/09/2025, lus le 29/12/2026). Un chantier prévu dans trois mois s'écrit donc avec sa date.
 
 ## Pièges fréquents
 
@@ -280,7 +279,7 @@ Cette fiche n'a pas de calcul à part : la méthode ci-dessus est son contenu.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Activité et régime de TVA sont repris d'un devis à l'autre, et la page du client rappelle l'acompte et les conditions déjà acceptés.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

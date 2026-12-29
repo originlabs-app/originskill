@@ -30,8 +30,8 @@ Hypothèses : effectif d'au moins 50 chaque mois depuis janvier 2025 sur les deu
 
 | Échéance | Ce qui arrive | Règle |
 | --- | --- | --- |
-| Janvier 2026 | 12 mois consécutifs à 50 atteints : un délégué syndical peut être désigné | L2143-3 |
-| Janvier 2027 | Attributions complètes du CSE (réunions tous les 2 mois, budget de 0,20 %, base de données) et règlement intérieur obligatoire ; il reste plus d'un an de mandat | L2312-2, L1311-2 |
+| Janvier 2026 | 12 mois consécutifs à 50 atteints : un délégué syndical peut être désigné ; budget de fonctionnement du CSE de 0,20 % et réunions tous les 2 mois | L2143-3, L2315-61, L2315-28 |
+| Janvier 2027 | Consultations récurrentes du CSE et base de données, règlement intérieur obligatoire ; il reste plus d'un an de mandat | L2312-2, L1311-2 |
 | 2026 à 2030 | Effectif sécurité sociale de 2026 (calculé sur 2025) au seuil : années neutralisées pour FNAL, PEEC, forfait social, local de restauration, abondement correctif | L130-1 II, BOSS |
 | 2031 | Ces obligations s'appliquent si l'effectif est resté à 50 chaque année de 2026 à 2031 | BOSS |
 | Exercice 2031 | Participation due ; accord à conclure au plus tard le 31/12/2032, sinon régime d'autorité | Urssaf, L3323-5 |

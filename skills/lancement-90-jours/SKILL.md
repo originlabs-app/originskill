@@ -241,14 +241,14 @@ Une décision par cas :
 
 ## Guider la recherche en ligne
 
-Seuls trois faits valent une recherche : les prix publics des alternatives nommées par le dirigeant (page du vendeur, date relevée) ; le minimum d'achat et le délai de réassort d'un fournisseur (page ou devis daté) ; les règles du pays sur la précommande, la rétractation et la taxe sur les ventes (page officielle, date). Ne se cherchent pas : un « taux de conversion moyen », un « budget publicitaire typique » ou un « coût d'acquisition du secteur » ; un extrait de résultat de recherche ou une page de blog ne suffit pas pour conclure ; aucun chiffre ne se présente sans sa date de relevé. Ce qui n'a pas été ouvert se dit « non relu en ligne ». Détail : [Guider la recherche en ligne](references/recherche-en-ligne.md).
+Parmi les faits à vérifier avant de lancer : les prix publics des alternatives nommées par le dirigeant (page du vendeur, date relevée) ; le minimum d'achat et le délai de réassort d'un fournisseur (page ou devis daté) ; les règles du pays sur la précommande, la rétractation et la taxe sur les ventes (page officielle, date). Un « taux de conversion moyen », un « budget publicitaire typique » ou un « coût d'acquisition du secteur » ne remplacent pas les chiffres du dirigeant. Un extrait de résultat de recherche ou une page de blog ne suffit pas pour conclure ; aucun chiffre ne se présente sans sa date de relevé. Ce qui n'a pas été ouvert se dit « non relu en ligne ». Détail : [Guider la recherche en ligne](references/recherche-en-ligne.md).
 
 ## Méthodes proposées (jamais imposées)
 
 1. **Objectif et plan à rebours** : calculer N, le comparer au passé et à la capacité, écrire les jalons et l'arrêt. Détails : [Calculs dans l'ordre, avec un exemple chiffré](references/calculs-dans-l-ordre.md), [Plan à 30, 60 et 90 jours et décision d'arrêt](references/plan-30-60-90.md).
 2. **Précommande sur échantillon** : demander un paiement à une partie de la liste ou de l'audience, lire le taux avec son intervalle, puis dimensionner stock et budget sur la borne basse. Détails : [Lire les premiers résultats sans conclure trop vite](references/lecture-des-resultats.md).
 
-La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir en arrière. Questions à poser : [Questions à poser (une seule d'abord, la plus décisive)](references/questions-a-poser.md). Vocabulaire : [Glossaire](references/glossaire.md).
+La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir en arrière. Questions à poser : [Questions à poser selon la décision](references/questions-a-poser.md). Vocabulaire : [Glossaire](references/glossaire.md).
 
 ## Contrat de réponse (3 règles fixes)
 
@@ -295,7 +295,7 @@ Le droit local de la précommande, de la rétractation et de la taxe sur les ven
 - [Lire les premiers résultats sans conclure trop vite](references/lecture-des-resultats.md)
 - [Blocs par nature d'activité et pièges de terrain](references/natures-d-activite.md)
 - [Plan à 30, 60 et 90 jours et décision d'arrêt](references/plan-30-60-90.md)
-- [Questions à poser (une seule d'abord, la plus décisive)](references/questions-a-poser.md)
+- [Questions à poser selon la décision](references/questions-a-poser.md)
 - [Guider la recherche en ligne](references/recherche-en-ligne.md)
 
 ## Aller plus loin avec OriginSkill
@@ -308,7 +308,7 @@ Cette fiche n'a pas de calcul à part : la méthode ci-dessus est son contenu.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Le budget et l'objectif fixés au départ restent notés : après les premières ventes, vous décidez de continuer ou non en les relisant.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

@@ -1,6 +1,6 @@
 # Questions à poser
 
-Une question n'est posée que si la réponse change le résultat, jamais en tête de réponse, une seule d'abord.
+Le courrier reçu et sa date de réception permettent de distinguer les délais de réponse, de paiement et de recours.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

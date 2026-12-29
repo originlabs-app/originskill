@@ -11,8 +11,8 @@ liste de contrôle et des projets de déclaration.
 Après l'approbation des comptes (assemblée ou décision de l'associé unique), dans le délai
 de dépôt. La SCI fait exception : aucun des textes lus (C. com. L232-21 à L232-23, L612-1) ne lui impose
 de déposer ses comptes au greffe, et Service-Public le dit non obligatoire (F31214). Les seuils
-de L.612-1 obligent seulement la SCI à activité économique qui les dépasse à établir des comptes
-annuels et à nommer un commissaire aux comptes.
+de L.612-1 imposent à la SCI concernée des comptes annuels, un commissaire aux comptes
+et une approbation dans les six mois au plus (R612-2).
 
 ## Où et comment
 
@@ -37,9 +37,10 @@ greffe, canal et année. Ne pas étiqueter un montant « en ligne » sans vérif
 
 ## Pièces à joindre
 
-- Comptes annuels (bilan, compte de résultat, annexe), en un PDF.
-- Procès-verbal d'assemblée (ou décision de l'associé unique) certifié conforme, avec
-  l'affectation du résultat.
+- Bilan, compte de résultat et annexe sauf dispense, notamment pour la micro-entreprise
+  éligible qui ne gère pas de titres de participation ni de valeurs mobilières (L123-12, L123-16-1).
+- Proposition d’affectation du résultat et résolution votée ou décision de l’associé unique.
+  En cas de refus d’approbation, déposer la copie de la décision de refus (L232-22, L232-23).
 - Rapport du commissaire aux comptes si la société en a un (seuils du commissaire aux
   comptes : à revérifier).
 
@@ -48,8 +49,7 @@ greffe, canal et année. Ne pas étiqueter un montant « en ligne » sans vérif
 Selon la catégorie comptable (seuils de D.123-200, à revérifier) :
 
 - **micro** (bilan 450 000 EUR, chiffre d'affaires 900 000 EUR, 10 salariés) : confidentialité
-  **totale** (bilan, compte de résultat, annexe), déclaration jointe, donc pas de publication
-  au BODACC.
+  **totale** (bilan, compte de résultat, annexe si établie), déclaration jointe.
 - **petite** (bilan 7,5 M EUR, chiffre d'affaires 15 M EUR, 50 salariés) : confidentialité du
   **compte de résultat**.
 - au-delà : pas de confidentialité. Exclusions possibles (groupe, établissement de crédit ou
@@ -57,7 +57,11 @@ Selon la catégorie comptable (seuils de D.123-200, à revérifier) :
 
 ## BODACC
 
-Publication automatique par le greffe, SAUF confidentialité totale (micro).
+Le greffe publie l’avis de dépôt même en cas de confidentialité des comptes (R123-162).
+Joindre la déclaration de confidentialité ou de publication simplifiée lors du dépôt
+(R123-111-1). L’avis ne rend pas publics les comptes couverts par la déclaration.
+
+Articles du Code de commerce sur les pièces et la publicité relus le 28/12/2026 sur Légifrance.
 
 ## Retard, régularisation, prorogation
 

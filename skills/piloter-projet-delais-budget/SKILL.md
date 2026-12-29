@@ -4,7 +4,7 @@ description: "Tenir les délais et le budget d'un projet. Méthode professionnel
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/11/2026 et le 27/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Avant de lire ce qui suit
 
@@ -25,38 +25,38 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 
 ## Le fait qui décide
 
-- Contrat au forfait : l'entreprise paie le dépassement.
-- Contrat en régie : le client paie le dépassement, sauf plafond.
+- Dépassement : au forfait, l'entreprise le paie ; en régie, le client, sauf plafond.
 - Forfait qui dérape : continuer se défend si le reste à facturer dépasse le coût restant ; sinon, chaque jour creuse la perte.
-- Équipe sans autre travail si le projet s'arrête : coût restant proche de zéro, continuer l'emporte.
-- Équipe attendue sur du travail facturé ailleurs : chaque jour coûte la marge de ce travail.
+- Équipe sans autre travail : coût restant proche de zéro, continuer l'emporte ; attendue ailleurs, chaque jour coûte la marge de ce travail.
 - Client qui refuse de réduire le périmètre : arrêter ne gagne que si pénalité et relation perdue coûtent moins que la perte à continuer.
 - Date de livraison ferme : on garantit l'indispensable et on retire le reste.
-- Date souple : repousser devient une option à chiffrer.
+- Date souple : chiffrer un report.
 - Prix plafonné par le client : mieux vaut retirer du périmètre que rogner le prix.
 - Prix sans plafond : celui à 90 % de confiance tient.
-- Renfort sur des tâches séparables : il peut raccourcir la durée.
-- Renfort sur des tâches qui s'enchaînent : il ajoute surtout du coût.
+- Renfort : il peut raccourcir des tâches séparables ; sur des tâches qui s'enchaînent, il ajoute surtout du coût.
 - Dépassements venus de l'estimation : le ratio réalisé / prévu des projets passés la corrige.
 - Dépassements venus des ajouts du client : chaque ajout se chiffre et s'accepte par écrit avant.
 - Routine et premières fois : chaque groupe a son ratio ; la moyenne des deux peut n'en décrire aucun.
-- Livrables acceptés de tailles inégales : leur nombre et leur poids en jours prévus donnent deux avancements, qui encadrent la réalité.
+- Livrables acceptés de tailles inégales : leur nombre et leurs jours prévus donnent deux avancements, qui encadrent la réalité.
 
 ## Ce qui vient de changer
 
-- Règles françaises lues à la source le 25/12/2026 : la méthode ne signale aucun changement récent de taux ou de montant.
+- Au 25/12/2026 : aucun changement récent de taux ou de montant.
 
 ## Les pièges
 
 - Devis signé au domicile d'un particulier, même s'il a demandé la visite : aucun acompte, aucun chèque même non encaissé avant 7 jours, sous peine de 2 ans de prison et 150 000 € d'amende (L221-10). Commencer avant 14 jours : demande écrite du client, sinon rien n'est dû s'il annule.
-- Réparation urgente demandée par le client à son domicile : cette attente de 7 jours ne s'applique pas.
+- Exception à ces 7 jours, presse : abonnement pris à domicile à un quotidien ou un hebdomadaire local d'information assimilé.
+- Exception, garde d'enfants, aide ou ménage à domicile : dans la durée, pas ponctuel, par un organisme agréé ou relevant d'une décision administrative.
+- Exception, réunion organisée par le vendeur : chez lui, ou chez un consommateur qui l'a accepté avant et expressément.
+- Exception, urgence : entretien ou réparation chez le client, à sa demande expresse, pièces et travaux strictement nécessaires.
+- Exceptions presse et aide à domicile : résiliation à tout moment sans préavis ni frais, durée restante remboursée sous 15 jours.
 - Bâtiment construit au forfait sur un plan convenu avec le propriétaire : un supplément se fait autoriser par écrit, prix convenu, avant les travaux (Code civil, art. 1793).
 - Bâtiment au forfait, supplément déjà fait sur demande orale : il se facture si le client l'accepte de façon expresse et sans équivoque ; son silence ne vaut pas accord, un écrit avec le prix sert de preuve (Cass., 8 juin 2023).
-- Bâtiment au forfait, imprévu nécessaire à l'ouvrage, comme un sol rocheux : il reste compris dans le prix (Cass., 18 avril 2019).
+- Bâtiment au forfait, imprévu nécessaire à l'ouvrage (sol rocheux) : compris dans le prix (Cass., 18 avril 2019).
 - Bâtiment au forfait, modifications du client ou de son architecte qui bouleversent l'économie du contrat : les suppléments se facturent (Cass., 24 septembre 2013).
 - Local ouvert au public à aménager : autorisation à obtenir en mairie avant les travaux ; sans elle, aucune date d'ouverture n'est sûre (F31687).
-- Local ouvert au public, dossier complet déposé : 4 mois d'instruction.
-- Local ouvert au public avec permis de construire : 5 mois d'instruction.
+- Local ouvert au public, dossier complet déposé : 4 mois d'instruction, 5 mois avec permis de construire.
 - Retard rattrapé en heures supplémentaires sans accord collectif sur le taux : 25 % de plus pour les 8 premières heures au-delà de 35 h par semaine, 50 % ensuite, cotisations patronales en plus (F2391).
 - Heures supplémentaires : la convention collective peut fixer un autre taux, jamais sous 10 %.
 - Semaine de rattrapage : 48 h au plus ; jusqu'à 60 h, avec l'autorisation de l'inspection du travail et pour circonstances exceptionnelles (F1911).
@@ -67,14 +67,14 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Prix fondé sur la somme des durées « probables » : environ une chance sur deux de tenir.
 - Total de jours à 90 % de confiance : somme des (optimiste + 4 × probable + pessimiste) / 6, plus 1,28 × racine de la somme des ((pessimiste - optimiste) / 6)².
 - Lots de même équipe, même client ou même technique : ce total à 90 % sous-évalue le risque.
-- Budget consommé : il ne mesure pas l'avancement ; 53 % contre 33 % dans l'exemple.
-- Livrable à moitié fait : il compte zéro dans l'avancement.
-- Même « 80 % » d'un compte rendu à l'autre : c'est le signe d'un blocage.
-- Reste à faire annoncé par l'équipe : souvent trop optimiste ; le rythme réel est jours prévus terminés / jours consommés.
-- Trois projets passés seulement : même le pire ratio ne couvre que 75 % des cas ; il en faut 4 pour 80 %, 9 pour 90 %.
+- Budget consommé : pas une mesure de l'avancement ; 53 % contre 33 % dans l'exemple.
+- Livrable à moitié fait : il compte zéro.
+- Même « 80 % » deux fois de suite : blocage probable.
+- Reste à faire annoncé : souvent trop optimiste ; le rythme réel est jours prévus terminés / jours consommés.
+- Trois projets passés : le pire ratio ne couvre que 75 % des cas ; il en faut 4 pour 80 %, 9 pour 90 %.
 - Ratio réalisé / prévu : le prévu est l'estimation écrite au moment du prix, pas la version révisée.
 - Prix hors taxes face à des coûts taxes comprises : marge fausse ; une taxe récupérée n'est pas un coût.
-- Ouverture de commerce annoncée avant les dates écrites des artisans, livraisons, raccordements et contrôles : retard à prévoir.
+- Ouverture de commerce : l'annoncer après les dates écrites des artisans, livraisons, raccordements et contrôles.
 
 ## Ce qu'on oublie de lui dire
 
@@ -85,18 +85,16 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Ajout du client : il se chiffre au rythme réel ; 6 jours prévus × ratio 1,6 × 300 = 2 880 de coût, soit 3 840 à 25 % de marge.
 - Ajout avec une date à tenir : l'échanger contre une autre fonction peut préserver date et marge.
 - Contrat signé en démarchage : le particulier peut l'annuler sans motif pendant 14 jours après la signature, ou après réception d'un bien.
-- Client démarché non informé de ce droit : le délai s'allonge de 12 mois ; l'informer après coup le ramène à 14 jours à compter de cette information.
+- Client démarché non informé de ce droit : le délai s'allonge de 12 mois ; l'informer après coup le ramène à 14 jours dès cette information.
 - Vrai sur-mesure (pas une couleur de gamme) ou réparation urgente demandée, limitée aux pièces et travaux strictement nécessaires : pas de droit d'annuler (F10485).
 - Suppléments contestés : le solde du devis facturé à part, à son échéance, risque moins d'être retenu.
-- Renfort : il coûte aussi les jours des anciens qui le forment, à relever sur le dernier renfort vécu.
-- Ouverture de commerce repoussée : chaque jour coûte la marge brute par jour de la même période l'an dernier.
-- Lot le plus incertain : il peut sortir du forfait, en régie plafonnée ou en forfait séparé.
-- Projet logiciel : import des données et paiement sont les lots les plus incertains.
-- Devis de prestation : gestion de projet, recette, corrections, attente du client et mise en ligne y manquent souvent.
-- Devis de chantier : attentes, reprises, déplacements et météo y manquent souvent.
-- Fourniture non commandée à la date prévue : le chantier prendra du retard.
-- Client qui tarde à répondre : la date de chaque demande et de sa réponse établit sa part du retard.
-- Aucun historique : devis, feuilles de temps et factures suffisent à le reconstituer.
+- Renfort : il coûte aussi les jours des anciens qui le forment, à relever sur le dernier vécu.
+- Ouverture de commerce repoussée : chaque jour coûte la marge brute journalière de la même période l'an dernier.
+- Lot le plus incertain (logiciel : import des données, paiement) : il peut sortir du forfait, en régie plafonnée ou en forfait séparé.
+- Souvent oubliés d'un devis de prestation : gestion de projet, recette, corrections, attente du client, mise en ligne.
+- Souvent oubliés d'un devis de chantier : attentes, reprises, déplacements, météo.
+- Client qui tarde : dater chaque demande et sa réponse établit sa part du retard.
+- Aucun historique : devis, feuilles de temps et factures le reconstituent.
 - Particulier qui annule pour retard après une mise en demeure vaine : tout rembourser sous 14 jours, sinon majoration de 10 à 50 %.
 
 ---
@@ -118,7 +116,7 @@ Quand **ne pas** l'utiliser : choisir parmi plusieurs projets lequel lancer d'ab
 
 Calcule dans la conversation, ne produit aucun fichier. Pour la marge par produit, préférer `marge-par-produit-fr`. Ne rédige ni contrat ni clause d'avenant.
 
-## Règle d'or : la réponse complète d'abord, la rigueur ensuite
+## Ce qui permet de chiffrer le projet
 
 Cette fiche apporte le fait décisif à demander et le calcul sur les chiffres de la personne. La méthode chiffrée complète se déroule quand les chiffres sont là.
 
@@ -133,7 +131,7 @@ Règles de la réponse :
 - **Un chiffre présenté comme « attendu »** (« ça devrait prendre trois mois ») est souvent flatteur.
 - Dans un livrable (courrier au client, proposition chiffrée), les chiffres sont ceux de la personne et ceux qui manquent sont signalés entre crochets.
 
-## Les bases, une ligne chacune, à rappeler avant les règles propres à la fiche
+## Les bases du suivi de projet
 
 - Périmètre écrit : inclus, exclu, ce que le client fournit et pour quand.
 - Estimation en trois valeurs par lot (optimiste, probable, pessimiste), jamais une seule.
@@ -265,7 +263,7 @@ Détail : [Désaccords entre approches, avec ce qui a été lu](references/desac
 
 - Cuisine ou salle de bains posée chez un particulier : la TVA à 10 % suppose un logement achevé depuis plus de 2 ans et des équipements incorporés au bâti, adaptés à la configuration des locaux et formant une installation complète. Les équipements ménagers, même encastrés, et les rangements autonomes restent au taux normal de 20 % ; si le client fait lui-même une partie de la pose, le taux réduit est exclu. Le client atteste sur le devis ou la facture que les conditions sont remplies ([BOI-TVA-LIQ-30-20-90-20, § 270 à 320 et RES n° 2010/04](https://bofip.impots.gouv.fr/bofip/1666-PGP.html/identifiant=BOI-TVA-LIQ-30-20-90-20-20260909), version en vigueur depuis le 09/09/2026 ; [Service-Public, fiche F23568](https://entreprendre.service-public.gouv.fr/vosdroits/F23568), vérifiée le 21/02/2026 ; lu le 25/12/2026).
 - Commerce, salon, restaurant : avant de commencer des travaux d'aménagement intérieur d'un établissement recevant du public, une demande d'autorisation se dépose en mairie. L'instruction dure 4 mois à compter de la réception d'un dossier complet, et l'absence de réponse dans ce délai vaut accord ; si un permis de construire est nécessaire, le délai est de 5 mois ([Service-Public, fiche F31687](https://entreprendre.service-public.gouv.fr/vosdroits/F31687), vérifiée le 20/09/2024 ; [décret n° 2015-836 du 9 juillet 2015](https://aida.ineris.fr/reglementation/decret-ndeg-2015-836-090715-relatif-a-reduction-delais-dinstruction-autorisations) ; lu le 25/12/2026). Après des travaux ou une fermeture de plus de 10 mois, une autorisation d'ouverture peut être exigée et se demande à la mairie plus d'un mois avant l'ouverture ([fiche F34333](https://entreprendre.service-public.gouv.fr/vosdroits/F34333), vérifiée le 26/09/2024, lu le 25/12/2026).
-- Contrat conclu avec un particulier en démarchage à domicile : aucun paiement ni contrepartie (acompte, chèque même non encaissé, autorisation de prélèvement) avant 7 jours à compter de la conclusion du contrat, sous peine de 2 ans de prison et 150 000 € d'amende. Exceptions notamment : réparations urgentes au domicile demandées par le client, contrat conclu lors d'une réunion organisée par le vendeur à son domicile ou chez un client. La règle vaut aussi pour un devis signé chez un client qui a lui-même demandé la visite. Les travaux peuvent commencer avant la fin du délai d'annulation de 14 jours si le client le demande expressément, sur papier ou support durable ; sans cette demande, il ne doit rien s'il annule (Code de la consommation, art. L221-25). L'interdiction de toute prestation pendant 7 jours, affichée par Service-Public, ne figure pas à l'article L221-10, qui ne vise que le paiement et la contrepartie ([Institut national de la consommation](https://www.inc-conso.fr/content/la-vente-hors-etablissement-ou-demarchage-domicile), fiche du 25/04/2019) ([Service-Public, fiche F23224](https://entreprendre.service-public.gouv.fr/vosdroits/F23224), vérifiée le 11/08/2026 ; [réponse ministérielle, Sénat, question n° 08930](https://www.senat.fr/questions/base/2023/qSEQ231108930.html), publiée le 11/04/2024 ; lu le 25/12/2026).
+- Contrat conclu avec un particulier en démarchage à domicile : aucun paiement ni contrepartie (acompte, chèque même non encaissé, autorisation de prélèvement) avant 7 jours à compter de la conclusion du contrat, sous peine de 2 ans de prison et 150 000 € d'amende. Quatre exceptions seulement à cette interdiction de paiement ([Code de la consommation, article L221-10](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032226864), en vigueur depuis le 01/07/2016, lu le 27/12/2026) : 1. abonnement, souscrit à domicile, à un quotidien ou à une publication assimilée : presse départementale ou régionale consacrée surtout à l'information politique et générale, paraissant au moins une fois par semaine, au prix encadré par le texte ([CGI, article 39 bis, 1 bis B](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000028434561)) ; 2. services à la personne (garde d'enfants, aide aux personnes âgées, handicapées ou fragiles, tâches ménagères ou familiales à domicile : [Code du travail, article L7231-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006904693)) fournis dans la durée (contrat à exécution successive, pas une intervention ponctuelle), proposés par un organisme agréé ou relevant d'une décision administrative ; 3. contrat conclu pendant une réunion organisée par le vendeur chez lui, ou chez un consommateur qui l'a accepté avant et expressément ; 4. entretien ou réparation à réaliser en urgence au domicile du client, à sa demande expresse, dans la limite des pièces et travaux strictement nécessaires à l'urgence. Dans les cas 1 et 2, le client peut résilier à tout moment, sans préavis, frais ni indemnité, et se fait rembourser sous 15 jours les sommes versées, au prorata de la durée restant à courir. La règle vaut aussi pour un devis signé chez un client qui a lui-même demandé la visite. Les travaux peuvent commencer avant la fin du délai d'annulation de 14 jours si le client le demande expressément, sur papier ou support durable ; sans cette demande, il ne doit rien s'il annule (Code de la consommation, art. L221-25). L'interdiction de toute prestation pendant 7 jours, affichée par Service-Public, ne figure pas à l'article L221-10, qui ne vise que le paiement et la contrepartie ([Institut national de la consommation](https://www.inc-conso.fr/content/la-vente-hors-etablissement-ou-demarchage-domicile), fiche du 25/04/2019) ([Service-Public, fiche F23224](https://entreprendre.service-public.gouv.fr/vosdroits/F23224), vérifiée le 11/08/2026 ; [réponse ministérielle, Sénat, question n° 08930](https://www.senat.fr/questions/base/2023/qSEQ231108930.html), publiée le 11/04/2024 ; lu le 25/12/2026).
 - Contrat conclu avec un particulier en démarchage à domicile : le client peut l'annuler sans motif pendant 14 jours à compter du lendemain de la réception du bien, ou de la conclusion du contrat pour une prestation ; ce délai est prolongé de 12 mois si le vendeur ne l'a pas informé de ce droit ; s'il l'informe pendant cette prolongation, le droit expire 14 jours après la réception de l'information ([Service-Public, fiche F23224](https://entreprendre.service-public.gouv.fr/vosdroits/F23224), vérifiée le 11/08/2026, lu le 25/12/2026). Sont exclus de ce droit, notamment, le produit confectionné spécialement pour lui, sur mesure par exemple, et les travaux d'entretien ou de réparation urgents au domicile qu'il a demandés, dans la limite des pièces et travaux strictement nécessaires à la réparation ; pour la vente à distance, choisir une couleur ou une finition dans une gamme standard ne suffit pas à rendre un bien personnalisé ([fiche F10485](https://www.service-public.gouv.fr/particuliers/vosdroits/F10485), vérifiée le 01/01/2026, lu le 25/12/2026). Le sort d'un contrat qui mêle fabrication et pose n'a pas été relevé.
 - En France, rattraper un retard par des heures supplémentaires de salariés coûte, sans accord collectif fixant un autre taux (jamais moins de 10 %), 25 % de plus pour les 8 premières heures de la semaine au-delà de 35 h et 50 % pour les suivantes, cotisations patronales en plus : vérifier la convention collective ([Service-Public, fiche F2391](https://www.service-public.gouv.fr/particuliers/vosdroits/F2391), vérifiée le 11/12/2026 ; [Code du travail, art. L3121-36](https://code.travail.gouv.fr/code-du-travail/l3121-36) et [L3121-33](https://code.travail.gouv.fr/code-du-travail/l3121-33) ; lu le 25/12/2026). Ce rattrapage est borné : 10 h de travail effectif par jour, 48 h sur une même semaine et 44 h par semaine en moyenne sur 12 semaines consécutives. Un accord collectif ou l'inspection du travail peut relever les 10 h par jour (12 h au plus par accord) et la moyenne de 44 h (46 h au plus). Les 48 h ne se dépassent qu'avec l'autorisation de l'inspection du travail, pour des circonstances exceptionnelles et sans dépasser 60 h ([Service-Public, fiche F1911](https://www.service-public.gouv.fr/particuliers/vosdroits/F1911), vérifiée le 25/09/2025 ; [art. L3121-18](https://code.travail.gouv.fr/code-du-travail/l3121-18), [L3121-20](https://code.travail.gouv.fr/code-du-travail/l3121-20) et [L3121-22](https://code.travail.gouv.fr/code-du-travail/l3121-22) ; lu le 25/12/2026).
 - En France, pour la construction à forfait d'un bâtiment d'après un plan convenu avec le propriétaire (article 1793 du Code civil), les travaux supplémentaires ne se facturent en plus que s'ils ont été autorisés par écrit et leur prix convenu avant, ou acceptés de manière expresse et non équivoque une fois réalisés : le silence du client à réception du décompte ne vaut pas acceptation ([Cass. 3e civ., 8 juin 2023, n° 22-10.393](https://juricaf.org/arret/FRANCE-COURDECASSATION-20230608-2210393), publié au Bulletin, lu le 25/12/2026). Exception : si des modifications demandées par le client ou son architecte bouleversent l'économie du contrat, le marché sort du forfait et les suppléments se facturent ([Cass. 3e civ., 24 septembre 2013, n° 12-24.830](https://juricaf.org/arret/FRANCE-COURDECASSATION-20130924-1224830), lu le 25/12/2026). Les travaux imprévus mais nécessaires à la réalisation de l'ouvrage, par exemple un sol rocheux découvert en cours de chantier, restent compris dans le forfait ([Cass. 3e civ., 18 avril 2019, n° 18-18.801](https://juricaf.org/arret/FRANCE-COURDECASSATION-20190418-1818801), publié au Bulletin, lu le 25/12/2026). Pour des travaux déjà faits sur demande orale, un accord écrit sur les travaux et leur prix, obtenu avant de les facturer, sert de preuve.
@@ -286,7 +284,7 @@ Détail : [Désaccords entre approches, avec ce qui a été lu](references/desac
 
 ## Guider la recherche en ligne
 
-Seuls trois faits valent une recherche, datés, sur une page primaire (jamais un extrait de moteur ni un article qui en cite un autre) : (1) prix publics d'un sous-traitant ou d'une alternative que la personne nomme ; (2) un délai officiel daté sur le chemin critique ; (3) sans aucun historique seulement, une étude sur des projets du même type, lue en entier. Pas de « taux de dépassement moyen ». Une page non ouverte donne « non relevé en ligne ». Une règle de droit ou de réglementation qui touche la demande du client (paiement, protection du consommateur) se relève sur le texte officiel et se date ; sinon elle n'est pas traitée.
+Exemples de faits à dater sur une page primaire (jamais un extrait de moteur ni un article qui en cite un autre) : (1) prix publics d'un sous-traitant ou d'une alternative que la personne nomme ; (2) un délai officiel daté sur le chemin critique ; (3) sans aucun historique seulement, une étude sur des projets du même type, lue en entier. Pas de « taux de dépassement moyen ». Une page non ouverte donne « non relevé en ligne ». Une règle de droit ou de réglementation qui touche la demande du client (paiement, protection du consommateur) se relève sur le texte officiel et se date ; sinon elle n'est pas traitée.
 
 ## Test écrit d'avance
 
@@ -355,7 +353,7 @@ Cette fiche n'a pas de calcul à part : la méthode ci-dessus est son contenu.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Budget de départ, demandes ajoutées par le client et arbitrages restent sur la page du projet : un supplément se facture avec sa trace.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

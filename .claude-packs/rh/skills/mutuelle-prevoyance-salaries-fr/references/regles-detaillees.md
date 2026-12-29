@@ -46,7 +46,7 @@ Sources : [D911-2, version du 01/11/2019](https://www.legifrance.gouv.fr/codes/i
 | --- | --- | --- |
 | Cotisations sociales | exclusion dans la limite de 6 % PASS + 1,5 % de la rémunération, au plus 12 % PASS (santé et prévoyance) | [D242-1, version du 23/09/2022](https://www.legifrance.gouv.fr/codes/id/LEGIARTI000046317928/2026-11-29) |
 | Retraite supplémentaire (pour mémoire) | 5 % du PASS ou 5 % de la rémunération retenue dans la limite de 5 PASS, le plus élevé | même article |
-| Forfait social | 8 % sur la prévoyance, exonéré sous 11 salariés | [URSSAF](https://www.urssaf.fr/accueil/employeur/cotisations/liste-cotisations/forfait-social.html) |
+| Forfait social | 8 % sur la prévoyance, exonéré sous 11 salariés ; seuil franchi à la hausse : dû après 5 années civiles de suite à 11 ou plus | [URSSAF](https://www.urssaf.fr/accueil/employeur/cotisations/liste-cotisations/forfait-social.html) |
 | Impôt du salarié | part patronale santé imposable ; prévoyance déductible dans 5 % PASS + 2 % de la rémunération, au plus 2 % de 8 PASS | [CGI, art. 83, 1° quater](https://www.legifrance.gouv.fr/codes/id/LEGIARTI000049641925/2026-11-29) |
 
 ## 7. Contrôle, départ, changement

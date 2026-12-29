@@ -1,6 +1,6 @@
 # Questions à poser
 
-Une question n'est posée que si la réponse change le résultat, jamais en tête de réponse, une seule d'abord.
+Les prestations qui font l'essentiel du chiffre d'affaires orientent les mots-clés et les codes de recherche. La zone desservie permet d'écarter les marchés hors de portée.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

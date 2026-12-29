@@ -1,12 +1,10 @@
 # Méthode : changer d'angle
 
-Note de lecture : ces pages servent à l'assistant, pas au client. Dans la réponse, ne nommer aucun auteur ni aucune date de billet ou de lecture, sauf un désaccord qui change la décision du dirigeant ou une demande explicite.
-
 Une méthode proposée, jamais imposée, pour quand les idées sont convenues ou quand toute la catégorie dit la même chose. Elle assemble des techniques d'Edward de Bono et le regard de Rory Sutherland, puis vérifie l'idée avec le critère d'attribution de la marque de Jenni Romaniuk.
 
 ## 1. Écrire ce que tout le monde dit
 
-Demander à la personne de lister en cinq lignes ce que font et disent les acteurs de la catégorie, elle comprise. C'est le « chemin habituel » : de Bono explique que le cerveau suit des chemins appris ; pour trouver une idée nouvelle, il faut en sortir.
+Comparer les messages et les pratiques des acteurs de la catégorie, y compris ceux de l'entreprise. C'est le « chemin habituel » : de Bono explique que le cerveau suit des chemins appris ; pour trouver une idée nouvelle, il faut en sortir.
 
 ## 2. Provoquer (de Bono)
 

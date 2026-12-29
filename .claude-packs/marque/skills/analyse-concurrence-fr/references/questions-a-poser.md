@@ -1,6 +1,6 @@
-# Questions à poser (une seule d'abord)
+# Questions à poser
 
-Règle : donner d'abord la réponse complète du métier, puis le calcul avec ce que la personne a donné (la formule et la donnée à sortir quand un chiffre manque, jamais un chiffre inventé), puis poser **en fin de réponse** la question dont la réponse change le résultat. Une seule d'abord. Le fait décisif le plus fréquent : parmi les derniers refus ou clients perdus, combien citent le prix, et chez qui sont-ils allés.
+Un chiffre manquant laisse la formule et la donnée à rechercher, jamais un chiffre inventé. Pour savoir si le prix explique les affaires perdues, deux faits comptent : combien de clients l'ont cité et quelle solution ils ont choisie.
 La question décisive de l'outil (`question_decisive`) est, dans cet ordre : les alternatives si elles manquent, l'origine des chiffres si une publicité comparative est prévue, le prix de l'offre, les notes manquantes, les critères, puis le statu quo.
 
 | Fait absent | Question | Hypothèse retenue en attendant | Ce que la réponse change |

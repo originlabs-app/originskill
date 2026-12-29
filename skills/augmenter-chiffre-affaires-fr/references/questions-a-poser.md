@@ -1,6 +1,6 @@
 # Questions à poser
 
-Une question n'est posée que si la réponse change le résultat, jamais en tête de réponse, une seule d'abord (la question décisive du calcul).
+Nombre de clients, panier et fréquence d'achat doivent porter sur la même période. La question du calcul indique ce qui manque pour chiffrer le levier envisagé.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

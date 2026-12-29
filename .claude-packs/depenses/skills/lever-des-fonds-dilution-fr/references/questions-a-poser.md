@@ -1,6 +1,6 @@
 # Questions à poser
 
-Une question n'est posée que si la réponse change le résultat, jamais en tête de réponse, une seule d'abord.
+Le nombre d'actions détenues aujourd'hui et les bons en cours déterminent la répartition à partir de laquelle mesurer la dilution.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

@@ -1,6 +1,6 @@
-# Questions à poser (une seule d'abord)
+# Questions à poser
 
-Règle : donner le calcul avec l'hypothèse retenue, puis poser **en fin de réponse** la question dont la réponse change le résultat. Une seule d'abord ; ne jamais refuser de calculer faute d'un fait.
+Le total de l'an dernier peut changer le pays qui taxe dès la première vente. Si ce total manque, distinguer le calcul sous hypothèse du cas où le seuil était déjà dépassé.
 La question décisive de l'outil (`question_decisive`) est, dans cet ordre : les ventes, le total de l'an dernier, la date des ventes, le taux réduit à choisir, une déclaration échue à vérifier, puis le type de client.
 
 | Fait absent | Question | Hypothèse retenue en attendant | Ce que la réponse change |

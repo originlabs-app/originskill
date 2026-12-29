@@ -4,7 +4,7 @@ description: "Obligations RH qui reviennent chaque année. Méthode professionne
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/11/2026 et le 28/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Avant de lire ce qui suit
 
@@ -60,6 +60,8 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Formation santé-sécurité interne : l'employeur la déclare au passeport de prévention, ouvert depuis le 16/03/2026.
 - Passeport de prévention : catégories 1 et 2 seulement jusqu'au 31/12/2026, les quatre à partir du 01/01/2027.
 - Délai de déclaration au passeport : 9 mois après la fin du trimestre, puis 6 mois à partir de 2027.
+- Cariste soumis à autorisation de conduite : depuis le 01/10/2025, attestation médicale de 5 ans, suivi renforcé si autre risque (R4323-56).
+- Électricien près de pièces nues sous tension : même attestation (R4544-10).
 
 ## Les pièges
 
@@ -86,7 +88,8 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Accord de branche ou d'entreprise garantissant une évolution du salaire au moins aussi favorable pendant et après le congé : il remplace ce rattrapage.
 - Rattrapage de maternité oublié : contravention de 5e classe (R1227-5).
 - Registre du personnel défaillant : jusqu'à 750 EUR par salarié concerné pour une personne physique (R1227-7).
-- 50 salariés et plus : l'index d'égalité se publie avant le 1er mars.
+- 50 salariés et plus : l'index d'égalité se publie au plus tard le 1er mars.
+- Seuil de 50 salariés tout juste atteint : trois ans pour publier cet index (D1142-8).
 - Document unique mis à jour : chaque mise à jour est à transmettre au service de santé au travail.
 - Anciennes versions du document unique : elles se gardent 40 ans (R4121-4).
 - Visite médicale du travail : elle est payée et a lieu sur le temps de travail.
@@ -95,6 +98,8 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Retour de congé : l'entretien peut se tenir avant la reprise si le salarié le demande.
 - Moins de 300 salariés : l'OPCO offre un conseil de proximité à l'employeur.
 - Moins de 300 salariés : le conseil en évolution professionnelle est gratuit pour le salarié.
+- Chaleur intense, même en atelier : risque à évaluer à tout effectif (R4463-2).
+- Arrêt de plus de 30 jours : l'employeur informe le salarié qu'il peut demander pré-reprise et rendez-vous de liaison.
 
 ---
 
@@ -186,11 +191,66 @@ Les visites se font sur le temps de travail, rémunérées, frais de transport p
 - **Affichage** : un avis indique comment le salarié peut le consulter, au même endroit que le règlement intérieur s'il existe.
 - **Dès 50 salariés** : le résultat de l'évaluation produit un programme annuel de prévention ; en dessous, une liste d'actions.
 
-### Affichages obligatoires (S22)
+### Affichages et informations obligatoires (S22, S37)
 
-À tout effectif, par affichage : inspecteur du travail compétent (nom, adresse, téléphone), médecin du travail, numéro de lutte contre les discriminations 09 69 39 00 00, secours d'urgence, horaires collectifs, interdiction de fumer et de vapoter, accès au document unique. Par tout moyen (affichage ou intranet) : convention collective applicable, textes sur l'égalité de rémunération, harcèlement moral et sexuel, discrimination, congés payés (période 2 mois avant, ordre des départs 1 mois avant). À partir de 11 salariés : référent harcèlement sexuel du CSE, liste des membres du CSE. À partir de 50 salariés : résultats de l'index d'égalité. La liste complète par effectif : [Document unique, affichages, registres, sanctions](references/duerp-affichages-registres.md).
+Obligations communes à la plupart des entreprises : chaque article cité a été lu le 27/12/2026 (version en vigueur le 02/01/2027) et rapproché de la page [Service-Public F23106](https://entreprendre.service-public.gouv.fr/vosdroits/F23106) vérifiée le 08/07/2026. Non couverts ici, à vérifier à part : les affichages propres à la convention collective, à un secteur, à un risque du poste (produits chimiques, amiante, bruit) ou à une autorisation particulière de l'inspection du travail. « Par tout moyen » : affiche, intranet, courriel ou remise, à condition de pouvoir le prouver.
 
-Consigne incendie affichée de façon très apparente dans les établissements où plus de 50 personnes peuvent se trouver habituellement réunies ou occupées, ou qui manipulent les matières inflammables visées à l'article R4227-22, quel que soit l'effectif. Ailleurs, établir des instructions d'évacuation. Le 01/01/2027, seul le renvoi sur l'évacuation change, et seulement pour les constructions et rénovations de bâtiments professionnels visées par le décret n° 2025-1100 ([R4227-34](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018532067), [R4227-37 avant](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000024769379) et [à partir du 01/01/2027](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000052645197), lus le 26/12/2026).
+**À afficher sur le lieu de travail, dès le premier salarié :**
+
+- Médecin du travail ou service de santé au travail, secours d'urgence, inspection du travail : adresse et téléphone, avec le nom de l'inspecteur ([D4711-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018527636)).
+- Horaire collectif, daté et signé : début et fin du travail, heures et durée des repos ([L3171-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033021067), [D3171-2](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018533984)). Il ne vise que les salariés qui suivent le même horaire.
+- Changement de l'horaire collectif : affiché avant de s'appliquer ([D3171-3](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018533982)).
+- Temps de travail réparti sur plus d'une semaine : sa répartition, sur la même affiche ([L3171-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033021067)).
+- Équipes successives, relais ou roulement : noms de chaque équipe, intérimaires compris, sur un tableau affiché ou dans un registre à jour ([D3171-7](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043128634)).
+- Document unique : avis qui dit où et comment le consulter ([R4121-4](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045386451)).
+- Interdiction de fumer : signalisation apparente ([R3512-7 du Code de la santé publique](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033045289)).
+- Interdiction de vapoter : signalisation apparente dans les bâtiments où des postes de travail sont fermés, couverts et à usage collectif, hors locaux qui accueillent du public ([R3513-3](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000034500935) et [R3513-2](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000034500939) du même code).
+- Service téléphonique contre les discriminations, 09 69 39 00 00 : F23106 (article non retrouvé).
+- Premiers soins en cas d'accident électrique : F23106 (article non retrouvé).
+
+**À communiquer par tout moyen, dès le premier salarié :**
+
+- Convention et accords collectifs : avis avec leur intitulé, le lieu et les conditions de consultation ([R2262-3](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033292505)).
+- Égalité de rémunération : texte des articles L3221-1 à L3221-7 et de leurs règles d'application, aussi pour les candidats ([R3221-2](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033292519)).
+- Harcèlement moral : texte de l'article 222-33-2 du Code pénal ([L1152-4](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029144897)).
+- Harcèlement sexuel : texte de l'article 222-33 du Code pénal, actions civiles et pénales possibles, y compris là où se fait l'embauche ([L1153-5](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037389712)).
+- Contacts contre le harcèlement sexuel : médecin du travail, inspection du travail et nom de l'inspecteur, Défenseur des droits, plus le référent du CSE s'il existe ([D1151-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038025995)).
+- Discriminations : texte des articles 225-1 à 225-4 du Code pénal, y compris là où se fait l'embauche ([L1142-6](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029144893)).
+- Période des congés payés : au moins deux mois avant son ouverture ([D3141-5](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033515945)).
+- Ordre des départs en congé : à chaque salarié, un mois avant son départ ([D3141-6](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033515942)).
+- Caisse de congés payés (bâtiment, travaux publics, spectacle) : nom et adresse ([D3141-28](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033292570)).
+- Repos hebdomadaire donné un autre jour que le dimanche : jours et heures, après avoir prévenu l'inspection du travail ([R3172-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033292511)).
+- Repos hebdomadaire suspendu pour des travaux urgents : F23106 (article non relu).
+- Syndicats représentatifs de la branche : chaque année, dire que leurs adresses sont sur le site du ministère du Travail ([L2141-7-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036773159)).
+
+**En plus à partir de 11 salariés**, effectif atteint pendant douze mois consécutifs pour le CSE ([L2311-2](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035609353)) :
+
+- Élections du CSE : information tous les quatre ans, datée, avec la date du premier tour, 90 jours au plus après cette information ([L2314-4](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035651165)).
+- Aucun élu : procès-verbal de carence porté à la connaissance des salariés, à une date prouvable ([L2314-9](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035651143)).
+- CSE en place : liste nominative de ses membres, affichée dans les locaux de travail, avec l'emplacement de travail habituel de chacun et, le cas échéant, sa participation aux commissions du comité ([R2314-22](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000040341167)).
+- CSE en place : emplacements d'affichage pour ses communications ([L2315-15](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035621173)).
+
+**En plus à partir de 50 salariés :**
+
+- Règlement intérieur : par tout moyen, aussi là où se fait l'embauche ([R1321-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033292501)). Il devient obligatoire douze mois après que l'effectif a atteint 50 salariés pendant douze mois consécutifs ([L1311-2](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038610176), qui renvoie à [L2312-2](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035650754)).
+- Index d'égalité : note et résultats publiés sur le site de l'entreprise au plus tard le 1er mars ; sans site, par tout moyen ([D1142-4](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045250060)).
+- Entreprise qui vient d'atteindre 50 salariés : trois ans pour publier l'index et appliquer les deux lignes suivantes ([D1142-8](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045250066)).
+- Index sous 75 points : mesures de correction, par tout moyen dans tous les cas et, si l'entreprise a un site, sur la même page que l'index, dès le dépôt de l'accord ou de la décision et jusqu'à 75 points ([D1142-6](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045250040)).
+- Index sous 85 points : objectifs de progression, publiés sur la même page du site dès le dépôt de l'accord ou de la décision et jusqu'à 85 points ; sans site, par tout moyen ([D1142-6-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045247841)).
+
+**À partir de 250 salariés :** le référent harcèlement sexuel de l'entreprise s'ajoute aux contacts à communiquer ([L1153-5-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037380160), [D1151-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038025995)).
+
+**Selon la situation, quel que soit l'effectif :**
+
+- Section syndicale : panneaux d'affichage, selon un accord avec l'employeur ([L2142-3](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035652705)).
+- Accord de participation : le moyen prévu par l'accord, sinon par affichage ([D3323-12](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018533308)).
+- Rupture conventionnelle collective : décision de validation, ou, si l'administration n'a pas répondu, copie de la demande et de son accusé de réception ; dans les deux cas, voies et délais de recours ; par affichage sur les lieux de travail ou tout autre moyen donnant date certaine ([L1237-19-4](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036762156)).
+- Plan de sauvegarde de l'emploi : décision de validation ou d'homologation, ou, si l'administration n'a pas répondu, copie de la demande et de son accusé de réception ; dans les deux cas, voies et délais de recours ; par affichage sur les lieux de travail ou tout autre moyen donnant date certaine ([L1233-57-4](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035652911)).
+- Plan de sauvegarde de l'emploi sans CSE : le plan lui-même, par tout moyen, sur les lieux de travail ([L1233-49](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035653228)).
+- Entreprise de travail temporaire seulement, par tout moyen, dans chaque établissement : informations nominatives des relevés de mission transmises à France Travail et au directeur régional chargé du travail (DREETS), et droits d'accès et de rectification des intérimaires auprès des deux ([R1251-9](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049816275)).
+- Chantier avec permis de construire : nom ou raison sociale et adresse de l'entreprise sur un panneau lisible de la rue ([R8221-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047666451)).
+
+**Incendie.** Consigne incendie affichée de façon très apparente dans les établissements où plus de 50 personnes peuvent se trouver habituellement réunies ou occupées, ou qui manipulent les matières inflammables visées à l'article R4227-22, quel que soit l'effectif. Elle dit notamment qui manie le matériel de secours et qui dirige l'évacuation ([R4227-38](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000024769384), lu le 27/12/2026). Ailleurs, établir des instructions d'évacuation. Le 01/01/2027, seul le renvoi sur l'évacuation change, et seulement pour les constructions et rénovations de bâtiments professionnels visées par le décret n° 2025-1100 ([R4227-34](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018532067), [R4227-37 avant](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000024769379) et [à partir du 01/01/2027](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000052645197), lus le 26/12/2026).
 
 ### Registres (S23, S24)
 
@@ -202,6 +262,12 @@ Registre unique du personnel dans tout établissement qui emploie des salariés 
 - Retour de congé maternité, poste : à la fin du congé, la salariée retrouve son précédent emploi ou un emploi similaire, avec une rémunération au moins équivalente ([L1225-25](https://code.travail.gouv.fr/code-du-travail/l1225-25) ; [Service-Public F2265](https://www.service-public.gouv.fr/particuliers/vosdroits/F2265), vérifiée le 01/12/2026, qui ajoute que l'employeur s'expose à des dommages et intérêts devant le conseil de prud'hommes). Manquement : contravention de 5e classe ([R1227-5](https://code.travail.gouv.fr/code-du-travail/r1227-5), qui vise L1225-1 à L1225-28). Lu le 25/12/2026.
 - Allaitement après la reprise : pendant un an à compter de la naissance, la salariée qui allaite dispose d'une heure par jour sur ses heures de travail ([L1225-30](https://code.travail.gouv.fr/code-du-travail/l1225-30)). Cette heure se prend en deux périodes de 30 minutes, matin et après-midi, placées d'un commun accord ou, à défaut, au milieu de chaque demi-journée ([R1225-5](https://code.travail.gouv.fr/code-du-travail/r1225-5)), et ramenées à 20 minutes si l'employeur met à disposition un local dédié à l'allaitement dans les locaux de travail ou à proximité ([R1225-6](https://code.travail.gouv.fr/code-du-travail/r1225-6)). Ce temps n'est pas rémunéré, sauf disposition conventionnelle plus favorable ([Service-Public F1769](https://www.service-public.gouv.fr/particuliers/vosdroits/F1769), vérifiée le 11/08/2025) ; manquement : contravention de 5e classe, autant de fois qu'il y a de salariées concernées ([R1227-6](https://code.travail.gouv.fr/code-du-travail/r1227-6)). Lu le 25/12/2026.
 - Aménagements proposés par le médecin du travail (à la visite de reprise ou à toute autre visite) : le médecin peut proposer par écrit, après échange avec le salarié et l'employeur, des mesures individuelles d'aménagement, d'adaptation ou de transformation du poste ou du temps de travail ([L4624-3](https://code.travail.gouv.fr/code-du-travail/l4624-3)). L'employeur est tenu de prendre en considération cet avis et ces indications ou propositions ; s'il refuse, il fait connaître par écrit au travailleur et au médecin du travail les motifs qui s'opposent à ce qu'il y soit donné suite ([L4624-6](https://code.travail.gouv.fr/code-du-travail/l4624-6)). Ce refus écrit ne conteste pas l'avis. Pour contester les éléments médicaux de l'avis ou des propositions, l'employeur saisit le conseil de prud'hommes dans les 15 jours de leur notification ([L4624-7](https://code.travail.gouv.fr/code-du-travail/l4624-7), [R4624-45](https://code.travail.gouv.fr/code-du-travail/r4624-45)). Lu le 25/12/2026.
+
+## À connaître aussi (lu à la source le 28/12/2026)
+
+- Conduite d'engin et électricité : depuis le 01/10/2025, l'autorisation de conduite et l'habilitation électrique n'ouvrent plus à elles seules le suivi individuel renforcé. Leur validité dépend d'une attestation d'absence de contre-indication médicale, valable 5 ans, délivrée par le médecin du travail après un examen qu'il fait lui-même. L'employeur en garde une copie. Pour l'électricité, elle vise les travaux sous tension et les opérations au voisinage de pièces nues sous tension. Un avis d'aptitude délivré avant cette date au titre de l'ancien suivi en tient lieu 5 ans à partir de sa délivrance. Un autre risque du poste (amiante, plomb, échafaudage) maintient le suivi renforcé ([R4323-56](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051500371) ; [R4544-10](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051500368) ; [décret n° 2025-355](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000051491350), articles 1 à 3 ; [INRS, QR 191](https://www.inrs.fr/dam/inrs/CataloguePapier/DMT/TI-QR-191.pdf)).
+- Chaleur intense : l'employeur évalue le risque, en intérieur comme en extérieur, sans seuil d'effectif ([R4463-2](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051676927)). Si un risque ressort, il définit les mesures : horaires, périodes de repos, aménagement des postes, eau potable fraîche, équipements, information et formation ([R4463-3](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051676931)). Il fixe aussi comment signaler un malaise et porter secours, et communique ces modalités aux salariés et au service de prévention et de santé au travail ([R4463-6](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051676937)).
+- Arrêt de plus de 30 jours : l'employeur informe le salarié qu'il peut demander une visite de pré-reprise ([L4624-2-4](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043891306)) et un rendez-vous de liaison, auquel le service de prévention et de santé au travail est associé ([L1226-1-3](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043891119), [D1226-8-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045368382)). Le refus du salarié de venir à ce rendez-vous est sans conséquence pour lui.
 
 ## Pièges fréquents
 
@@ -297,7 +363,7 @@ Cette fiche n'a pas de calcul à part : la méthode ci-dessus est son contenu.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Avec l'effectif et la date d'embauche de chacun, vous retrouvez à qui proposer un entretien cette année.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

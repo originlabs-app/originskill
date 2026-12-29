@@ -4,7 +4,7 @@ description: "Utiliser les réseaux sociaux sans y passer sa vie. Méthode profe
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Le compte gratuit rend un calendrier de publications daté et dit s'il tient dans vos heures. Avec vos résultats, il compare ce que rapporte chaque réseau.
 
 # Avant de lire ce qui suit
 
@@ -322,7 +322,7 @@ Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de ca
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Les heures que vous pouvez y passer, votre offre et votre clientèle sont retenues : le mois suivant, il reste à choisir les sujets.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

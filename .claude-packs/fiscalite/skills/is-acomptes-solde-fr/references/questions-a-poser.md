@@ -1,6 +1,6 @@
-# Questions à poser (une seule d'abord)
+# Questions à poser
 
-Règle : donner le calcul avec l'hypothèse retenue, puis poser **en fin de réponse** la question dont la réponse change le résultat. Une seule d'abord ; ne jamais refuser de calculer faute d'un fait.
+Si l'impôt du dernier exercice manque, celui de l'avant-dernier peut permettre un calcul provisoire du premier acompte. L'hypothèse retenue doit rester identifiable.
 La question décisive du calcul (`question_decisive`) est, dans cet ordre : la date de début d'activité ou de première clôture si elle bloque les dates, l'impôt du dernier exercice, les conditions du taux réduit, les déficits reportables, les acomptes déjà versés.
 
 | Fait absent | Question | Hypothèse retenue en attendant | Ce que la réponse change |

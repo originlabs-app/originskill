@@ -24,7 +24,7 @@ Barème d'un 4 CV : (10 000 × 0,340) + 1 330 = 4 730 €. Majoration de 20 % po
 
 Salarié en déplacement professionnel, contraint de manger au restaurant : limite de 21,40 €. Sans justificatif : 21,40 € exonérés, 3,60 € requalifiés. Avec le ticket : 25 € exonérés (la dépense réelle), rien de requalifié.
 Président de SAS ou de SASU, au titre de son mandat : 0 € exonéré sans justificatif, 25 € avec le ticket.
-TVA contenue à 10 % : 25 × 10 / 110 = 2,27 € ; récupérable seulement avec un ticket ou une facture au nom de l'entreprise.
+TVA contenue à 10 % : 25 × 10 / 110 = 2,27 € ; récupérable seulement avec une facture ou une note au nom de l'entreprise, pas avec le seul ticket de carte bancaire.
 
 ## 4. Une nuit à Paris, 120 €, au 5e mois du séjour
 

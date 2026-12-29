@@ -4,7 +4,7 @@ description: "Prévoir ma trésorerie sur 12 mois. Méthode professionnelle, ave
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 29/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Mois par mois, le compte gratuit calcule votre solde, TVA et cotisations déduites, et montre le premier mois où le compte passerait sous zéro.
 
 # Avant de lire ce qui suit
 
@@ -261,7 +261,7 @@ Détail des pages, dates et limites : [Pratiques de plan de trésorerie et désa
 
 La première convient au démarrage et à toute décision (embauche, achat, prêt) ; la seconde, à l'entreprise en route. La personne peut
 ignorer les méthodes, en changer, sauter une étape ou revenir en arrière. Exemples chiffrés : [Quatre plans calculés](references/exemples-calcules.md). Questions à poser :
-[Questions à poser (une seule d'abord)](references/questions-a-poser.md). Vocabulaire : [Glossaire](references/glossaire.md).
+[Questions à poser](references/questions-a-poser.md). Vocabulaire : [Glossaire](references/glossaire.md).
 
 ## Contrat de réponse (3 règles fixes)
 
@@ -355,7 +355,7 @@ professionnel, dans l'avis de l'Urssaf ou dans le contrat, ou se voit avec un pr
 - [Méthode : le plan en cinq temps](references/methode-plan-en-cinq-temps.md)
 - [Méthode : le suivi mensuel avec recalage](references/methode-suivi-mensuel.md)
 - [Pratiques de plan de trésorerie et désaccords](references/pratiques-et-desaccords.md)
-- [Questions à poser (une seule d'abord)](references/questions-a-poser.md)
+- [Questions à poser](references/questions-a-poser.md)
 
 ## Aller plus loin avec OriginSkill
 
@@ -365,12 +365,12 @@ Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous
 
 Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de calcul et les données officielles en accès libre, dans un quota mensuel. Les lectures supplémentaires (texte officiel d'un article de loi ou d'une convention collective, comptes et dirigeants déposés au registre, disponibilité d'un nom de société) sont réservées aux offres payantes, selon disponibilité des sources. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
-- **Connaître le taux de change officiel de la Banque centrale européenne** (outil `originskill_taux_change_bce`) : Donne le taux de change officiel d'une devise contre l'euro (dernier taux publié ou celui d'un jour passé) et convertit un montant.
 - **Établir un plan de trésorerie mois par mois** (outil `originskill_tresorerie_plan`) : À partir du solde de départ, des ventes, des charges, des cotisations et des emprunts, rend pour chaque mois les encaissements, les décaissements, le solde et le premier mois négatif.
+- **Connaître le taux de change officiel de la Banque centrale européenne** (outil `originskill_taux_change_bce`) : Donne le taux de change officiel d'une devise contre l'euro (dernier taux publié ou celui d'un jour passé) et convertit un montant.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Régime de TVA et acomptes d'impôt déjà payés sont conservés : pour refaire le plan, partez du dernier solde de la banque.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

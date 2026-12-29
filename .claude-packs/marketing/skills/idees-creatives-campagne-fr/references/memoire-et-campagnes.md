@@ -9,7 +9,7 @@ Avec l'outil de lecture de la mémoire, couche « tout » (faits validés, pages
 - **Pages** qui racontent la marque (ton, valeurs, actifs distinctifs : couleurs, nom, slogan, personnage), les campagnes passées (idée, canal, dates, budget, résultat) et ce qui en a été retenu.
 - **Dépôts de sources** : comptes rendus de séances d'idées, résultats chiffrés, échanges avec des clients.
 
-Dire « d'après votre mémoire » et la date. Ne rien redemander de ce qui s'y trouve. Si une couche est vide, ne pas l'annoncer : poser la question qui la remplit, sauf si la personne demande ce que l'assistant sait ou retient d'elle. Si la lecture dit que d'autres couches existent, les lire avant de conclure.
+Dire « d'après votre mémoire » et la date. Ne rien redemander de ce qui s'y trouve. Une rubrique vide ne justifie une question que si le fait manquant change la campagne. Si la personne demande ce que l'assistant sait ou retient d'elle, préciser ce qui a été lu. Si la lecture dit que d'autres couches existent, les lire avant de conclure.
 
 ## Ce que l'assistant en fait
 

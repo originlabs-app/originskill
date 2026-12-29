@@ -4,7 +4,7 @@ description: "Trouver les appels d'offres qui me correspondent. Méthode profess
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 29/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Par mots-clés et par département, le compte gratuit lit les avis de marchés parus au bulletin officiel, classés par date limite de réponse.
 
 # Avant de lire ce qui suit
 
@@ -301,7 +301,7 @@ Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de ca
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). La page d'une mairie ou d'un acheteur garde ce qu'il a déjà attribué, à qui et quand : de quoi guetter la prochaine consultation.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

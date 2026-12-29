@@ -4,7 +4,7 @@ description: "Gérer l'arrêt maladie d'un salarié. Méthode professionnelle fr
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 29/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 29/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Combien verse la Sécurité sociale, combien vous devez ajouter et quel jour ce complément baisse : le compte gratuit le calcule avec le salaire, l'ancienneté et les dates.
 
 # Avant de lire ce qui suit
 
@@ -27,16 +27,15 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 
 - Moins d'un an d'ancienneté au premier jour de l'arrêt, hors Alsace-Moselle : aucun complément légal.
 - Alsace-Moselle, absence involontaire d'une durée « relativement sans importance » : salaire maintenu sans ancienneté ni carence, indemnités de la caisse déduites (L1226-23).
-- Alsace-Moselle, vendeur ou commercial d'un commerçant, accident non fautif : salaire dû six semaines au plus, sans déduire assurance ni mutuelle.
 - Un an d'ancienneté ou plus au premier jour de l'arrêt : 90 % du brut pendant 30 jours, puis deux tiers pendant 30 jours, indemnités de la caisse comprises (D1226-8).
 - Maladie ou accident de trajet : le complément ne commence qu'au huitième jour (D1226-3).
 - Accident du travail ou maladie professionnelle : le complément est dû sans carence.
 - Arrêt commencé le jour de l'accident du travail : l'employeur paie ce jour en entier, donc dix jours d'arrêt donnent neuf indemnités.
 - Six ans d'ancienneté ou plus : chaque palier gagne 10 jours par tranche de cinq ans, soit 40 jours à six ans, 60 à seize ans, 90 au maximum.
 - Complément déjà versé sur douze mois : ces jours se retranchent des paliers ; à six ans d'ancienneté, 40 jours versés ne laissent que les deux tiers.
+- Arrêt non pris en charge par la Sécurité sociale : pas de complément légal (L1226-1).
 - Caisse qui cesse de payer : le complément peut rester dû, car il ne dépend pas du versement effectif des indemnités.
 - Avant d'arrêter le complément : vérifier les jours de palier restants, la convention collective et la prévoyance.
-- Salarié sans régime de Sécurité sociale ouvrant droit aux indemnités journalières : aucun complément légal (L1226-1).
 - Reprise entre deux arrêts maladie, même d'un seul jour : les sept jours de carence employeur recommencent.
 - Prolongation sans aucune reprise : un seul arrêt, sans nouvelle carence.
 - Prolongation après une reprise de 48 heures au plus : la caisse ne réapplique pas ses trois jours de carence.
@@ -58,9 +57,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Arrêt maladie commencé de juillet à décembre 2026 : salaire retenu plafonné à 2 613,82 € par mois.
 - Arrêt maladie commencé de juillet à décembre 2026 : indemnité de 42,97 € par jour au plus, contre 41,95 € en juin.
 - Arrêt maladie commencé à partir du 1er janvier 2027 : salaire retenu plafonné à 2 656,29 € par mois, sauf nouvelle hausse du Smic.
-- Smic horaire : 12,51 € depuis le 1er décembre 2026, au lieu de 12,31 €.
 - Accident du travail du 1er novembre au 31 décembre 2026 : indemnité plafonnée à 65,17 € par jour pendant 28 jours, puis 86,90 €.
-- Accident du travail avant le 1er novembre 2026 : plafonds de 240,49 € puis 320,66 € par jour.
 - Accident du travail en 2027 : plafonds de 66,31 € puis 88,41 € par jour, calcul d'après le texte, barème de la caisse non relu.
 - Accident du travail ou maladie professionnelle survenus dès le 1er janvier 2027 : indemnités limitées à quatre ans.
 - Arrêt délivré depuis le 15 juin 2026 : pas de visite de reprise si une préreprise, dans les 30 jours avant le retour, juge tout aménagement inutile (R4624-31).
@@ -73,7 +70,6 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Arrêt commencé en décembre 2026 : le Smic retenu est celui du dernier jour du mois précédent, soit 12,31 €.
 - Calcul du complément : sur le brut que le salarié aurait perçu, sans diviseur fixé par le texte.
 - Diviseur 91,25 : il ne vaut que pour l'indemnité de la caisse.
-- Maintien en jours ouvrés, indemnités en jours calendaires : montant faux.
 - Mois de 30 jours : maintien et indemnités se comptent en jours calendaires.
 - Complément calculé en net : erreur, il vaut 90 % ou deux tiers du brut moins l'indemnité brute de la caisse, avant CSG et CRDS.
 - Accident de trajet : la caisse l'indemnise comme un accident du travail.
@@ -90,12 +86,15 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Accident du travail connu de l'employeur : déclaration dans les 48 heures, hors dimanches et jours fériés, par un moyen donnant date certaine.
 - Arrêt non justifié sous 48 heures : le complément légal n'est pas dû.
 - Visite de reprise : l'employeur saisit le service de santé au travail dès qu'il connaît la fin de l'arrêt.
-- Visite de reprise : au plus tard huit jours après la reprise.
 - Employeur qui maintient tout le salaire : subrogation de plein droit, sans accord du salarié.
 - Maintien partiel prévu par le contrat ou la convention collective : subrogation de plein droit aussi, si le salaire est versé sans déduire les indemnités et atteint au moins leur montant sur la même période (R323-11).
 - Maladie hors ALD : 360 indemnités au plus sur trois ans (L323-1).
 - Accident causé par un tiers : seul l'employeur peut réclamer au responsable ou à son assureur les charges patronales du salaire maintenu (loi du 5 juillet 1985, art. 32).
 - Arrêt initial en DSN : dernier jour travaillé = veille de l'arrêt, même un dimanche, ou le jour même s'il a été travaillé en partie.
+- Congés acquis pendant l'arrêt : 2 jours ouvrables par mois, 24 au plus par an ; accident du travail ou maladie professionnelle, 2,5 jours par mois (L3141-5-1).
+- Dans le mois de la reprise : écrire au salarié ses jours et leur date limite, avec preuve de réception ; le report de quinze mois commence en principe à cette réception (L3141-19-1, L3141-19-3).
+- Contrat suspendu depuis un an ou plus à la clôture de la période de référence : le report des congés acquis pendant l'arrêt commence à cette clôture (L3141-19-2).
+- Reprise après cet arrêt long : le report non expiré est suspendu jusqu'à ce que le salarié reçoive cette information (L3141-19-2).
 
 ---
 
@@ -174,7 +173,7 @@ Une convention collective ou un accord prévoit souvent mieux que le minimum lé
 
 **Accident du travail et maladie professionnelle** (Service-Public, fiche « Accident du travail : indemnités journalières pendant l'arrêt de travail », vérifiée le 01/11/2026, relue le 23/12/2026). L'outil chiffre la part de la caisse et le complément. Il lui faut savoir si l'arrêt commence le jour même de l'accident (`arret_commence_le_jour_de_l_accident`) : sans cette réponse, il donne les deux totaux et pose la question. Pour un accident de trajet, il ne chiffre pas la part de la caisse : la calculer à la main, c'est une estimation.
 
-- *Caisse.* Aucune carence ; le jour de l'accident est payé en entier par l'employeur, les indemnités courent dès le lendemain ([CSS L433-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053283560), lu le 23/12/2026). Dix jours d'arrêt à partir du jour de l'accident donnent neuf indemnités, pas dix. Salaire journalier de référence = salaire brut du mois précédent / 30,42. Indemnité : 60 % de ce salaire pendant 28 jours, 80 % ensuite ([CSS R433-3](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006750310), lu le 23/12/2026), sans dépasser le gain journalier net (salaire journalier moins 21 %), puis CSG et CRDS déduites. Trois plafonds selon la date de l'accident (décret n° 2026-909 du 30 septembre 2026). En 2027 : salaire journalier plafonné à 110,51 €, indemnité plafonnée à 66,31 € puis 88,41 € (calculé d'après le texte, 0,226 % du plafond annuel de 48 900 € ; barème 2027 de l'Assurance maladie pas encore relu). Du 1er novembre au 31 décembre 2026 : 108,62 €, puis 65,17 € et 86,90 €. Avant le 1er novembre 2026 : 400,82 €, puis 240,49 € et 320,66 €. Un salaire d'environ 2 000 € brut n'atteint aucun de ces plafonds. Pour un accident ou une maladie survenu à compter du 1er janvier 2027, versement limité à quatre ans, comptés de date à date : pour un arrêt commencé le 11 janvier 2027, le dernier jour indemnisé est le 10 janvier 2031 ; ce délai ne repart qu'après au moins un an de reprise du travail (D433-9, décret n° 2026-501 du 12 juin 2026).
+- *Caisse.* Aucune carence ; le jour de l'accident est payé en entier par l'employeur, les indemnités courent dès le lendemain ([CSS L433-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053283560), lu le 23/12/2026). Dix jours d'arrêt à partir du jour de l'accident donnent neuf indemnités, pas dix. Salaire journalier de référence = salaire brut du mois précédent / 30,42 : l'outil prend la dernière des trois paies données, sinon le salaire mensuel (c'est alors une estimation), qui sert toujours au complément. Salarié embauché depuis moins d'un mois : son salaire mensuel compte comme s'il avait travaillé tout le mois ([CSS R433-6](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006750318), lu le 27/12/2026). Autre mois incomplet : faire confirmer par la caisse le salaire retenu, sans chiffrer sur la paie partielle. Indemnité : 60 % de ce salaire pendant 28 jours, 80 % ensuite ([CSS R433-3](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006750310), lu le 23/12/2026), sans dépasser le gain journalier net (salaire journalier moins 21 %), puis CSG et CRDS déduites. Trois plafonds selon la date de l'accident (décret n° 2026-909 du 30 septembre 2026). En 2027 : salaire journalier plafonné à 110,51 €, indemnité plafonnée à 66,31 € puis 88,41 € (calculé d'après le texte, 0,226 % du plafond annuel de 48 900 € ; barème 2027 de l'Assurance maladie pas encore relu). Du 1er novembre au 31 décembre 2026 : 108,62 €, puis 65,17 € et 86,90 €. Avant le 1er novembre 2026 : 400,82 €, puis 240,49 € et 320,66 €. Un salaire d'environ 2 000 € brut n'atteint aucun de ces plafonds. Pour un accident ou une maladie survenu à compter du 1er janvier 2027, versement limité à quatre ans, comptés de date à date : pour un arrêt commencé le 11 janvier 2027, le dernier jour indemnisé est le 10 janvier 2031 ; ce délai ne repart qu'après au moins un an de reprise du travail (D433-9, décret n° 2026-501 du 12 juin 2026).
 - *Employeur.* Complément sans carence : dès le lendemain de l'accident si l'arrêt commence ce jour-là, dès le premier jour d'absence s'il commence après ; jour inconnu, donner les deux dates. 90 % puis deux tiers, mêmes durées selon l'ancienneté et mêmes conditions (D1226-1 à D1226-3). Une prévoyance ou une convention peut aller plus loin.
 - *Accident de trajet.* Considéré comme un accident du travail pour la caisse (L411-2) mais pas pour la carence de l'employeur : sept jours (D1226-3, « à l'exclusion des accidents de trajet »).
 - *Démarches.* L'employeur déclare tout accident dont il a connaissance dans les quarante-huit heures, dimanches et jours fériés non compris, par un moyen donnant date certaine (R441-3, lu le 19/11/2026) ; le salarié peut aussi déclarer jusqu'à la fin de la deuxième année suivante (L441-2). Les réserves motivées, les sanctions et les autres obligations n'ont pas été relues : elles relèvent de la caisse primaire.
@@ -191,6 +190,7 @@ Une convention collective ou un accord prévoit souvent mieux que le minimum lé
 - L'article [L1226-1](https://code.travail.gouv.fr/code-du-travail/l1226-1) (page à jour du 27/06/2026, lue le 25/12/2026) subordonne le complément légal à la condition d'être pris en charge par la Sécurité sociale. [Service-Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F3053) (vérifié le 01/12/2026, lu le 25/12/2026) la traduit par « être assuré social et relever d'un régime de Sécurité sociale ouvrant droit au versement d'indemnités journalières » et précise que « le versement effectif des indemnités journalières par la Sécurité sociale n'est pas une condition ». La fin des versements de la caisse ne suffit donc pas, à elle seule, à dire que l'employeur ne doit plus rien : vérifier d'abord s'il reste des jours de palier sur les douze mois et ce que prévoient la convention collective et la prévoyance.
 - Dans le signalement d'arrêt en DSN, le « dernier jour travaillé » est la veille du début de la prescription, même si ce jour n'était pas travaillé (arrêt prescrit un lundi : dimanche ; même règle après des congés payés), ou le jour même si le salarié a travaillé une partie de cette journée. Si un arrêt en suit un autre sans reprise du travail, la date du premier est conservée. Cette date fixe les salaires retenus par la caisse, donc peut changer l'indemnité journalière. Une date fausse se corrige toujours par un signalement « annule et remplace » ; si l'erreur est déjà partie dans une DSN mensuelle, la DSN mensuelle suivante doit en plus annuler l'ancien bloc (motif « 99 - annulation ») et porter le bloc corrigé ([net-entreprises, fiche n° 2694](https://net-entreprises.custhelp.com/app/answers/detail_dsn/a_id/2694), modifiée le 27/07/2026, lu le 25/12/2026). Une reprise avant la fin prévue de l'arrêt se signale aussi, dans les 5 jours ouvrés ([Service-Public, fiche DSN](https://entreprendre.service-public.gouv.fr/vosdroits/F23892), vérifiée le 04/05/2026, lu le 25/12/2026).
 - Alsace-Moselle, salarié d'un commerçant qui occupe des fonctions commerciales au service de la clientèle : empêché par un accident dont il n'est pas fautif, il a droit à son salaire pendant six semaines au plus, sans déduction des indemnités versées par une société d'assurance ou une mutuelle (la règle ne parle pas des indemnités journalières de la Sécurité sociale) ; toute clause contraire est nulle ([L1226-24](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018764627), lu le 25/12/2026). Le texte vise l'accident : son application à une maladie n'est pas relevée ici.
+- **Congés payés pendant l'arrêt** : une maladie non professionnelle donne 2 jours ouvrables de congé par mois, 24 au plus par période de référence ([Code du travail, L3141-5-1](https://code.travail.gouv.fr/code-du-travail/l3141-5-1)) ; un accident du travail ou une maladie professionnelle, 2,5 jours. Dans le mois qui suit la reprise, l'employeur informe le salarié, par un moyen qui donne une date certaine (le bulletin de paie convient), de ses jours de congé et de la date limite pour les prendre ([Code du travail, L3141-19-3](https://code.travail.gouv.fr/code-du-travail/l3141-19-3)). Les congés que l'arrêt a empêché de prendre se reportent quinze mois, et ce délai commence en principe à la réception de cette information ([L3141-19-1](https://code.travail.gouv.fr/code-du-travail/l3141-19-1)). Exception pour un arrêt long : si le contrat est suspendu depuis au moins un an à la fin de la période de référence, le report des congés acquis pendant l'arrêt commence à cette date, sans attendre l'information. S'il n'est pas fini à la reprise, il est suspendu jusqu'à ce que le salarié la reçoive ([L3141-19-2](https://code.travail.gouv.fr/code-du-travail/l3141-19-2), lus le 29/12/2026). Après deux ans d'arrêt, une partie des congés peut donc être déjà perdue avant le retour. Calcul : fiche `conges-payes-fr`.
 
 ## Pièges fréquents
 
@@ -291,13 +291,13 @@ Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous
 
 Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de calcul et les données officielles en accès libre, dans un quota mensuel. Les lectures supplémentaires (texte officiel d'un article de loi ou d'une convention collective, comptes et dirigeants déposés au registre, disponibilité d'un nom de société) sont réservées aux offres payantes, selon disponibilité des sources. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
-- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
 - **Connaître le SMIC et le plafond de la Sécurité sociale à une date** (outil `originskill_parametres_sociaux`) : Rend le SMIC (horaire et mensuel) et le plafond de la Sécurité sociale (annuel et mensuel) en vigueur à la date voulue, et leurs multiples.
 - **Calculer l'arrêt maladie d'un salarié** (outil `originskill_arret_maladie_calculer`) : À partir de la date de l'arrêt, du salaire et de l'ancienneté, calcule l'indemnité journalière de la Sécurité sociale (carence de trois jours, plafond), le complément que l'employeur doit verser (90 % puis deux tiers), les dates des paliers et la subrogation.
+- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). La date d'embauche et le salaire du salarié n'ont plus à être cherchés. Son arrêt, donnée de santé, n'a pas à être mis en mémoire.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

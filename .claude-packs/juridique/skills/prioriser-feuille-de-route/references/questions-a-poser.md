@@ -1,6 +1,6 @@
 # Questions à poser
 
-Une question n'est posée que si la réponse change le classement, jamais en tête de réponse, une seule d'abord. Commencer par lire la mémoire d'entreprise (couche « tout ») et ne poser que ce qui manque. Donner d'abord ce que l'on peut avec ce que la personne a dit.
+Le résultat visé et la date butoir peuvent changer le classement. Vérifier ce que la personne a déjà dit et, si elle est accessible, la mémoire d'entreprise (couche « tout ») avant de demander un fait manquant.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

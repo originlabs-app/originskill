@@ -13,7 +13,7 @@ par téléphone et par courrier postal, et sa fiche sur la liste repoussoir. L'o
    « à confirmer » dit quelle question poser.
 4. **Retirer les oppositions** (liste repoussoir) et, pour les appels aux particuliers,
    vérifier les consentements (moins d'un an, preuve gardée).
-   Trier d'abord les segments (clients avec vente, contrat en cours, comptes sans achat,
+   Trier d'abord les segments (clients avec vente ou prestation, contrat en cours, comptes sans prestation ni achat,
    fichiers achetés) et chiffrer deux totaux quand une condition reste douteuse : certain, et
    possible si elle est établie. Aucune liste Bloctel : le service n'existe plus depuis le
    11 août 2026.

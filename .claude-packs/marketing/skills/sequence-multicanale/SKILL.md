@@ -4,7 +4,7 @@ description: "Concevoir une séquence multicanale. Méthode professionnelle, ave
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 19/09/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 19/09/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Avant d'écrire ou d'appeler, le compte gratuit dit par quels canaux vous en avez le droit, et lit au registre l'activité et les annonces légales de l'entreprise.
 
 # Avant de lire ce qui suit
 
@@ -281,14 +281,14 @@ Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous
 
 Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de calcul et les données officielles en accès libre, dans un quota mensuel. Les lectures supplémentaires (texte officiel d'un article de loi ou d'une convention collective, comptes et dirigeants déposés au registre, disponibilité d'un nom de société) sont réservées aux offres payantes, selon disponibilité des sources. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
+- **Savoir si l'on a le droit de contacter un prospect ou un client** (outil `originskill_contact_verifier`) : Dit si l'on peut contacter un professionnel ou un particulier par e-mail, téléphone ou courrier : oui, non ou à confirmer, avec la règle et ses conditions.
 - **Retrouver la fiche d'une entreprise avec son numéro SIREN** (outil `originskill_entreprise_profil`) : Rend ce que les registres publics disent d'une entreprise : nom, forme juridique, activité, effectif, adresse du siège, dirigeants publiés, entreprise en activité ou fermée.
 - **Repérer les événements récents sur une liste d'entreprises** (outil `originskill_entreprise_signaux`) : Pour une liste de 1 à 50 entreprises (numéros SIREN), rend ce que les registres officiels disent de chacune, avec sa date : activité, effectif, création, signaux utiles pour une prospection.
 - **Lire les annonces légales d'une entreprise** (outil `originskill_bodacc_annonces`) : Lit les annonces publiées au Bulletin officiel des annonces civiles et commerciales sur une entreprise : procédures collectives, ventes, comptes déposés, modifications.
-- **Savoir si l'on a le droit de contacter un prospect ou un client** (outil `originskill_contact_verifier`) : Dit si l'on peut contacter un professionnel ou un particulier par e-mail, téléphone ou courrier : oui, non ou à confirmer, avec la règle et ses conditions.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Votre canal préféré est connu, et la page de chaque entreprise dit ce qui a été envoyé et ce qu'elle a répondu.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

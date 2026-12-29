@@ -4,7 +4,7 @@ description: "Garder ses clients plus longtemps. Méthode professionnelle, avec 
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 11/10/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 11/10/2026 et le 28/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Avant de lire ce qui suit
 
@@ -86,9 +86,11 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Contrat payé d'avance en entier : ce remboursement vaut prix × jours restants / jours de la période.
 - Délai de ce remboursement : 30 jours après la résiliation, puis intérêts au taux légal en plus.
 - Rappel envoyé : garder la preuve de chaque envoi est prudent.
-- SMS ou e-mail commercial à un particulier, en France : son accord préalable est obligatoire.
-- Exception à cet accord : il a déjà acheté à la même entreprise, l'offre est similaire, et il a été informé et a pu refuser dès la collecte de ses coordonnées.
-- Compte créé sans achat : il ne dispense pas de l'accord.
+- SMS ou e-mail commercial à un particulier, en France : accord préalable de principe.
+- Exception client : offre analogue de la même entreprise, coordonnées recueillies directement lors d'une vente ou prestation.
+- Information et refus simple et gratuit dès la collecte, puis refus à chaque envoi, sans opposition.
+- Compte sans vente ni prestation : accord nécessaire.
+- Presse en ligne : l'accès gratuit à quelques articles et à une lettre, financé par les abonnements qu'il vise à vendre, peut ouvrir l'exception (CNIL, 10/06/2026).
 - Chaque message commercial : il nomme l'entreprise et permet de refuser simplement.
 - 400 clients et 10 arrivées par mois : passer de 2 % à 1 % d'attrition mensuelle vaut 4,33 ventes de plus par mois (+43 %).
 - Client qui veut résilier : pause, formule plus petite ou aide au démarrage peuvent remplacer la remise.
@@ -195,7 +197,7 @@ Ne pas sortir de la capacité ou du budget donnés par la personne. Détail et e
 ## À connaître aussi (lu à la source le 25/12/2026)
 
 - Deux taux annuels coexistent : les partants présents au début rapportés aux clients du début (formule de cette méthode, suivi d'un même groupe), et tous les départs de 12 mois rapportés à la moyenne des effectifs de début de mois, formule publiée pour les salles de sport. Avec 380 abonnés stables et 11 départs par mois, le second donne 34,7 % (132 / 380). Le premier donne 29,7 %, une estimation qui suppose que les présents au début partent chaque mois au même rythme que les autres (11 / 380) ; le taux réel se lit en comptant leurs départs. Avant de se comparer à un chiffre extérieur (banquier, fédération), demander sa formule et recalculer le sien de la même façon ([R. Ekstrom, Club Solutions Magazine, 01/06/2004](https://clubsolutionsmagazine.com/2004/06/how-to-calculate-retention-in-your-club/), lu le 25/12/2026).
-- En France, relancer un particulier par SMS ou e-mail commercial demande son accord préalable, sauf s'il est déjà client et que le message porte sur des produits ou services similaires de la même entreprise ; un simple compte créé sans achat ne suffit pas. Même dans ce cas, il doit avoir été informé de cet usage et avoir pu s'y opposer facilement dès la collecte de ses coordonnées, et chaque message doit identifier l'expéditeur et offrir un moyen simple de refuser (CNIL, pages [« prospection commerciale par SMS-MMS »](https://www.cnil.fr/fr/la-prospection-commerciale-par-sms-mms) et [« communications par voie électronique »](https://www.cnil.fr/fr/communication-electronique-quelles-regles), datées du 10/06/2026, lu le 25/12/2026).
+- En France, relancer un particulier par SMS ou e-mail commercial demande son accord préalable, sauf s'il est déjà client et que le message porte sur des produits ou services similaires de la même entreprise ; l'entreprise doit avoir recueilli ses coordonnées directement lors d'une vente ou prestation, l'avoir informé et lui avoir permis de refuser simplement et gratuitement dès la collecte. Chaque message identifie l'expéditeur et permet de refuser les suivants. Tout refus s'impose. Un compte sans vente ni prestation ne suffit pas. L'accès gratuit à des articles et à une lettre, financé par les abonnements qu'il vise à vendre, peut ouvrir l'exception pour une offre analogue du même éditeur (CNIL, pages [« prospection commerciale par SMS-MMS »](https://www.cnil.fr/fr/la-prospection-commerciale-par-sms-mms) et [« communications par voie électronique »](https://www.cnil.fr/fr/communication-electronique-quelles-regles), datées du 10/06/2026, lu le 25/12/2026).
 - Pour former les cohortes dans Excel à partir d'une ligne par visite (A : date, C : téléphone normalisé), la date de première visite s'obtient avec =MIN.SI.ENS(A:A;C:C;C2), à recopier jusqu'en bas, après avoir retiré annulations, absences et rendez-vous futurs. La fonction est disponible dans Excel 2019, 2021, 2024, Microsoft 365 et Excel pour le web ([support Microsoft, fonction MIN.SI.ENS](https://support.microsoft.com/fr-fr/office/minifs-min-si-ens-fonction-6ca1ddaa-079b-4e74-80cc-72eef32e6599), lu le 25/12/2026).
 - En France, depuis le 1er juin 2023, le professionnel qui propose de souscrire en ligne doit offrir aux consommateurs et aux non-professionnels une fonction gratuite de résiliation en ligne, facile d'accès (mention « résilier votre contrat » ou équivalente), sans imposer la création d'un espace personnel. Un appel, une offre de pause ou une offre de sauvegarde peuvent s'y ajouter mais ne la remplacent pas. Le manquement expose à une amende administrative plafonnée à 15 000 € pour une personne physique et 75 000 € pour une personne morale ([Service-Public Entreprendre, vérifié le 19/06/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F23455) ; [INC, 20/06/2023](https://www.inc-conso.fr/content/vous-pouvez-resilier-votre-contrat-dabonnement-en-quelques-clics), lu le 25/12/2026).
 - Pour un abonnement mensuel, le gain d'un levier qui sauve s abonnés chaque mois se cumule : au mois k, il reste s × (1 - (1 - m)^k) / m abonnés sauvés encore présents, m étant leur attrition mensuelle par la suite. Le gain sur douze mois est la somme de ces douze termes multipliée par le prix mensuel, et non s × prix × 12 ; sans aucun départ ultérieur, le plafond est 78 × s × prix (1 + 2 + ... + 12 = 78). Le résultat est du chiffre d'affaires : la marge s'obtient en retirant le coût du produit, l'envoi et les frais de paiement.
@@ -283,7 +285,7 @@ Cette fiche n'a pas de calcul à part : la méthode ci-dessus est son contenu.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Nombre de clients actifs et achats par an sont conservés, et la page d'un client perdu dit pourquoi il est parti.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

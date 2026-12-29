@@ -1,6 +1,6 @@
 # Questions à poser
 
-Donner d’abord la règle et ses conséquences sur les faits établis. Une question n’est posée que si la réponse change le texte. Avec une activité ou un texte : premier jet avec les faits manquants entre crochets, puis une seule question. Sans rien : les questions utiles d'abord, dans l'ordre offre, client, preuves, chiffres.
+Une activité ou un texte existant suffit pour proposer un premier jet, avec les faits manquants entre crochets. Si rien n'est connu, l'offre, le client, les preuves et les chiffres permettent de préciser ce qui peut être affirmé.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

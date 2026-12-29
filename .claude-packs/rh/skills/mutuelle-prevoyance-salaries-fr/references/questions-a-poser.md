@@ -1,6 +1,6 @@
 # Questions à poser
 
-Une question n'est posée que si la réponse change le résultat, jamais en tête de réponse, une seule d'abord.
+Les garanties et la part patronale peuvent dépendre de la convention collective. Son identifiant figure sur le bulletin de paie.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

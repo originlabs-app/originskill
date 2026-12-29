@@ -4,7 +4,7 @@ description: "Combien me verser en salaire et en dividendes. Méthode profession
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 29/11/2026 et le 27/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 29/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Salaire, dividendes ou les deux : le compte gratuit compare ce qui vous reste après impôt et ce que paie la société. Gérant majoritaire, ajoutez votre taux de cotisations.
 
 # Avant de lire ce qui suit
 
@@ -24,10 +24,9 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 # Le carnet
 
 ## Le fait qui décide
-- SARL, gérants détenant ensemble plus de 50 % des parts, comme deux cogérants à 50 % : tous sont indépendants, même sans rémunération.
+- SARL, gérants détenant ensemble plus de 50 % des parts, comme deux cogérants à 50 % : tous sont indépendants, même celui qui n'a ni parts ni rémunération.
 - SARL, gérants détenant ensemble 50 % ou moins : assimilés salariés, leurs dividendes ne supportent aucune cotisation.
 - Calcul de ces 50 % : les parts du conjoint, du partenaire de PACS et des enfants mineurs s'ajoutent à celles du gérant.
-- Cogérant non associé dans une gérance majoritaire : il est indépendant aussi.
 - EURL, gérant associé unique : il suit les règles du gérant majoritaire.
 - SAS ou SASU, dividendes : aucune cotisation de salaire.
 - Gérant majoritaire, dividendes au-delà de 10 % de la base : cet excédent cotise, après abattement de 26 % et jamais de 40 %.
@@ -37,9 +36,11 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Tranche de 0 ou 11 %, dividende compris : le barème coûte moins que la flat tax.
 - Tranche de 30 % ou plus, dividende compris : la flat tax coûte moins, sauf parfois pour un dividende à cheval sur deux tranches.
 - Bénéfice de la société : IS de 15 % sur les 42 500 premiers euros par douze mois (25 % ensuite), si chiffre d'affaires de 10 M€ au plus, capital entièrement libéré et détenu à 75 % au moins par des personnes physiques.
-- Une seule de ces conditions manque : l'IS est de 25 % dès le premier euro.
 - Associé société : elle compte dans ces 75 % si des personnes physiques la détiennent elle-même à 75 % au moins.
-- Associé fonds de capital-risque ou assimilé, sans lien de dépendance : sa part est ignorée dans le calcul des 75 %.
+- Dirigeant déjà retraité, première pension de base dès 2027, hors retraite progressive : dès l'âge légal, travailler sans avoir liquidé toutes ses retraites obligatoires exigibles suspend en principe la pension de base.
+- Même dirigeant, entre l'âge légal et 67 ans : pensions réduites de la moitié des revenus professionnels et de remplacement retenus au-delà de 7 000 € en 2027, seuil revalorisé ensuite ; période d'activité à vérifier avec la caisse.
+- Même dirigeant avant l'âge légal : pensions réduites de tous ces revenus.
+- Même dirigeant, dès le mois qui suit ses 67 ans : cumul entier si toutes ses retraites sont liquidées.
 
 ## Ce qui vient de changer
 - Chômage, contrat fini ou licenciement engagé depuis le 1er avril 2025 : le cumul avec l'entreprise créée ou reprise s'arrête à 60 % des droits restants à sa création ou reprise.
@@ -55,21 +56,16 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Somme prise sans rémunération décidée, dividende voté ni remboursement de compte courant : elle est imposable, sauf preuve contraire de l'associé, comme un remboursement avant la clôture de l'exercice.
 - Remboursement de cette somme : il doit être réel, une écriture de clôture annulée le lendemain ne prouve rien.
 - Emprunt à sa société ou découvert, proches compris : l'opération est nulle.
-- Dépense personnelle payée par la société, de mauvaise foi : c'est un délit.
 - Acompte sur dividendes avant l'approbation des comptes : il exige un bilan certifié par un commissaire aux comptes.
 - Revenu tiré de l'entreprise, même un dividende, avant la demande de poursuite du chômage : il la ferme, quelle que soit sa date depuis la création ou la reprise.
 - Report à nouveau distribué en cours d'année : décision annulable, il faut l'assemblée qui approuve les comptes.
-- Assimilé salarié payé un seul mois : deux trimestres de retraite au plus, même avec 7 500 € bruts.
 - SAS ou SASU, revenus d'activité sous 9 612 € en 2026 (9 780 € en 2027) : une cotisation maladie d'au plus 6,5 % peut frapper les revenus du capital au-delà de 24 030 € (24 450 € en 2027).
 - Exception à cette cotisation : rien n'est dû si soi-même ou son conjoint a perçu dans l'année pension, rente ou allocation chômage, ou si le conjoint atteint ce seuil d'activité.
 - Option pour le barème : elle vaut pour tous les revenus du capital du foyer.
 - Cotisations d'indépendant à « 45 % du net » : taux non officiel, le vrai se lit sur l'appel de cotisations ou le simulateur de l'Urssaf.
-- Capital augmenté pour relever le seuil de 10 % : la réserve légale à doter monte aussi.
-- Argent versé au capital : il est bloqué.
 
 ## Ce qu'on oublie de lui dire
 - Dividende versé : la société retient un acompte d'impôt de 12,8 %, imputé sur l'impôt de l'année.
-- Acompte supérieur à l'impôt dû : l'excédent est remboursé.
 - Choix du barème : il se fait après le paiement, case 2OP de la déclaration de revenus.
 - Revenu fiscal de référence de l'avant-dernière année sous 50 000 € (seul) ou 75 000 € (imposition commune) : une dispense d'acompte est possible.
 - Dispense d'acompte : l'attestation sur l'honneur se remet à la société au plus tard le 30 novembre de l'année qui précède le paiement.
@@ -84,7 +80,9 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Président de SAS ou SASU : son salaire n'ouvre aucun droit au chômage.
 - SAS, SASU ou gérant non majoritaire, dividendes : ils n'ouvrent aucun droit social ni trimestre de retraite.
 - Gérant majoritaire, dividendes au-delà de 10 % : ils ouvrent des droits sociaux.
-- Gérant majoritaire sans rémunération : la cotisation minimale valide en principe trois trimestres.
+- Gérant commerçant à l'IS sans revenu, métropole 2026 entière, sans exonération ni conjoint collaborateur : 1 255 €.
+- Cotisations payées par la société en rémunération : elles entrent au brut social.
+- Gérant majoritaire, dès 90 jours d'affiliation : le minimum valide en principe trois trimestres.
 - Exception, gérant au RSA ou à la prime d'activité : pas de cotisation minimale, sauf s'il la demande.
 - Chômage indemnisé : 50 jours valident un trimestre de retraite, quatre au plus par an.
 - Compte courant créditeur : il se rembourse sans être un dividende, selon les statuts ou la convention.
@@ -150,7 +148,7 @@ Sept faits décident du résultat, auxquels s'ajoute ce que la personne veut pr�
 - **Les autres associés** : leur nature (personnes physiques, sociétés, fonds) décide du taux réduit d'impôt sur les
   sociétés ; leur part décide de ce qui revient au dirigeant.
 - **Le taux de cotisations du gérant majoritaire** : aucun taux global officiel ici (seulement des taux par poste) ; à lire sur le simulateur de
-  l'Urssaf ou chez l'expert-comptable, en demandant sur quelle base il est exprimé. À défaut, l'outil ne chiffre ni le net ni le coût du salaire : il pose la question et cite l'ordre de
+  l'Urssaf ou chez l'expert-comptable, en demandant sur quelle base il est exprimé. Hors petite rémunération isolée en 2026, à défaut, l'outil ne chiffre ni le net ni le coût du salaire : il pose la question et cite l'ordre de
   grandeur d'environ 45 % de la rémunération nette (sources secondaires non officielles) sans l'appliquer.
 - **Ce que la personne veut précisément** : un salaire (en brut, ou en coût total pour la société), des dividendes (bruts ou
   nets avant impôt sur le revenu), une augmentation de capital envisagée. Les poser comme entrées plutôt que de bricoler
@@ -171,9 +169,7 @@ se cite avec sa date ; ne demander confirmation que pour une déduction, une con
 | `date_cloture_exercice` | les dividendes se mettent en paiement au plus tard neuf mois après la clôture (fiche `affectation-resultat-dividendes-fr`) |
 | `denomination`, `siren` | nommer et retrouver le dossier |
 
-Les autres faits de la mémoire (régime de TVA, convention collective, activité, cible) ne servent pas ici. Ne sont
-pas en mémoire et se demandent à chaque fois : l'enveloppe, le capital, le statut du gérant de SARL, le foyer, le
-taux de cotisations du gérant majoritaire.
+L'activité détermine la contribution à la formation. L'enveloppe, le capital et le taux global ne sont pas nécessaires pour le minimum sans rémunération.
 
 ## Connaissances du métier
 
@@ -197,6 +193,37 @@ foyer, et le net d'aujourd'hui ne dit rien de la retraite ni de la protection de
   gérant. La part de ses dividendes qui dépasse 10 % du capital social, des primes
   d'émission et des comptes courants détenus par lui et son foyer supporte ces cotisations, à la place des prélèvements
   sociaux sur le capital. Avec un capital de 1 000 €, presque tous les dividendes dépassent le seuil.
+
+### Gérant associé unique d'EURL ou majoritaire de SARL sans rémunération
+
+**Oui, un minimum reste dû.** En 2026 à l'impôt sur les sociétés, sur une année entière en métropole, sans autre revenu soumis à ces cotisations ni dividendes assujettis, hors exonération et régime particulier, le minimum du gérant indépendant se décompose ainsi.
+
+- Retraite de base, 967 € sur 5 409 € (17,87 %), soit en principe trois trimestres. Invalidité-décès, 72 € sur 5 527 € (1,30 %). Indemnités journalières, 96 € sur 40 % du plafond annuel (0,50 % de 19 224 €).
+- Formation professionnelle forfaitaire sur 48 060 €. Commerce ou profession libérale non réglementée au régime des indépendants, 120 € (0,25 %), soit **1 255 €** au total. Artisan, 139 € (0,29 %), soit **1 274 €**. Commerce ou activité libérale non réglementée avec conjoint collaborateur, 163 € (0,34 %), soit **1 298 €**, hors cotisations propres du conjoint.
+- À zéro, maladie-maternité hors indemnités, allocations familiales, retraite complémentaire et CSG-CRDS valent 0 €. Au RSA ou à la prime d'activité, les minimums sociaux ne s'appliquent que sur demande. Une année partielle, l'Acre ou une autre caisse changent le calcul.
+- À l'impôt sur le revenu, laisser le bénéfice dans la société ne l'exclut pas de l'assiette. À l'impôt sur les sociétés, les cotisations payées pour le gérant et la fraction assujettie des dividendes peuvent rendre le revenu positif même sans virement.
+
+[Urssaf, barème du 27/02/2026, minimums en métropole](https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/taux-cotisations-ac-plnr.html), [Service Public, 08/10/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F23890) et [Assurance retraite, circulaire du 23/12/2025, § 2.2 et 2.11](https://legislation.lassuranceretraite.fr/Pdf/circulaire_cnav_2025_33_23122025.pdf). Les 40 % de 48 060 € donnent 19 224 € malgré la coquille du tableau métropole. En 2027, le principe subsiste, les montants restent à vérifier. Pour les revenus 2026 déclarés au printemps 2027, utiliser `date_reference=2026-12-31`.
+
+Le début de l'affiliation personnelle du gérant, distinct de la création de la société (`date_affiliation_gerant`) détermine la durée jusqu'au 31 décembre. Dès 90 jours, le minimum de retraite s'applique en entier. Les planchers d'invalidité et d'indemnités suivent le nombre de jours, la formation reste annuelle. Pour un commerçant seul à zéro, début au 1er juillet 2026, 1 171 € (967 + 36 + 48 + 120). Au 1er novembre, 148 € (0 + 12 + 16 + 120). Au RSA ou à la prime d'activité (`rsa_ou_prime_activite`), 120 € de formation seuls sauf maintien demandé (`maintien_minima`). En début d'activité, même en cours d'année, l'Urssaf appelle une avance, régularisée ensuite selon le revenu réel. Exemple au 1er janvier 2026 sans dispense ni Acre, 3 593 € d'avance annuelle puis 1 255 € définitifs. [Retraite, D633-2 depuis le 31/12/2023](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048838330), [prorata, R613-17](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038750258), [formation, L6331-48](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044056633), [option, D613-7](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041967556) et [forfait, D131-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038786941).
+
+**Même coût au premier euro ? Oui pour 1 € isolé, non pour 5 000 €.** Depuis 2025, l'abattement de 26 % vaut au moins 1,76 % du plafond annuel, soit environ 846 € en 2026. Si le gérant paie lui-même, le premier euro laisse donc une assiette nulle. Dès qu'elle devient positive, complémentaire (8,1 %) et CSG-CRDS (9,7 %) s'appliquent avant arrondi. À 5 000 €, la base vaut 3 700 €. Retraite de base, invalidité et indemnités restent au minimum. La complémentaire ajoute 300 € et la CSG-CRDS 359 €. Un commerçant sans conjoint collaborateur paie 1 914 € et garde 3 086 € avant impôt, soit 4 341 € de mieux qu'en finançant 1 255 € sans virement. L'impôt dépend du foyer. [Code de la sécurité sociale, L136-3](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051284498), [D136-5](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049899286) et [L133-10, arrondis depuis 2015](https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006073189/LEGISCTA000029955138/).
+
+**Oui, la société peut payer si elle l'a décidé.** À zéro versé, pour ce même commerçant, trois possibilités.
+
+- Le gérant doit personnellement 1 255 €. S'il les règle avec son argent, la société sort 0 €.
+- Si la société règle seulement 1 255 € en rémunération, le brut social passe à 1 255 €. Sur 409 € de base, il reste alors environ 73 € à financer (33 € et 40 €). Si elle prend aussi en charge tous les suppléments la même année, environ 1 343 € suffisent (497 € de base, 40 € de complémentaire et 48 € de CSG-CRDS). Un arriéré de plusieurs milliers d'euros payé pour lui peut coûter bien plus. Le brut social inclut les sommes effectivement prises en charge, sans déduire les cotisations ni appliquer soi-même les 26 %. La déclaration fiscale retient le net fiscal. [Urssaf, déclaration des revenus 2025, p. 41](https://www.urssaf.fr/files/live/sites/urssaffr/files/modes-emploi/Declaration-revenus-TI/TI-guide-declaration-revenus.pdf#page=41).
+- Si la société lui doit 2 000 € disponibles en compte courant, elle peut lui rembourser 1 255 € de principal. Il paie, garde 745 € de créance et son brut social reste nul. La convention, le blocage éventuel et le solde réellement remboursable comptent. [Service Public, 16/10/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F32966).
+
+Une décision écrite selon les statuts, inscrite au [registre en EURL, article L223-31 depuis le 06/08/2008](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019291719), précise utilement la période, le plafond et le sort des régularisations. Une décision des associés peut être nécessaire en SARL. Le financement dépend des autres avoirs mobilisables avant l'échéance et des dettes à honorer autant que du solde bancaire. [Cass. com., 29/11/2023, 22-18.957](https://www.legifrance.gouv.fr/juri/id/JURITEXT000048581616).
+
+**Oui, les cotisations obligatoires sont en principe déductibles du revenu de gérance.** Ici, 1 135 € (967 + 72 + 96), soit 0 € de crédit d'impôt automatique. Sans rémunération ni prise en charge, aucun revenu de gérance à diminuer. Si l'imputation professionnelle est impossible, le [BOFiP du 07/09/2016, § 20, 300 à 320, 350 et 390](https://bofip.impots.gouv.fr/bofip/2676-PGP.html/identifiant=BOI-IR-BASE-20-60-10-20160907) admet sous conditions la déduction du revenu global pour la maladie-maternité et la vieillesse obligatoires. Il ne permet pas de reporter d'office les 1 135 € sur le revenu global, notamment les 72 € d'invalidité-décès. La déduction des 120 € de formation reste à vérifier.
+
+La prise en charge entre au brut fiscal avant déduction des cotisations admises, une seule fois. Sur les revenus d'activité, [6,8 points de CSG sont déductibles en 2026](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054336634), la CRDS ne l'est pas. Pour la société à l'IS, la rémunération doit correspondre à un travail effectif et rester proportionnée. Des honoraires distincts au régime micro-BNC bénéficient déjà d'un [forfait de frais de 34 %, article 102 ter au 01/07/2026](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054373747), sans seconde déduction des charges réelles.
+
+Un oubli passé ne se déduit pas de l'avis d'impôt seul. Pour chaque année, rapprochement entre attestation Urssaf, paiements, écritures de gérance et revenu net déclaré, avant toute correction. Si une déduction a été omise, [réclamation par la messagerie sécurisée des impôts](https://www.impots.gouv.fr/particulier/deposer-une-reclamation) avec l'année, le montant et les justificatifs. Pour l'impôt sur le revenu, délai ordinaire au 31 décembre de la deuxième année suivant la mise en recouvrement indiquée sur l'avis, soit le 31/12/2026 pour une mise en recouvrement en 2024 ([LPF R*196-1 depuis le 30/07/2026](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054553358)). [CGI, art. 62](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019288260), [154 bis](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047288764), [BOFiP, brut](https://bofip.impots.gouv.fr/bofip/6343-PGP.html/identifiant=BOI-RSA-GER-10-20-20120912), [net](https://bofip.impots.gouv.fr/bofip/6347-PGP.html/identifiant=BOI-RSA-GER-20-20120912) et [charge de la société, 12/09/2012](https://bofip.impots.gouv.fr/bofip/4364-PGP.html/identifiant=BOI-IS-BASE-30-20-10-20120912), [micro-BNC, 02/12/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F36244).
+
+**Non, bloquer le prélèvement n’annule rien.** Sur 1 255 € dus, 0 € de dette effacée. Avant l'échéance, le service d'estimation du revenu dans l'espace Urssaf permet de demander une baisse des provisions sur l'année en cours. L'estimation tient compte des prises en charge prévues, même à zéro versé. La régularisation des années précédentes reste distincte. Sans avis rectificatif ou délai accordé, le compte désigné reste à approvisionner pour la somme appelée. [CSS, L131-6-2, version du 28/12/2023](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048683699) et [Urssaf, adaptation des cotisations, consulté le 28/12/2026](https://www.urssaf.fr/accueil/services/services-independants/service-acplnr/adapter-montant-cotisations.html).
 
 **Ce que le calcul apporte que le texte seul ne donne pas.** Le salaire le plus élevé n'est pas le plus cher : les
 cotisations se calculent par tranches (jusqu'au plafond de la Sécurité sociale, puis au-delà) et le brut qui coûte
@@ -347,6 +374,7 @@ sont donnés dans le tableau, les autres plus bas dans la fiche, le total se lit
 - Une fois le plafond de 60 % atteint, la poursuite du versement se demande à l'instance paritaire de France Travail, qui statue au cas par cas et à titre exceptionnel : il faut justifier de la poursuite effective de l'activité et attester n'avoir tiré aucun revenu de l'entreprise depuis sa création ou sa reprise, « y compris des dividendes ». La saisine se fait au plus tard six mois après la fin du cumul. Un dividende perçu avant la demande ferme donc cette voie : tant qu'elle reste ouverte, n'en voter aucun avant d'avoir la réponse ([Unédic, règlement général, art. 46 bis, § 7](https://www.unedic.org/la-reglementation/conventions-d-assurance-chomage/reglement-general-annexe-a-la-convention-du-15-novembre-2024-relative-a-l-assurance-chomage) ; [Service-Public Entreprendre, F36613](https://entreprendre.service-public.gouv.fr/vosdroits/F36613), lu le 25/12/2026).
 - Avant de voter un dividende pendant un cumul avec le chômage plafonné à 60 %, comparer ce qu'il laisse net (68,6 % du brut à la flat tax de 31,4 %) aux 40 % de droits restants que la demande de poursuite peut encore ouvrir. Cette poursuite est exceptionnelle et non garantie, mais attendre la réponse ne fait pas perdre le bénéfice, qui reste dans la société. L'affecter aux réserves plutôt qu'au report à nouveau laisse l'assemblée libre de le distribuer plus tard (voir « Prendre de l'argent dans la société »).
 - Les 40 % de droits au-delà du plafond ne sont pas forcément perdus si la poursuite est refusée ou si un dividende a été pris : « si l'activité non salariée cesse définitivement, la reprise du versement du reliquat des droits est possible » ([Unédic, « Je veux créer mon entreprise »](https://www.unedic.org/l-assurance-chomage-et-vous/demandeur-d-emploi-ou-salarie/mes-droits-en-fonction-de-mon-parcours/je-veux-creer-mon-entreprise-comment-l-assurance-chomage-peut-elle-m-aider-), lu le 25/12/2026). Le règlement général (art. 26, § 1er) subordonne cette reprise à la cessation de l'activité ou à l'accord de l'instance paritaire ; elle doit intervenir dans un délai égal à la durée d'indemnisation augmentée de trois ans, compté depuis l'admission, sauf cas d'allongement (art. 26, § 1er, a). Au-delà, le reliquat est perdu.
+- **Dirigeant qui touche déjà une retraite de base** : la date de sa première retraite décide. Prise **avant le 1er janvier 2027** : anciennes règles du cumul, intégral ou plafonné. Prise **à partir du 1er janvier 2027** : avant l'âge légal, les pensions baissent de tous les revenus professionnels et de remplacement ; entre l'âge légal et 67 ans, elles baissent de la moitié de ce qui dépasse **7 000 € par an**, seuil fixé pour 2027 et revalorisé ensuite ; à partir du premier jour du mois qui suit les 67 ans, rien n'est retiré si toutes les retraites sont liquidées. Dès l'âge légal, celui qui travaille sans avoir demandé et obtenu toutes ses retraites obligatoires, de base et complémentaires, voit sa pension de base **suspendue** ; une retraite dont l'âge d'ouverture n'est pas encore atteint ne compte pas. La retraite progressive suit d'autres règles ([Service-Public F13243](https://www.service-public.gouv.fr/particuliers/vosdroits/F13243), page du salarié, vérifiée le 12/11/2026, lu le 29/12/2026 ; [code de la sécurité sociale, L161-22](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053279730)). Exemple entre l'âge légal et 67 ans : 27 000 € de revenus retenus sur une année entière font baisser les pensions de 10 000 € ; pour une retraite prise en cours d'année, vérifier avec la caisse la période et les revenus retenus. Ces pages ne disent pas si un dividende compte dans ce revenu : le demander à la caisse. Calcul complet : fiche `retraite-dirigeant-fr`.
 
 ## Pièges fréquents
 
@@ -440,7 +468,9 @@ lire à côté du net, jamais à sa place ; `balayage_part_salaire` le net aprè
 du balayage, à ne pas lire comme une recommandation ; `hypotheses` et `non_calcule` donnent ce que le chiffre suppose et ce qu'il laisse dehors ; `manquant`, ce qu'il reste à demander ; `prudence`, les règles qui viennent de changer et les entrées non comprises. Chaque appel répond sous la forme unique `resultat` / `regles` / `manquant` /
 `prudence` / `garanti`.
 
-Sans taux de cotisations pour le gérant majoritaire, l'outil NE chiffre PAS (ni net, ni coût du salaire) : il rend la question
+Pour un gérant majoritaire à l'IS en 2026, `remuneration_brute_cible_eur` de 0 à 9 000 € par an, sans taux global, donne le minimum et les trois modes de paiement avant impôt sur une année entière sans dispense. Pour une année incomplète ou une dispense, seul le coût à revenu nul est calculé. Le montant désigne le virement au gérant, hors éventuelles cotisations payées en plus. `compte_courant_remboursable_eur` est le principal effectivement disponible, distinct du solde moyen du foyer. Les trois montants de formation sont séparés dans `selon_formation`. Hors de ces hypothèses, le barème de l'année et de la caisse concernées prévaut.
+
+Pour les autres comparaisons du gérant majoritaire sans taux de cotisations, l'outil rend la question
 décisive (taux réel lu sur l'appel de cotisations ou au simulateur de l'Urssaf, **et sur quelle base il est exprimé**) et cite, sans
 l'appliquer, la règle indicative `cotisations-gerant-majoritaire-taux-indicatif` (autour de 40 à 45 % du net selon des sources
 secondaires non officielles, règle non vérifiée). Relancer avec le taux de la personne, qui déclenche le calcul.
@@ -460,7 +490,7 @@ L'outil calcule ; il ne rédige rien, n'envoie rien et ne recommande rien. Le ch
 | Question simple (« c'est quoi la flat tax sur les dividendes ? ») | Répondre avec la règle, sa date et sa source | aucun, ou `remuneration_dirigeant_comparer` si une enveloppe est donnée |
 | Objectif précis (« j'ai 100 000 € de bénéfice en SASU, salaire ou dividendes ? ») | Appeler la comparaison tout de suite | `remuneration_dirigeant_comparer` |
 | Suivre une méthode (« guide-moi pour décider ») | Proposer l'une des deux méthodes ; la personne choisit le rythme | selon l'étape |
-| Explorer (« le salaire minimum, ça sert à quoi ? ») | Conversation libre, faits justes, sans chiffre inventé | outil seulement si une enveloppe est donnée |
+| Explorer (« le salaire minimum, ça sert à quoi ? ») | Conversation libre, faits justes, sans chiffre inventé | outil aussi pour le minimum sans rémunération |
 
 ## Sans abonnement
 
@@ -500,12 +530,12 @@ Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous
 
 Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de calcul et les données officielles en accès libre, dans un quota mensuel. Les lectures supplémentaires (texte officiel d'un article de loi ou d'une convention collective, comptes et dirigeants déposés au registre, disponibilité d'un nom de société) sont réservées aux offres payantes, selon disponibilité des sources. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
+- **Comparer salaire, dividendes ou mélange des deux pour un dirigeant** (outil `originskill_remuneration_dirigeant_comparer`) : Pour un résultat donné, compare ce qui reste au dirigeant (et ce que coûte la société) selon qu'il se paie en salaire, en dividendes ou en mélangeant les deux. Un gérant majoritaire donne aussi son taux de cotisations.
 - **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
-- **Comparer salaire, dividendes ou mélange des deux pour un dirigeant** (outil `originskill_remuneration_dirigeant_comparer`) : Pour un résultat donné, compare ce qui reste au dirigeant (et ce que coûte la société) selon qu'il se paie en salaire, en dividendes ou en mélangeant les deux.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Forme de la société, bénéfice attendu et choix de l'année passée sont notés : l'arbitrage se refait dès que le résultat change.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

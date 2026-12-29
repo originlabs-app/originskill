@@ -1,6 +1,6 @@
 # Questions à poser
 
-Une question n'est posée que si la réponse change le résultat : une seule, à la fin de la réponse, avec où trouver le fait.
+Pour estimer le cycle de vente, les dates de premier contact, de signature et de paiement se retrouvent dans le suivi des affaires et les encaissements.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

@@ -1,7 +1,6 @@
-# Questions à poser (une seule d'abord)
+# Questions à poser
 
-Règle : donner le calcul avec l'hypothèse retenue, puis poser **en fin de réponse** la question dont la réponse change le résultat. Une seule d'abord ; ne jamais refuser
-de calculer faute d'un fait. La question décisive de l'outil (`question_decisive`) est le chiffre d'affaires s'il manque, sinon la base et le taux de la commune.
+La date de création permet déjà de repérer les échéances. La question décisive de l'outil (`question_decisive`) est le chiffre d'affaires s'il manque, sinon la base et le taux de la commune. Ces valeurs servent à chiffrer la cotisation minimum lorsqu'elle est due.
 
 | Fait absent | Question | Hypothèse retenue en attendant | Ce que la réponse change |
 | --- | --- | --- | --- |

@@ -8,7 +8,7 @@ Aucune promesse de résultat : la méthode fait voir le creux à l'avance, elle 
 
 Un plan de trésorerie répond à une seule question : à quel mois l'argent manque-t-il, et de combien ? Il ne juge ni la rentabilité ni le
 prix de vente. Il est sensible à peu de faits : le solde de départ, le délai de paiement des clients, le régime de TVA, les cotisations et les
-prêts. On les pose dans cet ordre, on fait calculer, on lit.
+prêts.
 
 ## Les cinq temps
 

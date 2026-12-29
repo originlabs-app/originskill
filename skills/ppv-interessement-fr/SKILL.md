@@ -4,7 +4,7 @@ description: "Calculer une prime de partage de la valeur ou un intéressement. M
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 29/11/2026 et le 27/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 27/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Plafond sans cotisations, net pour le salarié, coût pour l'entreprise : le compte gratuit chiffre la prime ou l'intéressement selon l'effectif et le salaire.
 
 # Avant de lire ce qui suit
 
@@ -273,13 +273,13 @@ Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous
 
 Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de calcul et les données officielles en accès libre, dans un quota mensuel. Les lectures supplémentaires (texte officiel d'un article de loi ou d'une convention collective, comptes et dirigeants déposés au registre, disponibilité d'un nom de société) sont réservées aux offres payantes, selon disponibilité des sources. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
-- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
 - **Connaître le SMIC et le plafond de la Sécurité sociale à une date** (outil `originskill_parametres_sociaux`) : Rend le SMIC (horaire et mensuel) et le plafond de la Sécurité sociale (annuel et mensuel) en vigueur à la date voulue, et leurs multiples.
 - **Calculer une prime de partage de la valeur ou un intéressement** (outil `originskill_ppv_interessement_calculer`) : Pour une prime ou un intéressement : le plafond applicable, la part exonérée de cotisations, ce qui reste soumis à la CSG-CRDS ou à l'impôt selon la taille de l'entreprise et le salaire, le forfait social et ce que cela coûte à l'employeur.
+- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Effectif et salaires sont connus, et la décision de l'an dernier, montant compris, se retrouve avant d'en prendre une nouvelle.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

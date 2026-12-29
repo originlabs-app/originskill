@@ -4,20 +4,18 @@ Auto-contrôle, pas un calcul. Un point rouge n'autorise jamais une sortie vide.
 
 ## 1. Réponse complète
 
-- La réponse complète du métier nommé vient d'abord, à sa longueur normale, avec ses outils prêts à l'emploi ; la méthode de la fiche s'ajoute, elle ne remplace rien.
 - Les fondamentaux sont là : échange réel avant compte froid, lots et canal, cadence de relance, un propriétaire par compte.
 
 ## 2. Faits et chiffres
 
-- Un fait donné n'est pas redemandé. Une seule question, factuelle, à la fin ; rien de tranché avant elle, titre compris.
+- Un fait donné n'est pas redemandé. Si un fait manque, vérifier quels comptes pourraient changer de rang.
 - Aucun chiffre posé par hypothèse (coût, taux, pondération, durée) : formule, chiffre à sortir, sens de variation.
 - Calcul sur les chiffres de la personne, complet et juste ; chauds et froids séparés.
 
 ## 3. Auteurs et nomenclatures
 
-- Aucun nom d'auteur, aucune date de billet, sauf demande de comparaison de la personne.
-- Registre officiel, annonces légales, révision de nomenclature : seulement si la liste vient d'un code d'activité ou si des numéros d'entreprise sont donnés.
-- Pas de désaccord ouvert sur une question simple.
+- Chaque position est reliée à sa source et à sa date.
+- Les numéros d'entreprise se vérifient au registre officiel. Pour une liste tirée d'un code d'activité, vérifier aussi la version de la nomenclature.
 
 ## 4. Priorisation et test
 

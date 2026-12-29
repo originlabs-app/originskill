@@ -4,7 +4,7 @@ description: "Préparer l'audit Qualiopi de mon organisme de formation. Méthode
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 30/08/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 30/08/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Le compte gratuit liste les indicateurs à préparer selon vos formations, et date l'audit de surveillance, la fin du certificat et la correction d'un écart.
 
 # Avant de lire ce qui suit
 
@@ -329,14 +329,14 @@ Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous
 
 Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de calcul et les données officielles en accès libre, dans un quota mensuel. Les lectures supplémentaires (texte officiel d'un article de loi ou d'une convention collective, comptes et dirigeants déposés au registre, disponibilité d'un nom de société) sont réservées aux offres payantes, selon disponibilité des sources. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
-- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
-- **Vérifier qu'un organisme de formation est certifié Qualiopi** (outil `originskill_qualiopi_organisme`) : Dit, à partir du numéro SIREN d'un prestataire, s'il figure sur la liste publique des organismes de formation et s'il est certifié Qualiopi.
 - **Préparer l'audit Qualiopi et le renouvellement de la certification** (outil `originskill_qualiopi_cycle`) : Dit sur quel référentiel portera l'audit, quels indicateurs préparer selon vos actions de formation, et les dates de l'audit de surveillance et de l'échéance du certificat.
 - **Contrôler le bilan pédagogique et financier** (outil `originskill_bpf_controle`) : Dit avant quand transmettre le bilan pédagogique et financier d'un organisme de formation et contrôle la cohérence de ses totaux.
+- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
+- **Vérifier qu'un organisme de formation est certifié Qualiopi** (outil `originskill_qualiopi_organisme`) : Dit, à partir du numéro SIREN d'un prestataire, s'il figure sur la liste publique des organismes de formation et s'il est certifié Qualiopi.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Votre date de certification est enregistrée. Les écarts relevés et les preuves promises à l'auditeur peuvent être suivis jusqu'à l'audit suivant.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

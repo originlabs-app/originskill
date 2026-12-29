@@ -1,6 +1,6 @@
 # Questions à poser
 
-Une question n'est posée que si la réponse change le résultat, jamais en tête de réponse, une seule d'abord (la question décisive de l'outil).
+L'activité détermine la formule du besoin. Pour affiner le calcul, la question de l'outil signale le fait manquant qui change le résultat.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

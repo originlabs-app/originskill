@@ -237,7 +237,7 @@ Chaque piège : la donnée à sortir et le signal avant-coureur.
 
 ## Guider la recherche en ligne
 
-L'assistant peut chercher sur internet ; sur ce sujet, il en tire surtout des chiffres de blogs et d'éditeurs de logiciels, souvent de seconde main (relevé le 18/11/2026 : les résultats de recherche sur le délai jusqu'à la valeur et les départs précoces n'étaient que des synthèses d'éditeurs reprenant des chiffres sans origine). **Seuls trois faits valent une recherche** :
+L'assistant peut chercher sur internet ; sur ce sujet, il en tire surtout des chiffres de blogs et d'éditeurs de logiciels, souvent de seconde main (relevé le 18/11/2026 : les résultats de recherche sur le délai jusqu'à la valeur et les départs précoces n'étaient que des synthèses d'éditeurs reprenant des chiffres sans origine). **Trois pistes à vérifier à la source** :
 
 1. **Les conditions de démarrage publiques des concurrents que le dirigeant nomme** (durée d'essai, frais de mise en service, délai annoncé), sur leur page officielle, avec la date de consultation. Sert à situer ce que le client compare, pas à fixer un objectif.
 2. **Ce que le droit de son pays dit du délai de rétractation et de la résiliation** pour ses clients (consommateurs ou professionnels), sur la page d'une autorité officielle, datée : il change ce que « départ » veut dire.
@@ -317,7 +317,7 @@ Cette fiche n'a pas de calcul à part : la méthode ci-dessus est son contenu.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). La page du client garde ce qu'il attendait, sa date de démarrage et ses premiers résultats, à relire avant chaque point avec lui.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

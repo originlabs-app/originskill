@@ -1,6 +1,6 @@
 # Questions à poser
 
-Une question n'est posée que si la réponse change la liste, jamais en tête de réponse, une seule d'abord.
+L'activité, la taille et la zone des meilleurs clients permettent de choisir les filtres de la liste sans demander leurs noms.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

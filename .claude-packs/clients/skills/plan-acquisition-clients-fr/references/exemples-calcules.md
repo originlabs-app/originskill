@@ -13,6 +13,6 @@ Récupération : la marge d'un achat est de 200 € (500 x 40 %), supérieure à
 **4. Un objectif de 20 clients en 90 jours avec le site.** Budget : 20 x 150 = 3 000 €. Il faut 5 000 contacts (20 x 3 000 / 12), 200 prospects et 67 rendez-vous (66,67 arrondi). Par semaine : 5 000 / (90 / 7) = 388,9, soit 389 contacts.
 Avec 4 000 € au coût du site : 4 000 / 150 = 26,67, soit 26 clients au plus. Chaque volume est arrondi à l'entier supérieur, le nombre de clients permis à l'entier inférieur.
 
-**5. Répartir l'objectif.** Deux canaux : A (1 000 € pour 10 clients, 500 contacts, 100 € par client) et B (900 € pour 5 clients, 150 contacts, 180 € par client). 20 clients répartis 60 % / 40 % : A 12 clients (1 200 €, 600 contacts), B 8 clients (1 440 €, 240 contacts), soit 2 640 € ; avec 3 000 € de budget, il reste 360 €.
+**5. Répartir l'objectif.** Deux canaux : A (1 000 € pour 10 clients, 500 contacts, 100 € par client) et B (900 € pour 5 clients, 150 contacts, 180 € par client). 20 clients répartis 60 % / 40 % : A environ 12 clients (1 200 €, 600 contacts), B environ 8 clients (1 440 €, 240 contacts), soit environ 2 640 €, en moyenne ; avec 3 000 € de budget, il reste 360 €.
 
 **6. Une dépense sans client.** 400 € dépensés sur un salon pour 0 client : pas de coût par client (division par zéro), mais une perte sèche de 400 €, dite.

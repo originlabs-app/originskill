@@ -1,7 +1,5 @@
 # Désaccords des auteurs et des sources
 
-Note de lecture : ces pages servent à l'assistant, pas au client. Dans la réponse, ne nommer aucun auteur ni aucune date de billet ou de lecture, sauf un désaccord qui change la décision du dirigeant ou une demande explicite.
-
 Sujet non réglementé pour les méthodes : plusieurs voix, divergences montrées, aucune tranchée à la place de la personne. Chaque position est attribuée à son auteur et à son texte, avec ce qui a été lu et ce qui ne l'a pas été. Rien n'est recopié : tout est reformulé. Lectures faites le 03/10/2026.
 
 ## Les lectures

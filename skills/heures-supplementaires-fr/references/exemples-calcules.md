@@ -9,8 +9,10 @@ Réduction de cotisations salariales : 371,25 € x 11,31 % = 41,99 €. Déduct
 **Exemple 3. Temps partiel de 24 heures par semaine, 12 € de l'heure.** Semaines de 26, 28 et 24,5 heures. Le dixième du contrat est de 2,4 heures. Heures complémentaires : 6,5 dont 4,9 dans le dixième (10 %) et 1,6 hors limite (signalées, 25 %).
 Total 88,68 € brut. Avec un accord qui porte la limite au tiers, 30 heures dans la semaine donnent 2,4 heures à 10 % et 3,6 heures à 25 % : 85,68 €.
 
-**Exemple 4. Contingent.** 215 heures déjà faites, 10 de plus : 5 heures dépassent le contingent de 220 heures ; contrepartie obligatoire en repos de 5 heures (plus de vingt salariés) ou 2,5 heures (vingt au plus).
+**Exemple 4. Contingent.** 215 heures déjà faites, 10 de plus : 5 heures dépassent le contingent de 220 heures ; contrepartie obligatoire en repos de 5 heures (plus de vingt salariés depuis cinq années civiles de suite) ou 2,5 heures (vingt au plus).
 
 **Exemple 5. Repos compensateur.** Huit heures à 25 % valent 10 heures de repos.
 
 **Exemple 6. Plafond d'exonération.** 7 400 € déjà exonérés dans l'année : sur 371,25 €, 100,00 € sont exonérés et 271,25 € ne le sont pas.
+
+**Exemple 7. Contrat de 39 heures, 43 heures faites, 14,20 € de l'heure.** Salaire mensuel qui paie déjà 39 heures majorées : 4 heures à 25 % en plus, 71,00 €. Salaire qui paie ces 39 heures au taux normal : la majoration des 4 autres s'ajoute, 85,20 €. Salaire qui ne paie que 35 heures : 8 heures à 25 %, 142,00 €.

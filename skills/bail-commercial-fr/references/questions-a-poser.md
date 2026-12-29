@@ -1,6 +1,6 @@
 # Questions à poser
 
-Une question n'est posée que si la réponse change le résultat, jamais en tête de réponse, une seule d'abord. Rendre avant elle un début de réponse avec l'hypothèse dite.
+Les échéances triennales dépendent de la prise d'effet du bail et de sa durée. Sans ces données, la méthode reste utile mais une date calculée sous hypothèse ne suffit pas pour donner congé.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

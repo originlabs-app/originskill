@@ -1,8 +1,6 @@
 # Carte des divergences
 
-Annexe de lecture pour l'assistant, pas un texte à restituer. Dans la réponse au client : aucun nom d'auteur ni date de billet, sauf si la personne demande la comparaison ou si le désaccord change sa décision (alors une ligne, avec la conséquence pratique).
-
-Pas un consensus. Des désaccords **réels**, avec l'auteur qui parle sur **sa** surface. Une phrase, un auteur. Jamais deux voix collées.
+Les sources ne font pas consensus. Distinguer ce que l'auteur recommande de ce qu'il rapporte sur les pratiques d'une autre entreprise.
 
 ## 1. D'où vient le profil
 
@@ -54,7 +52,7 @@ Coller Poyar + Cox + Vallender en « scoring moderne » est un consensus fabriqu
 
 ## 7. Qualification d'affaire vs file froide
 
-- **BANT** (IBM, à épingler ; le 2026-09-02, ibm.com/think/topics/bant renvoie vers le hub Think générique, sans explicatif BANT) : ne pas inventer le wording.
+- **BANT** : le [formulaire d'IBM pour les ventes au secteur public](https://public.dhe.ibm.com/partnerworld/pub/swg/emea_bant_template.pdf) distingue budget, pouvoir de décision, besoin et échéance (Budget, Authority, Need, Timeframe).
 - **ANUM** : à épingler, page InsideSales relue le 2026-09-02.
 - **MEDDIC** : formalisé chez PTC (MEDDICC.com, second rang, 1996 : Dick Dunkel (pas encore de Sx), Jack Napoli (pas encore de Sx), John McMahon (pas encore de Sx)). MEDDICC.com et Sales MEDDIC Group forment aujourd'hui ; Lahoutifard (S12) resserre economic buyer / champion. GPS d'opportunité, pas un 0-100 de liste.
 - **Jason Lemkin (pas encore de Sx) / SaaStr** : à épingler (page d'accueil 200, aucune surface méthode Lemkin sélectionnée ni lue).

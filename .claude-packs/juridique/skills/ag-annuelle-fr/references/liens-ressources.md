@@ -69,8 +69,7 @@ de SAS se prend au plus grand nombre de voix ; relire la clause de majorité des
 cette aune. Point hors calcul : à vérifier dans les statuts du client.
 
 ### SCI
-Tout se lit dans les statuts. À l'impôt sur le revenu, chaque associé est imposé sur sa
-quote-part, distribuée ou non. Aucun des textes lus n'impose à une SCI de déposer ses comptes au greffe ; les seuils de L.612-1 obligent seulement à établir des comptes annuels et à nommer un commissaire aux comptes.
+Pour le délai d’approbation, les seuils et la prolongation par le juge, voir [la SCI](sci.md).
 
 ## Guides pédagogiques (secondaires, à recouper)
 

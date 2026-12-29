@@ -1,6 +1,6 @@
 # Réponses complètes par situation
 
-À lire avant de répondre. Règle : donner d'abord la réponse complète d'un bon praticien du métier de la personne (tout ce que la situation couvre, avec les outils prêts), puis ajouter le calcul sur ses chiffres et le fait décisif. Aucun chiffre d'hypothèse : là où un nombre manque, écrire la formule et dire où le trouver. Aucun nom d'auteur dans la réponse.
+Les situations ci-dessous relient la décision aux chiffres de l'entreprise. Aucun chiffre d'hypothèse : là où un nombre manque, écrire la formule et dire où le trouver.
 
 ## 1. « Quels produits me rapportent vraiment ? » (catalogue large : épicerie, boutique, site marchand)
 

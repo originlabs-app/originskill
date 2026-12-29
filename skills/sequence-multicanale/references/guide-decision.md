@@ -17,11 +17,9 @@ Composer une cadence, relire un volume magique, comparer deux écoles, préparer
 - Comment saura-t-on s'arrêter ?
 - Les décideurs sont-ils d'accord sur l'intensité ?
 
-Le client répond en faits. Sur une demande ouverte, donner d'abord la réponse complète, puis demander le fait décisif.
-
 ## 3. Lire une école parce que le trou l'appelle
 
-Lecture du rédacteur : dans la réponse, ne pas nommer l'auteur sauf si le désaccord change la décision ou si la personne le demande. Jugement, pas de règles :
+Les approches ci-dessous éclairent des situations différentes.
 
 - Un seul e-mail puis silence : RAIN et Jeb Blount (S2) éclairent que « un » ne suffit souvent pas. Josh Braun (S7) éclaire l'autre porte (drip). Conséquence à dire : tester un petit lot.
 - « On fait 20/jour » : Jessica Stokes (S3) est lisible ; demander si ce rythme est **tenu**. Braun et Becc Holland (S10) sont les critiques.
@@ -31,9 +29,9 @@ Lecture du rédacteur : dans la réponse, ne pas nommer l'auteur sauf si le dés
 
 Si plusieurs fiches éclairent, les laisser côte à côte.
 
-## 4. Un second fait, au tour suivant
+## 4. Canaux et arrêt
 
-Une seule question. Après l'offre, les canaux tenables. Après les canaux, l'arrêt. Jamais « choisissez aggressive ou relational ».
+Pour l'offre retenue, quels canaux l'équipe peut-elle tenir et quel signal arrête les relances ?
 
 ## 5. Marquer ce qui n'est pas prouvé
 
@@ -45,7 +43,7 @@ Hypothèse de cadence → geste observable (le client envoie **lui-même** un lo
 
 ## 7. Quand s'arrêter de conseiller
 
-Dès qu'une trame utile existe, la rendre. Une incertitude devient **une** question. Une sortie vide est une panne.
+Une trame peut déjà servir à estimer la charge. Elle ne vaut pas autorisation de contacter les personnes.
 
 ## 8. Ce que le système impose encore
 

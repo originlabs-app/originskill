@@ -40,7 +40,7 @@ Première consultation : 04/07/2026. À revérifier en ligne avant chaque répon
 - Formulaire DC4:
   https://www.economie.gouv.fr/daj/les-formulaires-de-declaration-du-candidat
 - Formulaire ATTRI1:
-  https://entreprendre.service-public.gouv.fr/vosdroits/R44927
+  https://entreprendre.service-public.gouv.fr/vosdroits/R17445
 - DAJ - présentation des candidatures:
   https://www.economie.gouv.fr/files/files/directions_services/daj/media-document/FT43_La_presentation_des_candidatures.pdf
 - DAJ - guide très pratique de la dématérialisation:

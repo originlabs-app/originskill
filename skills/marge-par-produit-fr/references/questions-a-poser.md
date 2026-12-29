@@ -1,6 +1,6 @@
-# Questions à poser (une seule d'abord)
+# Questions à poser
 
-Règle : donner d'abord la réponse complète, puis le calcul avec ce qui est connu (aucun chiffre inventé : une hypothèse se dit en mots, jamais en nombre), puis poser **en fin de réponse** la question dont la réponse change le résultat. Une seule d'abord ; ne jamais refuser de calculer faute d'un fait.
+La marge d'une ligne se calcule avec son chiffre d'affaires et ses coûts variables, même si les charges fixes manquent. Aucun chiffre inventé : une hypothèse se dit en mots, jamais en nombre.
 La question décisive de l'outil (`question_decisive`) est, dans cet ordre : les lignes si elles manquent, les charges fixes, la ligne incomplète, puis les charges évitables.
 
 | Fait absent | Question | Hypothèse retenue en attendant | Ce que la réponse change |

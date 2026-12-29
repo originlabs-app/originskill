@@ -10,9 +10,9 @@
 
 **Exemple 5. Coûts fixes de 3 000 euros par an.** Seuil de 9 950,25 euros de dividendes par an (30 150 euros de gain pour 100 000 euros de dividendes).
 
-**Exemple 6. Apport-cession, cession le 1er septembre 2026 pour 800 000 euros, apport le 1er juin 2024.** Version à 70 % sous trois ans : 560 000 euros à réinvestir avant le 1er septembre 2029, conservés cinq ans ; avec 500 000 euros prévus, il manque 60 000 euros ; plus-value de 500 000 euros imposée à 12,8 % si le report prend fin : 64 000 euros hors prélèvements sociaux.
+**Exemple 6. Apport-cession, cession le 1er septembre 2026 pour 800 000 euros, apport le 1er juin 2024.** Version à 70 % sous trois ans : 560 000 euros à réinvestir au plus tard le 1er septembre 2029, conservés cinq ans ; avec 500 000 euros prévus, il manque 60 000 euros ; plus-value de 500 000 euros imposée à 12,8 % si le report prend fin : 64 000 euros hors prélèvements sociaux.
 
-**Exemple 7. Cession le 20 février 2026 pour 1 000 000 euros.** Ancienne règle : 60 %, soit 600 000 euros avant le 20 février 2028, conservés douze mois. Cession le 21 février 2026 : 70 %, soit 700 000 euros avant le 21 février 2029.
+**Exemple 7. Cession le 20 février 2026 pour 1 000 000 euros.** Ancienne règle : 60 %, soit 600 000 euros au plus tard le 20 février 2028, conservés douze mois. Cession le 21 février 2026 : 70 %, soit 700 000 euros au plus tard le 21 février 2029.
 
 **Exemple 8. Taux réduit de 15 % : 100 000 euros de dividendes, holding à 100 % détenue par une personne physique, chiffre d'affaires du groupe de 10 M€ au plus.** Quote-part de 5 % : 5 000 euros, impôt 5 000 × 15 % = 750 euros, 99 250 euros conservés, 30 650 euros de trésorerie en plus qu'une distribution directe (68 600 euros). Tout redistribué : 99 250 × (1 − 31,4 %) = 68 085,50 euros, soit 514,50 euros de moins. L'exemple 1 donne le même cas à 25 %.
 

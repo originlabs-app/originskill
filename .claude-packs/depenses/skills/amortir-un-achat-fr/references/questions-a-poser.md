@@ -1,8 +1,6 @@
-# Questions à poser (une seule d'abord)
+# Questions à poser
 
-Règle : donner la décision et le plan avec l'hypothèse retenue, puis poser **en fin de réponse** la question dont la réponse change le plus le résultat.
-Une seule d'abord (les autres suivent si la personne veut affiner). Ne jamais refuser de répondre faute d'un fait : la décision charge ou immobilisation
-se donne dès que le montant et la nature sont connus. La question décisive de l'outil (`question_decisive`) est la durée tant qu'elle manque.
+Le montant et la nature du bien permettent déjà de distinguer charge et immobilisation. Le plan dépend de la durée d'amortissement, que l'outil signale si elle manque (`question_decisive`). La date de mise en service détermine le prorata de la première année.
 
 | Fait absent | Question | Hypothèse retenue en attendant | Ce que la réponse change |
 | --- | --- | --- | --- |

@@ -1,7 +1,7 @@
 # Méthode : faire le point en quatre questions
 
-Pour répondre à « est-ce que je facture de la TVA, et à partir de quand ? » sans formulaire : quatre questions, dans
-cet ordre, puis un verdict daté. La personne peut sauter une étape ou répondre par bribes ; ce qui manque se dit à la fin.
+Quatre repères permettent de savoir s'il faut facturer la TVA et à partir de quand.
+Les chiffres peuvent arriver par étapes. Un fait manquant importe s'il change le régime ou la date.
 
 ## 1. Le chiffre d'affaires de l'an dernier
 
@@ -23,9 +23,9 @@ est celui qui protège. La date de début d'activité sert à l'année de créat
 
 ## 4. Le verdict et la suite
 
-Appeler l'outil, puis rendre dans cet ordre :
+Points à vérifier avec le résultat de l'outil :
 
-1. la réponse en une phrase (en franchise ou non, et jusqu'à quand) ;
+1. le bénéfice de la franchise et sa durée ;
 2. la date de bascule et sa raison (plafond de base dépassé l'an dernier, plafond majoré dépassé à telle date, plafond
    de base dépassé cette année) ;
 3. le régime d'après : simplifié jusqu'au 31/12/2026, réel normal ensuite ;
@@ -40,5 +40,4 @@ Appeler l'outil, puis rendre dans cet ordre :
 - Ne jamais dire « vous pouvez attendre » avant de connaître le cumul de l'année à ce jour : au-dessus du plafond de
   base, la marge avant le plafond majoré est le plafond majoré moins ce cumul.
 - Ne rien avancer de mémoire (plafond, taux, calendrier, régime de 2027) : lire la source ou renvoyer au service des impôts.
-- Une réponse utile d'abord, les questions ensuite : la franchise peut se décrire pour chaque cas avant de connaître
-  les chiffres.
+- Avant de connaître les chiffres, les conditions de la franchise peuvent déjà être précisées pour chaque cas.

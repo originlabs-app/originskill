@@ -4,7 +4,7 @@ description: "Toutes mes échéances d'entreprise des prochains mois. Méthode p
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 29/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Avec votre SIREN, le compte gratuit rend vos échéances datées sur douze mois : comptes, TVA, impôt, CFE, paie. Il dit aussi quel renseignement manque pour dater les autres.
 
 # Avant de lire ce qui suit
 
@@ -156,7 +156,7 @@ assemblée plus précoce avance la date. Avec la date réelle de l'assemblée, l
 **La TVA, période par période.** Au réel normal (ou au mini-réel), la CA3 se dépose le mois suivant la
 période, à une date limite propre à chaque entreprise, entre le 15 et le 24 ; le calendrier donne une ligne par période
 mensuelle ou trimestrielle de l'horizon. Le jour exact propre à l'entreprise dépend de sa forme
-juridique et, selon le cas, du département du siège, du SIREN ou de la première lettre du nom de
+juridique et, selon le cas, du département du service des impôts (en principe celui du siège), du SIREN ou de la première lettre du nom de
 l'exploitant. Le calendrier indique la date exacte si elle est connue, la première date possible d'après le tableau
 officiel ou, faute d'information suffisante, le 15, date limite la plus précoce. L'espace professionnel fait foi.
 
@@ -293,7 +293,7 @@ sujets ; ceux-ci restent utilisables seuls pour le détail d'une échéance.
 **Les faits que prend `calendrier_obligations`** (mêmes noms que la mémoire d'entreprise, donc les faits
 d'un dossier collés tels quels donnent le même calendrier) : `forme_juridique`, `date_cloture_exercice`
 (jour et mois, `12-31`), `regime_tva`, `periodicite_tva`, `tva_ca3_jour_limite`, `effectif`,
-`organisme_formation`, `date_debut_activite` (AAAA-MM-JJ, sans elle ni CFE ni acompte d'IS ne sont datés). Pour affiner : `siren` (9 chiffres), `departement_siege` (code du département), `premiere_lettre_nom` (de l'exploitant), `date_premiere_cloture` (premier exercice), `impot` (`is` ou
+`organisme_formation`, `date_debut_activite` (AAAA-MM-JJ, sans elle ni CFE ni acompte d'IS ne sont datés). Pour affiner : `siren` (9 chiffres), `departement_siege` (code du département), `regime_agricole` (oui ou non, exploitation au régime simplifié de l'agriculture : seul le trimestre change de date), `mois_importation` (AAAA-MM, importation avec TVA : cette CA3 est due le 24), `premiere_lettre_nom` (de l'exploitant), `date_premiere_cloture` (premier exercice), `impot` (`is` ou
 `ir`), `regime_benefices` (`reel_normal` ou `reel_simplifie` : liasse 2050 ou 2033), `statuts_delai_approbation_mois`, `comptes_approuves_le`, `associe_unique_dirigeant`,
 `associe_unique_personne_physique`, `decalage_paie`, `taille`, `chiffre_affaires`, `total_bilan`,
 `etabli_en_france`, la liste `dossiers` (titre, calcul, faits du dossier), `horizon_mois` (de 3 à 12,
@@ -330,7 +330,7 @@ Le calendrier peut se calculer sans mémoire : on lui donne les faits. Si votre 
 
 Choisir : avec la mémoire, appeler `originskill_echeances` ou `originskill_brief` ; sans mémoire ou pour un
 horizon en mois, exercice par exercice, avec les dates passées à vérifier, appeler `calendrier_obligations`
-avec les faits lus dans la conversation (ou lus dans la mémoire par `originskill_memoire`). Après un changement, confirmer seulement le fait qu'il touche ; les autres restent valables. Sauf réglage contraire, ce que la
+avec les faits lus dans la conversation (ou lus dans la mémoire par `originskill_memoire_lire`). Après un changement, confirmer seulement le fait qu'il touche ; les autres restent valables. Sauf réglage contraire, ce que la
 personne affirme est noté automatiquement dans la mémoire, avec son origine ; elle peut le corriger ou le retirer
 à tout moment.
 Ne jamais y noter de donnée de santé ni de secret.
@@ -387,7 +387,7 @@ Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de ca
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Clôture, régime de TVA, effectif et délai prévu par vos statuts sont conservés : votre calendrier se refait sans repasser par les mêmes questions.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

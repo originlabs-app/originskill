@@ -1,6 +1,6 @@
 # Questions à poser
 
-Une question n'est posée que si la réponse change le résultat, jamais en tête de réponse, une seule d'abord (la question décisive du calcul).
+Pour comparer les canaux déjà essayés, rapprocher pour chacun la dépense et le nombre de clients obtenus. La question du calcul signale la donnée qui manque.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

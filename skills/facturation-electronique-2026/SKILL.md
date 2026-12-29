@@ -4,7 +4,7 @@ description: "Préparer mon entreprise à la facture électronique. Méthode pro
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 10/10/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 10/10/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Le compte gratuit cale votre plan sur vos propres dates de réception et d'émission, et vérifie en direct le numéro de TVA de vos clients européens.
 
 # Avant de lire ce qui suit
 
@@ -266,13 +266,13 @@ Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous
 
 Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de calcul et les données officielles en accès libre, dans un quota mensuel. Les lectures supplémentaires (texte officiel d'un article de loi ou d'une convention collective, comptes et dirigeants déposés au registre, disponibilité d'un nom de société) sont réservées aux offres payantes, selon disponibilité des sources. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
+- **Savoir quand une entreprise passe à la facture électronique** (outil `originskill_reforme_calendrier`) : Dit si une entreprise est concernée par la facturation électronique et à partir de quand elle doit recevoir puis émettre ses factures sous ce format.
 - **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
 - **Vérifier un numéro de TVA européen** (outil `originskill_vies_tva`) : Interroge le service de la Commission européenne pour dire si un numéro de TVA intracommunautaire est valide à l'instant de la demande.
-- **Savoir quand une entreprise passe à la facture électronique** (outil `originskill_reforme_calendrier`) : Dit si une entreprise est concernée par la facturation électronique et à partir de quand elle doit recevoir puis émettre ses factures sous ce format.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). La plateforme choisie et les étapes déjà réglées restent notées : chaque point d'avancement ne porte que sur ce qui manque.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

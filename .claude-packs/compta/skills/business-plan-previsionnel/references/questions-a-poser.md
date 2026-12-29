@@ -1,6 +1,6 @@
 # Questions à poser
 
-Une question n'est posée que si la réponse change le résultat, jamais en tête de réponse, une seule d'abord.
+Sans vente ni paiement, le taux de départ reste une hypothèse. Un devis signé, un acompte ou une précommande permettent de l'étayer.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

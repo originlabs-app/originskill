@@ -1,6 +1,6 @@
 # Réponses complètes par situation
 
-Pour chaque situation : ce qu'une réponse complète couvre (une ligne par point), puis les outils prêts à fournir rédigés en entier. À donner d'abord, à la longueur normale ; la rigueur de la fiche (tri, fait décisif, test) vient en plus. Les chiffres cités dans les modèles sont des variables à remplir par le dirigeant, jamais des valeurs supposées.
+Les exemples ci-dessous aident à choisir des pistes, à les trier et à préparer un test selon la situation. Les chiffres cités dans les modèles sont des variables à remplir par le dirigeant, jamais des valeurs supposées.
 
 ## 1. Campagne locale ou mois creux (commerce, restaurant, service de proximité)
 

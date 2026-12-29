@@ -234,9 +234,9 @@ Choisir le bloc qui correspond, n'en appliquer qu'un (deux si l'offre est mixte)
 - **Produit livré par abonnement** (box, paniers, produits récurrents). Unité de coût : produit, emballage, livraison, frais de paiement, par envoi. Ce qui consomme la capacité : la production ou la préparation par semaine. Marge par envoi, puis par mois selon le nombre d'envois ; la rétention décroît souvent avec l'ancienneté : ne pas appliquer « profit divisé par attrition » à une courbe de rétention mesurée, cumuler les marges mois par mois. Piège : TVA (prix TTC lu comme HT, taux réduit pour l'alimentaire), livraison absorbée. Donnée à sortir : la rétention mois par mois de vraies cohortes, et le mélange des formules.
 - **Restaurant, commerce, service du quotidien** (abonnement ou carte de fidélité d'un lieu de vente). Unité de coût : coût matière ou marchandise, main-d'œuvre du service. Ce qui consomme la capacité : les services de pointe. Piège : une formule illimitée sur le produit qui a la meilleure fréquence de visite. Donnée à sortir : visites par client et par mois, panier moyen avant l'abonnement.
 
-## Recherche en ligne : trois faits au plus
+## Sources utiles pour fixer le prix
 
-La recherche ne sert que si elle apporte l'un de ces faits, datés : (1) le prix public actuel des alternatives que la personne nomme, relevé sur leur page officielle ; (2) une donnée officielle utile à la décision (taux de TVA du produit, seuil de franchise), sur le site de l'administration du pays ; (3) la règle de modification ou de résiliation d'un contrat de ce type, sur une source officielle. Ne jamais conclure sur un extrait de moteur de recherche, un blog d'agence ou une fourchette de « marché » sans date ni périmètre : ils sont indicatifs et ne servent pas à fixer le prix. Pas de prénom ou d'information qui ne vient pas de la conversation.
+Exemples de données à relever avec leur date : (1) le prix public actuel des alternatives que la personne nomme, relevé sur leur page officielle ; (2) une donnée officielle utile à la décision (taux de TVA du produit, seuil de franchise), sur le site de l'administration du pays ; (3) la règle de modification ou de résiliation d'un contrat de ce type, sur une source officielle. Ne jamais conclure sur un extrait de moteur de recherche, un blog d'agence ou une fourchette de « marché » sans date ni périmètre : ils sont indicatifs et ne servent pas à fixer le prix. Pas de prénom ou d'information qui ne vient pas de la conversation.
 
 ## Repères d'auteur et leur champ
 
@@ -369,7 +369,7 @@ Fiche sans calcul dédié : les formules ci-dessus suffisent, l'assistant les ap
 ## Lien avec la mémoire d'entreprise (abonnés)
 
 La fiche consomme, quand ils existent dans la mémoire, les faits de la liste fermée : le résumé de l'offre, la clientèle visée, le panier moyen. Pour toute demande, lire d'abord la mémoire avec l'outil `originskill_memoire_lire`, couche « tout », et dire « d'après votre mémoire : ... » pour ce qui s'y trouve ; ne rien redemander de ce qui y est. Un fait absent donne une question, jamais une invention. **Mémoire vide, non lue ou non disponible : ne pas l'annoncer** ; partir de ce que la personne dit.
-Après la séance, **noter**, sauf réglage contraire et seulement s'il y a quelque chose à garder, ce que la personne a donné ou retenu, avec son origine (ne demander confirmation que pour une déduction, une contradiction ou une pièce ancienne) : la grille retenue et sa date (page de la mémoire, `originskill_memoire_wiki`), les chiffres du calcul (revenu moyen, marge, attrition, coût d'acquisition) avec leur date (dépôt, `originskill_memoire_brut`). La personne peut le corriger ou le retirer à tout moment. Ne jamais y noter de donnée de santé ni de secret. La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif) : la méthode reste utile.
+Après la séance, **noter**, sauf réglage contraire et seulement s'il y a quelque chose à garder, ce que la personne a donné ou retenu, avec son origine (ne demander confirmation que pour une déduction, une contradiction ou une pièce ancienne) : la grille retenue et sa date (page de la mémoire, `originskill_memoire_wiki_ecrire`), les chiffres du calcul (revenu moyen, marge, attrition, coût d'acquisition) avec leur date (dépôt, `originskill_memoire_brut_deposer`). La personne peut le corriger ou le retirer à tout moment. Ne jamais y noter de donnée de santé ni de secret. La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif) : la méthode reste utile.
 
 ## Quatre usages
 
@@ -413,7 +413,7 @@ Cette fiche n'a pas de calcul à part : la méthode ci-dessus est son contenu.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Taux de marge, cible et formules déjà essayées sont conservés, pour revoir la grille à partir de ce qui a été tenté.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

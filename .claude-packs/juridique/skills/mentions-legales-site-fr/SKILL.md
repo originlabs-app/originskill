@@ -4,7 +4,7 @@ description: "Vérifier les mentions légales de mon site. Méthode professionne
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 19/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 19/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Collez le texte de votre page : le compte gratuit le croise avec le registre des entreprises et rend les lignes à ajouter, à remplacer ou à retirer.
 
 # Avant de lire ce qui suit
 
@@ -387,7 +387,7 @@ Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de ca
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Nom, forme et SIREN de votre société sont enregistrés, et la page de l'hébergeur garde ses coordonnées : la prochaine refonte du site part de là.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

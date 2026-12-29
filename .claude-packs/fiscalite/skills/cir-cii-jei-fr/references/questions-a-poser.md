@@ -1,6 +1,6 @@
 # Questions à poser
 
-Une question n'est posée que si la réponse change le résultat, jamais en tête de réponse, une seule d'abord.
+Pour distinguer recherche, innovation et ingénierie courante, le point de départ est la difficulté technique et ce que les solutions existantes permettaient déjà.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

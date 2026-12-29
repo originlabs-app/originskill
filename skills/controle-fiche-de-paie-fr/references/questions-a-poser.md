@@ -1,7 +1,7 @@
-# Questions à poser (une seule d'abord)
+# Questions à poser
 
-Règle : donner le calcul avec l'hypothèse retenue ou la ligne non contrôlée, puis poser **en fin de réponse** la question dont la réponse change le résultat. Une seule d'abord ; ne jamais refuser de calculer faute d'un fait.
-La question décisive de l'outil (`question_decisive`) est, dans cet ordre : le salaire ou le brut, les lignes de la fiche si elles manquent, le mois, le statut cadre, l'effectif, le taux d'accident du travail, l'Alsace-Moselle, le versement mobilité, les heures payées, les primes qui comptent pour le SMIC, la convention, le taux de prélèvement, les mentions.
+Distinguer les lignes vérifiées, les montants calculés sous hypothèse et les lignes non contrôlées. Sans les lignes du bulletin, le calcul attendu reste possible si ses bases sont connues.
+La question décisive de l'outil (`question_decisive`) est, dans cet ordre : le salaire ou le brut, les lignes de la fiche si elles manquent, le mois, le statut cadre, l'effectif (puis le plus petit des cinq années précédentes, s'il change un taux), le taux d'accident du travail, l'Alsace-Moselle, le versement mobilité, les heures payées, les primes qui comptent pour le SMIC, la convention, le taux de prélèvement, les mentions.
 
 | Fait absent | Question | Ce qui n'est pas contrôlé en attendant | Ce que la réponse change |
 | --- | --- | --- | --- |
@@ -9,7 +9,7 @@ La question décisive de l'outil (`question_decisive`) est, dans cet ordre : le 
 | Lignes de la fiche | « Pouvez-vous donner les lignes de cotisations telles qu'elles figurent (libellé, base, taux, montant) ? » | La comparaison : seul le calcul attendu est rendu | Les écarts |
 | Mois | « Quel est le mois de paie ? » | Le plafond et le SMIC | Les taux, le SMIC |
 | Statut | « Le salarié est-il cadre ? » | La cotisation Apec | Les totaux salariaux |
-| Effectif | « Combien de salariés compte l'entreprise ? » | FNAL et formation | Les cotisations patronales |
+| Effectif | « Quel effectif moyen l'Urssaf retient-elle pour l'entreprise cette année (la moyenne des mois de l'année précédente, pas le nombre de salariés du jour) ? » | FNAL et formation | Les cotisations patronales |
 | Accident du travail | « Quel est le taux d'accident du travail notifié par la Carsat ? » | La ligne d'accident du travail | Les cotisations patronales |
 | Alsace-Moselle | « Le salarié travaille-t-il en Alsace ou en Moselle ? » | La maladie supplémentaire de 1,30 % | Les totaux salariaux |
 | Versement mobilité | « Quel est le taux de versement mobilité de la commune ? » | La ligne de versement mobilité | Les cotisations patronales |

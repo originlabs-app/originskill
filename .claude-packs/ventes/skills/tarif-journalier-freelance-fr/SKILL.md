@@ -4,7 +4,7 @@ description: "Fixer mon tarif journalier ou horaire. Méthode professionnelle, a
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 29/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 28/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Avant de lire ce qui suit
 
@@ -58,6 +58,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Jours ouvrés : 252 en 2026 (251 en Alsace-Moselle), 254 en 2027.
 
 ## Les pièges
+- Forfait de N jours : base N x tarif journalier ; à périmètre inchangé, le dépassement reste à la charge du prestataire, sauf clause au devis ou cause légale (Code civil, art. 1193).
 
 - Prix convenu sans clause de TVA : il est présumé TTC, donc 420 € par jour n'en laissent que 350 quand la TVA est due.
 - Devis marqué « HT » : cela ne suffit pas, seule une clause expresse de supplément égal à la TVA permet de l'exiger ; sans elle, il faut l'accord du client.
@@ -208,6 +209,7 @@ Une règle toute faite (« mon salaire divisé par tant », « le tarif d'un con
 - **Dire qu'un revenu voulu est « inatteignable en micro-entreprise ».** Un dépassement du plafond une seule année est permis ; ce qui fait sortir, ce sont deux années de suite.
 - **Mettre des taux de contribution à la formation de mémoire.** Les lire dans la règle plus haut.
 - **Illustrer par un cas non calculé.** « Avec plus de frais, ce serait insuffisant » sans le montant à partir duquel c'est vrai est une affirmation en l'air, et souvent fausse.
+- **Signer un forfait de N jours sans dire qui paie le dépassement.** Base simple : N x tarif journalier (10 jours à 500 euros : 5 000 euros). Si la mission en prend 12, le jour ne rapporte plus que 416,67 euros : à périmètre inchangé, un prix signé ne change qu'avec l'accord du client, sauf clause du contrat ou cause prévue par la loi ([Code civil, art. 1193](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032041314), lu le 28/12/2026). Écrire au devis le périmètre, le nombre de jours compris, le prix du jour en plus et l'accord écrit du client avant de le faire.
 - **Croire que le tarif calculé est le tarif de vente.** C'est un plancher : le client paie la valeur qu'il perçoit, pas votre besoin.
 
 ## Méthodes proposées (jamais imposées)
@@ -287,7 +289,7 @@ Cette fiche n'a pas de calcul à part : la méthode ci-dessus est son contenu.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Le tarif accordé à chaque client est sur sa page, avec sa date : vous voyez lesquels n'ont pas bougé depuis longtemps.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

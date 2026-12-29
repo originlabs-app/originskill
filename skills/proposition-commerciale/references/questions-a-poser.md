@@ -1,6 +1,6 @@
 # Questions à poser
 
-Une seule, à la fin de la réponse, après le calcul pour chaque cas.
+Le coût variable de la prestation et la capacité disponible permettent de comparer les cas de remise et le volume à rattraper.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

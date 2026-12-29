@@ -4,7 +4,7 @@ Méthode d'orchestration, en nos mots, tirée des pages officielles ouvertes le 
 
 ## 1. Qualifier
 
-Relever la forme, la date de création (SARL), les associés et leurs parts, la modification voulue, ce que disent les statuts. Une seule question à la fois, la plus décisive (`questions-a-poser`). Une modification peut en cacher une autre : changer de gérant nommé dans les statuts modifie les statuts ; déménager le siège change l'article du siège ; augmenter le capital change l'article du capital et le nombre de parts.
+Relever la forme, la date de création (SARL), les associés et leurs parts, la modification voulue, ce que disent les statuts. Le tableau `questions-a-poser` indique ce que chaque fait manquant change pour la décision. Une modification peut en cacher une autre : changer de gérant nommé dans les statuts modifie les statuts ; déménager le siège change l'article du siège ; augmenter le capital change l'article du capital et le nombre de parts.
 
 ## 2. Décider
 

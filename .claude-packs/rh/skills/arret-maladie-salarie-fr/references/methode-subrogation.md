@@ -9,4 +9,4 @@ Le salarié, lui, reçoit son salaire maintenu sans rupture de revenu.
 3. **Mesurer le travail administratif.** Attestation de salaire à transmettre, suivi des remboursements, régularisations en cas de rejet.
 4. **Décider.** Pour une petite équipe, le versement direct est plus simple ; la subrogation protège le revenu du salarié et se justifie dès qu'une convention ou une politique de l'entreprise maintient tout le salaire.
 
-L'outil rend le montant maintenu et le reste à charge avec `subrogation: true`. Il ne dit pas combien de temps la caisse met à rembourser.
+L'outil rend le montant maintenu et le reste à charge avec `subrogation: true`. Il compare les totaux de la période maintenue : si les indemnités dépassent le salaire maintenu, ce qui arrive en accident du travail, il garde les deux montants mais ne conclut pas sur ce que l'employeur perçoit, à vérifier avec la caisse (article R433-12, lu le 27/12/2026). Il ne dit pas combien de temps la caisse met à rembourser.

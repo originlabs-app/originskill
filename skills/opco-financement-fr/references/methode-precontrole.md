@@ -9,7 +9,7 @@ L'Opcommerce, AKTO, OPCO EP, OPCO 2i). La mise en étapes est la nôtre.
    le délai de l'OPCO (`opco_financement` compte les jours).
 3. **Conditions nationales** : organisme certifié Qualiopi pour la catégorie, plan des
    moins de 50 salariés, paiement direct ou avance de frais (accords émis à partir du
-   01/10/2026), reste à charge (CPF : 150 € depuis le 02/04/2026 ; apprentissage niveau 6 et
+   01/10/2026), reste à charge (CPF : 150 € du 02/04 au 31/12/2026, à vérifier chaque 1er janvier ; apprentissage niveau 6 et
    plus : 750 €).
 4. **Critères de l'OPCO et de la branche** : priorités, plafonds, pièces, lus sur son site
    officiel à la date du dossier ; noter l'URL et la date.

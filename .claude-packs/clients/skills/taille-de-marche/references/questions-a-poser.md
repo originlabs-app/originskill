@@ -1,6 +1,6 @@
 # Questions à poser
 
-Une question n'est posée que si la réponse change le résultat, jamais en tête de réponse, une seule d'abord : celle que le calcul à l'envers désigne.
+Le calcul à l'envers désigne le fait qui change la décision. Par exemple, la capacité réellement disponible peut plafonner le marché accessible.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

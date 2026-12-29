@@ -92,8 +92,7 @@ L227-20-1) ; l'arrêt du 15 novembre 2024 porte sur le plancher de majorité, pa
 sanction. L227-10 ne retire pas la voix de l'intéressé pour les conventions réglementées.
 
 ### SCI
-Tout se lit dans les statuts. À l'impôt sur le revenu, chaque associé est imposé sur sa
-quote-part, distribuée ou non. Aucun des textes lus n'impose à une SCI de déposer ses comptes au greffe ; les seuils de L.612-1 obligent seulement à établir des comptes annuels et à nommer un commissaire aux comptes.
+Pour le délai d’approbation, les seuils et la prolongation par le juge, voir [la SCI](sci.md).
 
 ## Guides pédagogiques (secondaires, à recouper)
 

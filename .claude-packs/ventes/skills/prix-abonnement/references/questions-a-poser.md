@@ -1,6 +1,6 @@
 # Questions à poser
 
-Une question n'est posée que si la réponse change le résultat, jamais en tête de réponse, une seule d'abord.
+Un taux de résiliation mensuel et un taux annuel ne s'utilisent pas tels quels dans le même calcul de durée de vie.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

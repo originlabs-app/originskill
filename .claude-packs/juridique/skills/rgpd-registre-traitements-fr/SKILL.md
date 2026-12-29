@@ -4,7 +4,7 @@ description: "Tenir le registre des données personnelles (RGPD). Méthode profe
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 20/09/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 20/09/2026 et le 28/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Faut-il un registre, et que manque-t-il au vôtre ? Le compte gratuit contrôle chaque fiche, mention par mention.
 
 # Avant de lire ce qui suit
 
@@ -40,9 +40,12 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Prestataire réutilisant pour lui-même les données d'un client : accord écrit obligatoire, usage par usage, jamais par clause générale.
 - Réutilisation autorisée : le prestataire en devient responsable et lui ouvre une fiche.
 - Réutilisation sans autorisation : sanction possible, une fiche ne régularise rien.
-- Prospection d'un particulier par courriel ou SMS : consentement préalable obligatoire.
-- Particulier déjà acheteur : courriel ou SMS sans consentement pour des produits similaires de la même entreprise.
-- Compte client créé sans achat : consentement toujours nécessaire.
+- Courriel ou SMS commercial à un particulier : accord préalable sauf exception client (L34-5).
+- Exception client : collecte directe lors d'une vente ou prestation, offre analogue de la même entreprise.
+- Information et refus simple et gratuit dès la collecte, puis refus à chaque envoi, sans opposition.
+- Compte marchand sans achat ni prestation : accord nécessaire.
+- Presse en ligne : l'accès gratuit à quelques articles et à une lettre, financé par les abonnements qu'il vise à vendre, peut ouvrir l'exception (CNIL, 10/06/2026).
+- Transmission seule acceptée : demande d'accord du partenaire sans publicité si prévisible (information, demandes limitées).
 - Prospection d'un professionnel : sans consentement si l'objet touche sa profession, avec information et opposition gratuite.
 - CV non retenu, sans vivier : conservation courante jusqu'au résultat du recrutement.
 - CV gardé en vivier : 2 ans au plus après le dernier contact, candidat informé et non opposé.
@@ -287,9 +290,28 @@ par canal et par cible quand les règles diffèrent.
   l'appelant, la nature des biens ou services, une validité d'un an au plus, le retrait à tout
   moment et l'accès à la preuve ; la preuve (date, heure, informations) se conserve 3 ans
   (R223-2) et la charge de la preuve pèse sur l'entreprise (L223-1).
-- **Particuliers par courriel, SMS ou automate d'appel** : consentement préalable (case non
-  pré-cochée), sauf client déjà acheteur et produits ou services similaires de la même
-  entreprise (création d'un compte sans achat ne suffit pas).
+- **Particuliers par courriel, SMS ou automate d'appel** : accord préalable pour vendre
+  (case non précochée). Pour le courriel et le SMS, l'exception client suppose une collecte
+  directe lors d'une vente ou prestation, des produits ou services analogues de la même
+  entreprise, une information dès la collecte et un refus simple et gratuit proposé
+  dès ce moment puis à chaque message, sans opposition de la personne ([CNIL, 10/06/2026](https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique-sms-mms-et-automate-dappel), L34-5).
+- **Compte gratuit** : quel service la personne a-t-elle reçu ? Sur une boutique, sans achat
+  ni prestation, le compte seul ne suffit pas. En revanche, un éditeur qui donne accès à
+  quelques articles et à une lettre pour attirer des abonnés peut avoir un client sans
+  paiement direct si les abonnements payants financent ce service. La lettre qui promeut
+  ses contenus ou son abonnement reste de la prospection et peut bénéficier de l'exception
+  aux conditions ci-dessus ([CNIL, exemples 1 et 2 du 10/06/2026](https://www.cnil.fr/fr/communication-electronique-quelles-regles), [CJUE, Inteligo Media, 13/11/2025, C-654/23](https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:62023CJ0654)).
+- **Demander l'accord par courriel** : la [CNIL, transmission à des partenaires, 10/06/2026](https://www.cnil.fr/fr/la-prospection-b-to-c-quelles-regles-pour-transmettre-des-donnees-des-partenaires)
+  distingue l'accord pour transmettre les coordonnées de celui pour recevoir des offres.
+  Si les deux ont été recueillis pour ce partenaire identifié, il peut proposer directement
+  les offres couvertes. Si seule la transmission a été acceptée, il peut invoquer son intérêt
+  légitime pour demander le second accord, si la personne peut raisonnablement s'y attendre
+  (information sur le but de la transmission et les catégories de partenaires, nombre de
+  demandes limité). La demande indique qui a transmis les données et le droit de refus,
+  sauf si la personne en est déjà informée. Le partenaire n'y promeut ni son image ni ses
+  produits ou services. Pas d'offre avant l'accord.
+  Ce cas ne donne pas une autorisation générale d'écrire à ses propres inscrits pour demander
+  leur accord. Sur son site, une case dédiée, non précochée, permet de le recueillir.
 - **Professionnels, téléphone ou courriel** : possible sur intérêt légitime si l'objet est en
   rapport avec leur profession, avec information à la collecte et opposition simple et
   gratuite. Une adresse générique (contact@) est
@@ -428,7 +450,7 @@ Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de ca
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). La page de chaque prestataire peut dire quelles données vous lui confiez : ce sont les lignes que le registre oublie le plus vite.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

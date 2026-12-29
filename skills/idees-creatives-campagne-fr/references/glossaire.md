@@ -1,7 +1,5 @@
 # Glossaire
 
-Note de lecture : ces pages servent à l'assistant, pas au client. Dans la réponse, ne nommer aucun auteur ni aucune date de billet ou de lecture, sauf un désaccord qui change la décision du dirigeant ou une demande explicite.
-
 | Terme | Définition courte |
 | --- | --- |
 | Brief créatif | Les lignes qui cadrent une campagne : objectif, cible, message, preuve, ton, contraintes |

@@ -4,7 +4,7 @@ description: "Céder ou racheter des parts entre associés. Méthode professionn
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 11/12/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 11/12/2026 et le 29/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Avant de lire ce qui suit
 
@@ -25,10 +25,13 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 
 ## Le fait qui décide
 
+- SARL ou SAS : en SARL, droits de 3 % après abattement et accord des associés pour vendre à un tiers ; en SAS, 0,1 % du prix et vente libre si les statuts sont muets.
+- Prix et année d'achat des titres : le gain imposé est le prix de vente moins le prix d'achat ; titres d'avant 2018, abattement de durée possible au barème seulement ; depuis 2018, aucun.
+- Société non cotée : additionner ses immeubles et droits immobiliers en France, locaux d'exploitation compris, et ses parts de sociétés elles-mêmes surtout immobilières ; plus de la moitié de l'actif brut en valeur réelle à la vente ou dans l'année d'avant, droits de 5 % sans l'abattement de 23 000 €.
+- Même société, vente depuis le 27/06/2026 : acte de notaire, contresigné par avocat ou, s'il y est habilité, d'expert-comptable, sinon vente nulle.
+- Société revenue à la moitié ou moins parce qu'elle a vendu, dans l'année d'avant, des immeubles, droits immobiliers ou participations de ce type : 5 % écartés ; forme de l'acte à confirmer.
 - Parts de SARL ou d'EURL vendues : les droits sont de 3 % après abattement, soit 3 324 € pour 400 parts sur 1 000 vendues 120 000 €.
 - Abattement sur les parts de SARL ou d'EURL : 23 000 € divisés par le total des parts, puis multipliés par les parts vendues.
-- Actions de SAS ou de SASU vendues : les droits sont de 0,1 % du prix, soit 120 € pour 120 000 €.
-- Parts de SARL vendues à un tiers : l'agrément des associés est obligatoire avant la vente.
 - Projet non notifié à la société et à chaque associé avant la vente à un tiers : cession annulable, même approuvée par tous.
 - Notifier par acte de commissaire de justice ou recommandée avec avis de réception.
 - Parts vendues entre associés, statuts qui limitent la vente : même procédure que pour un tiers, sauf majorité ou délais réduits.
@@ -36,11 +39,9 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Agrément demandé en SARL, sans réponse notifiée dans les trois mois suivant la dernière notification du projet (société et chaque associé) : il est réputé acquis.
 - Parts de SARL vendues à un associé, un conjoint, un ascendant ou un descendant : la vente est libre, sauf statuts contraires.
 - SAS avec une clause d'agrément ou de préemption dans ses statuts : la vente qui la viole est nulle.
-- SAS aux statuts muets : la vente est libre.
 - Parts communes aux époux, vendues sans l'accord du conjoint : l'annulation reste possible pendant deux ans.
 - Agrément refusé en SARL, parts détenues depuis deux ans ou plus : sans rachat dans les trois mois (délai que le juge peut prolonger), le cédant peut vendre à l'acheteur prévu.
 - Agrément refusé en SARL, parts détenues depuis moins de deux ans : le cédant ne peut ni exiger le rachat, ni vendre à l'acheteur prévu, mais la société peut racheter ses parts avec son accord.
-- Agrément refusé, parts reçues par succession, liquidation de communauté entre époux ou donation d'un conjoint, ascendant ou descendant : la condition de deux ans ne s'applique pas.
 - Groupe du gérant de SARL : ses parts en pleine propriété ou en usufruit, plus celles de son conjoint (tout régime matrimonial), de son partenaire de Pacs, de ses enfants mineurs non émancipés et des autres cogérants.
 - Groupe du gérant à plus de la moitié du capital : il est majoritaire, donc travailleur non salarié.
 - Cession qui ramène le groupe du gérant à 50 % ou moins : il devient assimilé salarié.
@@ -48,8 +49,6 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Gérant devenu égalitaire ou minoritaire : son mandat n'ouvre aucun droit au chômage.
 - SARL créée après la loi du 2 août 2005 : les statuts se modifient aux deux tiers des parts présentes ou représentées.
 - SARL créée avant la loi du 2 août 2005 : les statuts se modifient aux trois quarts de toutes les parts, sauf nouveau régime adopté à l'unanimité.
-- Titres acquis avant 2018 : un abattement de durée est possible, seulement sur l'impôt calculé au barème.
-- Titres acquis depuis 2018 : aucun abattement de durée.
 
 ## Ce qui vient de changer
 
@@ -64,37 +63,26 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Départ à la retraite avec l'abattement de 500 000 € : les prélèvements sociaux de 18,6 % restent dus sur le gain net de moins-values, avant abattement, soit 93 000 € pour 500 000 €.
 - Personne physique qui réunit toutes les parts d'une SARL à l'IS, sans opter pour l'IS : la société passe à l'impôt sur le revenu, avec les effets fiscaux d'une cessation d'entreprise.
 - Option pour garder l'IS après le rachat de toutes les parts : elle est possible jusqu'à la fin du troisième mois qui suit, avec effet à la date du rachat.
-- Ancienne option pour l'IS prise en EURL et devenue irrévocable : la société reste à l'IS.
 - Prix minoré : les droits se calculent sur la valeur réelle si elle dépasse le prix.
 - Vente à un salarié ou à un proche : un abattement de 500 000 € peut réduire la base des droits, sous conditions.
 - Abattement pour salarié ou proche : il ne couvre que la valeur du fonds ou de la clientèle, jamais la trésorerie ni l'immobilier.
 - Plus de 50 % vendus, 50 salariés ou plus avec un comité : le comité est consulté avant la vente, sans information individuelle.
-- Prix fixé par un expert : il s'impose, sauf erreur grossière.
-- Chiffre d'expert écarté pour erreur grossière : le juge ne fixe pas le prix à sa place.
-- Méthode de prix des statuts ou d'une convention entre les parties : l'expert doit l'appliquer.
-- Clause d'inaliénabilité en SAS : elle interdit de vendre pendant dix ans au plus.
-- Clause d'inaliénabilité en SAS, adoption ou modification : l'unanimité des associés est exigée.
 
 ## Ce qu'on oublie de lui dire
 
-- Acte de cession signé : il s'enregistre dans le mois, au service de l'enregistrement du domicile d'une des parties.
-- Cession sans acte : elle se déclare dans le mois avec le formulaire 2759-SD.
+- Acte signé, à enregistrer dans le mois : service départemental de l'enregistrement du domicile d'une des parties, https://lannuaire.service-public.gouv.fr/navigation/sde ; aucun dans le département : service de la publicité foncière et de l'enregistrement, https://lannuaire.service-public.gouv.fr/navigation/hypotheque.
+- Actions cédées sans acte, à déclarer dans le mois : « Déclarer un don ou une cession de droits sociaux », https://cfspart.impots.gouv.fr/enp/ ; déclarant société : espace professionnel, https://cfspro.impots.gouv.fr ; sur papier : formulaire 2759-SD au service de l'enregistrement.
+- Statuts de SARL à jour, ou bénéficiaires effectifs si 25 % franchis ou contrôle changé : Guichet des formalités des entreprises, https://formalites.entreprises.gouv.fr ; SAS : rien à y déposer pour la vente seule, sauf bénéficiaires effectifs.
 - Enregistrement en retard : les droits sont majorés de 10 %, ou de 40 % sans dépôt dans les trente jours d'une mise en demeure.
 - Dirigeant qui part à la retraite : il peut déduire 500 000 € de son gain imposable, avec cinq ans de direction, 25 % détenus, un départ dans les deux ans et une vente jusqu'au 31/12/2031.
 - Vente de parts de SARL : la société ne reconnaît l'acheteur qu'après signification, ou dépôt d'un original au siège contre récépissé.
 - Vente de parts de SARL, face aux tiers : elle ne compte qu'après dépôt des statuts mis à jour.
 - Vente d'actions de SAS : elle compte pour la société une fois inscrite au registre des mouvements de titres, sur ordre signé du cédant.
 - Information des salariés : sa date de réception doit être certaine (registre signé, remise contre récépissé, recommandé avec avis de réception).
-- Salariés informés : la preuve datée est à garder, elle établit le respect du délai d'un mois.
-- Droits d'enregistrement : l'acheteur les paie en principe, sauf accord contraire.
 - Petite cession : les droits sont d'au moins 25 €.
-- Refus d'agrément en SARL : le cédant peut renoncer à vendre et garder ses parts.
-- Garantie de passif : sans régime légal, sa durée, son plafond et sa franchise se négocient dans l'acte.
-- Vendeur qui donne une garantie de passif : il peut négocier l'exclusion des faits déjà révélés à l'acheteur.
 - Vendeur en plus-value : il la déclare lui-même, formulaire 2074, case 3VG.
 - Vendeur qui préfère le barème : l'option se coche en case 2OP.
 - Vente à perte : la moins-value s'impute sur les plus-values de l'année, puis des dix années suivantes.
-- Seuil de 25 % franchi ou contrôle changé : les bénéficiaires effectifs se redéclarent au guichet des formalités.
 - Rachat par une société à l'IS des titres d'un associé particulier : gain imposé en principe en plus-value, pas en dividende.
 
 ---
@@ -117,7 +105,7 @@ Le sujet est réglementé : chaque règle porte sa source (article ou page offic
 - Un dirigeant demande si ses associés peuvent bloquer l'acheteur, ou combien coûte l'opération en droits et en impôt.
 - Un associé hésite sur le prix, sur la garantie à donner, ou sur ce qui change pour les majorités.
 
-Quand **ne pas** l'utiliser : changer de gérant, de siège ou d'objet sans cession (fiche `formalites-modification-societe-fr`) ; cession d'un fonds de commerce, d'une entreprise individuelle ou d'une SCI à prépondérance immobilière (taux de 5 % : non traité ici) ; héritage, donation, divorce, liquidation judiciaire ; plus-value d'un associé soumis à l'impôt sur les sociétés ou régime d'apport-cession (voir « Ce qui n'est pas relevé »).
+Quand **ne pas** l'utiliser : changer de gérant, de siège ou d'objet sans cession (fiche `formalites-modification-societe-fr`) ; cession d'un fonds de commerce, d'une entreprise individuelle, ou de parts de SCI (droits de 5 % et acte imposé ci-dessous valent aussi pour elles, mais l'agrément et l'impôt du vendeur suivent d'autres règles) ; héritage, donation, divorce, liquidation judiciaire ; plus-value d'un associé soumis à l'impôt sur les sociétés ou régime d'apport-cession (voir « Ce qui n'est pas relevé »).
 
 Ne remplace ni l'avocat ni le notaire.
 
@@ -193,7 +181,7 @@ Chaque ligne : la règle et sa source. Les articles cités du Code de commerce, 
 | --- | --- | --- |
 | Parts sociales (SARL, EURL, sociétés dont le capital n'est pas en actions) | **3 %** après abattement | CGI 726 ; BOFiP BOI-ENR-DMTOM-40-10-20 (version 24/04/2024) ; impots.gouv (page du 11/07/2024) |
 | Actions (SAS, SASU, SA) | **0,1 %** du prix | idem ; F36022 |
-| Société à prépondérance immobilière | 5 % | idem (hors fiche) |
+| Société à prépondérance immobilière, murs d'exploitation compris | 5 % | idem ; définition et forme de l'acte dans « Faits à connaître d'abord et adresses où agir » |
 | Minimum de perception | 25 euros | CGI 674, F36015, F36022 |
 
 **Abattement des parts sociales** : 23 000 euros divisés par le nombre **total** de parts de la société, multipliés par le nombre de parts **cédées**. Assiette = prix (augmenté des charges, ou valeur réelle si plus élevée) moins l'abattement ; droits = 3 % de l'assiette, au moins 25 euros. Même exemple que la doctrine (500 parts, 200 cédées pour 60 000 euros) : abattement 23 000 / 500 x 200 = 9 200, assiette 60 000 - 9 200 = 50 800 ; la lecture de la page BOFiP avait donné 51 800, ce qui ne se recalcule pas : toujours refaire l'opération soi-même. Un exemple complet est posé dans [Exemple chiffré : cession de parts de SARL (droits et plus-value brute)](references/exemple-chiffre.md).
@@ -238,6 +226,17 @@ Pas de régime légal : c'est une **clause libre** de l'acte (F36015, F36022). L
 - Quand une cession laisse deux camps à 50 % chacun, aucun n'atteint seul la majorité des décisions ordinaires (plus de la moitié des parts), ni les deux tiers des parts présentes ou représentées exigés pour modifier les statuts, ni les trois quarts d'une SARL créée avant le 4 août 2005 : chacun peut bloquer l'autre s'il vient voter contre ([F37411](https://entreprendre.service-public.gouv.fr/vosdroits/F37411), vérifiée le 06/02/2026, lu le 25/12/2026). Exception : si un camp est absent et non représenté, l'autre peut décider seul, sauf si les statuts exigent un quorum ou une majorité plus élevés. Une décision ordinaire non adoptée repasse en seconde consultation, à la majorité des votes émis, sauf statuts contraires. Les deux tiers se comptent sur les seules parts présentes ou représentées, avec un quorum d'un quart puis d'un cinquième des parts. Seuls les trois quarts d'une SARL créée avant le 4 août 2005 se comptent sur toutes les parts : là, l'absence bloque encore (L223-29 et L223-30 cités par [justice.fr](https://www.justice.fr/fiche/prise-decision-societe-responsabilite-limitee-sarl), mise à jour le 10/10/2024, et par la [CCI Paris Île-de-France](https://www.entreprises.cci-paris-idf.fr/fiches-pratiques/quelles-conditions-de-vote-pour-les-assemblees-de-sarl-et-de-sa), source secondaire ; lu le 25/12/2026). Un associé qui pouvait modifier seul les statuts perd ce pouvoir : comparer les votes par camp, parts du conjoint comprises, avant et après. Régler la sortie de blocage dans les statuts ou dans un pacte avant de signer la cession.
 - Quand la société rachète elle-même les titres d'un associé personne physique, le gain de celui-ci est imposé comme une plus-value de cession de titres, et non comme un dividende, quels que soient le motif du rachat et son financement sur les réserves (CGI 112, 6° et 150-0 A ; [BOFiP BOI-RPPM-PVBMI-10-10-10](https://bofip.impots.gouv.fr/doctrine/BOI-RPPM-PVBMI-10-10-10), § 20 et 80, version du 10/04/2025 ; [Conseil d'État, 15/10/2025, n° 495120](https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2025-10-15/495120) ; lu le 25/12/2026). Exceptions : titres inscrits à l'actif professionnel de l'associé, et titres d'une société à prépondérance immobilière non soumise à l'IS, imposés comme une plus-value immobilière (CGI 150 UB). L'administration peut toutefois invoquer l'abus de droit pour imposer les sommes comme des revenus distribués, surtout si la réduction de capital n'a pas de justification économique : établir ce motif, par exemple le départ d'un associé, avec un avocat avant de signer ([Congrès des notaires 2026](https://www.rapport-congresdesnotaires.fr/2026-rapport-du-122e-congres/la-reduction-de-capital), source secondaire, lu le 25/12/2026).
 
+### Faits à connaître d'abord et adresses où agir
+
+- Forme de la société : en SARL, droits de 3 % après abattement et agrément des associés pour un tiers ([F36015](https://entreprendre.service-public.gouv.fr/vosdroits/F36015)) ; en SAS, droits de 0,1 % et cession libre si les statuts sont muets ([F36022](https://entreprendre.service-public.gouv.fr/vosdroits/F36022)) ; fiches vérifiées le 22/07/2026, lues le 28/12/2026.
+- Prix et année d'achat des titres : la plus-value compare le prix de cession au prix d'acquisition ([F36022](https://entreprendre.service-public.gouv.fr/vosdroits/F36022)) ; l'abattement de durée ne vise que les titres acquis avant le 01/01/2018, en cas d'option pour le barème, et ne réduit pas les prélèvements sociaux ([Service-Public F21618](https://www.service-public.gouv.fr/particuliers/vosdroits/F21618), vérifiée le 15/04/2026, lue le 28/12/2026).
+- Société à prépondérance immobilière, définition : société non cotée dont l'actif brut total est constitué pour plus de la moitié d'immeubles ou de droits immobiliers situés en France, ou de participations dans des sociétés elles-mêmes à prépondérance immobilière, au jour de la cession ou à tout moment de l'année qui précède ; les immeubles affectés à sa propre exploitation comptent, et tout l'actif s'estime à sa valeur réelle, pas à sa valeur comptable, donc une SARL ou une SAS qui possède ses murs peut être concernée ([BOFiP BOI-ENR-DMTOM-40-10-10](https://bofip.impots.gouv.fr/doctrine/BOI-ENR-DMTOM-40-10-10), § 100 à 120, version du 12/08/2026, lu le 29/12/2026). Exception : une société qui a perdu cette qualité parce qu'elle a vendu, dans l'année qui précède, ces immeubles, droits immobiliers ou participations n'est plus considérée comme telle (même page, § 120) ; aucune source lue n'étend cette tolérance fiscale à la forme de l'acte : la faire confirmer avant de signer entre soi.
+- Société à prépondérance immobilière, droits : le taux est de 5 %, pour des parts comme pour des actions ; l'abattement de 23 000 euros est rattaché au seul taux de 3 %, qui exclut ces sociétés (l'abattement de 500 000 euros du repreneur salarié ou proche est une autre règle) ([BOFiP BOI-ENR-DMTOM-40-10-20](https://bofip.impots.gouv.fr/doctrine/BOI-ENR-DMTOM-40-10-20), version du 24/04/2024 ; [F36022](https://entreprendre.service-public.gouv.fr/vosdroits/F36022) ; lu le 28/12/2026).
+- Société à prépondérance immobilière, forme de l'acte : depuis le 27/06/2026, la cession de ses parts ou de ses actions est constatée, à peine de nullité, par un acte authentique, un acte contresigné par avocat ou un acte rédigé par un expert-comptable dans les seuls cas où la loi l'y habilite ([article 1865-1 du Code civil](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054318785), version du 27/06/2026, lu le 29/12/2026, qui reprend la définition de l'article 726, I, 2° du CGI) ; les placements collectifs de l'article L. 214-1 du Code monétaire et financier sont exclus. La règle vaut à titre onéreux ou gratuit ([réponse ministérielle n° 17718, JO du 08/12/2026](https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE17718), lue le 28/12/2026).
+- Où enregistrer l'acte signé : au service départemental de l'enregistrement du domicile d'une des parties ([annuaire officiel, 19 services](https://lannuaire.service-public.gouv.fr/navigation/sde)) ; si le département n'en a pas, au service de la publicité foncière et de l'enregistrement ([annuaire officiel](https://lannuaire.service-public.gouv.fr/navigation/hypotheque), lien donné par F36015 et F36022), en choisissant un service dont le nom comporte « et de l'enregistrement ». Un acte notarié s'enregistre au service dont dépend l'office du notaire (BOFiP BOI-ENR-DMTOM-40-10-20). Annuaires ouverts le 28/12/2026.
+- Où déclarer une cession d'actions sans acte : en ligne, dans l'espace particulier d'impots.gouv.fr, rubrique [« Déclarer un don ou une cession de droits sociaux »](https://cfspart.impots.gouv.fr/enp/), ou pour une société dans l'[espace professionnel](https://cfspro.impots.gouv.fr), rubrique Démarches puis Cession de droits sociaux ; ou sur papier, formulaire 2759-SD en double exemplaire au service de l'enregistrement dont dépend l'une des parties ([F36022](https://entreprendre.service-public.gouv.fr/vosdroits/F36022) ; [R264](https://entreprendre.service-public.gouv.fr/vosdroits/R264), vérifiée le 28/04/2026). Le 28/12/2026, les deux adresses en ligne mènent à la page de connexion, et les pages d'information d'impots.gouv.fr sont en maintenance : rubrique professionnelle relevée par la recherche, non relue sur le site.
+- Où déposer les statuts à jour et déclarer les bénéficiaires effectifs : au [Guichet des formalités des entreprises](https://formalites.entreprises.gouv.fr), qui renvoie au site de dépôt de l'INPI, procedures.inpi.fr ; statuts de SARL dans le mois ([F36015](https://entreprendre.service-public.gouv.fr/vosdroits/F36015)), bénéficiaires effectifs dans les 30 jours du changement ([F36703](https://entreprendre.service-public.gouv.fr/vosdroits/F36703), vérifiée le 10/11/2026). En SAS, la cession n'entraîne pas à elle seule de dossier de modification ([F36022](https://entreprendre.service-public.gouv.fr/vosdroits/F36022)) ; si elle s'accompagne d'une modification des statuts ou d'un changement de dirigeant, le dépôt se fait au même guichet. Lu le 28/12/2026.
+
 ## Pièges fréquents
 
 - **Cession sans agrément.** En SARL, une cession à un tiers sans notification préalable du projet à la société et à chaque associé est annulable, même quand l'assemblée a agréé l'acquéreur à l'unanimité : un procès-verbal ne remplace pas la notification ([Cass. com., 07/10/2026, n° 24-10.131](https://www.legifrance.gouv.fr/juri/id/JURITEXT000055190562), lu le 25/12/2026 ; Code de commerce, L223-14). Entre associés, la même procédure s'applique si les statuts limitent la vente, mais ils peuvent alors réduire la majorité ou raccourcir les délais (L223-16) : les lire d'abord ; en SAS, une cession qui viole une clause d'agrément est nulle (F36022). Une cession annulée n'a pas d'effet : suivre la procédure avant de signer, pas après.
@@ -252,7 +251,7 @@ Pas de régime légal : c'est une **clause libre** de l'acte (F36015, F36022). L
 
 ## Quand un professionnel devient nécessaire
 
-- **Avocat ou notaire** : clause d'agrément ou de préemption contestée, refus d'agrément conflictuel, litige sur la valeur (expertise), cession à une société à prépondérance immobilière (acte authentique ou contresigné : décret n° 2026-340 du 30 avril 2026 cité pour les SCI, à vérifier), garantie de passif négociée, cession des titres d'un dirigeant sous contrat.
+- **Avocat ou notaire** : clause d'agrément ou de préemption contestée, refus d'agrément conflictuel, litige sur la valeur (expertise), cession des titres d'une société à prépondérance immobilière (acte authentique, contresigné par avocat ou rédigé par un expert-comptable habilité, sinon nullité : article 1865-1 du Code civil), garantie de passif négociée, cession des titres d'un dirigeant sous contrat.
 - **Expert-comptable** : valorisation, plus-value d'un associé à l'IS ou d'une EURL à l'IR, abattement de 500 000 euros, déclaration 2074.
 - Sinon, la méthode suffit : agrément simple, statuts clairs, prix convenu, acte de quelques pages.
 
@@ -299,6 +298,7 @@ La fiche ne produit aucun fichier. Si la personne veut un récapitulatif, l'assi
 
 - Sanction d'une préemption prévue par un simple pacte d'associés.
 - Plus-value d'un associé société à l'IS, EURL à l'IR, apport-cession, report d'imposition, donation ; TVA ; cession de créance de compte courant : non traités.
+- Cas où la loi habilite un expert-comptable à rédiger l'acte de cession des titres d'une société à prépondérance immobilière : à lui faire confirmer avant de signer.
 - Jurisprudence au-delà d'un arrêt de 2011 ; prix vil, abus de majorité, vote du cédant.
 Ces points sont hors du champ de la méthode : chacun est dit non relevé, et l'avocat, le notaire ou l'expert-comptable prend le relais quand l'enjeu le justifie.
 
@@ -322,7 +322,7 @@ Cette fiche n'a pas de calcul à part : la méthode ci-dessus est son contenu.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Qui achète, à quel prix, avec quel accord des associés : ce qui est acquis reste écrit d'un rendez-vous à l'autre.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

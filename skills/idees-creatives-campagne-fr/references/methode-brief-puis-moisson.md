@@ -1,12 +1,10 @@
 # Méthode : brief puis moisson
 
-Note de lecture : ces pages servent à l'assistant, pas au client. Dans la réponse, ne nommer aucun auteur ni aucune date de billet ou de lecture, sauf un désaccord qui change la décision du dirigeant ou une demande explicite.
-
 Une méthode proposée, jamais imposée. Elle assemble les étapes de James Webb Young, les règles de séance d'Alex Osborn et les questions de son livre (reprises plus tard par SCAMPER). Chaque emprunt est attribué ; l'assemblage est celui de la fiche.
 
 ## 1. Le brief (15 minutes)
 
-Lire la mémoire, remplir les six lignes de la trame du brief (objectif, cible, message, preuve, ton, contraintes), poser une question à la fois, faire confirmer. Sans brief confirmé, ne pas passer à la suite.
+Rassembler ce que la personne a donné et ce que la mémoire accessible apporte sur l'objectif, la cible, le message, la preuve, le ton et les contraintes. Les pistes peuvent être explorées sous hypothèses explicites. Seul le brief confirmé est retenu en mémoire, sauf réglage contraire.
 
 ## 2. Rassembler la matière (Young, première étape)
 

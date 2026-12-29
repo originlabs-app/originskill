@@ -1,6 +1,6 @@
 # Questions à poser
 
-Une question n'est posée que si la réponse change le résultat, jamais en tête de réponse, une seule d'abord (la question décisive de l'outil, s'il est proposé).
+Le tarif dépend notamment de l'activité, du revenu visé et des jours facturables. La question du calcul, quand il est proposé, signale la donnée manquante qui change le résultat.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

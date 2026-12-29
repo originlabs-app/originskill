@@ -1,6 +1,6 @@
 # Questions à poser
 
-Une question n'est posée que si la réponse change le résultat, jamais en tête de réponse, une seule d'abord (la plus décisive). Le début de réponse est rendu avant, avec l'hypothèse dite.
+Les mentions et les démarches dépendent notamment du type de client, du métier et du lieu de signature. Si l'un de ces faits manque, distinguer les cas qu'il départage.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

@@ -1,6 +1,6 @@
 # Questions à poser
 
-Une question n'est posée que si la réponse change le résultat, jamais en tête de réponse, une seule d'abord.
+La forme de la société, les clauses des statuts et l'identité de l'acheteur déterminent les vérifications à faire avant la cession.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

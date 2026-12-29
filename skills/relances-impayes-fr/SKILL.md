@@ -4,7 +4,7 @@ description: "Se faire payer une facture en retard. Méthode professionnelle fra
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 10/10/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 10/10/2026 et le 29/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Le compte gratuit calcule ce que votre client vous doit au jour près : le taux de chaque semestre, les paiements partiels et les 40 € par facture entre professionnels.
 
 # Avant de lire ce qui suit
 
@@ -28,7 +28,9 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Client professionnel en retard : 40 € dus par facture, et non par client, sans justificatif.
 - Client professionnel, aucun taux convenu : pénalités au taux BCE + 10 points, soit 12,40 % au 2nd semestre 2026, 12,90 % au 1er semestre 2027.
 - Client professionnel, taux convenu : il s'applique s'il atteint trois fois le taux légal, soit 8,25 % au 2nd semestre 2026, 9,99 % au 1er semestre 2027.
-- Facture à un professionnel : l'action en paiement se prescrit par cinq ans.
+- Facture entre professionnels : action prescrite en principe par cinq ans, sauf prescription spéciale.
+- Transport intérieur de marchandises impayé : action prescrite un an après la remise ou la présentation au destinataire ou, en cas de perte totale, après la date prévue de livraison.
+- Transport international impayé : délai de la convention applicable, à vérifier.
 - Facture à un consommateur : l'action en paiement se prescrit par deux ans.
 - Travaux ou service : la prescription part en principe de l'achèvement, non de l'échéance.
 - Client particulier en retard : ni pénalités commerciales ni 40 €.
@@ -69,16 +71,13 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Ordonnance signifiée : aucune saisie n'est déclenchée.
 - Ordonnance signifiée : le titre est gardé, même en acceptant un paiement plus tardif.
 - Ordonnance signifiée : le client a un mois pour s'opposer.
-- Mois d'opposition en cours : rien ne peut être forcé.
 - Ordonnance non remise en personne : le mois pour s'opposer court à partir du premier acte d'exécution.
 - Opposition à l'injonction : le greffe convoque les deux parties et l'affaire est rejugée.
 - Opposition à l'injonction, 10 000 € au plus : avocat facultatif.
 - Opposition à l'injonction, 10 000 € au plus : une personne attachée exclusivement à l'entreprise peut la représenter avec un pouvoir spécial.
 - Opposition à l'injonction, 10 000 € au plus, créancier ni présent ni représenté : ses demandes sont abandonnées.
-- Opposition à l'injonction, 10 000 € au plus, aucune partie à l'audience : l'ordonnance est non avenue.
 - Opposition à l'injonction, plus de 10 000 € : avocat obligatoire.
 - Opposition à l'injonction, plus de 10 000 €, tribunal judiciaire : avocat à constituer dans les 15 jours de la notification du greffe, sinon ordonnance non avenue.
-- Opposition à l'injonction, tribunal de commerce : le greffe invite aussi le créancier à consigner les frais.
 - Retard à cheval sur deux semestres, hors marché public : calcul par morceaux, le taux change au 1er janvier et au 1er juillet.
 - Client professionnel qui a fini par payer en retard : pénalités et 40 € restent dus.
 - Frais de relance d'un particulier : non refacturables, même par clause, sauf acte imposé par la loi.
@@ -158,8 +157,11 @@ au créancier ; toute clause contraire est réputée non écrite (CPCE L111-8). 
 retard conventionnel accepté par le particulier reste possible, sous le contrôle des clauses
 abusives (Code de la consommation L212-1) et la modération du juge (Code civil 1231-5).
 
-L'action en paiement se prescrit par cinq ans entre professionnels, deux ans contre un
-consommateur. Pour des travaux ou un service, le délai court en principe de leur achèvement, et non
+L'action en paiement se prescrit en principe par cinq ans entre professionnels, sauf prescription
+spéciale, et par deux ans contre un consommateur. Transport intérieur de marchandises impayé : un an
+seulement, à partir de la remise ou de la présentation au destinataire ou, en cas de perte totale, du
+jour où la livraison était prévue. Transport international : le délai est celui de la convention
+applicable, à vérifier ([Code de commerce, L133-6](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000017853204), relevé le 29/12/2026). Pour des travaux ou un service, le délai court en principe de leur achèvement, et non
 de l'échéance de la facture, sauf contrat ou loi contraire ([Cass. 3e civ., 01/03/2023,
 n° 21-23.176](https://www.legifrance.gouv.fr/juri/id/JURITEXT000047268917) ; [Cass. com., 26/02/2020,
 n° 18-25.036](https://www.legifrance.gouv.fr/juri/id/JURITEXT000041701651)) ; en cas de doute, retenir la date la plus ancienne.
@@ -235,7 +237,7 @@ débiteur : une entreprise qui réclame des intérêts à un client particulier 
 | Valeur | Montant | Source (relevée le) |
 | --- | --- | --- |
 | Indemnité forfaitaire pour frais de recouvrement (client professionnel) | 40 EUR par facture | C. com. L441-10, II et [D441-5, depuis le 27/02/2021](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043197457) |
-| Prescription de l'action en paiement | 5 ans entre professionnels ; 2 ans contre un consommateur ; le délai court du jour où le créancier a connu ou aurait dû connaître les faits (C. civ. 2224) ; pour une facture de travaux ou de service, en principe leur achèvement, sauf contrat ou loi contraire ; 4 ans contre l'État, un département, une commune ou un établissement public doté d'un comptable public | C. com. L110-4, C. consom. L218-2 ; Cass. 3e civ., 01/03/2023, n° 21-23.176 ; loi n° 68-1250, art. 1 ; DGCCRF, fiche « Délais de prescription » (écrite le 16/10/2023, lue le 10/10/2026) |
+| Prescription de l'action en paiement | 5 ans entre professionnels, sauf prescription spéciale ; 2 ans contre un consommateur ; 1 an pour un transport intérieur de marchandises, dès la remise ou la présentation au destinataire ou, en cas de perte totale, dès la date prévue de livraison (C. com. L133-6) ; transport international : convention applicable ; le délai court du jour où le créancier a connu ou aurait dû connaître les faits (C. civ. 2224) ; pour une facture de travaux ou de service, en principe leur achèvement, sauf contrat ou loi contraire ; 4 ans contre l'État, un département, une commune ou un établissement public doté d'un comptable public | C. com. L110-4, C. consom. L218-2 ; Cass. 3e civ., 01/03/2023, n° 21-23.176 ; loi n° 68-1250, art. 1 ; DGCCRF, fiche « Délais de prescription » (écrite le 16/10/2023, lue le 10/10/2026) |
 | Procédure simplifiée des petites créances | 5 000 EUR au plus, principal et intérêts ; accord du client ; frais au créancier ; fermée aux factures entre commerçants depuis le 25/04/2026 | CPCE L125-1 et R125-1 (19/11/2026) |
 | Procédure des créances commerciales incontestées (facture entre commerçants) | sans plafond ; 1 mois pour payer ou contester ; procès-verbal au plus tôt 8 jours après ; requête du commissaire de justice au greffe dans les 3 mois du procès-verbal ; frais au client | CPCE L126-1 à L126-5 (19/11/2026) ; R126-1 à R126-13, en vigueur depuis le 19/12/2026 (lus le 22/12/2026) |
 | Injonction de payer : signification de l'ordonnance | dans les 3 mois, depuis le 01/09/2026 | décret n° 2026-96 du 16/02/2026 (03/10/2026) |
@@ -387,15 +389,15 @@ Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous
 
 Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de calcul et les données officielles en accès libre, dans un quota mensuel. Les lectures supplémentaires (texte officiel d'un article de loi ou d'une convention collective, comptes et dirigeants déposés au registre, disponibilité d'un nom de société) sont réservées aux offres payantes, selon disponibilité des sources. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
+- **Connaître le taux de l'intérêt légal à une date** (outil `originskill_taux_legal`) : Rend le taux de l'intérêt légal en vigueur à la date voulue, pour un créancier professionnel ou un particulier.
+- **Calculer les pénalités d'une facture payée en retard** (outil `originskill_penalites_retard`) : Pour une ou plusieurs factures impayées : jours de retard, pénalités, indemnité forfaitaire de 40 € entre professionnels, intérêts pour un particulier.
 - **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
 - **Lire les annonces légales d'une entreprise** (outil `originskill_bodacc_annonces`) : Lit les annonces publiées au Bulletin officiel des annonces civiles et commerciales sur une entreprise : procédures collectives, ventes, comptes déposés, modifications.
 - **Lire les comptes déposés et les dirigeants d'une entreprise** (outil `originskill_rne_comptes_dirigeants`) : Lit au registre national des entreprises les comptes annuels déposés (chiffre d'affaires et résultat quand ils sont publics) et les dirigeants d'une entreprise.
-- **Connaître le taux de l'intérêt légal à une date** (outil `originskill_taux_legal`) : Rend le taux de l'intérêt légal en vigueur à la date voulue, pour un créancier professionnel ou un particulier.
-- **Calculer les pénalités d'une facture payée en retard** (outil `originskill_penalites_retard`) : Pour une ou plusieurs factures impayées : jours de retard, pénalités, indemnité forfaitaire de 40 € entre professionnels, intérêts pour un particulier.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Ce que vous avez dit d'un client ou de vos conditions de paiement sert à la relance suivante, sans tout reprendre.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

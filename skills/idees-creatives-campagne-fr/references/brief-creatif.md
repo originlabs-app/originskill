@@ -1,6 +1,6 @@
 # Trame du brief créatif
 
-Une trame de conversation, pas un document : l'assistant la remplit avec la personne, ligne par ligne, à partir de la mémoire d'entreprise et de quelques questions, puis la relit à voix haute. Une fois confirmée, elle est notée dans la mémoire, sauf réglage contraire.
+Cette trame rassemble les faits donnés par la personne et ceux déjà présents dans la mémoire d'entreprise. Une fois confirmée, elle est notée dans la mémoire, sauf réglage contraire.
 Les six lignes viennent de la pratique du métier ; la fiche ne les attribue à aucun auteur.
 
 | Ligne | Question | Piège |
@@ -16,8 +16,8 @@ Les six lignes viennent de la pratique du métier ; la fiche ne les attribue à 
 
 1. Si votre compte donne accès à la mémoire, lire la couche « tout » et pré-remplir les lignes pour lesquelles elle contient un renseignement, avec « d'après votre mémoire » et la date du fait.
 2. Marquer en « hypothèse » toute ligne remplie par déduction.
-3. Poser **une** question, celle qui change le plus la suite : dans l'ordre, l'objectif, la cible, le message, ce qui a déjà été fait, les contraintes.
-4. Relire le brief en cinq lignes et demander « est-ce bien cela ? » avant de chercher des idées.
+3. Repérer les inconnues qui changent le choix des idées. Par exemple, une campagne passée peut avoir déjà écarté une piste.
+4. Une hypothèse explicite permet d'explorer une idée. Une promesse sans preuve reste à vérifier.
 5. Noter le brief retenu dans la mémoire, avec la date, une fois confirmé, sauf réglage contraire.
 
 ## Ce que le brief n'est pas

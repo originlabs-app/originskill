@@ -4,7 +4,7 @@ description: "Sanctionner un salarié, gérer une démission ou un abandon de po
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 29/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 29/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Convocation à l'entretien, délai laissé dans une mise en demeure : le compte gratuit donne le jour où chacun se termine, et retrouve votre convention collective.
 
 # Avant de lire ce qui suit
 
@@ -40,6 +40,8 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Mutation dans le même secteur géographique : accord du salarié inutile.
 - Dispense de préavis décidée par l'employeur : préavis payé.
 - Dispense de préavis demandée par le salarié et acceptée : rien n'est dû.
+- Élu du CSE, titulaire ou suppléant, ancien élu depuis moins de six mois, candidat, ou candidature imminente connue avant la convocation : pas de licenciement pour faute sans autorisation de l'inspecteur du travail (L2411-5, L2411-7).
+- Démission d'un salarié lié par une clause de non-concurrence : contrepartie due, sauf renonciation claire selon le contrat ou la convention, au plus tard au départ effectif ; si rien n'est prévu, avec son accord.
 
 ## Ce qui vient de changer
 - Abandon de poste en CDI sans motif légitime : depuis le 23/12/2022, démission présumée si le salarié ne reprend pas après mise en demeure (L1237-1-1).
@@ -78,11 +80,8 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Démission requalifiée : indemnité de licenciement, préavis avec congés payés et dommages du barème s'additionnent.
 - Indemnité légale de licenciement, hors faute grave, dès 8 mois d'ancienneté : 1/4 de mois de salaire par année jusqu'à 10 ans, 1/3 au-delà.
 - Préavis de licenciement, hors faute grave : 1 mois entre 6 mois et 2 ans d'ancienneté, 2 mois à partir de 2 ans.
-- Licenciement sans cause réelle et sérieuse : barème en mois de salaire brut, selon les années complètes d'ancienneté.
-- Moins de 11 salariés : seul le plancher du barème baisse, jusqu'à 10 ans d'ancienneté.
 - Convention ou contrat plus favorable : indemnité et préavis de licenciement augmentent.
 - Rupture jugée nulle : le barème ne s'applique plus.
-- Remplaçant déjà engagé : accord écrit possible avant son arrivée (autre poste, report ou désistement).
 - Abandon de poste en CDI : le licenciement pour faute reste une autre voie.
 - Licenciement pour abandon de poste : procédure à engager dans les 2 mois de la connaissance des faits, plus vite si faute grave.
 - Retenue sur salaire à titre de sanction : 3 750 € d'amende pénale (L1334-1).
@@ -90,12 +89,10 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Rétrogradation refusée : 2 mois dès le refus pour convoquer en vue d'une autre sanction.
 - Licenciement envisagé sans représentants du personnel : convocation avec les adresses (mairie, inspection du travail) où trouver la liste des conseillers du salarié.
 - Démission présumée : le salarié doit son préavis.
-- Démission présumée : aucun écrit de démission à réclamer.
 - Préavis non effectué sans accord : indemnité à réclamer aux prud'hommes, jamais à déduire du solde.
-- Démissionnaire : il reçoit certificat de travail, solde de tout compte et attestation France Travail.
 - Grossesse médicalement constatée : démission possible sans préavis.
-- Rupture contestée : 12 mois après sa notification pour saisir les prud'hommes.
-- Litige sur l'exécution du contrat : 2 ans pour agir.
+- Contrat arrivé à sa fin effective, démission comprise : tenir à disposition certificat de travail, solde de tout compte et document d'assurance chômage.
+- Abandon de poste seul : le contrat est suspendu, pas rompu ; aucun document de fin de contrat n'est encore dû.
 - Litige de salaire ou trop-perçu : 3 ans pour agir dès que les faits sont connus ou auraient dû l'être.
 - Salaire réclamable : les 3 années avant ce jour ou, si le contrat est rompu, avant la rupture.
 - Mise en demeure, preuve de présentation et plannings : à garder 3 ans après la rupture.
@@ -184,7 +181,7 @@ Le jour de la semaine d'une échéance compte : un samedi, un dimanche ou un fé
 - **Préavis** : le Code du travail ne fixe **aucune durée générale** : son existence et sa durée viennent de la loi (cas particuliers ci-dessous), de la convention ou de l'accord collectif, à défaut des usages ([L1237-1, 01/05/2008](https://code.travail.gouv.fr/code-du-travail/l1237-1)) ; sans convention, le contrat peut la préciser (Service-Public, 08/07/2026). Cas fixés : VRP 1, 2 puis 3 mois ; journaliste 1 mois jusqu'à 3 ans, 2 mois au-delà ; **Moselle, Bas-Rhin, Haut-Rhin** : 1 jour (paie à la journée), 1 semaine (à la semaine), 15 jours (au mois), 6 semaines (au trimestre ou plus, et pour les commis commerciaux, professeurs, employés de particuliers, encadrement et techniciens qualifiés) ([L1234-15](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901131), [L1234-16](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901132)) ; selon le texte, ces durées s'appliquent sauf disposition ou usage prévoyant **plus long**, mais pour une démission les cours d'appel de Metz (14/12/2021) et de Colmar (28/03/2023, 06/10/2023) appliquent le préavis local même quand la convention prévoit plus long, et la Cour de cassation n'a pas tranché (question écrite n° 17051, réponse au JO du 01/12/2026) ; si la convention prévoit plus court, le texte conduit au préavis local, mais la même réponse ministérielle signale des interprétations divergentes : l'exiger reste risqué ([L1234-17-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018764638)) ; grossesse médicalement constatée : sans préavis ni indemnité, la convention n'y change rien ; fin de congé de maternité ou d'adoption pour élever l'enfant : prévenir 15 jours avant la fin du congé (Service-Public, 08/07/2026).
 - Point de départ : première présentation du recommandé, remise en main propre ou annonce orale, sauf si le salarié fixe un départ plus tardif dans sa lettre ou si la convention en prévoit un autre ; démission donnée pendant les congés payés : le préavis commence à la fin de ces congés ; de date à date. Exemple : lettre présentée le mardi 15/12/2026, préavis conventionnel d'un mois : jusqu'au jeudi 14/01/2027 inclus ; deux mois : jusqu'au dimanche 14/02/2027 inclus.
 - Dispense **demandée par le salarié** et acceptée : pas d'indemnité ; **décidée par l'employeur** : indemnité compensatrice due. Préavis non fait sans accord : rien à payer, et l'employeur peut réclamer l'indemnité aux prud'hommes. Pas de chômage sauf démission légitime (Service-Public).
-- À faire : accuser réception par écrit en rappelant la date de fin et le préavis (sans faire réécrire la lettre) ; ne rien déduire soi-même du solde ; remettre certificat de travail, solde de tout compte et attestation France Travail.
+- À faire : accuser réception par écrit en rappelant la date de fin et le préavis (sans faire réécrire la lettre) ; ne rien déduire soi-même du solde ; à la fin effective du contrat, tenir à la disposition du salarié certificat de travail, solde de tout compte et document d'assurance chômage (l'ancienne « attestation France Travail ») ([Service-Public F21789](https://www.service-public.gouv.fr/particuliers/vosdroits/F21789), vérifiée le 23/12/2026, lu le 29/12/2026). Un abandon de poste seul ne rompt pas le contrat, il le suspend : aucun de ces documents n'est encore dû ([Service-Public F31209](https://www.service-public.gouv.fr/particuliers/vosdroits/F31209), vérifiée le 06/08/2026, lu le 29/12/2026).
 - Fait décisif : la convention (IDCC) et la catégorie du salarié ; puis les mots exacts et le contexte de la démission.
 
 **8. Abandon de poste : présomption de démission ou licenciement**
@@ -223,6 +220,8 @@ Détail et liens : [Règles détaillées](references/regles-detaillees.md). Mét
 - Chiffrer le risque avant de refuser une rétractation ou de tenir une démission douteuse : si elle est requalifiée en licenciement sans cause réelle et sérieuse, s'additionnent l'indemnité légale de licenciement (dès 8 mois d'ancienneté, 1/4 de mois de salaire par année jusqu'à 10 ans, 1/3 au-delà, [R1234-2, 27/09/2017](https://code.travail.gouv.fr/code-du-travail/r1234-2) ; [Service-Public, vérifié le 20/11/2026](https://www.service-public.gouv.fr/particuliers/vosdroits/F987)), le préavis (1 mois entre 6 mois et 2 ans d'ancienneté, 2 mois à partir de 2 ans, [L1234-1, 01/05/2008](https://code.travail.gouv.fr/code-du-travail/l1234-1)) avec ses congés payés, et les dommages du barème en mois de salaire brut par année complète d'ancienneté ([L1235-3, 01/04/2018](https://code.travail.gouv.fr/code-du-travail/l1235-3), lu le 25/12/2026). Sous 11 salariés, seul le plancher est abaissé (jusqu'à 10 ans d'ancienneté), le plafond reste celui de toutes les entreprises ; une convention ou un contrat plus favorable relève l'indemnité et le préavis, et le barème ne joue plus si la rupture est jugée nulle.
 - Une démission libre et claire ne se rétracte que si l'employeur l'accepte, et cet accord suffit à poursuivre le contrat. Si elle a été donnée sous contrainte ou si la volonté est douteuse, refuser la rétractation ne la rend pas valable : les prud'hommes peuvent la requalifier en licenciement sans cause réelle et sérieuse ([Service-Public, vérifié le 09/12/2026](https://www.service-public.gouv.fr/particuliers/vosdroits/F2883), lu le 25/12/2026). Quand l'employeur accepte après avoir d'abord refusé, son écrit prend acte de la rétractation à sa date, dit que la démission est tenue pour retirée et que le contrat se poursuit sans interruption, annule expressément le refus déjà envoyé, fixe le jour et l'heure de reprise, et se conserve avec une preuve de remise.
 - Avant de revenir sur l'engagement pris envers un remplaçant, relire le message envoyé (courriel ou SMS compris) et sa réponse. Une offre peut encore être retirée tant qu'elle n'est pas parvenue au candidat ou pendant le délai laissé pour répondre (à défaut, un délai raisonnable) : le contrat n'est alors pas formé, mais des dommages et intérêts restent dus s'il prouve un préjudice, par exemple une démission déjà donnée. Une offre acceptée ou une promesse unilatérale ne se retire plus. Pour un CDI, la rupture est assimilée à un licenciement sans cause réelle et sérieuse. Pour un CDD, sauf faute grave, force majeure ou inaptitude, l'employeur doit au moins les salaires prévus jusqu'au terme, en plus de l'indemnité de fin de contrat de 10 % ([L1243-8, 01/05/2008](https://code.travail.gouv.fr/code-du-travail/l1243-8)), selon [L1243-4, 19/05/2011](https://code.travail.gouv.fr/code-du-travail/l1243-4) ([Service-Public Entreprendre, vérifié le 12/03/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F39588) ; [Service-Public, vérifié le 11/08/2023](https://www.service-public.gouv.fr/particuliers/vosdroits/F13867), lu le 25/12/2026) : chercher alors, avant la date d'arrivée prévue, un accord écrit avec la personne (autre poste, report ou désistement).
+- **Clause de non-concurrence oubliée** : en cas de démission comme de licenciement disciplinaire, relire le contrat : la contrepartie financière écrite au contrat est due dès que la clause s'applique, même après une faute grave ou une démission. L'employeur qui n'a pas besoin de la clause y renonce clairement, dans la forme et le délai prévus par le contrat, la convention collective ou l'accord d'entreprise (lettre recommandée si l'un d'eux la prévoit) ; si rien n'est prévu, il lui faut l'accord du salarié. Même si le contrat laisse plus de temps, la renonciation doit intervenir au plus tard au départ effectif du salarié, démission comprise ([Cour de cassation, bulletin de juillet 2026](https://www.courdecassation.fr/publications/bulletin-des-arrets-des-chambres-civiles/numero-7-juillet-2026/contrat-de-travail-rupture), cité par une relecture du 29/12/2026). Il la verse après la rupture, pendant toute la durée de la clause ([Service-Public F1910](https://www.service-public.gouv.fr/particuliers/vosdroits/F1910), vérifiée le 03/12/2026, lu le 29/12/2026).
+- **Salarié protégé et faute** : le licenciement d'un élu du CSE, titulaire ou suppléant, suppose l'autorisation de l'inspecteur du travail ; un ancien élu reste protégé six mois après la fin de son mandat ([Code du travail, L2411-5](https://code.travail.gouv.fr/code-du-travail/l2411-5)) et un candidat six mois à partir de l'envoi de sa candidature, ou déjà si l'employeur savait cette candidature imminente avant la convocation à l'entretien ([L2411-7](https://code.travail.gouv.fr/code-du-travail/l2411-7), lus le 29/12/2026).
 
 ## Pièges fréquents
 
@@ -305,14 +304,14 @@ Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous
 
 Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de calcul et les données officielles en accès libre, dans un quota mensuel. Les lectures supplémentaires (texte officiel d'un article de loi ou d'une convention collective, comptes et dirigeants déposés au registre, disponibilité d'un nom de société) sont réservées aux offres payantes, selon disponibilité des sources. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
-- **Lire un article de votre convention collective** (outil `originskill_convention_article`) : Lit, dans la convention collective de l'entreprise, les articles d'un thème (période d'essai, préavis, indemnités…), cités tels quels avec leur date.
-- **Retrouver la convention collective d'une entreprise** (outil `originskill_convention_collective`) : Retrouve la convention collective applicable à une entreprise à partir de son numéro SIREN, et le texte daté de la clause qui vous intéresse.
 - **Calculer les délais d'une procédure de ressources humaines** (outil `originskill_delais_rh_calculer`) : Calcule les dates d'une procédure côté employeur : rupture de période d'essai, rupture conventionnelle, entretien, lettre, préavis, CDD.
 - **Connaître les jours fériés et la date exacte d'un délai** (outil `originskill_calendrier_delais`) : Donne les jours fériés légaux d'une année selon la zone (métropole, Alsace-Moselle, outre-mer) et la date exacte où un délai en jours se termine.
+- **Lire un article de votre convention collective** (outil `originskill_convention_article`) : Lit, dans la convention collective de l'entreprise, les articles d'un thème (période d'essai, préavis, indemnités…), cités tels quels avec leur date.
+- **Retrouver la convention collective d'une entreprise** (outil `originskill_convention_collective`) : Retrouve la convention collective applicable à une entreprise à partir de son numéro SIREN, et le texte daté de la clause qui vous intéresse.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). L'abonnement ouvre la lecture du préavis prévu par votre convention, et l'ancienneté et la classification du salarié sont déjà notées.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

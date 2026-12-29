@@ -1,6 +1,6 @@
 # Questions à poser
 
-Une question n'est posée que si la réponse change le résultat, jamais en tête de réponse, une seule d'abord.
+Pour apprécier le délai disciplinaire, distinguer la date des faits du jour où l'employeur ou le responsable du salarié en a eu connaissance.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

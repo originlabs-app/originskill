@@ -29,7 +29,7 @@ Chaque règle porte son lien officiel et la date de sa version. Ce qui n'a pas �
 | 52 | 5 000 à 9 999 |
 | 53 | 10 000 et plus |
 
-Source : [Insee, description des listes Sirene, version du 01/12/2018](https://insee.fr/fr/statistiques/fichier/3711695/Description-liste-sirene-fr.pdf). Millésime : valeurs au 31/12/2024, diffusées depuis le 01/10/2026 ([data.gouv.fr, 05/11/2026](https://www.data.gouv.fr/datasets/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret)). La règle exacte de l'année de validité affichée est ambiguë dans le document de 2018 : à vérifier.
+Source : Insee, description des listes Sirene, version du 01/12/2018. [Table des codes de l’unité légale sur API Entreprise](https://entreprise.api.gouv.fr/catalogue/insee/unites_legales_diffusibles). Millésime : valeurs au 31/12/2024, diffusées depuis le 01/10/2026 ([data.gouv.fr, 05/11/2026](https://www.data.gouv.fr/datasets/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret)). La règle exacte de l'année de validité affichée est ambiguë dans le document de 2018 : à vérifier.
 
 ## Catégories d'entreprise ([Insee, page sans date](https://www.insee.fr/fr/metadonnees/definition/c1057))
 

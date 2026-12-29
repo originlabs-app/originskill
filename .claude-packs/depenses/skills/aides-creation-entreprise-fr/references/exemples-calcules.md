@@ -13,7 +13,7 @@ Indemnisé par France Travail, pas d'Acre dans les trois dernières années.
   jusqu'au **30 septembre 2027**.
 - Demande : début + 60 jours = **lundi 30 novembre 2026** (61 jours restants au 30/09/2026).
 - Économie, avec un taux habituel d'exemple de 20 % (chiffre d'exemple pour vérifier le calcul : le taux réel d'un service
-  commercial ou artisanal est de 21,2 %, voir le tableau des taux de la fiche) et 30 000 € de chiffre d'affaires sur la période :
+  commercial ou artisanal est de 21,2 %, voir le tableau des taux de la fiche) et 30 000 € de chiffre d'affaires sur la période, dont 7 500 € en 2026 :
   6 000 € au taux habituel, 4 500 € à 75 %, soit **1 500 € d'économie**.
 - À dire aussi : pour un début le 30 juin 2026, le taux serait de 50 % ; pour un début le 1er juillet, de 75 %.
 
@@ -26,9 +26,12 @@ Indemnisé par France Travail, pas d'Acre dans les trois dernières années.
 - Période : 12 mois, jusqu'au **31 décembre 2027**. Demande : début + 60 jours = **mardi 2 mars 2027**.
 - À 30 000 € de revenu prévu, l'exonération serait de 25 % (2 250 € sur 9 000 € de cotisations) ; à 50 000 €, nulle.
   À 36 500 €, on est à moins de 5 % du seuil de 36 675 € : dire que le moindre écart de revenu change la tranche.
-- **Même personne, début le 1er septembre 2026** : aucun montant. Les 12 mois tombent sur deux années civiles, chacune avec son
-  revenu, ses cotisations et ses seuils ; en 2026, 122 jours sur 365 ramènent 36 045 € et 48 060 € à environ 12 048 € et 16 064 €.
-  L'Urssaf fait l'estimation. La demande se dépose au plus tard le samedi 31 octobre 2026, donc en pratique le vendredi 30 octobre.
+- **Début le 1er septembre 2026**. Les 12 mois tombent sur deux années civiles. Un total sur 12 mois ne suffit pas.
+  En 2026, 122 jours sur 365 ramènent 36 045 € et 48 060 € à environ 12 048 € et 16 064 €.
+  Avec 10 000 € de revenu et 3 200 € de cotisations concernées sur ces quatre mois, l’économie atteint **800 € en 2026**.
+  Si l’indépendant reste affilié toute l’année 2027, avec 30 000 € de revenu et 8 000 € de cotisations concernées pour cette année,
+  les 243 jours jusqu’au 31 août donnent 8 000 × 25 % × 243 ÷ 365 = **1 331,51 € en 2027**, soit **2 131,51 € au total**.
+  Sans la prévision de 2027, donner les 800 € de 2026 et demander le revenu de 2027. La demande se dépose au plus tard le samedi 31 octobre 2026, donc en pratique le vendredi 30 octobre.
 
 ## 3. ARCE ou maintien : 518 jours restants à 40 € brut par jour, fin de contrat le 30 juin 2025
 

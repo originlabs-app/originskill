@@ -1,6 +1,6 @@
 # Questions à poser
 
-Une question n'est posée que si la réponse change le résultat, jamais en tête de réponse, une seule d'abord.
+Le prix de référence se vérifie à partir des prix datés du canal concerné. Les prix en magasin et sur le site peuvent différer.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

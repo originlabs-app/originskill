@@ -1,7 +1,7 @@
 # Méthode : où va mon temps rare
 
 Quand l'utiliser : ce n'est pas la demande qui manque, c'est le temps, la machine ou la place : refuser, renchérir ou réserver la ressource aux lignes qui rapportent le plus par unité.
-Méthode de la théorie des contraintes ; pour la fiche, pas pour la réponse : ne pas citer d'auteur sans désaccord qui change la décision.
+Méthode issue de la théorie des contraintes.
 
 1. **Nommer la ressource qui limite** : les heures de la personne, d'une machine, d'une salle, d'un camion. Une seule à la fois.
 2. **Relever la capacité** de la période (par exemple 20 heures) et ce que chaque ligne en consomme sur la période.

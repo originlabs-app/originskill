@@ -1,6 +1,6 @@
 # Questions à poser
 
-Une question n'est posée que si la réponse change le résultat, jamais en tête de réponse, une seule d'abord.
+Pour estimer la valeur du poste, distinguer les ventes attendues des heures libérées. L'usage réel des heures dégagées l'an passé permet d'éprouver l'hypothèse.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

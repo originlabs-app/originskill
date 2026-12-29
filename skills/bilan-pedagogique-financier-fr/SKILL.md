@@ -4,7 +4,7 @@ description: "Remplir le bilan annuel d'un organisme de formation. Méthode prof
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 05/08/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 05/08/2026 et le 28/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Avant l'envoi, le compte gratuit vérifie que recettes, stagiaires et heures concordent d'une partie à l'autre du bilan, et donne la date limite de transmission.
 
 # Avant de lire ce qui suit
 
@@ -138,7 +138,7 @@ pour facturer.
 | Formulaire | Cerfa n° 10443*17, notice n° 50199#17 ; montants HT arrondis à l'euro ; mêmes totaux de stagiaires et d'heures-stagiaires aux cadres F-1, F-3 et F-4 ; au F-4, les 5 spécialités principales au plus, le reste cumulé sur la ligne « Autres spécialités » ; comptes non joints | Cerfa et notice (version du 09/04/2024), relevés le 27/09/2026 |
 | Sous-traitance | le donneur d'ordre déclare au F-2 ce qu'il sous-traite et garde le détail pédagogique au cadre F ; le sous-traitant porte au seul cadre G les actions faites pour un autre organisme (stagiaires et heures, sans ventilation), leurs produits allant à la ligne 10 du cadre C ; les actions faites pour ses propres clients vont aux cadres F | notice n° 50199#17 (27/09/2026) |
 | Caducité | BPF sans activité ou non transmis : la déclaration d'activité devient caduque ; il faut en refaire une pour reprendre l'activité (moment exact non précisé par les textes lus) | C. trav. L6351-6, lu sur le Code du travail numérique le 27/09/2026 |
-| Commissaire aux comptes (organisme de droit privé) | obligatoire au-delà de 2 des 3 seuils à la clôture : 3 salariés, 153 000 € HT de chiffre d'affaires ou de ressources, 230 000 € de total de bilan | C. trav. R6352-19, lu sur Légifrance le 27/09/2026 |
+| Commissaire aux comptes (organisme de droit privé) | au moins un titulaire et un suppléant si 2 des 3 seuils sont dépassés en fin d'année civile ou à la clôture de l'exercice : 3 salariés, 153 000 € HT de chiffre d'affaires ou de ressources, 230 000 € de total de bilan | C. trav. R6352-19, lu le 28/12/2026 dans la base LEGI de la DILA |
 
 **Exemples chiffrés.**
 
@@ -150,7 +150,7 @@ pour facturer.
   rapprocher. Six spécialités au F-4 : les cinq principales se détaillent, la sixième va sur la
   ligne « Autres spécialités ».
 - Organisme de 2 salariés, 200 000 € HT de chiffre d'affaires, 250 000 € de bilan : deux
-  seuils dépassés sur trois (153 000 € et 230 000 €), commissaire aux comptes requis.
+  seuils dépassés sur trois (153 000 € et 230 000 €), commissaire aux comptes et suppléant requis.
 
 ## À connaître aussi (lu à la source le 25/12/2026)
 
@@ -237,14 +237,14 @@ Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous
 
 Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de calcul et les données officielles en accès libre, dans un quota mensuel. Les lectures supplémentaires (texte officiel d'un article de loi ou d'une convention collective, comptes et dirigeants déposés au registre, disponibilité d'un nom de société) sont réservées aux offres payantes, selon disponibilité des sources. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
-- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
-- **Vérifier qu'un organisme de formation est certifié Qualiopi** (outil `originskill_qualiopi_organisme`) : Dit, à partir du numéro SIREN d'un prestataire, s'il figure sur la liste publique des organismes de formation et s'il est certifié Qualiopi.
 - **Préparer l'audit Qualiopi et le renouvellement de la certification** (outil `originskill_qualiopi_cycle`) : Dit sur quel référentiel portera l'audit, quels indicateurs préparer selon vos actions de formation, et les dates de l'audit de surveillance et de l'échéance du certificat.
 - **Contrôler le bilan pédagogique et financier** (outil `originskill_bpf_controle`) : Dit avant quand transmettre le bilan pédagogique et financier d'un organisme de formation et contrôle la cohérence de ses totaux.
+- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
+- **Vérifier qu'un organisme de formation est certifié Qualiopi** (outil `originskill_qualiopi_organisme`) : Dit, à partir du numéro SIREN d'un prestataire, s'il figure sur la liste publique des organismes de formation et s'il est certifié Qualiopi.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Votre clôture est connue, et la page de chaque sous-traitant garde les formations qui lui ont été confiées : c'est ce que le bilan suivant redemande.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

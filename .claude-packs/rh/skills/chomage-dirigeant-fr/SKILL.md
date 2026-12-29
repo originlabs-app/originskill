@@ -4,7 +4,7 @@ description: "Chômage du dirigeant : ARE, ATI, assurance perte d'emploi. Métho
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 11/12/2026 et le 27/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 11/12/2026 et le 27/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Êtes-vous couvert si l'activité s'arrête ? Le compte gratuit vérifie les conditions une à une, donne la fourchette de l'allocation des indépendants et la date limite d'inscription.
 
 # Avant de lire ce qui suit
 
@@ -243,8 +243,8 @@ Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous
 
 Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de calcul et les données officielles en accès libre, dans un quota mensuel. Les lectures supplémentaires (texte officiel d'un article de loi ou d'une convention collective, comptes et dirigeants déposés au registre, disponibilité d'un nom de société) sont réservées aux offres payantes, selon disponibilité des sources. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
-- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
 - **Chômage du dirigeant : ARE, ATI, assurance perte d'emploi** (outil `originskill_chomage_dirigeant_verifier`) : Dit si un dirigeant est couvert par l'assurance chômage selon sa société et son contrat, ce que verse l'allocation des travailleurs indépendants, et ce que coûterait une assurance perte d'emploi.
+- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
 
 ### Avec l'abonnement, en plus
 

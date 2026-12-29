@@ -1,6 +1,6 @@
 # Questions à poser
 
-Une question n'est posée que si la réponse change le résultat, jamais en tête de réponse, une seule d'abord. Si la personne est sur le point de signer, lui dire d'abord de ne pas signer avant d'avoir lu le règlement de l'aide.
+Un devis signé, une commande, un acompte ou des travaux commencés peuvent changer l'accès à l'aide. Si la personne est sur le point de signer, lui dire d'abord de ne pas signer avant d'avoir lu le règlement de l'aide.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

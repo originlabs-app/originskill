@@ -4,7 +4,7 @@ description: "Vendre ou transmettre son entreprise. Méthode professionnelle fra
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 29/11/2026 et le 27/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 29/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Fourchette de valeur, impôt sur la vente, droits d'une donation avec ou sans pacte Dutreil : le compte gratuit chiffre chaque scénario avec vos hypothèses.
 
 # Avant de lire ce qui suit
 
@@ -28,6 +28,9 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Titres de société vendus sans abattement : 31,4 % du gain.
 - Titres vendus, retraite dans les deux ans avant ou après, toutes conditions réunies : 500 000 € déduits du gain pour le seul impôt sur le revenu, soit 64 000 € d'économie au plus.
 - Abattement retraite : il compte quand même dans le revenu fiscal de référence ; au-delà de 250 000 € (500 000 € en couple), contribution de 3 % puis 4 % sur l'excédent.
+- Société vendue non cotée : additionner ses immeubles et droits immobiliers en France, locaux d'exploitation compris, et ses parts de sociétés elles-mêmes surtout immobilières ; plus de la moitié de l'actif brut en valeur réelle à la vente ou dans l'année d'avant, droits de 5 % sans l'abattement de 23 000 €.
+- Même société, vente depuis le 27/06/2026 : acte de notaire, contresigné par avocat ou, s'il y est habilité, d'expert-comptable, sinon vente nulle.
+- Société revenue à la moitié ou moins parce qu'elle a vendu, dans l'année d'avant, des immeubles, droits immobiliers ou participations de ce type : 5 % écartés ; forme de l'acte à confirmer.
 - Titres d'une société à l'impôt sur le revenu : aucun abattement retraite.
 - Conjoint associé sans fonction de direction : pas d'abattement retraite, même si l'autre l'obtient.
 - Fonds vendu 500 000 € au plus après cinq ans d'activité : plus-value exonérée, sous les autres conditions de l'article 238 quindecies.
@@ -37,7 +40,6 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Gérant majoritaire de SARL qui se distribue le prix : cotisations sociales sur les dividendes au-delà de 10 % du capital.
 - Entrepreneur individuel à l'impôt sur le revenu, fonds non exonéré : 31,4 % sur la plus-value nette des éléments non amortissables à l'actif depuis deux ans.
 - Même vendeur, matériel : barème de l'impôt plus cotisations sociales sur tout le gain avant deux ans de détention, puis à hauteur des amortissements déduits.
-- Clientèle créée par le vendeur : tout le prix reçu est une plus-value.
 - Repreneur salarié en CDI à temps plein depuis deux ans, ou conjoint, pacsé, ascendant, descendant, frère ou sœur du vendeur : 500 000 € d'abattement sur la base des droits d'enregistrement, s'il poursuit l'activité cinq ans.
 - Titres acquis avant 2018, option pour le barème : abattement de 50 % après deux ans de détention, 65 % après huit ans, sur le seul impôt sur le revenu.
 - Titres acquis avant 2018 dans une PME de moins de dix ans, hors reprise : au barème, jusqu'à 85 % d'abattement après huit ans.
@@ -46,7 +48,6 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Donateur qui veut rester seul dirigeant : engagement Dutreil écrit, de deux ans au moins, à signer avant de donner ; le donataire garde les titres jusqu'à sa fin, puis six ans.
 - Donateur dirigeant, avec 17 % des droits financiers et 34 % des droits de vote, le tout depuis deux ans : engagement collectif parfois réputé acquis, soit six ans de conservation dès la donation.
 - Engagement réputé acquis : un donataire dirige pendant trois ans, le donateur garde au plus une autre fonction de direction.
-- Engagement écrit : direction par un signataire ou un donataire jusqu'à sa fin et trois ans après la donation.
 - Donation simple, plusieurs enfants, sauf hors part successorale : entreprise rapportée à la succession à sa valeur au jour du partage, hors hausse due au travail du repreneur.
 - Donation hors part successorale : pas de rapport, mais réduction possible au décès si elle entame la réserve d'un autre enfant.
 - Donation-partage : valeurs figées au jour de l'acte si chaque héritier réservataire au décès a reçu et expressément accepté un lot, sans usufruit réservé sur une somme d'argent.
@@ -58,7 +59,6 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Dutreil, donation ou succession depuis le 21 février 2026 : engagement individuel de six ans, au lieu de quatre.
 - Titres vendus depuis le 1er janvier 2025 : 18,6 % de prélèvements sociaux, au lieu de 17,2 %.
 - Revenu dépassant 250 000 € seul ou 500 000 € en couple : contribution exceptionnelle, plus une différentielle possible depuis les revenus 2025.
-- Option pour le barème devenue défavorable : abandon possible à partir des revenus 2026.
 - Abattement retraite : ouvert aux ventes jusqu'au 31 décembre 2031.
 
 ## Les pièges
@@ -71,14 +71,12 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Cédant qui veut continuer : mission non salariée ou poste chez l'acheteur admis, sous réserve du cumul emploi-retraite.
 - Retraite anticipée : admise, seule compte l'entrée en jouissance de la pension de base.
 - Gain au-delà de l'abattement retraite : aucun abattement de durée.
-- Option pour le barème : elle vaut pour tous les revenus de capitaux du foyer cette année-là.
+- Option pour le barème : elle vaut pour tous les revenus de capitaux du foyer cette année-là ; depuis les revenus 2026, elle peut s'abandonner.
 - Salariés non informés : vente valable, mais amende civile possible, 0,5 % du prix au plus, en cas d'action en responsabilité.
 - Acte sous seing privé : vendeur solidaire des droits d'enregistrement envers l'administration.
-- Associé unique : il peut prendre seul l'engagement collectif Dutreil.
 
 ## Ce qu'on oublie de lui dire
 
-- Vente d'un fonds : annonce légale dans les 15 jours de la signature.
 - Créanciers du vendeur d'un fonds : opposition au prix pendant 10 jours après le Bodacc.
 - Prix du fonds : bloqué jusqu'à 105 jours après l'acte, 60 de plus si la déclaration de résultats est en retard.
 - Abattement retraite : à demander avec le formulaire 2074-DIR.
@@ -87,11 +85,9 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Fonds : 3 % de droits de 23 000 à 200 000 €, puis 5 %.
 - Parts de SARL : 3 % après 23 000 € d'abattement proportionnel à la part vendue.
 - Actions non cotées : 0,1 %.
-- Titres d'une société à prépondérance immobilière : 5 %.
 - Cession de titres, même sans acte : enregistrement ou déclaration dans le mois.
 - Engagement collectif Dutreil à prendre : signé et enregistré avant la donation.
 - Titres communs aux époux : l'autre doit consentir à la donation.
-- Droits payés par le donateur : ce n'est pas une donation de plus.
 - Droits de donation d'une entreprise non cotée : paiement différé de cinq ans puis étalé sur dix possible, avec intérêts et garanties ; pour des titres, au moins 5 % du capital par donataire.
 - Vente sans CSE : informer les salariés au moins un mois avant la promesse ferme, même si le transfert de propriété est différé.
 - CSE : obligatoire si l'effectif a atteint au moins 11 salariés pendant douze mois consécutifs.
@@ -129,7 +125,8 @@ Le premier partage est entre vente et transmission : les règles et les calculs 
 | **Le taux marginal d'impôt** | Donné par la personne. Pour les prélèvements sociaux, donner la date de cession à l’outil (voir plus bas). |
 | **L'EBE et le multiple, l'actif net réévalué, le résultat normatif et le taux de rendement** | Les trois méthodes de valeur, avec les hypothèses de la personne. |
 | **La valeur donnée, le lien avec le donataire, l'âge du donateur, les donations de moins de quinze ans** | Abattement, barème, réduction de 50 %. |
-| **L'effectif, la part vendue, le nombre de parts** | Information des salariés, droit d'enregistrement. |
+| **Les immeubles et droits immobiliers que possède la société, locaux d'exploitation compris, et ses parts de sociétés immobilières** | Au-delà de la moitié de l'actif brut : droits de 5 % et acte imposé à peine de nullité. |
+| **L'effectif, la part vendue, le nombre de parts** | Le prix peut être celui de toute la société ou des seuls titres vendus : le demander. Quand le prix des titres vendus est connu, leur proportion ne sert aux droits que si l'abattement de 23 000 € peut changer le montant : parts de SARL ou de SCI, hors société surtout immobilière. Elle reste utile pour le gain du vendeur et l'information des salariés. |
 
 ## Connaissances du métier
 
@@ -195,7 +192,8 @@ Une donation de titres avec pacte Dutreil est exonérée de droits à hauteur de
 
 - Actions (SAS, SA) non cotées : **0,1 %** du prix.
 - Parts de SARL : **3 %** après un abattement de 23 000 € réparti sur les parts (proportionnel à la part vendue).
-- Parts ou actions d'une société à prépondérance immobilière : **5 %** ([BOI-ENR-DMTOM-40-10-20, § 50](https://bofip.impots.gouv.fr/bofip/3262-PGP.html), version du 24/04/2024).
+- Parts ou actions d'une société à prépondérance immobilière : **5 %**, sans l'abattement de 23 000 € ([BOI-ENR-DMTOM-40-10-20, § 50 et 130](https://bofip.impots.gouv.fr/bofip/3262-PGP.html), version du 24/04/2024, lu le 29/12/2026). C'est une société non cotée dont plus de la moitié de l'actif brut, en valeur réelle et non comptable, est faite d'immeubles ou de droits immobiliers situés en France, ou de parts de sociétés elles-mêmes dans ce cas, au jour de la vente ou à un moment de l'année qui précède. Les locaux où elle exerce son activité comptent : une SARL ou une SAS qui possède ses murs peut être concernée, une SCI l'est le plus souvent ([BOI-ENR-DMTOM-40-10-10, § 110 et 120](https://bofip.impots.gouv.fr/doctrine/BOI-ENR-DMTOM-40-10-10), version du 12/08/2026, lu le 29/12/2026). Exception : une société qui a perdu cette qualité parce qu'elle a vendu, dans l'année qui précède, ces immeubles, droits immobiliers ou participations n'est plus considérée comme telle (même page, § 120) ; aucune source lue n'étend cette tolérance fiscale à la forme de l'acte : la faire confirmer avant de signer entre soi. Pour des actions vendues 90 000 € : 4 500 € de droits au lieu de 90 €.
+- **Forme de l'acte pour cette même société**, depuis le 27/06/2026 : la vente de ses parts ou de ses actions est nulle si elle n'est pas constatée par un acte de notaire, un acte contresigné par avocat, ou un acte rédigé par un expert-comptable dans les seuls cas où la loi l'y habilite ([article 1865-1 du Code civil](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054318785), version du 27/06/2026, lu le 29/12/2026) ; la règle vaut aussi pour une donation de titres ([réponse ministérielle n° 17718, JO du 08/12/2026](https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE17718), lue le 28/12/2026).
 - Fonds de commerce : **0 % jusqu'à 23 000 €, 3 % de 23 000 à 200 000 €, 5 % au-delà** (250 000 € donnent 7 810 €).
 - **Abattement de 500 000 € du repreneur** ([article 732 ter](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048806597), version du 01/01/2024, valable pour les fonds, clientèles et pour la fraction de la valeur des titres qui représente le fonds) : la vente est faite à un **salarié en CDI depuis au moins deux ans à temps plein** (ou en apprentissage), au conjoint, au partenaire de Pacs, aux ascendants, descendants, frères et sœurs du cédant ; l'entreprise a une activité industrielle, commerciale, artisanale, agricole ou libérale (pas la gestion de patrimoine) ; si le vendeur a lui-même acheté le fonds ou les titres, il les a gardés plus de deux ans ; les acquéreurs poursuivent l'activité **cinq ans** à titre professionnel unique et l'un d'eux assure la direction effective. Il joue une seule fois entre un même cédant et un même acquéreur. **Dès qu'un salarié ou un proche reprend, calculer les droits avec et sans cet abattement** : un prix de 250 000 € donne alors des droits nuls au lieu de 7 810 €, sous réserve des conditions. L'outil chiffre les droits avant cet abattement.
 
@@ -244,7 +242,7 @@ L'exécution exacte est servie par le connecteur, avec le service de calcul pour
 | `article_texte` (nom servi : `originskill_article_texte`) | Lire un article du Code général des impôts ou d'un autre code avec sa version | Pour vérifier un texte cité |
 
 Entrées de `cession_entreprise_calculer` : `forme_juridique`, `impot`, `effectif`, `ebe_eur`, `multiple_ebe`, `dette_nette_eur`, `actif_net_reevalue_eur`, `resultat_normatif_eur`, `taux_rendement_pct`, `objet_vente` (titres ou fonds : à demander avant tout chiffrage, sans lui aucun impôt n'est calculé), `prix_cession_eur`, `frais_cession_eur`, `prix_acquisition_eur`, `date_acquisition`, `date_cession`,
-`retraite_dirigeant` (neuf conditions oui ou non), `taux_prelevements_sociaux_pct`, `taux_marginal_ir_pct`, `valeur_donnee_eur`, `lien_donataire` (enfant ou petit_enfant), `age_donateur`, `pacte_dutreil`, `pleine_propriete`, `abattement_deja_utilise_eur`, `pourcentage_titres_cedes`, `nombre_parts_cedees`, `nombre_parts_total`, `date_reference`.
+`retraite_dirigeant` (neuf conditions oui ou non), `taux_prelevements_sociaux_pct`, `taux_marginal_ir_pct`, `valeur_donnee_eur`, `lien_donataire` (enfant ou petit_enfant), `age_donateur`, `pacte_dutreil`, `pleine_propriete`, `abattement_deja_utilise_eur`, `pourcentage_titres_cedes` ou `nombre_parts_cedees` avec `nombre_parts_total` (la part vendue : à demander pour le gain du vendeur, l'information des salariés et, pour les droits, seulement si l'abattement de 23 000 € peut changer le montant : parts de SARL ou de SCI, hors société surtout immobilière), `immeubles_plus_de_la_moitie` (oui ou non ; sans lui, les deux droits d'enregistrement possibles sont donnés), `date_reference`.
 Les montants s'écrivent comme la personne les donne (« 1 500 000 € »). Une entrée non comprise est dite dans `manquant`, jamais ignorée en silence.
 
 Lire la réponse : `en_clair.resultats` porte les phrases à citer telles quelles ; `resultat.valeur`, `plus_value`, `transmission` et `formalites` donnent le détail ; `hypotheses` ce qui a été retenu faute de fait ; `question_decisive` ce qu'il faut demander.
@@ -262,7 +260,7 @@ Sauf réglage contraire, ce que la personne affirme est noté automatiquement da
 | Usage | Attitude | Outils |
 | --- | --- | --- |
 | Question simple (« combien de temps dure l'engagement Dutreil ? ») | La règle et sa source suffisent ; un chiffrage reste possible | `cession_entreprise_calculer` si des chiffres sont donnés |
-| Objectif précis (« je vends 1,5 M€, je pars à la retraite : quel impôt ? ») | Appeler l'outil tout de suite | `cession_entreprise_calculer` |
+| Objectif précis (« je vends 1,5 M€, je pars à la retraite : quel impôt ? ») | Demander si le prix couvre toute la société, puis appeler l'outil | `cession_entreprise_calculer` |
 | Suivre une méthode (« guide-moi pour transmettre à ma fille ») | Proposer l'une des deux méthodes ; la personne choisit le rythme | selon l'étape |
 | Explorer (« que vaut mon entreprise ? ») | Conversation libre, repères sans trancher à sa place | outil seulement si des chiffres sont donnés |
 
@@ -279,7 +277,7 @@ il ne prétend jamais avoir créé un fichier.
 ## Ce qui n'est pas relevé
 
 Le BOFiP (ordre d'imputation de l'exonération Dutreil et des abattements, conditions détaillées de l'abattement fixe) ; le calcul chiffré de la contribution sur les hauts revenus ; la plus-value du vendeur d'un fonds de commerce et ses prélèvements sociaux ; le démembrement ; le remploi du produit ; les donations hors ligne directe ;
-l'abattement porté à 600 000 € (cession à un jeune agriculteur) et les cessions échelonnées ; le calcul de l'abattement renforcé de 85 % par l'outil (à faire à la main, voir les pièges) ; le calcul de l'effectif pour le comité social et économique ; les sociétés à prépondérance immobilière. Pour chacun, l'interlocuteur est un expert-comptable, un avocat fiscaliste ou un notaire quand l'enjeu le justifie.
+l'abattement porté à 600 000 € (cession à un jeune agriculteur) et les cessions échelonnées ; le calcul de l'abattement renforcé de 85 % par l'outil (à faire à la main, voir les pièges) ; le calcul de l'effectif pour le comité social et économique ; l'impôt du vendeur de parts d'une SCI à l'impôt sur le revenu ; les cas où la loi habilite un expert-comptable à rédiger l'acte. Pour chacun, l'interlocuteur est un expert-comptable, un avocat fiscaliste ou un notaire quand l'enjeu le justifie.
 
 ## Annexes
 
@@ -299,12 +297,12 @@ Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous
 
 Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de calcul et les données officielles en accès libre, dans un quota mensuel. Les lectures supplémentaires (texte officiel d'un article de loi ou d'une convention collective, comptes et dirigeants déposés au registre, disponibilité d'un nom de société) sont réservées aux offres payantes, selon disponibilité des sources. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
-- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
 - **Vendre ou transmettre son entreprise : valeur, impôt, donation** (outil `originskill_cession_entreprise_calculer`) : Chiffre la valeur de l'entreprise avec vos hypothèses, l'impôt sur la plus-value de cession (abattement de départ à la retraite compris), la donation avec ou sans pacte Dutreil et les formalités de la vente.
+- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Une vente peut durer des mois : repreneurs rencontrés, prix évoqués et pièces déjà remises se suivent au même endroit.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

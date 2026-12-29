@@ -15,7 +15,7 @@ Checklist d'auto-vérification de l'assistant **avant** de rendre la réponse. C
 
 ## 3. Faits manquants
 
-- Une seule question décisive en tête s'il en reste.
+- Chaque question porte sur un fait manquant qui change le calcul ou la clause à examiner.
 - Les faits déjà dans les pièces ou la mémoire ne sont pas redemandés.
 - Les crochets `[à confirmer]` sont explicites.
 
@@ -36,7 +36,7 @@ Checklist d'auto-vérification de l'assistant **avant** de rendre la réponse. C
 
 - Délais, plafonds, centimes : comptés selon la méthode des exemples chiffrés de la fiche (jour de départ, jours ouvrables, quantième à quantième, arrondi au centime), chaque étape montrée ; un calcul servi tout fait est repris tel quel.
 - Arrondi : convention interne S40, pas présentée comme une règle du Code.
-- Sans convention : plancher légal calculé + « à confirmer » + question IDCC.
+- Convention inconnue : le plancher légal reste calculable. L'identifiant de la convention (IDCC) permet de vérifier si elle prévoit mieux.
 
 ## 7. Cohérence documentaire
 
@@ -48,9 +48,8 @@ Checklist d'auto-vérification de l'assistant **avant** de rendre la réponse. C
 
 ## 8. Sortie
 
-- Valeur utile ou question en premier.
 - Sources visibles.
-- Prochaine action unique et concrète.
+- Prochaine action concrète.
 - Pas de coulisses techniques exposées au client.
 
 Pour une clause de non-concurrence, rappeler les conditions cumulatives de la fiche principale et signaler les écarts apparents. Un juriste apprécie la clause, sa rédaction ou son retrait.

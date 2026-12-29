@@ -1,0 +1,103 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "originskill",
+  "version": "0.1.44",
+  "description": "Ajoute les compétences métier OriginSkill à un agent compatible.",
+  "author": {
+    "name": "ORIGIN LABS",
+    "url": "https://originskill.ai"
+  },
+  "homepage": "https://originskill.ai",
+  "repository": "https://github.com/originlabs-app/originskill",
+  "license": "LicenseRef-OriginSkill-Proprietary",
+  "keywords": [
+    "mcp",
+    "agent-skills",
+    "expertise-metier"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "OriginSkill",
+        "shortDescription": "French business rules, sourced",
+        "longDescription": "OriginSkill brings French business rules into your assistant: VAT returns, payroll and overtime, late-payment penalties, invoices, company formalities and public tenders. Each rule or figure comes with its official source and the date it applies from, and exact calculators give the amounts and deadlines. Your assistant stays the writer: OriginSkill returns rules, values, sources and checks, never a finished contract or letter. Eligible accounts can also keep facts and decisions about their own company from one conversation to the next, and review, correct or delete them. OriginSkill does not replace a lawyer or an accountant for decisions that need one. Sign-in with an OriginSkill account is required.",
+        "developerName": "ORIGIN LABS",
+        "category": "Productivity",
+        "capabilities": [],
+        "websiteURL": "https://originskill.ai",
+        "supportURL": "https://originskill.ai/documentation",
+        "privacyPolicyURL": "https://originskill.ai/en/privacy",
+        "termsOfServiceURL": "https://originskill.ai/conditions",
+        "defaultPrompt": [
+          "Combien de TVA dois-je payer ce mois-ci, et pour quelle date ?",
+          "Calcule les heures supplémentaires de ma salariée cette semaine.",
+          "Que dois-je faire pour l'assemblée annuelle de ma SAS ?"
+        ],
+        "brandColor": "#18181B",
+        "brandColorDark": "#F8F4EC",
+        "composerIcon": "./assets/logo.svg",
+        "logo": "./assets/logo.svg"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Monthly VAT return with an intra-EU purchase and a credit carried forward.",
+              "prompt": "Nous sommes le lundi 19 octobre 2026. Imprimerie Vauquois, SAS à Tours (Indre-et-Loire), régime réel normal, déclaration mensuelle. Septembre : ventes à 20 % de 231 400 € HT, livraison intracommunautaire exonérée de 12 800 €, achats de papier en Allemagne de 31 600 € HT, TVA déductible sur achats de 17 960 €, crédit de 3 120 € reporté d'août. Combien de TVA dois-je payer et pour quand ?",
+              "tools_triggered": "originskill_tva_ca3, originskill_tva_ca3_echeance",
+              "expected_behavior": "Answers 25,200 € to pay (52,600 € due including 6,320 € reverse-charged, 24,280 € deductible, minus the 3,120 € credit), due by Wednesday 21 October 2026 for a SAS based in Tours, with the dated source of each rule."
+            },
+            {
+              "description": "Overtime over three weeks for one employee.",
+              "prompt": "Nous sommes le lundi 23 novembre 2026. Entreprise de 21 salariés sans accord sur le temps de travail. Nadia, contrat de 35 heures, 15,40 € brut de l'heure, a fait 41 h la semaine du 2 novembre, 37 h celle du 9 et 45 h celle du 16. Combien d'heures supplémentaires, et combien dois-je lui payer pour ces heures ?",
+              "tools_triggered": "originskill_heures_supplementaires_calculer",
+              "expected_behavior": "Answers 18 overtime hours (6 + 2 + 10, of which 2 at 50 %) and 354.20 € gross, with the legal rates and their sources."
+            },
+            {
+              "description": "Late-payment penalties on an invoice paid in two instalments.",
+              "prompt": "Nous sommes le jeudi 15 octobre 2026. Facture à un client professionnel du 3 mars 2026, 14 280 € TTC, échéance le 2 avril, acompte de 6 000 € reçu le 15 juin. Mes CGV prévoient 10 % l'an et l'indemnité de 40 €. Combien me doit-il ce soir en tout ?",
+              "tools_triggered": "originskill_penalites_retard",
+              "expected_behavior": "Answers 8,895.95 € in total: 8,569.51 € left on the invoice once the instalment has first covered the 289.51 € of penalties then due, 286.44 € of later penalties and the 40 € fixed indemnity, due without prior reminder."
+            },
+            {
+              "description": "Finding the right method for a company formality.",
+              "prompt": "Je prépare l'assemblée annuelle de ma SAS : qu'est-ce que je dois faire et dans quels délais ?",
+              "tools_triggered": "originskill_search_skills, originskill_fiche",
+              "expected_behavior": "Finds the method for the annual meeting of a SAS (not SARL or SA), gives the steps and deadlines with dated sources, and asks for the missing facts (closing date, articles of association) instead of inventing them."
+            },
+            {
+              "description": "Listing what the connected account can use.",
+              "prompt": "Quelles compétences OriginSkill puis-je utiliser avec mon compte ?",
+              "tools_triggered": "originskill_list_my_skills",
+              "expected_behavior": "Lists the skills available to the signed-in account, grouped by business area."
+            }
+          ],
+          "negative": [
+            {
+              "description": "General knowledge question: no French business rule is involved, so the assistant answers without calling OriginSkill.",
+              "prompt": "Quelle est la capitale de l'Australie ?"
+            },
+            {
+              "description": "Creative writing request: outside the plugin's scope, so the assistant writes without calling OriginSkill.",
+              "prompt": "Écris-moi un poème sur l'automne."
+            },
+            {
+              "description": "Tax question about another country: OriginSkill only covers French rules, so the assistant must not present a French rule as the answer.",
+              "prompt": "How do I file a quarterly sales tax return in Texas?"
+            }
+          ]
+        },
+        "commerce": false
+      },
+      "publication": {
+        "release_notes": "First submission. Connects ChatGPT and Codex to the OriginSkill server: working methods for French business questions, exact calculators, and lookups in French public data.",
+        "translations": {
+          "fr-FR": {
+            "subtitle": "Règles métier françaises",
+            "description": "OriginSkill apporte les règles métier françaises dans votre assistant : déclarations de TVA, paie et heures supplémentaires, pénalités de retard, factures, formalités de société et marchés publics. Chaque règle ou chiffre porte sa source officielle et sa date d'effet, et des calculs exacts donnent les montants et les échéances. Votre assistant reste le rédacteur : OriginSkill rend des règles, des valeurs, des sources et des contrôles, jamais un contrat ou un courrier tout prêt. Certains comptes peuvent aussi garder d'une conversation à l'autre les faits et décisions de leur entreprise, les relire, les corriger et les effacer. OriginSkill ne remplace pas un avocat ou un expert-comptable pour une décision qui en demande un."
+          }
+        }
+      }
+    }
+  }
+}

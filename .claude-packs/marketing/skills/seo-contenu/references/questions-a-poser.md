@@ -1,6 +1,6 @@
 # Questions à poser
 
-Une question n'est posée que si la réponse change le résultat, jamais en tête de réponse, une seule d'abord.
+Les demandes venues de Google et celles qui deviennent des ventes servent à mesurer le résultat commercial au-delà des visites.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

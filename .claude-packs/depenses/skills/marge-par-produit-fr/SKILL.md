@@ -4,7 +4,7 @@ description: "Savoir quels produits ou clients me rapportent vraiment. Méthode 
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 22/12/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 22/12/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Produits, clients ou projets : le compte gratuit les classe selon ce qu'ils rapportent vraiment et montre votre résultat si vous en arrêtiez un.
 
 # Avant de lire ce qui suit
 
@@ -123,7 +123,7 @@ Quand **ne pas** l'utiliser : fixer le prix d'un seul produit, sa remise maximal
 4. **La décision dépend du fait décisif de la situation** (voir la table des faits décisifs) : tant qu'il manque, « garder », « arrêter », « bonne ou mauvaise méthode » ne se tranchent pas, et le calcul se fait pour chaque cas possible (par exemple, ressource saturée ou non, charge évitable ou non) ; un fait secondaire ne le remplace pas.
 5. **Un désaccord entre auteurs compte quand il change la décision de la personne**, par sa conséquence pratique.
 6. **Toute recommandation se juge par un test écrit d'avance** : l'hypothèse, le geste observable (une commande, un paiement, un devis signé, pas une intention), la mesure, la durée, et trois issues avec leurs seuils tirés des chiffres de la personne : continuer, arrêter, ou second tour qui ne change qu'une variable. Exemple de seuil dérivé : « la marge par heure du projet doit dépasser le coût horaire complet de l'entreprise », pas un pourcentage trouvé ailleurs.
-7. **Recherche en ligne : seulement ces faits** : le prix public des alternatives que la personne nomme (sur leur site, daté du jour), un taux ou un texte officiel (service-public.gouv.fr, economie.gouv.fr, Légifrance), une donnée datée de son secteur publiée par un organisme officiel ou une fédération. Ne jamais citer une « marge cible du secteur » de blog ou une fourchette non sourcée ; ne jamais conclure sur un extrait de résultat de recherche. Un taux de TVA se lit, avec sa date, sur la page officielle ; sans lui, le calcul reste en hors taxes.
+7. **Sources utiles pour vérifier une marge** : le prix public des alternatives que la personne nomme (sur leur site, daté du jour), un taux ou un texte officiel (service-public.gouv.fr, economie.gouv.fr, Légifrance), une donnée datée de son secteur publiée par un organisme officiel ou une fédération. Ne jamais citer une « marge cible du secteur » de blog ou une fourchette non sourcée ; ne jamais conclure sur un extrait de résultat de recherche. Un taux de TVA se lit, avec sa date, sur la page officielle ; sans lui, le calcul reste en hors taxes.
 8. **Sans chiffre de la personne, aucune décision ne se fonde** : les chiffres à sortir sont dans « Les faits du calcul », et les méthodes ci-dessous s'appliquent dès qu'elle les a.
 
 ## Les faits du calcul
@@ -253,7 +253,7 @@ Le calcul est rendu en chiffres dans la conversation : la fiche ne produit aucun
 - [Glossaire](references/glossaire.md)
 - [Méthode : la contribution, ligne par ligne](references/methode-contribution-ligne-par-ligne.md)
 - [Méthode : où va mon temps rare](references/methode-temps-rare.md)
-- [Questions à poser (une seule d'abord)](references/questions-a-poser.md)
+- [Questions à poser](references/questions-a-poser.md)
 - [Réponses complètes par situation](references/reponses-completes-par-situation.md)
 
 ## Aller plus loin avec OriginSkill
@@ -268,7 +268,7 @@ Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de ca
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). La décision prise pour chaque ligne (garder, arrêter, augmenter) reste datée : au calcul suivant, vous mesurez son effet.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

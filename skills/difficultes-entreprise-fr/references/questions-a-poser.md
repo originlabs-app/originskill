@@ -1,6 +1,6 @@
 # Questions à poser
 
-Une question n'est posée que si la réponse change le résultat, jamais en tête de réponse, une seule d'abord (la première de la liste qui manque). Le début de réponse est rendu avant, avec l'hypothèse dite.
+Pour apprécier la situation, rapprocher les disponibilités des dettes échues en tenant compte des délais accordés. La date à laquelle l'argent a manqué change les démarches. Toute hypothèse sur cette date doit rester explicite.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

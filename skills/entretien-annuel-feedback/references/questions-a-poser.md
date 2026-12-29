@@ -1,6 +1,6 @@
 # Questions à poser
 
-Une question n'est posée que si la réponse change le résultat, jamais en tête de réponse, une seule d'abord.
+Un premier retour sur un fait et le rappel d'un point déjà discuté se préparent différemment. La date de l'échange précédent et la réponse du salarié permettent de les distinguer.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

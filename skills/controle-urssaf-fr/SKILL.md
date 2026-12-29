@@ -4,7 +4,7 @@ description: "Préparer et traverser un contrôle URSSAF. Méthode professionnel
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/11/2026 et le 27/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/11/2026 et le 29/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Avant de lire ce qui suit
 
@@ -31,7 +31,6 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Mise en demeure, même déjà payée : 2 mois dès réception pour saisir la commission de recours amiable.
 - Contrainte reçue : 15 jours pour faire opposition, directement au tribunal et jamais à la commission.
 - Total redressé sous le plafond annuel en vigueur à la notification, de bonne foi : pas de majoration initiale de 5 %.
-- Total égal ou supérieur à ce plafond : 5 % s'ajoutent.
 - Réitération, abus de droit, travail dissimulé ou obstacle : 5 % dus quel que soit le montant.
 - Mise en demeure payée dans les 30 jours de son émission, et non de sa réception : majoration complémentaire de 0,1 % par mois au lieu de 0,2 %.
 - Paiement rapide après réitération, abus de droit, travail dissimulé ou obstacle : le taux reste à 0,2 %.
@@ -46,10 +45,11 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - 20 salariés et plus, ou groupe atteignant 20 : aucune limite de durée.
 - Erreur ou observation pour l'avenir notifiée il y a moins de 6 ans et répétée : +10 % sur cette part du redressement.
 - Trésorerie insuffisante : échéancier de 12 mois au plus, si DSN transmises et cotisations salariales payées.
+- Prestataire à 5 000 € HT ou plus au total, même en plusieurs factures : attestation de vigilance à obtenir et à authentifier à la signature, puis tous les six mois (D8222-5).
+- À défaut, prestataire verbalisé pour travail dissimulé : l'entreprise peut devoir ses cotisations, impôts et salaires non déclarés, en proportion du travail fait pour elle (L8222-2, L8222-3).
 
 ## Ce qui vient de changer
 - Plafond annuel, redressement notifié en 2026 : 48 060 € ; en 2027 : 48 900 €.
-- Plafond annuel, redressement notifié en 2027 : 48 900 €.
 - Travail dissimulé, procédure engagée avant le 01/06/2026 : majoration de 25 ou 40 %.
 - Travail dissimulé, procédure engagée du 01/06/2026 au 31/12/2026 : 35 ou 50 %.
 - Contrôle engagé dès le 01/01/2027, travail dissimulé : si un procès-verbal de flagrance sociale existe, vérifier sa référence dans la lettre d'observations et, si le constat a été transmis aux agents, les faits constatés.
@@ -61,6 +61,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Donneur d'ordre solidaire, contrôle engagé dès le 25/12/2026 : pas de majoration si tout est payé ou un plan accepté dans les 30 jours de la mise en demeure.
 
 ## Les pièges
+- Avis reçu en l'absence du dirigeant : noter la date de réception, le prévenir le jour même, ne rien signer sans mandat écrit.
 - Abus de droit, constat de travail dissimulé, marchandage, prêt illicite de main-d'œuvre ou étranger sans titre : pas de prolongation, réponse reçue dans les 30 jours.
 - Quelques jours restants sur les 30 : une première réponse chef par chef doit arriver à temps avec la demande de prolongation.
 - Réponse de l'agent : elle clôt l'échange ; l'essentiel doit être dans le premier envoi.
@@ -75,7 +76,6 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Bons de Noël : un seuil pour le salarié et un par enfant de 16 ans au plus dans l'année.
 - Total dépassé, bon sans événement reconnu : soumis en entier, sans effet sur les autres.
 - Point déjà contrôlé sans observation : redressement exclu si l'Urssaf avait jugé en connaissance de cause et si droit et faits n'ont pas changé.
-- Mêmes livres et bulletins déjà consultés : cela ne suffit pas, le cotisant doit prouver que l'Urssaf pouvait juger la pratique.
 - Documents remis plus de 15 jours après réception de la demande, ou visite reportée par le dirigeant : la limite de 3 mois ne joue plus.
 - Avis de contrôle reçu : le rescrit social est fermé.
 
@@ -95,7 +95,6 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Extrapolation appliquée : 30 jours dès réception de la lettre pour annoncer son propre calcul.
 - Dette fiscale ou sociale difficile à payer, même une seule : plan possible par la CCSF si déclarations déposées et part salariale payée ; son accord suspend les poursuites.
 - Obstacle au contrôle : jusqu'à 7 500 € par salarié, 750 000 € au total.
-- Solde en sa faveur : remboursement sous un mois au plus.
 
 ---
 
@@ -119,8 +118,8 @@ Quand **ne pas** l'utiliser : recalculer une fiche de paie (`controle-fiche-de-p
 
 | Fait | Pourquoi il compte |
 | --- | --- |
-| Où en est-on : avis reçu, contrôle en cours, lettre d'observations reçue, mise en demeure reçue | Chaque étape a ses délais propres (30 jours avant la visite, 30 puis 60 jours pour répondre, un mois pour payer, 2 mois pour la commission de recours amiable) ; la date de réception de chaque courrier lance l'horloge |
-| Date de réception de chacun de ces courriers et moyen d'envoi | Les délais courent de la réception ; l'avis doit être envoyé par un moyen qui prouve la date de réception |
+| Où en est-on : avis reçu, contrôle en cours, lettre d'observations reçue, mise en demeure reçue | Chaque étape a ses délais propres (30 jours avant la visite, 30 puis 60 jours pour répondre, un mois pour payer, 2 mois pour la commission de recours amiable) ; l'avis se compte depuis son envoi, les délais de réponse et de recours depuis la réception du courrier |
+| Date de réception de chacun de ces courriers et moyen d'envoi | Les délais de réponse et de recours courent de la réception ; seuls les 30 jours avant la visite courent de l'envoi de l'avis, qui doit partir par un moyen qui prouve la date de réception |
 | Effectif (moins de 20 salariés, moins de 11 salariés) et appartenance à un groupe | Moins de 20 : durée du contrôle limitée à 3 mois ; moins de 11 : contrôle possible sur pièces dans les locaux de l'Urssaf |
 | Employeur ou travailleur indépendant ; régime général ou agricole | Les années contrôlées, le départ de la prescription et la durée changent |
 | Montant redressé, par année, et total comparé au plafond annuel de la Sécurité sociale | Sous le plafond : pas de majoration initiale de 5 %, sauf abus de droit, réitération, travail dissimulé ou obstacle ; à partir du plafond, elle s'applique |
@@ -131,7 +130,7 @@ Quand **ne pas** l'utiliser : recalculer une fiche de paie (`controle-fiche-de-p
 
 ## Connaissances du métier
 
-**La réponse courte.** Un contrôle URSSAF vérifie l'exactitude de ce que l'entreprise a déclaré, sur les trois dernières années civiles non prescrites (cinq en cas de travail illégal). L'avis arrive au moins 30 jours avant la première visite, sauf lutte contre le travail dissimulé. À la fin, la lettre d'observations ouvre 30 jours pour répondre, 60 si on le demande avant la fin des 30 ; l'inspecteur doit répondre à chaque observation argumentée. Puis vient la mise en demeure, à payer dans le mois, ou à contester devant la commission de recours amiable dans les 2 mois. Un redressement n'est pas une sanction : une erreur de bonne foi dont le montant total reste sous le plafond annuel de la Sécurité sociale n'entraîne ni majoration de redressement ni majoration initiale de 5 % ; la majoration complémentaire mensuelle reste due (Urssaf, page « Le contrôle Urssaf », mise à jour le 26/01/2026, relevée le 18/11/2026 ; charte du cotisant contrôlé, BOSS, mise à jour le 19/05/2026).
+**La réponse courte.** Un contrôle URSSAF vérifie l'exactitude de ce que l'entreprise a déclaré, sur les trois dernières années civiles non prescrites (cinq en cas de travail illégal). L'avis est envoyé au moins 30 jours avant la première visite, sauf lutte contre le travail dissimulé. À la fin, la lettre d'observations ouvre 30 jours pour répondre, 60 si on le demande avant la fin des 30 ; l'inspecteur doit répondre à chaque observation argumentée. Puis vient la mise en demeure, à payer dans le mois, ou à contester devant la commission de recours amiable dans les 2 mois. Un redressement n'est pas une sanction : une erreur de bonne foi dont le montant total reste sous le plafond annuel de la Sécurité sociale n'entraîne ni majoration de redressement ni majoration initiale de 5 % ; la majoration complémentaire mensuelle reste due (Urssaf, page « Le contrôle Urssaf », mise à jour le 26/01/2026, relevée le 18/11/2026 ; charte du cotisant contrôlé, BOSS, mise à jour le 19/05/2026).
 
 ### Ce que l'URSSAF peut contrôler, et sur quelle période
 
@@ -147,6 +146,7 @@ Quand **ne pas** l'utiliser : recalculer une fiche de paie (`controle-fiche-de-p
 - **Avis de contrôle** : envoyé au moins **30 jours** avant la première visite (ou le début des vérifications sur pièces), à l'attention du représentant légal au siège pour une société (R243-59, I, délai inchangé dans la version du 21/12/2026), par un moyen qui donne date certaine à sa réception (R243-59-9 ; charte). Il vaut pour tous les établissements sauf précision contraire, mentionne la charte du cotisant contrôlé et le droit de se faire assister d'un conseil. **Exception** : aucun avis préalable pour les contrôles de lutte contre le travail dissimulé (R243-59, I) ; si l'organisme poursuit le contrôle sur d'autres points, un avis est alors envoyé.
 - **Charte du cotisant contrôlé** : ses dispositions sont opposables à l'organisme qui contrôle (R243-59, I). Elle est publiée sur boss.gouv.fr/portail/charte ; version relevée mise à jour le 19/05/2026.
 - **Assistance** : le cotisant a le droit, pendant le contrôle, de se faire assister du conseil de son choix (expert-comptable, avocat), qui peut aussi le représenter s'il est mandaté (R243-59, II ; charte).
+- **Le représentant légal est absent quand l'avis arrive** : l'avis est à son attention (R243-59, I, relu le 28/12/2026), mais le délai de 30 jours avant la visite part de l'envoi, pas de son retour. L'assistante note la date de réception et garde l'enveloppe ou le message, prévient le dirigeant le jour même, prépare les pièces, et ne répond ni ne signe en son nom sans **mandat écrit** qui dit ce qu'elle peut faire (prudence de la fiche, pas une formalité du texte). Si la date est impossible, le dirigeant ou son mandataire demande un report par écrit. Si la visite est reportée à sa demande, une entreprise de moins de 20 salariés perd la limite de 3 mois du contrôle (L243-13, I, 5°, lu le 28/12/2026) ; une demande refusée n'est pas un report.
 - **Obligation de coopérer** : mettre à disposition tout document et tout support demandé comme nécessaire ; sauf autorisation, seules des **copies** peuvent être exploitées hors des locaux ; l'agent peut demander un classement des documents et peut n'en demander que partie (R243-59, II). Les agents peuvent interroger les personnes rémunérées.
 - **Documents informatisés** : l'agent peut traiter les fichiers sur son matériel ; le cotisant peut refuser par écrit dans les 15 jours de l'information, et doit alors soit faire lui-même les traitements, soit laisser l'agent les faire sur le matériel de l'entreprise (R243-59-1 ; charte). Pas de refus possible en contrôle de travail dissimulé.
 - **Échantillonnage et extrapolation** : l'agent peut proposer de vérifier un échantillon puis d'extrapoler à toute la population. Il indique au moins 15 jours avant où lire la méthode et les formules ; le cotisant peut s'y opposer par écrit dans ce délai ; il doit alors fournir toutes les pièces selon les critères de l'agent, avec 15 jours pour faire valoir des observations et 60 jours maximum pour tout mettre à disposition. Si l'extrapolation est appliquée, le cotisant a **30 jours** après réception de la lettre d'observations pour annoncer qu'il calcule lui-même les sommes sur toute la population concernée (R243-59-2 ; charte).
@@ -239,6 +239,7 @@ Le conseil du cotisant à retenir : demander l'ajout à la liste des documents c
 - Année la plus ancienne d'un contrôle : ses cotisations se prescrivent le 31 décembre de la troisième année qui suit (employeur ; 30 juin de l'année suivante comme point de départ pour un travailleur indépendant). En cas de travail dissimulé constaté par procès-verbal, le délai passe à 5 ans et les échéances de 3 ans citées ici ne s'appliquent pas. L'avis de contrôle n'arrête pas ce délai : seules le font la réception de la lettre d'observations, qui le suspend jusqu'à la fin de la période contradictoire, et l'envoi de la mise en demeure, qui l'interrompt ([Service-Public, F21209](https://entreprendre.service-public.gouv.fr/vosdroits/F21209), vérifiée le 04/11/2025, lu le 25/12/2026). Si aucune lettre d'observations n'a été reçue au plus tard ce 31 décembre (pour un indépendant, au plus tard le 30 juin de la quatrième année qui suit), l'année est prescrite et se conteste par écrit dès la réponse à la lettre ; si elle l'a été, le délai reprend pour sa durée restante quand la période contradictoire se clôt, et la date d'envoi de la mise en demeure se recalcule.
 - Bons d'achat et cadeaux : exonérés si leur total sur l'année civile ne dépasse pas, par salarié, 5 % du plafond mensuel de la Sécurité sociale (200 € en 2026, 204 € en 2027) ; ce seuil n'est pas une franchise. Au-delà, bons et cadeaux s'examinent événement par événement, leurs montants additionnés pour un même événement, et restent exonérés s'ils réunissent trois conditions : événement reconnu (Noël, mariage ou Pacs, naissance ou adoption, retraite, fête des mères et des pères, Sainte-Catherine ou Saint-Nicolas, rentrée scolaire pour les enfants de moins de 26 ans), usage ou nature déterminé par l'employeur, montant non disproportionné, soit au plus le même seuil par événement, compté à Noël pour le salarié et pour chaque enfant de 16 ans au plus dans l'année civile ([Service-Public, A17879](https://entreprendre.service-public.gouv.fr/actualites/A17879), mise à jour le 10/12/2026, lu le 25/12/2026). Un bon sans événement de cette liste (vacances d'été par exemple) est alors soumis pour tout son montant, sans faire perdre l'exonération des autres ; pièces à garder : facture ou spécimen du bon montrant enseignes ou rayons, date de remise, liste des bénéficiaires.
 - Accord tacite : l'absence d'observation au contrôle précédent ne suffit pas, ni le fait que l'inspecteur ait alors consulté les mêmes livres, bulletins de paie et contrats de travail. Le cotisant doit prouver que l'Urssaf avait les moyens de se prononcer en toute connaissance de cause sur la pratique elle-même (Cass. 2e civ., 22/09/2022, n° 21-11.277, publié au Bulletin, lu dans [le commentaire de Voltaire Avocats](https://www.voltaire-avocats.com/fr/accord-tacite-en-matiere-de-controle-urssaf-une-preuve-difficile-a-apporter/) le 25/12/2026 ; texte officiel à relire sur Judilibre, inaccessible ce jour). Autre condition : ni les règles ni la situation de l'entreprise n'ont changé depuis ce contrôle (R243-59-7). Pièces à joindre : l'ancienne lettre d'observations avec sa liste de documents consultés, les pièces de l'époque propres à cette pratique (factures, décisions d'attribution) et les échanges avec l'inspecteur qui en parlent.
+- **Prestataire qui a travaillé au noir** : un client qui n'a pas fait les vérifications obligatoires (attestation de vigilance dès 5 000 € HT pour l'ensemble de la prestation, même payée en plusieurs factures, authentifiée auprès de l'Urssaf, à la signature puis tous les six mois) peut devoir, solidairement avec ce prestataire verbalisé pour travail dissimulé, ses cotisations, impôts, pénalités, et les salaires des personnes non déclarées. La somme se calcule en proportion des travaux ou services fournis, pas sur toute la dette du prestataire ([L8222-3](https://code.travail.gouv.fr/code-du-travail/l8222-3) ; [D8222-5](https://code.travail.gouv.fr/code-du-travail/d8222-5) ; [Code du travail, L8222-1](https://code.travail.gouv.fr/code-du-travail/l8222-1) et [L8222-2](https://code.travail.gouv.fr/code-du-travail/l8222-2) ; [Service-Public F31422](https://entreprendre.service-public.gouv.fr/vosdroits/F31422), lus le 29/12/2026).
 
 ## Les points le plus souvent redressés et la pièce à préparer
 
@@ -367,7 +368,7 @@ Cette fiche n'a pas de calcul à part : la méthode ci-dessus est son contenu.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Effectif et convention collective sont connus, et les points relevés lors d'un contrôle passé peuvent être notés pour préparer le suivant.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

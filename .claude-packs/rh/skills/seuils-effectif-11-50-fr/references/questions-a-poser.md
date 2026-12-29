@@ -1,6 +1,6 @@
 # Questions à poser
 
-Une question n'est posée que si la réponse change le résultat, jamais en tête de réponse, une seule d'abord.
+L'obligation visée détermine comment lire l'historique des effectifs. Un même franchissement de seuil peut avoir des effets à des dates différentes.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

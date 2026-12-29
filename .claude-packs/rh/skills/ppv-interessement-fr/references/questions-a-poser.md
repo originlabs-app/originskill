@@ -1,6 +1,6 @@
 # Questions à poser
 
-Une question n'est posée que si la réponse change le résultat, jamais en tête de réponse, une seule d'abord (la question décisive de l'outil).
+La somme envisagée ne suffit pas à comparer prime et intéressement. La question de l'outil aide à préciser les données manquantes, notamment l'effectif ou la rémunération.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

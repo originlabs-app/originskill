@@ -4,7 +4,7 @@ description: "Vérifier le SMIC et le minimum de la convention collective. Méth
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 22/12/2026 et le 26/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 22/12/2026 et le 29/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Salaire de base, primes, heures : le compte gratuit compare au SMIC du mois et au minimum de convention que vous indiquez, puis dit de combien relever.
 
 # Avant de lire ce qui suit
 
@@ -29,14 +29,13 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Même salaire de 1 880 € pour 35 heures, contrôlé en novembre 2026 : il dépasse le SMIC de 12,98 €, mais le minimum de la convention peut être plus élevé.
 - Temps partiel à 20 heures par semaine, payé 1 000 € en septembre 2026 : il manque 66,87 €, car le SMIC se calcule sur 86,67 heures par mois.
 - Minimum de la convention plus élevé que le SMIC : c'est ce minimum qui est dû.
-- Prime mensuelle qui est la contrepartie directe du travail : elle compte pour atteindre le SMIC.
-- Prime qui n'est pas la contrepartie directe du travail : le salaire de base, les avantages en nature et les primes de productivité doivent atteindre ensemble le SMIC sans elle.
+- Prime qui rémunère le travail : elle compte pour atteindre le SMIC du mois où elle est versée.
+- Prime qui ne rémunère pas le travail : le salaire de base, les avantages en nature et les autres primes doivent atteindre ensemble le SMIC sans elle.
 - Convention qui prévoit un changement automatique d'échelon avec l'expérience : le rappel se calcule au minimum de l'ancien échelon avant le seuil, puis à celui du nouveau.
 - Employeur adhérent à une organisation patronale signataire : la nouvelle grille de salaires est due même non étendue, à la date fixée par l'avenant.
 - Employeur adhérent, avenant qui ne fixe pas de date : la nouvelle grille est due dès le lendemain du dépôt de l'avenant.
 - Employeur non adhérent : la nouvelle grille n'est due qu'une fois l'avenant étendu par arrêté, sauf s'il l'applique déjà volontairement (usage ou engagement).
 - Grille établie pour 39 heures (169 heures par mois), salarié à 35 heures : 2 200 € deviennent 1 974,36 € au prorata, si ce montant ne comprend aucune majoration d'heures supplémentaires. Sinon, le minimum est le taux horaire de la grille × 151,67 heures.
-- Grille établie pour 35 heures, salarié à 35 heures : le minimum s'applique tel quel, et 2 200 € restent 2 200 €.
 - Rappel sur trois mois finissant en décembre 2026, à 1 880 € pour 35 heures : 17,35 € en tout au titre du SMIC, car octobre et novembre le dépassent.
 - Jeune de moins de 17 ans, avec moins de six mois de pratique professionnelle dans la branche : le SMIC est réduit de 20 %, soit 10,01 € brut de l'heure depuis le 1er décembre 2026.
 - Jeune entre 17 et 18 ans, avec moins de six mois de pratique dans la branche : le SMIC est réduit de 10 %, soit 11,26 € brut de l'heure depuis le 1er décembre 2026.
@@ -70,7 +69,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Hôtel, café ou restaurant, salarié à 39 heures : le taux de départ est celui de son niveau et de son échelon dans la grille du mois, ou le SMIC horaire du mois s'il est plus élevé.
 - Hôtel, café ou restaurant, salarié à 39 heures : le minimum mensuel est ce taux de départ × 151,67 heures, plus ce taux majoré de 10 % × 17,33 heures, sauf heures remplacées par un repos équivalent.
 - Primes d'ancienneté, d'assiduité ou de pénibilité : elles ne comptent pas pour atteindre le SMIC.
-- Prime de fin d'année non mensuelle : elle ne compte pas pour atteindre le SMIC.
+- Prime de vacances ou de fin d'année qui rémunère le travail : elle compte pour le SMIC du mois où elle est versée, pas pour celui des autres mois (Cass. soc., 2 mars 1994, n° 89-45.881).
 - Total brut du bulletin supérieur au SMIC : cela ne prouve rien, car les majorations d'heures supplémentaires, l'intéressement, la participation et les remboursements de frais ne comptent pas.
 - Prime exclue du SMIC : elle peut compter pour le minimum de la convention, qui a sa propre liste.
 - Base de 1 900 €, prime de 100 €, minimum conventionnel de 1 950 € : il manque 50 € si la convention ne compte pas la prime.
@@ -115,9 +114,9 @@ Chacun de ces faits peut changer le résultat.
 | Fait | Pourquoi il compte |
 | --- | --- |
 | **Le mois** | Le SMIC change à chaque revalorisation (12,02 € jusqu'au 31 mai 2026, 12,31 € du 1er juin au 30 novembre, 12,51 € à compter du 1er décembre). |
-| **Le salaire de base mensuel brut** | C'est le point de départ de la comparaison, sans les heures supplémentaires ni les remboursements de frais. Les avantages en nature et les primes de productivité s'y ajoutent pour le SMIC. |
+| **Le salaire de base mensuel brut** | C'est le point de départ de la comparaison, sans les heures supplémentaires ni les remboursements de frais. Les avantages en nature et les primes qui rémunèrent le travail s'y ajoutent pour le SMIC. |
 | **Les heures payées** (par semaine ou par mois) | Le SMIC se compare à l'heure : 35 heures par semaine font 151,67 heures par mois. |
-| **Les primes et leur nature** | Seule une prime qui est la contrepartie directe du travail compte pour le SMIC ; la convention dit ce qu'elle compte pour son minimum. |
+| **Les primes et leur nature** | Seule une prime qui rémunère le travail compte pour le SMIC, et pour le seul mois où elle est versée ; la convention dit ce qu'elle compte pour son minimum. |
 | **Le minimum de la grille de la convention** et sa durée de référence | C'est le second plancher : il s'impose quand il est plus élevé que le SMIC. |
 | **L'âge, la pratique professionnelle** | Un salarié de moins de 18 ans peut être payé au SMIC abattu s'il a moins de six mois de pratique. |
 | **Le nombre de mois en cause**, et le dernier de ces mois | Le rappel se calcule en remontant depuis le mois contrôlé, chaque mois au SMIC de ce mois (trois ans au plus). |
@@ -125,8 +124,10 @@ Chacun de ces faits peut changer le résultat.
 ## Connaissances du métier
 
 **La réponse courte.** Le SMIC est de 12,51 € brut de l'heure à compter du 1er décembre 2026, soit 1 897,35 € par mois pour 35 heures par semaine ; il est de 12,31 € (1 867,02 €) du 1er juin au 30 novembre 2026 : prendre celui du mois contrôlé. Il se calcule à l'heure : un temps partiel à 20 heures par semaine a droit à 86,67 heures
-de SMIC par mois. Comptent le salaire de base, les avantages en nature et les primes de productivité ; ne comptent pas les remboursements de frais, les majorations d'heures supplémentaires, l'intéressement ou la participation,
-ni les primes d'ancienneté, d'assiduité ou de pénibilité, ni les primes de fin d'année non mensuelles. La convention de branche peut fixer des salaires minima : quand son minimum est plus élevé, il s'impose aussi.
+de SMIC par mois. Comptent le salaire de base, les avantages en nature et les primes qui rémunèrent le travail ; ne comptent pas les remboursements de frais, les majorations d'heures supplémentaires, l'intéressement ou la participation,
+ni les primes d'ancienneté, d'assiduité ou de pénibilité, ni une prime qui ne rémunère pas le travail. La convention de branche peut fixer des salaires minima : quand son minimum est plus élevé, il s'impose aussi.
+
+**Prime de vacances ou de fin d'année.** Perçue en contrepartie ou à l'occasion du travail, elle compte pour le SMIC du mois où elle est versée, pas pour celui des autres mois ([Cass. soc., 2 mars 1994, n° 89-45.881](https://www.legifrance.gouv.fr/juri/id/JURITEXT000007032288), lu le 29/12/2026). Exemple : 1 867 € de base et 100 € de cette prime versés en décembre 2026 font 1 967 €, au-dessus du SMIC de 1 897,35 € ; aucun rappel n'est dû pour décembre, alors que le même salaire de 1 867 € sans prime est 30,35 € trop bas. La page [Service-Public F2300](https://www.service-public.gouv.fr/particuliers/vosdroits/F2300) exclut encore ces primes, sauf versement chaque mois : le dire à la personne, et retenir l'arrêt. Une prime que l'employeur verse sans lien avec le travail fait reste exclue.
 
 **Ce que le calcul apporte que le texte seul ne donne pas.**
 
@@ -145,10 +146,10 @@ souvent en retard sur le SMIC : une grille dont le premier échelon est sous le 
 ## À connaître aussi (lu à la source le 25/12/2026)
 
 - Hors Mayotte, le SMIC ne change pas au 1er janvier 2027 : il reste à 12,51 € brut de l'heure, soit 1 897,35 € brut par mois pour 35 heures par semaine. Le décret présenté le 17 décembre 2026 (n° 2026-1196, Journal officiel du 18 décembre 2026) ne relève que le SMIC de Mayotte, de 9,71 € à 10,03 € brut de l'heure au 1er janvier 2027. Sources : [compte rendu du Conseil des ministres du 17 décembre 2026](https://www.elysee.fr/emmanuel-macron/2026/12/17/compte-rendu-du-conseil-des-ministres-du-17-decembre-2026) et [Service-Public, fiche F2300](https://www.service-public.gouv.fr/particuliers/vosdroits/F2300), lu le 25/12/2026.
-- Réduction générale de cotisations patronales, périodes d'emploi à compter du 1er janvier 2027 : dans une branche dont le minimum des salariés sans qualification est resté sous le SMIC pendant toute l'année 2026, la formule retient ce minimum à la place du SMIC, et la réduction baisse. Le SMIC reste dû au salarié. Les paies de 2026 gardent la règle de 2026. Sources : [décret n° 2026-1037 du 6 novembre 2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055075486) ; Code de la sécurité sociale, art. [L241-13, III bis](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053280526), lus le 26/12/2026.
+- Réduction générale de cotisations patronales, périodes d'emploi à compter du 1er janvier 2027 : dans une branche dont le minimum des salariés sans qualification est resté sous le SMIC pendant toute l'année 2026, le montant fixé par arrêté pour la branche et le territoire remplace le SMIC dans le calcul du coefficient, sauf exception ci-dessous. La réduction peut donc baisser. Le SMIC reste dû au salarié. Les paies de 2026 gardent la règle de 2026. Sources : [décret n° 2026-1037 du 6 novembre 2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055075486) ; Code de la sécurité sociale, art. [L241-13, III bis](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053280526), lus le 26/12/2026.
 - Liste des branches concernées, avec leur territoire s'il y a lieu et le montant à retenir : fixée par arrêté au plus tard le 31 janvier 2027, puis rectifiée au plus tard le 30 novembre. Elle n'était pas parue au Journal officiel du 26 décembre 2026 : ne dire d'aucune branche qu'elle y figure. Source : [D241-6](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000055077218), lu le 26/12/2026.
 - Sortie de la liste : une branche dont le minimum est relevé entre le 1er janvier et le 31 octobre 2027 au moins au SMIC du 1er janvier 2026 (12,02 €) en est retirée lors de la rectification, au plus tard le 30 novembre 2027. L'égalité suffit pour la branche ; pour un accord d'entreprise, le montant doit être strictement supérieur. Exemple : 11,90 € relevé à 12,02 € en juillet 2027, la branche sort de la liste ; un accord d'entreprise à 12,02 € ne suffirait pas. Sources : [D241-6, IV](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000055077218) et [D241-7, II bis](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000055077174), lus le 26/12/2026.
-- Minimum de branche comparé au SMIC : celui du dernier accord déposé, national ou territorial, même non étendu. Si l'accord fixe plusieurs montants pour les salariés sans qualification, le plus élevé compte ; s'il n'en fixe aucun pour eux, c'est celui du niveau le plus bas. Source : [D241-6](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000055077218), lu le 26/12/2026.
+- Minimum de branche comparé au SMIC : celui de l'accord en vigueur, national ou territorial, même non étendu, établi à partir du dernier accord déposé. Les territoires se vérifient séparément. Si l'accord donne les trois montants annuel, mensuel et horaire, l'annuel prime. Entre mensuel et horaire, le mensuel prime. Si l'accord fixe plusieurs montants pour les salariés sans qualification, le plus élevé compte ; s'il n'en fixe aucun pour eux, c'est celui du niveau le plus bas. Source : [décret n° 2026-1037, art. 1, D241-6, II et III](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055075486), relu le 28/12/2026.
 - Une entreprise d'une branche listée garde le calcul au SMIC dans l'un de ces quatre cas ([D241-7, II bis](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000055077174), lu le 26/12/2026) :
   - un accord d'entreprise ou une décision unilatérale a prévu, entre le 1er janvier 2026 et le 31 octobre 2027, des salaires minimaux supérieurs au SMIC du 1er janvier 2026 (12,02 € de l'heure, 1 823,03 € par mois) ; payer davantage sans cet écrit ne suffit pas ;
   - elle adhère à une organisation patronale reconnue représentative au niveau professionnel et fait valoir sa recommandation, émise dans la même période, qui fixe un minimum supérieur à ce même SMIC ;
@@ -169,6 +170,7 @@ souvent en retard sur le SMIC : une grille dont le premier échelon est sous le 
 
 - **Comparer le SMIC mensuel de 35 heures à un salaire à temps partiel.** Le SMIC se calcule à l'heure.
 - **Compter toutes les primes.** Seules celles qui rémunèrent directement le travail comptent pour le SMIC ; la convention a sa propre liste pour son minimum.
+- **Écarter d'office la prime de fin d'année.** Si elle rémunère le travail, elle compte pour le mois où elle est versée : l'oublier fait annoncer un rappel qui n'est pas dû.
 - **Prendre pour le minimum de la convention la grille d'une autre durée.** Une grille établie pour 39 heures se proratise, une fois retirées les majorations d'heures supplémentaires qu'elle comprend.
 - **Appliquer une grille périmée.** Une convention peut avoir été revalorisée par avenant ; lire la dernière version, avec sa date.
 - **Oublier le niveau du salarié.** Le minimum conventionnel dépend de la classification (coefficient, échelon).
@@ -255,15 +257,15 @@ Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous
 
 Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de calcul et les données officielles en accès libre, dans un quota mensuel. Les lectures supplémentaires (texte officiel d'un article de loi ou d'une convention collective, comptes et dirigeants déposés au registre, disponibilité d'un nom de société) sont réservées aux offres payantes, selon disponibilité des sources. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
+- **Connaître le SMIC et le plafond de la Sécurité sociale à une date** (outil `originskill_parametres_sociaux`) : Rend le SMIC (horaire et mensuel) et le plafond de la Sécurité sociale (annuel et mensuel) en vigueur à la date voulue, et leurs multiples.
+- **Vérifier le SMIC et le minimum de la convention collective** (outil `originskill_smic_minimum_verifier`) : À partir du salaire de base, des primes et des heures payées, compare au SMIC du mois (calculé à l'heure, temps partiel compris) et au minimum de la convention collective, dit de combien relever le salaire et estime le rappel dû.
 - **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
 - **Lire un article de votre convention collective** (outil `originskill_convention_article`) : Lit, dans la convention collective de l'entreprise, les articles d'un thème (période d'essai, préavis, indemnités…), cités tels quels avec leur date.
 - **Retrouver la convention collective d'une entreprise** (outil `originskill_convention_collective`) : Retrouve la convention collective applicable à une entreprise à partir de son numéro SIREN, et le texte daté de la clause qui vous intéresse.
-- **Connaître le SMIC et le plafond de la Sécurité sociale à une date** (outil `originskill_parametres_sociaux`) : Rend le SMIC (horaire et mensuel) et le plafond de la Sécurité sociale (annuel et mensuel) en vigueur à la date voulue, et leurs multiples.
-- **Vérifier le SMIC et le minimum de la convention collective** (outil `originskill_smic_minimum_verifier`) : À partir du salaire de base, des primes et des heures payées, compare au SMIC du mois (calculé à l'heure, temps partiel compris) et au minimum de la convention collective, dit de combien relever le salaire et estime le rappel dû.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). L'abonnement permet de lire les salaires minima de votre convention ; le salaire et la classification de chaque salarié sont déjà en place pour comparer.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

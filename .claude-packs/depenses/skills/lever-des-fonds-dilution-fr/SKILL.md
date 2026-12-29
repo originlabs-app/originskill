@@ -4,7 +4,7 @@ description: "Lever des fonds sans trop me diluer. Méthode professionnelle fran
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 29/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Avec vos statuts et les voix de chaque associé, le compte gratuit dit quelle majorité il faut pour voter l'augmentation de capital et si elle est atteinte.
 
 # Avant de lire ce qui suit
 
@@ -160,7 +160,7 @@ La fiche complète ta propre recherche, elle ne la remplace pas : le calcul se r
 
 **7. Anti-dilution et clauses de sortie**
 - Tour en baisse : **cliquet total**, l'ancien prix devient le nouveau, actions = mise / nouveau prix ; **moyenne pondérée**, nouveau prix = ancien × (A + montant levé / ancien prix) / (A + actions nouvelles), A étant toutes les actions et bons (« large ») ou une base réduite (« étroite », plus dure). Les deux formules ne diluent pas les fondateurs de la même façon.
-- Exemple suivi : 1,8 M€ à 36 € : cliquet 83 333 actions, A à 18,0 % ; moyenne large 56 €, 53 571 actions, A à **19,76 %** (20 % sans clause). Brad Feld tient la moyenne pondérée pour la plus courante ([feld.com, 21/03/2005](https://feld.com/category/term-sheet)).
+- Exemple suivi : 1,8 M€ à 36 € : cliquet 83 333 actions, A à 18,0 % ; moyenne large 56 €, 53 571 actions, A à **19,76 %** (20 % sans clause). Brad Feld tient la moyenne pondérée pour la plus courante ([feld.com, 21/03/2005](https://feld.com/archives/2005/03/term-sheet-anti-dilution/)).
 - Clause de contrat, pas droit légal : les actions en plus passent par une émission décidée par les associés ; le nouvel investisseur peut exiger qu'on y renonce.
 - **Pacte** : sortie forcée (seuil, prix minimum **après** préférence), sortie conjointe, préemption, agrément, inaliénabilité, départ d'un fondateur (définition du « bad leaver », prix, durée), vetos, information ; dire ce qui doit aussi figurer dans les statuts. Validité au cas par cas : avocat.
 
@@ -295,12 +295,12 @@ Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous
 
 Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de calcul et les données officielles en accès libre, dans un quota mensuel. Les lectures supplémentaires (texte officiel d'un article de loi ou d'une convention collective, comptes et dirigeants déposés au registre, disponibilité d'un nom de société) sont réservées aux offres payantes, selon disponibilité des sources. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
-- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
 - **Prendre une décision d'associés hors approbation des comptes** (outil `originskill_decision_associes`) : Pour une décision comme la nomination d'un dirigeant, un transfert de siège ou une augmentation de capital : majorité, formalités et délais selon la forme de la société.
+- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Investisseurs rencontrés, valorisation évoquée et clauses demandées ont chacun leur page, pour comparer deux propositions reçues à un mois d'écart.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

@@ -1,10 +1,10 @@
 # Questions à poser
 
-Une question n'est posée que si la réponse change le résultat, jamais en tête de réponse, une seule d'abord (la question décisive de l'outil).
+Pour le complément employeur, l'ancienneté s'apprécie au premier jour de l'arrêt. La question de l'outil aide à préciser les droits qui en dépendent.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |
-| Ancienneté (la première à poser quand rien n'est précisé) | Depuis quelle date le salarié est-il dans l'entreprise ? | Le droit au complément (un an) et la longueur des paliers. |
+| Ancienneté au début de l'arrêt | Depuis quelle date le salarié est-il dans l'entreprise ? | Le droit au complément (un an) et la longueur des paliers. |
 | Lieu de travail (moins d'un an d'ancienneté, ou arrêt court) | Le salarié travaille-t-il en Alsace ou en Moselle ? | Le maintien du salaire sans ancienneté ni carence, sous les conditions de L1226-23. |
 | Date de début de l'arrêt | À quelle date l'arrêt a-t-il commencé, et jusqu'à quand est-il prescrit ? | Le SMIC retenu, la carence, les dates des paliers. |
 | Nature de l'arrêt | Maladie ordinaire, ou accident du travail / maladie professionnelle ? | La carence de l'employeur (sept jours ou aucune) et le calcul de la caisse. |

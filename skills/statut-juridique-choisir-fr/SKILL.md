@@ -4,7 +4,7 @@ description: "Quel statut choisir pour créer mon entreprise. Méthode professio
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 29/11/2026 et le 27/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 29/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Avec votre chiffre d'affaires et vos charges, le compte gratuit compare ce qui vous resterait en micro-entreprise et en SASU, et en EURL si vous donnez le taux de cotisations.
 
 # Avant de lire ce qui suit
 
@@ -49,13 +49,17 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Tout le bénéfice prélevé pour vivre : la société perd beaucoup de son intérêt.
 - Autres revenus du foyer (salaire, pension, chômage) : ils augmentent l'impôt au barème.
 - Micro commencée en cours d'année : plafond réduit aux jours d'activité (BNC au 01/07/2026 : 42 143,56 €).
+- Créateur agent public à temps complet, hors activité libre ou accessoire autorisée : demander avant un temps partiel d'au moins un mi-temps, 3 ans au plus, renouvelable un an.
+- Agent public, autre voie : disponibilité (fonctionnaire) ou congé non rémunéré (contractuel).
+- Salarié créateur ou repreneur, sauf clause particulière des VRP : clause d'exclusivité inopposable un an dès l'immatriculation ou la déclaration d'activité, puis jusqu'au terme du congé de création s'il est prolongé (L1222-5).
+- Même salarié : la loyauté reste due, détourner les clients de l'employeur est interdit.
 
 ## Ce qui vient de changer
 
 - Plafond de la micro de 2026 à 2028 : 83 600 € en services ou libéral, 203 100 € en vente ou logement.
 - Versement libératoire, revenu fiscal de référence par part : au plus 29 579 € en 2025 pour l'avoir en 2027, 29 315 € en 2024 pour 2026.
 - Dividendes payés depuis le 01/01/2026 : flat tax de 31,4 %.
-- Libéral réglementé (Cipav, CNAVPL) au réel ou gérant majoritaire : indemnités journalières à 0,40 % dès 2027 au lieu de 0,30 %, en général 78 € à 587 € par an, hors exonérations.
+- Libéral réglementé (Cipav, CNAVPL) au réel ou gérant majoritaire : cotisation pour les indemnités journalières à 0,40 % dès 2027 au lieu de 0,30 %, en général 78 € à 587 € par an, hors exonérations.
 - Acre depuis le 01/01/2026 : réservée à certaines situations, plus acquise à tout créateur.
 - Acre en micro, début à partir du 01/07/2026 : cotisations à 75 % des taux habituels.
 - Acre de l'indépendant ou du dirigeant de société : exonération de 25 % au plus.
@@ -73,7 +77,6 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Sortie de la micro, sans société : entreprise individuelle au réel possible, cotisations et impôt sur le bénéfice.
 - Artisan ou commerçant au réel, bénéfice faible, nul ou négatif : au moins 1 255 € (commerçant) ou 1 274 € (artisan) de cotisations en 2026.
 - Bénéficiaire du RSA ou de la prime d'activité au réel : pas de cotisations minimales.
-- SASU en dividendes : 43 150 € versés supportent 8 025,90 € de prélèvements sociaux, sans ouvrir de droit.
 - Dirigeant sans rémunération : le président de SASU ne valide aucun trimestre de retraite à ce titre ; le gérant associé unique d'EURL doit en principe des cotisations minimales, qui en valident 3 par an.
 - Parts du gérant de SARL : celles du conjoint, du partenaire de PACS et des enfants mineurs non émancipés s'y ajoutent, même en usufruit.
 - Micro-BIC qui passe au réel : option au printemps de l'année voulue, dans le délai de déclaration de l'année précédente.
@@ -87,19 +90,11 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Plafond de 60 % atteint, activité réelle et aucun revenu tiré depuis la création : prolongation exceptionnelle à demander à l'instance paritaire de France Travail dans les 6 mois.
 - Allocation plus revenu d'activité au-dessus du salaire mensuel moyen brut de référence : l'allocation du mois est réduite.
 - Acre : demande à l'Urssaf dans les 60 jours (en micro, début depuis le 01/07/2026) (début le 01/10/2026 : 30/11/2026).
-- Acre en micro BNC à 60 000 €, début à partir du 01/07/2026 : 3 840 € de cotisations en moins.
 - Acre obtenue dans les trois années précédentes : elle compte dans l'examen du droit.
 - Création en micro : versement libératoire à demander avant la fin du 3e mois suivant celui de la création (janvier 2027 : 30/04/2027) ; sinon, 1er janvier suivant au plus tôt.
 - Micro déjà en activité : versement libératoire à demander au plus tard le 30 septembre pour le 1er janvier suivant ; après, un an de plus.
 - CFE, tous statuts : déclaration 1447-C-SD à déposer avant le 31 décembre de l'année de création.
-- Artiste ne vendant que son art, graphiste limité à la création, auteur en droits d'auteur : pas de CFE.
-- CFE l'année de création : rien à payer.
-- CFE l'année suivante : base réduite de 50 %, sans descendre sous le minimum de la commune.
 - Option pour le réel : écrite, au service des impôts des entreprises, valable un an et reconduite tacitement ; entreprise nouvelle en BIC : option dans le délai de la première déclaration, valable jusqu'au 31 décembre de l'année suivant celle du début.
-- Création en micro : gratuite.
-- Création en entreprise individuelle commerciale : 21,74 €.
-- Société : honoraires de comptable à déduire du net comparé.
-- Plafond de TVA : vérifié opération par opération.
 - Versement libératoire : le CA après abattement compte dans le taux d'impôt des autres revenus du foyer et dans son RFR.
 
 ---
@@ -133,6 +128,8 @@ le conseil patrimonial. Orienter en le disant.
 Pour la trésorerie des douze premiers mois, préférer `tresorerie-12-mois-fr`.
 
 ## Les faits qui décident
+
+**Plafond seul en micro.** L'activité, l'année et, pour une création, la date de début suffisent pour donner le seuil. Le chiffre d'affaires prévu sert à comparer les statuts. En conseil libéral commencé le 4 janvier 2027, le seuil correspondant aux 362 jours restants est de 83 600 € × 362 / 365, soit 82 912,87 € au centime inférieur. Un dépassement isolé ne fait pas perdre le régime. Pour contrôler les recettes de 2026, prendre les jours d'activité de 2026, même en janvier ([BOFiP, § 132](https://bofip.impots.gouv.fr/bofip/4807-PGP.html/identifiant=BOI-BNC-DECLA-20-10-20260819), 19/08/2026).
 
 Huit faits décident du résultat.
 
@@ -235,6 +232,8 @@ ni plafonnement du quotient familial.
 - Calcul de l'allocation chômage du mois selon le statut : en micro, on en retire 70 % du chiffre d'affaires après l'abattement forfaitaire (71 % vente, 50 % services BIC, 34 % BNC), et le résultat divisé par l'allocation journalière, arrondi à l'entier le plus proche, donne le nombre de jours payés. Plafond : l'allocation et le revenu d'activité du mois ne dépassent pas ensemble le salaire mensuel moyen brut qui a servi à calculer l'allocation ; sinon l'allocation est réduite. Le président de SASU qui ne se verse aucune rémunération garde son allocation, que les dividendes ne modifient pas, mais l'argent encaissé reste dans la société : il ne vit que de l'allocation tant qu'il ne se verse rien. La comparaison se fait donc sur ce dont la personne dispose chaque mois, pas sur l'allocation seule ([Service-Public Entreprendre F36613](https://entreprendre.service-public.gouv.fr/vosdroits/F36613) et [F37383](https://entreprendre.service-public.gouv.fr/vosdroits/F37383) ; [Unédic](https://www.unedic.org/l-assurance-chomage-et-vous/demandeur-d-emploi-ou-salarie/mes-droits-en-fonction-de-mon-parcours/je-veux-creer-mon-entreprise-comment-l-assurance-chomage-peut-elle-m-aider-) ; lu le 25/12/2026).
 - Après le plafond de 60 %, la poursuite de l'allocation est une demande exceptionnelle à l'instance paritaire de France Travail, à déposer dans les 6 mois qui suivent l'atteinte du plafond. Elle suppose de prouver que l'activité se poursuit réellement et de n'en avoir tiré aucun revenu depuis la création, dividendes compris. En SASU, un dividende versé ne réduit pas l'allocation du mois ; en EURL, il compte dans son calcul ([Service-Public Entreprendre F37383](https://entreprendre.service-public.gouv.fr/vosdroits/F37383)). Dans les deux cas, il ferme cette prolongation ([Service-Public Entreprendre F36613](https://entreprendre.service-public.gouv.fr/vosdroits/F36613) ; [France Travail, je crée, je reprends une entreprise](https://www.francetravail.fr/candidat/mes-droits-aux-aides-et-allocati/a-chaque-situation-son-allocatio/quelle-est-ma-situation-professi/je-reprends-une-activite-ou-une/je-cree-je-reprends-une-entrepri.html) ; lu le 25/12/2026).
 - Versement libératoire et autres revenus du foyer (salaire du conjoint, allocation, pension) : le chiffre d'affaires diminué de l'abattement forfaitaire (71 %, 50 % ou 34 %) reste compté pour fixer le taux d'impôt de ces autres revenus, et il entre dans le revenu fiscal de référence. L'impôt se calcule au barème sur le total, n'est dû qu'en proportion de la part des autres revenus dans ce total, puis la décote éventuelle se retranche ; le versement libératoire s'y ajoute. Le gain de l'option se mesure en comparant cette somme à l'impôt du foyer au barème sans option. Si le foyer ne paierait aucun impôt au barème, l'option fait perdre de l'argent, car le versement reste dû sur le chiffre d'affaires ([BOFiP BOI-BIC-DECLA-10-40-20, § 330 à 350](https://bofip.impots.gouv.fr/bofip/4789-PGP.html/identifiant=BOI-BIC-DECLA-10-40-20-20180601) ; [BOFiP BOI-IR-LIQ-20-30-30, § 470 et § 700 à 710](https://bofip.impots.gouv.fr/bofip/4616-PGP.html/identifiant%3DBOI-IR-LIQ-20-30-30-20120912) pour la décote après la proportion ; lu le 25/12/2026).
+- Créer en restant salarié : l'employeur ne peut opposer aucune clause d'exclusivité pendant un an au salarié qui crée ou reprend une entreprise, même si le contrat ou la convention dit le contraire. L'année commence à l'inscription au registre du commerce ou à la déclaration de début d'activité ([Code du travail, D1222-1](https://code.travail.gouv.fr/code-du-travail/d1222-1), lu le 29/12/2026 ; même lecture à la [CCI Paris Île-de-France](https://www.entreprises.cci-paris-idf.fr/fiches-pratiques/le-salarie-peut-il-etre-empeche-dentreprendre)) : garder cette preuve datée. Si le salarié prend un congé pour création ou reprise et le prolonge, la règle vaut jusqu'au terme de ce congé prolongé. Exception pour un voyageur, représentant ou placier (VRP) : la seule clause qui reste opposable est celle qui lui interdit, pendant son contrat, de représenter des entreprises ou des produits déterminés ([L7313-6](https://code.travail.gouv.fr/code-du-travail/l7313-6)). L'obligation de loyauté demeure : ne pas détourner les clients de l'employeur ni travailler à son projet sur son temps de travail (exemples de la fiche, pas du texte). Relire aussi le contrat avant de démarrer ([Code du travail, L1222-5](https://code.travail.gouv.fr/code-du-travail/l1222-5), lus le 28/12/2026).
+- **Créateur agent public** (fonctionnaire ou contractuel, à temps complet) : le passage à temps partiel, au moins un mi-temps, est obligatoire pour créer ou reprendre une entreprise. La demande se fait avant de commencer ; l'autorisation dure 3 ans au plus, renouvelable un an. Autres voies : une disponibilité pour un fonctionnaire, un congé non rémunéré pour un contractuel. Les créations artistiques restent libres et certaines activités accessoires demandent seulement une autorisation ([Service-Public F1648](https://www.service-public.gouv.fr/particuliers/vosdroits/F1648), vérifiée le 31/10/2026, lu le 29/12/2026). Cette question passe avant le choix du statut.
 
 ## Pièges fréquents
 
@@ -362,13 +361,13 @@ Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous
 
 Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de calcul et les données officielles en accès libre, dans un quota mensuel. Les lectures supplémentaires (texte officiel d'un article de loi ou d'une convention collective, comptes et dirigeants déposés au registre, disponibilité d'un nom de société) sont réservées aux offres payantes, selon disponibilité des sources. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
+- **Choisir son statut : micro-entreprise, entreprise individuelle, société** (outil `originskill_statut_juridique_comparer`) : Compare ce que vous garderiez dans chaque statut (micro-entreprise, entreprise individuelle, EURL, SARL, SASU, SAS) à partir de votre chiffre d'affaires et de vos charges. En entreprise individuelle au réel ou comme gérant majoritaire, donnez aussi votre taux de cotisations.
 - **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
 - **Savoir si un nom est déjà pris** (outil `originskill_nom_disponible`) : Vérifie si un nom envisagé est déjà utilisé : nom de domaine .fr et .com, marques déposées à l'INPI, entreprises déjà immatriculées.
-- **Choisir son statut : micro-entreprise, entreprise individuelle, société** (outil `originskill_statut_juridique_comparer`) : Compare ce que vous garderiez dans chaque statut (micro-entreprise, entreprise individuelle, EURL, SARL, SASU, SAS) à partir de votre chiffre d'affaires et de vos charges.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). L'abonnement vérifie aussi si le nom envisagé est déjà pris (domaine, marque, entreprise) ; activité et statut choisi sont retenus pour la suite.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

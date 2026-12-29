@@ -1,7 +1,6 @@
 # Méthode : la contribution, ligne par ligne
 
 Quand l'utiliser : la personne a plusieurs produits, clients ou projets et veut savoir lesquels rapportent, lesquels coûtent, et lesquels arrêter ou renchérir.
-Pour la fiche : la réponse ne cite aucun auteur sauf désaccord qui change la décision.
 
 1. **Choisir la ligne** : un produit, un client ou un projet, un seul type par liste. Fixer une période (un trimestre, un an) et s'y tenir pour tous les montants, hors taxes.
 2. **Relever pour chaque ligne** le chiffre d'affaires et les coûts qui varient avec la vente. Demander explicitement : frais de paiement, commissions, transport, sous-traitance, temps d'un prestataire

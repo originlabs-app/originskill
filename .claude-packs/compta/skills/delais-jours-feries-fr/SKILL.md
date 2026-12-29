@@ -4,7 +4,7 @@ description: "Calculer une date limite et connaître les jours fériés. Méthod
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 04/12/2026 et le 26/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 04/12/2026 et le 26/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Le compte gratuit donne le jour exact où votre délai expire, jours fériés de votre zone compris, et dit ce que change une fin un samedi ou un dimanche.
 
 # Avant de lire ce qui suit
 
@@ -331,7 +331,7 @@ Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de ca
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Si vous exercez en Alsace-Moselle ou outre-mer, c'est noté une fois : les jours fériés propres à votre zone n'ont plus à être signalés.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

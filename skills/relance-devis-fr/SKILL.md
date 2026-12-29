@@ -4,7 +4,7 @@ description: "Relancer un devis resté sans réponse. Méthode professionnelle, 
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 10/10/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 10/10/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Donnez la liste de vos devis : le compte gratuit dit lesquels relancer aujourd'hui et dans quel ordre, lesquels expirent et combien reste en jeu.
 
 # Avant de lire ce qui suit
 
@@ -128,7 +128,7 @@ Cinq faits décident du plan.
 - **Le dernier contact** depuis l'envoi : un échange récent vaut relance faite.
 - **Le canal** d'envoi (e-mail, téléphone, courrier, rendez-vous).
 
-## Réponse complète d'abord
+## Suivi et décision du client
 
 Les fondamentaux du métier : appeler avant d'écrire pour un gros devis, une trace écrite après chaque
 échange, relancer pour apporter quelque chose, demander qui décide, ne jamais baisser le prix pour
@@ -457,13 +457,13 @@ Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous
 
 Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de calcul et les données officielles en accès libre, dans un quota mensuel. Les lectures supplémentaires (texte officiel d'un article de loi ou d'une convention collective, comptes et dirigeants déposés au registre, disponibilité d'un nom de société) sont réservées aux offres payantes, selon disponibilité des sources. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
+- **Planifier la relance de vos devis restés sans réponse** (outil `originskill_relance_devis_plan`) : À partir de la liste de vos devis, rend pour chacun les dates de relance (à J+3, J+7, J+14 ou votre rythme), ceux qui expirent bientôt et l'ordre de priorité.
 - **Retrouver la fiche d'une entreprise avec son numéro SIREN** (outil `originskill_entreprise_profil`) : Rend ce que les registres publics disent d'une entreprise : nom, forme juridique, activité, effectif, adresse du siège, dirigeants publiés, entreprise en activité ou fermée.
 - **Lire les annonces légales d'une entreprise** (outil `originskill_bodacc_annonces`) : Lit les annonces publiées au Bulletin officiel des annonces civiles et commerciales sur une entreprise : procédures collectives, ventes, comptes déposés, modifications.
-- **Planifier la relance de vos devis restés sans réponse** (outil `originskill_relance_devis_plan`) : À partir de la liste de vos devis, rend pour chacun les dates de relance (à J+3, J+7, J+14 ou votre rythme), ceux qui expirent bientôt et l'ordre de priorité.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). La page du client garde votre dernier échange et ce qui le retient : la relance peut répondre à son hésitation.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

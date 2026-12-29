@@ -4,7 +4,7 @@ description: "Facturer la TVA de mes ventes en Europe et déclarer au guichet un
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 29/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Le compte gratuit trouve la vente qui vous fait dépasser 10 000 €, puis calcule la TVA due dans chaque pays et la date limite de chaque trimestre.
 
 # Avant de lire ce qui suit
 
@@ -194,7 +194,7 @@ Exemple : 3 000 € vendus à un particulier allemand, seuil déjà dépassé l'
    déposer sur le portail des impôts avant la date. Détails : [Méthode : ma déclaration du trimestre](references/methode-declaration-du-trimestre.md).
 
 La première convient à toute boutique qui vend à l'étranger ; la seconde dès qu'une vente est taxée dans le pays du client. La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir en arrière.
-Exemples chiffrés : [Exemples calculés](references/exemples-calcules.md). Questions à poser : [Questions à poser (une seule d'abord)](references/questions-a-poser.md). Vocabulaire : [Glossaire](references/glossaire.md). Points sur lesquels les sources ne concordent pas : [Points sur lesquels les sources ne concordent pas, ou ne sont pas relues](references/divergences-des-sources.md).
+Exemples chiffrés : [Exemples calculés](references/exemples-calcules.md). Questions à poser : [Questions à poser](references/questions-a-poser.md). Vocabulaire : [Glossaire](references/glossaire.md). Points sur lesquels les sources ne concordent pas : [Points sur lesquels les sources ne concordent pas, ou ne sont pas relues](references/divergences-des-sources.md).
 
 ## Contrat de réponse (3 règles fixes)
 
@@ -260,7 +260,7 @@ les règles de facturation propres à chaque pays. Ces points sont hors du champ
 - [Glossaire](references/glossaire.md)
 - [Méthode : ma déclaration du trimestre](references/methode-declaration-du-trimestre.md)
 - [Méthode : où en est mon seuil](references/methode-suivre-son-seuil.md)
-- [Questions à poser (une seule d'abord)](references/questions-a-poser.md)
+- [Questions à poser](references/questions-a-poser.md)
 
 ## Aller plus loin avec OriginSkill
 
@@ -274,7 +274,7 @@ Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de ca
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). La date du dépassement et votre inscription au guichet unique sont notées : au trimestre suivant, il ne manque que les ventes.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

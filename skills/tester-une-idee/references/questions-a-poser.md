@@ -1,6 +1,6 @@
 # Questions à poser
 
-Une question n'est posée que si la réponse change la suite, jamais en tête de réponse, une seule d'abord. Donner d'abord un début de réponse avec l'hypothèse retenue.
+Un achat, du temps consacré au problème ou une solution bricolée sont des indices observables. À défaut, le besoin reste une hypothèse à tester.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

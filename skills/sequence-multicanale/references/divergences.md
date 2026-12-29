@@ -1,6 +1,6 @@
 # Carte des divergences
 
-Matière du rédacteur, pas de la réponse : ne nommer un auteur dans la réponse que si le désaccord change la décision de la personne ou si elle le demande. Pas un consensus. Une phrase, un auteur. Jamais deux voix collées.
+Les sources divergent sur le rythme des contacts. Chaque recommandation reste liée à son auteur et au contexte où il l'a formulée.
 
 ## 1. Volume contre retenue
 

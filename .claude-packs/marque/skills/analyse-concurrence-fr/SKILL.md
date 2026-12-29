@@ -4,7 +4,7 @@ description: "Me situer face à mes concurrents. Méthode professionnelle, avec 
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 29/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Donnez les prix et les notes relevés chez vos concurrents : le compte gratuit calcule votre rang, l'écart au prix médian et ce qu'un alignement vous coûterait en marge.
 
 # Avant de lire ce qui suit
 
@@ -356,7 +356,7 @@ la version en vigueur de l'article L122-1 (adresse relevée à la version du 01/
 - [Liens officiels à donner dans la réponse](references/liens-officiels.md)
 - [Méthode : les alternatives de mon client](references/methode-alternatives-du-client.md)
 - [Méthode : la courbe de valeur](references/methode-courbe-de-valeur.md)
-- [Questions à poser (une seule d'abord)](references/questions-a-poser.md)
+- [Questions à poser](references/questions-a-poser.md)
 
 ## Aller plus loin avec OriginSkill
 
@@ -366,13 +366,13 @@ Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous
 
 Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de calcul et les données officielles en accès libre, dans un quota mensuel. Les lectures supplémentaires (texte officiel d'un article de loi ou d'une convention collective, comptes et dirigeants déposés au registre, disponibilité d'un nom de société) sont réservées aux offres payantes, selon disponibilité des sources. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
+- **Analyser sa concurrence : prix, critères de choix, alternatives** (outil `originskill_concurrence_analyser`) : À partir de ce que vous avez relevé sur vos concurrents (prix, notes par critère, source et date), calcule votre position prix, votre classement et les critères à rattraper.
 - **Retrouver la fiche d'une entreprise avec son numéro SIREN** (outil `originskill_entreprise_profil`) : Rend ce que les registres publics disent d'une entreprise : nom, forme juridique, activité, effectif, adresse du siège, dirigeants publiés, entreprise en activité ou fermée.
 - **Lire les annonces légales d'une entreprise** (outil `originskill_bodacc_annonces`) : Lit les annonces publiées au Bulletin officiel des annonces civiles et commerciales sur une entreprise : procédures collectives, ventes, comptes déposés, modifications.
-- **Analyser sa concurrence : prix, critères de choix, alternatives** (outil `originskill_concurrence_analyser`) : À partir de ce que vous avez relevé sur vos concurrents (prix, notes par critère, source et date), calcule votre position prix, votre classement et les critères à rattraper.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Les relevés faits sur vos concurrents peuvent rester en page, avec leur date : la fois suivante, vous mettez les prix à jour au lieu de refaire la liste.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

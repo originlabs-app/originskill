@@ -4,7 +4,7 @@ description: "Terminer, renouveler ou enchaîner un CDD. Méthode professionnell
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 27/09/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 27/09/2026 et le 29/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Prime de fin de contrat, nombre de renouvellements possibles, date à laquelle reprendre quelqu'un sur le poste : le compte gratuit donne les montants et les jours.
 
 # Avant de lire ce qui suit
 
@@ -26,7 +26,6 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 ## Le fait qui décide
 - Salarié qui travaille après le terme sans renouvellement : le CDD devient un CDI, ancienneté conservée (L1243-11).
 - CDD qui s'arrête à son terme : indemnité de 10 % de tout le brut versé, sauf exclusion ; 12 000 € donnent 1 200 € (L1243-8).
-- CDD qui se poursuit en CDI : pas d'indemnité de fin de contrat.
 - CDI signé après le terme, travail poursuivi sans interruption : ni prime de précarité ni indemnité de congés au terme ; signer avant n'est pas une condition (L1243-8, L1242-16).
 - CDI refusé, même emploi ou emploi similaire, salaire au moins équivalent : pas d'indemnité de fin de contrat (L1243-10).
 - CDI refusé, offre vague ou moins payée : l'indemnité reste due.
@@ -47,6 +46,10 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Renouvellement d'un CDD : deux fois au plus, à défaut d'accord de branche (L1243-13-1).
 - CDD à objet défini (ingénieurs et cadres, sur accord) : de 18 à 36 mois, sans renouvellement (L1242-8-2).
 - Accord de branche existant : il peut changer la durée maximale, le nombre de renouvellements et la carence.
+- Licenciement économique depuis moins de six mois, sur un poste concerné de l'établissement : CDD pour surcroît interdit, sauf trois mois au plus non renouvelables (L1242-5).
+- Autre exception à cette interdiction : commande exceptionnelle à l'export exigeant des moyens hors de proportion avec les moyens habituels, après information et consultation du CSE s'il existe.
+- Dans ces deux exceptions : la priorité de réembauche du salarié licencié demeure.
+- Salarié en grève : pas de CDD pour le remplacer (L1242-6).
 
 ## Ce qui vient de changer
 - Document remis pour l'assurance chômage : « document d'assurance chômage » depuis le 23/12/2026, et non plus « attestation France Travail » (R1234-9).
@@ -64,13 +67,10 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - CDD remis en retard : ce seul retard ne crée pas un CDI, il expose à une indemnité d'un mois de salaire au plus (L1245-1).
 - Remise du CDD au salarié : deux jours ouvrables au plus après l'embauche, samedi compris, dimanches et jours fériés exclus (L1242-13).
 - Nouveau CDD sur le même poste après un contrat de 14 jours ou plus : carence d'un tiers de sa durée, renouvellements compris, à défaut d'accord de branche.
-- Carence légale après un contrat de 30 jours : 10 jours d'ouverture.
 - Nouveau CDD sur le même poste après un contrat de moins de 14 jours : carence de la moitié de sa durée, renouvellements compris, à défaut d'accord de branche.
 - Décompte de la carence : en jours d'ouverture de l'entreprise, pas en jours calendaires (L1244-3-1).
 - Exceptions à la carence : par exemple refus du renouvellement ou rupture anticipée par le salarié, nouvelle absence du remplacé, travaux urgents de sécurité, emploi saisonnier ou d'usage.
 - IDCC 1517, premier CDD pour un autre motif, comme un remplacement : dispense de carence non acquise, l'accord du 14/09/2021 est à lire avant.
-- IDCC 1517, CDD pour surcroît : le surcroît doit être réel, passager et écrit au contrat avec sa cause.
-- CDD qui pourvoit un emploi permanent, même en IDCC 1517 : il est requalifiable en CDI.
 
 ## Ce qu'on oublie de lui dire
 - Congés non pris en fin de CDD : ils se paient en plus de la prime de précarité, au moins 1/10e du brut total, prime comprise (au prorata si une partie est déjà prise), sauf si le CDD se poursuit en CDI (L1242-16).
@@ -87,8 +87,6 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Reçu signé et non dénoncé dans les six mois : il libère l'employeur, pour les seules sommes inscrites.
 - Certificat de travail : il mentionne les dates d'entrée et de sortie et la nature de l'emploi (D1234-6).
 - Salarié couvert par la mutuelle d'entreprise et ayant droit au chômage : le certificat de travail signale le maintien de ses garanties.
-- Mutuelle d'entreprise : l'employeur la prévient de la fin du contrat.
-- Convention collective inconnue : son numéro IDCC se lit sur le contrat ou la fiche de paie.
 - CDI après CDD : durée des CDD déduite de l'essai, sauf compétences différentes ; essai épuisé, la rupture par l'employeur exige un motif.
 
 ---
@@ -197,6 +195,8 @@ où l'accord de branche prime ou complète la règle légale supplétive. Tant q
 - Dans les commerces de détail non alimentaires (IDCC 1517 : jeux, jouets, bazars, arts de la table, maroquinerie, etc. ; convention à vérifier sur le bulletin de paie), l'accord du 14 septembre 2021, étendu et applicable à toute la branche depuis le 13 avril 2022, supprime la carence entre deux CDD conclus pour surcroît temporaire d'activité ([Code du travail numérique](https://code.travail.gouv.fr/contribution/1517-faut-il-respecter-un-delai-de-carence-entre-deux-cdd-si-oui-quelle-est-sa-duree), confirmé par [CDNA](https://cdna.pro/accord-14-septembre-2021-temps-partiel-cdd), lu le 25/12/2026). La dispense vise deux contrats conclus pour ce motif : si le contrat expiré avait un autre motif (un remplacement, par exemple), le texte de l'accord se lit avant de s'en prévaloir. Elle joue sans préjudice de L1242-1 ([L1244-4](https://code.travail.gouv.fr/code-du-travail/l1244-4)) : le surcroît doit être réel, passager et écrit au contrat avec sa cause, sinon le CDD qui pourvoit un emploi permanent est requalifiable en CDI.
 - **Essai d'un CDI qui suit un ou plusieurs CDD.** Tous les CDD conclus avec le même employeur se déduisent de l'essai du CDI, même séparés par de courts intervalles, si la relation de travail s'est poursuivie sans discontinuité fonctionnelle ([L1243-11](https://code.travail.gouv.fr/code-du-travail/l1243-11) ; [Legisocial sur Cass. soc. 19/06/2024, n° 23-10.783](https://www.legisocial.fr/actualites-sociales/7017-duree-periode-contrat-cdi-cdd-conclus-sont-prendre-compte.html)). Si leur durée totale égale ou dépasse l'essai prévu, il n'en reste rien, sauf si l'employeur prouve que le nouveau poste exige des compétences différentes ([Tissot](https://www.editions-tissot.fr/actualite/droit-du-travail/peut-on-prevoir-une-periode-dessai-pour-un-cdi-qui-suit-un-cdd)). Une « fin d'essai » notifiée par l'employeur après l'expiration de l'essai est un licenciement sans cause réelle et sérieuse, quels que soient les motifs avancés ensuite ([GHR sur Cass. soc. 03/07/2024, n° 22-17.452](https://www.ghr.fr/social/actualites/rupture-de-la-periode-d-essai-apres-son-expiration-licenciement-sans-cause)). L'indemnité fixée par le juge à ce titre dépend de l'ancienneté, CDD compris : 1 mois de salaire brut au plus avant un an, 2 mois au plus à un an ([L1235-3](https://code.travail.gouv.fr/code-du-travail/l1235-3)). Pour se séparer du salarié, l'employeur doit alors avoir un motif réel et sérieux et suivre la procédure de licenciement, ou convenir avec lui d'une rupture conventionnelle ; lu le 25/12/2026.
 - CDD de remplacement : le contrat est écrit et porte la définition précise de son motif, le nom et la qualification professionnelle de la personne remplacée ; sans écrit ou sans motif précis, il est réputé conclu pour une durée indéterminée ([L1242-12](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901206), lu le 25/12/2026).
+- **Licenciement économique récent** : pendant six mois, sur les postes concernés de l'établissement, un CDD pour surcroît temporaire d'activité est interdit, même pour une tâche occasionnelle. Deux exceptions : un contrat de trois mois au plus, non renouvelable, ou une commande exceptionnelle à l'exportation qui exige des moyens hors de proportion avec ceux que l'entreprise utilise d'habitude, après information et consultation préalables du CSE s'il existe. Dans les deux cas, la priorité de réembauche du salarié licencié demeure ([Code du travail, L1242-5](https://code.travail.gouv.fr/code-du-travail/l1242-5), lu le 29/12/2026).
+- **Grève et travaux dangereux** : un CDD ne peut pas remplacer un salarié dont le contrat est suspendu par un conflit collectif, ni porter sur certains travaux particulièrement dangereux, sauf dérogation ([L1242-6](https://code.travail.gouv.fr/code-du-travail/l1242-6), lu le 29/12/2026).
 
 ## Pièges fréquents
 
@@ -308,16 +308,16 @@ Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous
 
 Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de calcul et les données officielles en accès libre, dans un quota mensuel. Les lectures supplémentaires (texte officiel d'un article de loi ou d'une convention collective, comptes et dirigeants déposés au registre, disponibilité d'un nom de société) sont réservées aux offres payantes, selon disponibilité des sources. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
-- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
-- **Lire un article de votre convention collective** (outil `originskill_convention_article`) : Lit, dans la convention collective de l'entreprise, les articles d'un thème (période d'essai, préavis, indemnités…), cités tels quels avec leur date.
-- **Retrouver la convention collective d'une entreprise** (outil `originskill_convention_collective`) : Retrouve la convention collective applicable à une entreprise à partir de son numéro SIREN, et le texte daté de la clause qui vous intéresse.
 - **Calculer les délais d'une procédure de ressources humaines** (outil `originskill_delais_rh_calculer`) : Calcule les dates d'une procédure côté employeur : rupture de période d'essai, rupture conventionnelle, entretien, lettre, préavis, CDD.
 - **Calculer les indemnités légales de rupture** (outil `originskill_indemnites_calculer`) : Calcule au centime les montants légaux minimums d'une rupture de contrat : indemnité de licenciement, de fin de CDD, de préavis.
 - **Contrôler un contrat ou une situation de rupture** (outil `originskill_situation_verifier`) : Contrôle un contrat de travail ou une rupture côté employeur, et signale les situations où il faut un avocat (salarié protégé, grossesse, accident du travail…).
+- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
+- **Lire un article de votre convention collective** (outil `originskill_convention_article`) : Lit, dans la convention collective de l'entreprise, les articles d'un thème (période d'essai, préavis, indemnités…), cités tels quels avec leur date.
+- **Retrouver la convention collective d'une entreprise** (outil `originskill_convention_collective`) : Retrouve la convention collective applicable à une entreprise à partir de son numéro SIREN, et le texte daté de la clause qui vous intéresse.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Date d'embauche, salaire et durée de travail du salarié sont déjà notés quand il faut renouveler son contrat ou solder son départ.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

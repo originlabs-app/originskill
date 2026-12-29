@@ -1,6 +1,6 @@
 # Questions à poser
 
-Une question n'est posée que si la réponse change la suite, jamais en tête de réponse, une seule d'abord. Donner d'abord un début de réponse avec l'hypothèse retenue.
+Le territoire et les classes de produits ou de services changent le coût du dépôt. Un budget provisoire dépend des hypothèses retenues sur ces deux points.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

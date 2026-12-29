@@ -284,7 +284,7 @@ Pour chaque décision : hypothèse ; geste observable (un virement reçu, une co
 
 ## Recherche en ligne
 
-Seuls trois faits valent une recherche (un seuil, lui, se dérive de ses propres chiffres) : un profil saisonnier du secteur publié par l'institut statistique national ou une fédération ; le calendrier officiel des jours fériés ; le délai de paiement légal du pays. Dater chaque donnée. Un extrait de recherche ou un blog de « benchmarks » ne suffit pas pour conclure : le chiffre se lit sur la page ouverte, sinon il est « non relevé ».
+Les seuils se déduisent des chiffres de l'entreprise. Quelques repères extérieurs aident à expliquer les écarts : un profil saisonnier du secteur publié par l'institut statistique national ou une fédération ; le calendrier officiel des jours fériés ; le délai de paiement légal du pays. Dater chaque donnée. Un extrait de recherche ou un blog de « benchmarks » ne suffit pas pour conclure : le chiffre se lit sur la page ouverte, sinon il est « non relevé ».
 
 ## Les auteurs ne disent pas la même chose
 
@@ -354,7 +354,7 @@ Cette fiche n'a pas de calcul à part : la méthode ci-dessus est son contenu.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Les indicateurs choisis, leurs seuils et vos décisions du mois passé sont conservés : chaque nouveau chiffre se lit à côté du précédent.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

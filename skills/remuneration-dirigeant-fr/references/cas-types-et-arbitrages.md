@@ -63,6 +63,4 @@ SMIC du 1er janvier 2026, article R351-9 lu le 19/11/2026) ; les aides de début
 
 ## Ce que le calcul ne dit pas
 
-La rémunération du dirigeant doit aussi rester cohérente avec son travail et la situation de la société ; ce que l'administration
-admet ou non n'est pas relevé ici. Pour un enjeu important, un professionnel peut relire la comparaison avec les chiffres réels
-de la société.
+Pour être déductible, la rémunération totale, cotisations prises en charge comprises, doit correspondre à un travail effectif et rester proportionnée aux services rendus ([CGI, art. 39, 1, 1°, version du 21/02/2026](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053542680)).

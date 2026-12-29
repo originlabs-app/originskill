@@ -12,7 +12,7 @@ Sujet non réglementé : plusieurs voix, divergences montrées, aucune tranchée
 | Ash Maurya | Running Lean (livre, O'Reilly 2012) | https://ashmaurya.com/ | **Livre non lu.** Page de l'auteur ouverte (très peu de contenu), page d'un éditeur d'outil sur le Lean Canvas, diapositives d'un cours qui le cite |
 | Steve Blank | Pages de son blog ; The Four Steps to the Epiphany (livre) | https://steveblank.com/2010/01/25/whats-a-startup-first-principles/ | **Livre non lu.** Deux pages de son blog ouvertes ; les quatre étapes viennent d'un article encyclopédique |
 | Clayton Christensen et coauteurs | « Know your customers' jobs to be done » (Harvard Business Review, 2016) | https://hbr.org/2016/09/know-your-customers-jobs-to-be-done | Début de l'article (résumé de la page) ; l'article entier n'est pas lu |
-| Jason Cohen | « Make your MVP a SLC instead » (A Smart Bear, 22/08/2017) | https://asmartbear.com/slc/slc.pdf | Texte ouvert |
+| Jason Cohen | « Make your MVP a SLC instead » (A Smart Bear, 22/08/2017) | https://longform.asmartbear.com/slc/ | Texte ouvert |
 | Maria Rosala | « How Many Participants for a UX Interview? » (Nielsen Norman Group, 31/10/2021) | https://www.nngroup.com/articles/interview-sample-size/ | Article lu le 03/12/2026 ; études qu'il cite non ouvertes |
 | Greg Guest, Emily Namey, Mario Chen | « A simple method to assess and report thematic saturation in qualitative research » (PLOS ONE, 2020) | https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232076 | Article lu le 03/12/2026 |
 

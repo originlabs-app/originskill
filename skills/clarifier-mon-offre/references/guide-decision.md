@@ -30,11 +30,11 @@ Exemples de **jugement**, pas de règles :
 - Le fondateur tranche au ressenti : Forleo = caution, demander une preuve.
 - L'hypothèse est déjà bornée et l'on veut la suite : Amarsy / Bostelaar / Blank, méthode de test.
 
-Si plusieurs fiches éclairent, les laisser **côte à côte** dans l'analyse. Dans la réponse, ne nommer un auteur que si le désaccord change la décision, en une ligne avec sa conséquence. Pas de vainqueur cosmétique.
+Plusieurs approches peuvent éclairer le cas. Un désaccord importe quand il change le choix du public ou la promesse.
 
-## 4. Un second fait, au tour suivant
+## 4. Le public visé
 
-Une seule question à la fois. Si, après les alternatives, il reste à trancher « trop large vs trop étroit », le tour suivant demande qui serait perdu si l'offre disparaissait. Toujours factuel.
+Si les alternatives sont connues et que le public semble trop large ou trop étroit, qui serait perdu si l'offre disparaissait ?
 
 ## 5. Marquer ce qui n'est pas prouvé
 
@@ -46,7 +46,7 @@ Hypothèse → geste (conversation, page, essai) → mesure → durée → garde
 
 ## 7. Quand s'arrêter
 
-Dès qu'une trame utile existe, la rendre. Une incertitude devient **une** question. Une sortie vide est une panne.
+La trame peut déjà servir à tester l'offre si les différences qui restent à prouver sont identifiées.
 
 ## 8. Ce que le système impose encore
 

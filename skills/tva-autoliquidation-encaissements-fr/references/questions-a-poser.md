@@ -1,6 +1,6 @@
-# Questions à poser (une seule d'abord)
+# Questions à poser
 
-Règle : donner le calcul avec l'hypothèse retenue, puis poser **en fin de réponse** la question dont la réponse change le résultat. Une seule d'abord ; ne jamais refuser de calculer faute d'un fait.
+Les opérations renseignées restent calculables. Si le sens ou la nature d'une opération manque, le redevable et la règle de date restent à déterminer pour cette opération.
 La question décisive du calcul (`question_decisive`) est la première question posée, dans l'ordre des opérations : le sens et la nature, les conditions de l'autoliquidation, la date de livraison ou de facture, l'option pour les débits, les règlements.
 
 | Fait absent | Question | Hypothèse retenue en attendant | Ce que la réponse change |

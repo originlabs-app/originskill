@@ -176,7 +176,7 @@ Ce que seule la personne peut fournir pour un texte : chiffre, source, date, dé
 - Conduite : remplacer le générique par un fait précis et prouvé (« nos 3 camionnettes sont électriques depuis mars 2025 »), pour le périmètre exact (un produit, pas toute l'entreprise). Fait décisif : **la preuve dont on dispose et ce qu'elle couvre**.
 
 **7. Page « à propos » : votre histoire ou celle du client ?**
-- **Divergence** : Miller met l'entreprise en guide, pas en héros : la page parle du client et ne montre de l'entreprise que ce qui prouve empathie et compétence. Ann Handley (*Everybody Writes*) insiste sur une voix propre et authentique (« Don't be who you aren't ») et une empathie extrême pour le lecteur ([entretien Salesforce, sans date](https://salesforce.com/content/blogs/us/en/2016/10/ann-handleys-top-writing-tips.html)). Synthèse : l'histoire du fondateur garde sa place si elle explique pourquoi le client peut vous faire confiance.
+- **Divergence** : Miller met l'entreprise en guide, pas en héros : la page parle du client et ne montre de l'entreprise que ce qui prouve empathie et compétence. Ann Handley (*Everybody Writes*) insiste sur une voix propre et authentique et sur le point de vue du lecteur, dont il faut anticiper les questions ([Ann Handley, « 9 Qualities of Good Writing »](https://annhandley.com/9-qualities-of-good-writing/)). Synthèse : l'histoire du fondateur garde sa place si elle explique pourquoi le client peut vous faire confiance.
 - Trame proposée : pour qui vous travaillez ; le problème qui vous a fait créer l'entreprise ; ce qui vous rend fiable (années, qualifications vérifiables, nombre de clients sourcé) ; qui sont les personnes, avec leur accord ; un bouton.
 
 **8. Boutons d'appel à l'action**
@@ -299,7 +299,7 @@ Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de ca
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Offre, clientèle et ton choisi servent à toutes vos pages, et chaque témoignage se retrouve sur la page du client, avec son accord.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

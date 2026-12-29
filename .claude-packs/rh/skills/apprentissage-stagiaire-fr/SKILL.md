@@ -4,7 +4,7 @@ description: "Calculer la rémunération d'un apprenti ou d'un stagiaire. Métho
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 29/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 29/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Minimum dû à l'apprenti et date de chaque hausse, aide à l'embauche, gratification du stagiaire : le compte gratuit les calcule à partir de l'âge et des dates du contrat.
 
 # Avant de lire ce qui suit
 
@@ -49,6 +49,9 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Professionnalisation avant 21 ans : 55 % du Smic, ou 65 % avec un bac pro ou équivalent.
 - Professionnalisation de 21 à 25 ans : 70 % du Smic, ou 80 % avec un bac pro ou équivalent.
 - Professionnalisation à 26 ans et plus : le Smic, à comparer à 85 % du minimum conventionnel.
+- Diplôme de bac + 3 ou plus, contrat conclu depuis le 1er juillet 2025 : l'employeur paie 750 € au centre de formation.
+- Même contrat rompu dans les 45 premiers jours en entreprise : la moitié de la prise en charge au prorata, 750 € au plus.
+- Bac + 3 ou plus, contrat rompu avant son terme chez un autre employeur : le nouvel employeur qui fait achever le même cycle de formation paie 200 €, au lieu de 750 €.
 
 ## Ce qui vient de changer
 - Paie depuis le 1er décembre 2026, hors Mayotte : le Smic horaire est de 12,51 €, au lieu de 12,31 €.
@@ -65,13 +68,11 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 
 ## Les pièges
 - Apprenti qui a 18, 21 ou 26 ans : le taux monte le premier jour du mois suivant l'anniversaire.
-- Hausse du Smic en cours de contrat : elle s'applique dès le mois où elle intervient.
 - Nouvelle année de contrat d'apprentissage : le taux change à la date anniversaire du contrat.
 - Stage de plus de 308 heures : la gratification est due dès la première heure.
 - Rupture libre de l'apprentissage : le délai est de 45 jours de pratique en entreprise, même discontinus, le 45e inclus.
 - Apprenti en arrêt maladie : ces jours ne consomment pas les 45 jours.
 - Durée d'un stage : 7 heures de présence font un jour et 22 jours un mois, sans fériés chômés ni absences.
-- Professionnalisation, 26 ans atteints en cours de contrat : le minimum n'augmente pas.
 
 ## Ce qu'on oublie de lui dire
 - Rupture dans les 45 jours : il faut un écrit remis avec preuve datée dans le délai, sans motif à donner.
@@ -84,7 +85,6 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Contrat de moins d'un an, ou rompu avant un an : l'aide, unique ou exceptionnelle, est réduite en proportion.
 - Embauche d'un étranger avec visa ou carte « étudiant » : la déclarer à la préfecture au moins deux jours ouvrables avant. Non exigé pour un ressortissant de l'UE, de l'EEE ou de la Suisse.
 - Convention à zéro ou sous le minimum pour plus de 308 heures : à corriger avant le début, ou par avenant si elle est signée.
-- Gratification de stage : elle se verse chaque mois, pas en fin de stage.
 - Stage long : six mois au plus par année d'enseignement dans le même organisme.
 - Stage arrêté définitivement : la gratification se régularise sur les heures faites.
 - Stagiaire abonné aux transports publics : 50 % remboursés, en plus de la gratification.
@@ -192,6 +192,7 @@ Pour un contrat débutant à partir du 1er janvier 2027, seule l'aide exceptionn
 - Dans le bâtiment et les travaux publics, la grille de branche (accord du 8 février 2005, étendu) dépasse la loi : 40, 50 puis 60 % du Smic avant 18 ans, 50, 60 puis 70 % de 18 à 20 ans, 55, 65 puis 80 % de 21 à 25 ans, selon l'année d'exécution du contrat. À partir de 21 ans, le pourcentage porte sur le minimum conventionnel de l'emploi s'il dépasse le Smic, et à 26 ans la règle reste 100 %. Entre deux contrats d'apprentissage dans la branche, chez le même employeur ou un autre, le salaire ne peut pas descendre sous celui de la dernière année du contrat précédent, même si le diplôme n'a pas été obtenu. Grille lue sur les pages des fédérations, texte de l'accord non ouvert sur Légifrance ([FNTP](https://www.fntp.fr/apprentissage-et-contrat-de-professionnalisation-salaires-minima/) ; [FFB, salaires au 1er décembre 2026](https://www.ffbatiment.fr/actualites-batiment/actualite/apprentis-mise-a-jour-des-salaires-au-1er-decembre-2026) ; lu le 25/12/2026).
 - **Prolonger un stage.** La prolongation passe par un avenant à la convention, signé avant la date de fin prévue par les mêmes parties : stagiaire (ou son représentant légal s'il est mineur), entreprise, établissement d'enseignement, enseignant référent et tuteur. Elle doit servir la formation : un stagiaire ne peut ni remplacer un salarié absent, suspendu ou licencié, ni tenir un poste permanent, ni absorber un surcroît d'activité, ni occuper un emploi saisonnier. Stage initial et prolongation compris, la limite est de 6 mois (924 heures de présence effective) par organisme et par année d'enseignement. Si le total dépasse alors 308 heures, la gratification devient due pour tout le stage, y compris les heures déjà faites ([Service-Public F20559](https://entreprendre.service-public.gouv.fr/vosdroits/F20559), vérifiée le 01/01/2026 ; Code de l'éducation, art. L124-1, L124-5 et L124-7 ; lu le 25/12/2026).
 - **Si le stagiaire devient salarié (CDD ou CDI).** La gratification laisse place à un salaire soumis à cotisations : le coût total employeur s'estime avec le [simulateur de l'Urssaf](https://mon-entreprise.urssaf.fr/simulateurs/salaire-brut-net), CDD compris, à partir d'un brut au moins égal au Smic et au minimum de la convention collective, que le simulateur ne vérifie pas (lu le 25/12/2026). Pour une embauche dans les trois mois qui suivent un stage de dernière année d'études, la durée du stage se déduit de la période d'essai : en totalité si l'emploi correspond aux activités confiées au stagiaire ; sinon, sans réduire l'essai de plus de la moitié, sauf accord collectif plus favorable. Si l'embauche suit un stage de plus de deux mois, sa durée compte pour les droits liés à l'ancienneté ([Code du travail, art. L1221-24](https://code.travail.gouv.fr/code-du-travail/l1221-24), lu le 25/12/2026).
+- **Participation de l'employeur à la formation, à partir de bac + 3** : pour un contrat conclu depuis le 1er juillet 2025 qui prépare un diplôme ou un titre de niveau 6 ou 7, l'entreprise paie **750 €** par contrat, quelle que soit sa durée. Le centre de formation les facture après les 45 premiers jours de formation pratique. Contrat rompu pendant ces 45 jours : 50 % de la prise en charge due pour la période faite, 750 € au plus. Contrat rompu avant son terme puis nouveau contrat avec un autre employeur pour achever le même cycle de formation : ce nouvel employeur paie **200 €**, au lieu de 750 € ; pour une autre formation, ce montant réduit ne s'applique pas ([L6222-18-2](https://code.travail.gouv.fr/code-du-travail/l6222-18-2), auquel renvoie R6332-25-1). Cette somme se retire de l'aide à l'embauche quand on chiffre le coût ([Code du travail, R6332-25-1](https://code.travail.gouv.fr/code-du-travail/r6332-25-1) ; [Service-Public F39190](https://entreprendre.service-public.gouv.fr/vosdroits/F39190), vérifiée le 02/07/2025, lus le 29/12/2026).
 
 ## Contrat de professionnalisation (minimum légal, non calculé par l'outil)
 
@@ -222,7 +223,7 @@ La hausse de 20 à 21 ans prend effet le 1er jour du mois suivant l'anniversaire
 
 ## Méthodes proposées (jamais imposées)
 
-1. **Chiffrer le contrat d'apprentissage** : la date de naissance, les dates du contrat, le diplôme et l'effectif ; faire calculer le minimum du mois, le calendrier des hausses et l'aide. Détails : [Méthode : chiffrer un contrat d'apprentissage](references/methode-chiffrer-un-contrat-d-apprentissage.md).
+1. **Chiffrer le contrat d'apprentissage** : la date de naissance, les dates du contrat, le diplôme et l'effectif ; faire calculer le minimum du mois, le calendrier des hausses et l'aide. Pour le budget, donner le nombre exact de salariés et la date de signature. Présenter le brut, les cotisations patronales après réduction, le coût sans aide et avec aide sous conditions, par mois et sur la première année. Préciser les frais exclus et distinguer toute projection à taux constants du montant établi. Détails : [Méthode : chiffrer un contrat d'apprentissage](references/methode-chiffrer-un-contrat-d-apprentissage.md).
 2. **Cadrer un stage** : durée de présence, seuil de 308 heures, gratification minimale, durée maximale. Détails : [Méthode : cadrer un stage](references/methode-cadrer-un-stage.md).
 
 La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir en arrière. Questions à poser : [Questions à poser](references/questions-a-poser.md). Vocabulaire : [Glossaire](references/glossaire.md).
@@ -230,7 +231,7 @@ La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir
 ## Contrat de réponse (4 règles fixes)
 
 1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** (source et date de lecture) ; un texte non relu en ligne n'est jamais présenté comme vérifié.
-2. **Ne jamais inventer** : un fait manquant ne se remplace par aucun chiffre inventé et reste à demander ; les seules hypothèses du calcul, à déclarer comme telles, sont 35 heures, pas de minimum conventionnel, mois courant ; ce qui n'est pas calculé reste non calculé.
+2. **Ne jamais inventer** : un fait manquant ne se remplace par aucun chiffre inventé et reste à demander ; déclarer les hypothèses du calcul, notamment l’horaire, la base conventionnelle, le mois et les paramètres maintenus pour une projection ; ce qui n'est pas calculé reste non calculé.
 3. **Prévenir** quand une règle vient de changer (champ `prudence`) : Smic au 1er décembre 2026 (voir plus haut), aide exceptionnelle à l'embauche (contrats conclus à partir du 8 mars 2026 et commencés avant le 1er janvier 2027), gratification minimale de stage et calcul du plafond horaire à compter du 1er janvier 2027.
 4. **Rien de mémoire** : une règle, un taux ou un calendrier absent de la fiche et de l'outil se renvoie à sa source (voir « Avant de répondre »).
 
@@ -243,7 +244,7 @@ L'exécution exacte est servie par le connecteur, avec le service de calcul de l
 
 | Outil | Sert à | Appeler quand |
 | --- | --- | --- |
-| `apprentissage_stage_calculer` (nom servi : `originskill_apprentissage_stage_calculer`) | Pour un apprenti : minimum du mois, calendrier des pourcentages, aide à l'embauche ; pour un stagiaire : seuil, gratification minimale, durée maximale | Dès que la date de naissance et le début du contrat (apprenti) ou la durée de présence (stagiaire) sont donnés |
+| `apprentissage_stage_calculer` (nom servi : `originskill_apprentissage_stage_calculer`) | Pour un apprenti : minimum du mois, calendrier des pourcentages, aide à l'embauche et estimation du coût employeur ; pour un stagiaire : seuil, gratification minimale, durée maximale | Dès que la date de naissance et le début du contrat (apprenti) ou la durée de présence (stagiaire) sont donnés |
 | `parametres_sociaux` (nom servi : `originskill_parametres_sociaux`) | Lire le SMIC à une date, avec sa source | Un mois autre que celui du calcul |
 | `convention_collective` (nom servi : `originskill_convention_collective`) | Identifier la convention collective d'une entreprise | Il faut identifier la branche, quel que soit l’âge |
 
@@ -251,7 +252,7 @@ Entrées de `apprentissage_stage_calculer` : `type_contrat` (apprentissage ou st
 `duree_hebdo_heures`, `contrat_court_meme_niveau`, `effectif`, `niveau_diplome` (distinguer 5, 6 et 7 pour Syntec), `travailleur_handicape`, `date_conclusion` ; stage : `heures_presence_totales` ou `jours_presence` ou `date_debut_stage` et `date_fin_stage`, `heures_par_jour`,
 `jours_par_semaine`, `heures_deja_effectuees_annee_scolaire`, `heures_presence_mois`, `gratification_horaire_prevue` ; `date_reference`. Une entrée non comprise est dite dans `manquant`, jamais ignorée en silence.
 
-Lire la réponse : `resultat.reponse` porte la synthèse ; `apprentissage` donne le pourcentage, le salaire minimum mensuel et horaire, le calendrier et l'aide ; `stage.gratification` le seuil, le montant minimal et le contrôle du montant prévu ;
+Lire la réponse : `resultat.reponse` porte la synthèse ; `apprentissage` donne le pourcentage, le salaire minimum mensuel et horaire, le calendrier et l'aide, `apprentissage.cout_employeur` le budget estimé et ses limites ; `stage.gratification` le seuil, le montant minimal et le contrôle du montant prévu ;
 `hypotheses` ce qui a été retenu faute de fait ; `question_decisive` ce qu'il faut demander. Chaque appel répond sous la forme unique `resultat` / `regles` / `manquant` / `prudence` / `garanti`.
 
 L'outil calcule ; il ne rédige aucun contrat ni convention de stage et ne dépose aucune demande d'aide.
@@ -303,15 +304,15 @@ Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous
 
 Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de calcul et les données officielles en accès libre, dans un quota mensuel. Les lectures supplémentaires (texte officiel d'un article de loi ou d'une convention collective, comptes et dirigeants déposés au registre, disponibilité d'un nom de société) sont réservées aux offres payantes, selon disponibilité des sources. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
-- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
-- **Retrouver la convention collective d'une entreprise** (outil `originskill_convention_collective`) : Retrouve la convention collective applicable à une entreprise à partir de son numéro SIREN, et le texte daté de la clause qui vous intéresse.
 - **Connaître le SMIC et le plafond de la Sécurité sociale à une date** (outil `originskill_parametres_sociaux`) : Rend le SMIC (horaire et mensuel) et le plafond de la Sécurité sociale (annuel et mensuel) en vigueur à la date voulue, et leurs multiples.
 - **Calculer les délais d'une procédure de ressources humaines** (outil `originskill_delais_rh_calculer`) : Calcule les dates d'une procédure côté employeur : rupture de période d'essai, rupture conventionnelle, entretien, lettre, préavis, CDD.
 - **Calculer la rémunération d'un apprenti ou d'un stagiaire** (outil `originskill_apprentissage_stage_calculer`) : Calcule le salaire de l’apprenti selon son âge et sa progression dans le cycle, les hausses et l’aide à l’embauche. Compare la loi à l’accord Syntec ou signale l’accord à vérifier. Pour un stage, indique la gratification due et la durée maximale.
+- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
+- **Retrouver la convention collective d'une entreprise** (outil `originskill_convention_collective`) : Retrouve la convention collective applicable à une entreprise à partir de son numéro SIREN, et le texte daté de la clause qui vous intéresse.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Convention collective, effectif et date d'arrivée de l'apprenti sont déjà là quand vient le moment d'augmenter son salaire.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

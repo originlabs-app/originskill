@@ -9,8 +9,9 @@ Pour garder 25 % de la marge en bénéfice : CPA de 40 x 0,75 = 30 €, ROAS de 
 **2. Estimer la campagne.** Clic à 1,20 €, 4 % de visiteurs qui achètent : 1,20 / 0,04 = 30 € par vente. ROAS : 100 / 30 = 3,33. Bénéfice par vente : 40 - 30 = 10 €. Clic maximal rentable : 40 x 0,04 = 1,60 €. Conversion minimale à 1,20 € le clic : 1,20 / 40 = 3 %.
 À 2 € le clic et 2 % de conversion avec 60 € de marge (coût de 40 €) : CPA de 100 €, bénéfice de 60 - 100 = - 40 € par vente.
 
-**3. L'objectif.** 50 ventes en 30 jours à 30 € : 1 500 € de budget, 50 € par jour. Clics : 50 / 0,04 = 1 250, soit 41,67 par jour, arrondis à 42. Avec 500 € de frais fixes, la marge après publicité (10 € par vente) ne couvre pas les frais avant 50 ventes ; seuil : (1 500 + 500) / 40 = 50 ventes, soit 5 000 € de ventes.
-Un budget de 2 000 € au CPA de 30 € permet 2 000 / 30 = 66,67, soit 66 ventes au plus, à 66,67 € par jour.
+**3. L'objectif.** 50 ventes en 30 jours à 30 € : 1 500 € de budget, 50 € par jour. Clics : environ 50 / 0,04 = 1 250, soit 41,67 par jour. Avec 500 € de frais fixes et 10 € par vente après publicité, seuil : 500 / 10 = 50 ventes, soit 5 000 € de ventes.
+Un budget de 2 000 € au CPA de 30 € permet 2 000 / 30 = 66,67, soit 66 ventes au plus : 2 000 € au total, environ 66,67 € par jour. Le total fait foi, le montant par jour est un repère.
+Ce sont des moyennes : à 30 % de conversion, une vente peut demander un clic comme dix. Sur quelques ventes, le résultat réel peut s'en écarter nettement.
 
 **4. Une campagne déjà faite.** 900 € pour 30 ventes : CPA de 30 €. Ventes : 3 000 €. Marge : 30 x 40 = 1 200 €. Bénéfice après 900 € de publicité et 100 € de frais : 200 €. Seuil : (900 + 100) / 40 = 25 ventes. À 500 € dépensés pour zéro vente : pas de CPA (division par zéro), perte de 500 €, dite.
 

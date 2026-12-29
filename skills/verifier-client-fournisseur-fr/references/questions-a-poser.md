@@ -1,6 +1,6 @@
 # Questions à poser
 
-Une question n'est posée que si la réponse change le résultat, jamais en tête de réponse, une seule d'abord. Après un changement de RIB suspect ou une procédure publiée, les gestes et les délais passent avant toute question.
+Le SIREN permet de distinguer deux entreprises de nom voisin. Après un changement de RIB suspect ou une procédure publiée, les gestes et les délais passent avant toute question.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

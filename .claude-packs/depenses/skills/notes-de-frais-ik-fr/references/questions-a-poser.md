@@ -1,8 +1,6 @@
-# Questions à poser (une seule d'abord)
+# Questions à poser
 
-Règle : donner le calcul avec l'hypothèse retenue, puis poser **en fin de réponse** la question dont la réponse change le total exonéré. Une seule d'abord (les autres suivent si la
-personne veut affiner). Ne jamais refuser un calcul faute d'un fait. La question décisive de l'outil (`question_decisive`) est celle qui change le plus le total non soumis à cotisations ;
-si le statut est inconnu, c'est lui.
+Le statut peut changer le traitement des forfaits de repas et de nuit. Les montants calculés sous hypothèse restent distincts des montants établis. La question décisive de l'outil (`question_decisive`) est celle qui change le plus le total non soumis à cotisations, en priorité le statut s'il manque.
 
 | Fait absent | Question | Hypothèse retenue en attendant | Ce que la réponse change |
 | --- | --- | --- | --- |
@@ -17,7 +15,7 @@ si le statut est inconnu, c'est lui.
 | Situation du repas | « Où déjeune le salarié : au restaurant faute de pouvoir faire autrement, hors restaurant (chantier, collation), sur son lieu de travail ou en grand déplacement, et pouvait-il rentrer chez lui ? » | Au restaurant, déplacement contraint | La limite : 21,40 €, 10,40 € ou 7,50 € |
 | Zone de la nuit | « La nuit était-elle à Paris, dans les Hauts-de-Seine, la Seine-Saint-Denis ou le Val-de-Marne ? » | Hors Paris et petite couronne | La limite de la nuit |
 | Mois du séjour | « Depuis combien de mois êtes-vous sur ce lieu de mission ? » | 1er au 3e mois | La dégressivité (15 %, 30 %) |
-| Facture au nom de l'entreprise | « Le ticket ou la facture est-il au nom de l'entreprise, avec la TVA ? » | Non, TVA non comptée | La TVA récupérable |
+| Facture au nom de l'entreprise | « Avez-vous une facture, une note ou un reçu au nom de l'entreprise, avec la TVA ? » (un ticket de carte bancaire seul ne compte pas) | Non, TVA non comptée | La TVA récupérable |
 | Régime de TVA | « L'entreprise est-elle en franchise en base de TVA ? » | Assujettie | Toute TVA récupérable |
 | Mois de paie et effectif | « Quel mois travaillé couvre la paie qui porte ces frais, et combien de salariés ? » À 50 et plus : « Le salaire est-il versé dans ce mois ou le suivant ? » Sous 11 : « Les cotisations se paient-elles chaque mois ou chaque trimestre ? » | Les dates possibles, chacune avec sa condition | La date des cotisations sur la part requalifiée |
 | Indemnité au-dessus du barème | « Pouvez-vous prouver des dépenses réelles de véhicule plus élevées que le barème, et de quel montant ? » | Dépassement réintégré, sauf preuve | La part requalifiée |

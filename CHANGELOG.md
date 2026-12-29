@@ -2,6 +2,27 @@
 
 Une entrée par date de relevé la plus récente.
 
+## 2026-12-29
+
+- « Déclarer ma TVA » et « Savoir si je facture la TVA » : le régime simplifié disparaît au 01/01/2027. Le passage au mois ou au trimestre se décide sur les ventes et les achats taxables de l'année, et les questions ne sont posées que si la réponse change la date.
+- « Vérifier une facture » : la TVA d'une ligne se contrôle sur le montant hors taxe imprimé, même sans quantité. Exemple : 284 € de TVA pour 1 200 € à 20 % sont signalés, 240 € étaient attendus.
+- « Savoir quand la TVA est due » : un sous-traitant en franchise ne facture aucune TVA, et son client n'en déclare pas à sa place.
+- « Céder ou racheter des parts » : depuis le 27/06/2026, vendre les parts d'une société qui détient surtout des immeubles demande un acte de notaire, contresigné par avocat ou d'un expert-comptable habilité, sinon la vente est nulle.
+- « Terminer ou renouveler un CDD » : cas où un CDD est interdit après un licenciement économique ou pendant une grève, attente entre deux contrats, rupture d'un contrat à objet défini.
+- « Rompre une période d'essai » et « Préparer un contrat de travail » : stage déjà fait dans l'entreprise, absences qui repoussent la fin de l'essai, salarié étranger soumis à un titre de travail.
+- « Compter les congés payés » : jours fériés, fractionnement et caisse de congés du bâtiment précisés.
+- « Vérifier ma fiche de paie » : contrat de 39 heures, titres-restaurant et indemnités journalières au 01/01/2027. L'effectif du jour n'est plus confondu avec la moyenne de l'année, qui décide de plusieurs taux.
+- « Payer un apprenti ou un stagiaire » : coût complet d'un apprenti, et contrat repris après une rupture.
+- « Signer ou quitter un bail commercial » : congé nul, paiement mensuel du loyer dans le commerce, vente du fonds avec des salariés, baux signés avant le 05/11/2014.
+- « Faire un devis avec les mentions obligatoires » : quatre exceptions aux sept jours sans paiement après une signature chez le client.
+- « Augmenter ses prix » : pour un syndic ou un prestataire de copropriété, délai de convocation avant le vote en assemblée.
+- « Savoir si j'ai le droit de démarcher » : relancer ses propres clients par courriel ou SMS, conditions précises de la CNIL.
+- « Tenir mon assemblée annuelle (AG) » et « Affecter mon résultat » : délai propre à chaque société, SCI comprise, réserve légale et dispense d'acompte sur les dividendes.
+- « Amortir un achat » : bien revendu avant la fin de l'amortissement.
+- « Décider d'y aller sur un appel d'offres » : avance de l'acheteur public et sous-traitant payé directement ; exigence de chiffre d'affaires.
+- Budget 2027 : au 28/12/2026, la loi de finances était encore devant le Conseil constitutionnel, donc pas en vigueur. Les compétences concernées le disent.
+- 87 compétences allégées de consignes qui bridaient l'assistant. Chaque compétence dit ce que le compte gratuit et la mémoire font pour sa tâche, seulement quand c'est vrai.
+
 ## 2026-12-27
 
 - « Rupture conventionnelle » : la limite d'exonération se lit selon l'année du premier versement (97 800 € pour un versement en 2027, même si le contrat finit le 31/12/2026) ; tout est soumis au-delà de 5 plafonds annuels en cas de cumul avec une fin de mandat social.

@@ -1,6 +1,6 @@
 # Questions à poser
 
-Une question n'est posée que si la réponse change la décision, une seule d'abord, en fin de réponse.
+Pour distinguer une baisse saisonnière d'un signal d'alerte, comparer le même mois de l'an passé en tenant compte des jours d'ouverture.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

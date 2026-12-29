@@ -6,7 +6,9 @@ est la nôtre : elle sépare ce qui se juge (taux, déductibilité) de ce qui se
 
 1. **Situer la déclaration.** Régime (réel normal ou mini-réel), période (mois ou
    trimestre), crédit reporté de la déclaration précédente (ligne 27). Si le régime est le
-   réel simplifié ou la franchise en base, il n'y a pas de CA3 : s'arrêter là. Attention, le réel
+   réel simplifié, il n'y a pas de CA3 : s'arrêter là. En franchise en base, il n'y en a pas non plus, sauf
+   pour un service étranger taxé en France, une importation ou des achats de biens dans l'Union taxables en France
+   (seuil de 10 000 EUR par an ou option), dont la TVA se paie sans déduction. Attention, le réel
    simplifié est supprimé au 01/01/2027 : pour une période postérieure à sa fin, l'entreprise est au réel normal.
 2. **Rassembler les montants de la période** depuis les journaux de ventes et d'achats :
    ventes par taux (bases hors taxe), achats autoliquidés (achats de biens dans l'Union,

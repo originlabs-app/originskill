@@ -23,20 +23,9 @@ L8115-1 6° ne vise que l'« absence du document » : l'amende administrative ne
 
 Montants pénaux qui divergent entre pages officielles : F35360 (1 500 EUR, 3 000 en récidive, pour une personne physique ; 7 500 EUR, 15 000 en récidive, pour une société) est cohérente avec F1157 (contravention de 5e classe : 1 500 EUR, 3 000 en récidive) et avec A18908 (7 500 et 15 000 EUR). F37373 écrit « 7 500 EUR, 3 000 EUR en récidive » : elle mélange le montant de la société et la récidive de la personne physique. Suivre F35360.
 
-## Affichages par effectif (F23106)
+## Affichages et informations par effectif (F23106)
 
-| Information | Mode | Effectif |
-| --- | --- | --- |
-| Inspecteur du travail (nom, adresse, téléphone) ; médecin du travail ; secours d'urgence ; consignes incendie ; numéro 09 69 39 00 00 de prévention des discriminations | Affichage | Tous |
-| Horaires collectifs, répartition du temps de travail, équipes | Affichage | Tous (horaires collectifs) |
-| Interdiction de fumer et de vapoter ; accès au document unique | Affichage | Tous |
-| Panneaux syndicaux | Affichage | Tous, selon accord |
-| Convention collective applicable, lieu de consultation | Par tout moyen | Tous |
-| Articles L3221-1 à L3221-7 (égalité de rémunération) ; harcèlement moral (222-33-2 du Code pénal) ; harcèlement sexuel (222-33) ; discrimination (225-1 à 225-4) | Par tout moyen | Tous |
-| Congés payés : période 2 mois avant, ordre des départs 1 mois avant | Par tout moyen | Tous |
-| Référent harcèlement sexuel du CSE ; liste nominative des membres du CSE ; élections du CSE | Selon page | À partir de 11 salariés |
-| Index d'égalité et résultats par indicateur | Par tout moyen | À partir de 50 salariés |
-| Règlement intérieur | Par tout moyen | À partir de 50 salariés |
+Ce qui s'affiche, ce qui se communique par tout moyen et l'article de chaque ligne sont dans la méthode, section « Affichages et informations obligatoires ». Cette liste ne couvre pas les affichages propres à une convention collective, à un secteur, à un risque du poste ou à une autorisation particulière.
 
 Sanction du défaut d'affichage : F23106 n'en donne pas ; chaque affichage a sa propre sanction dans le Code du travail. Ne pas chiffrer sans avoir lu l'article de l'affichage en cause.
 

@@ -34,9 +34,9 @@ Exemples de **jugement**, pas de règles :
 
 Si plusieurs fiches éclairent, les laisser **côte à côte**. Pas de vainqueur cosmétique.
 
-## 4. Un second fait, au tour suivant
+## 4. Le critère d'arrêt
 
-Une seule question, à la fin de la réponse complète. Si, après les rôles, il reste à trancher « qu'est-ce qui ferait arrêter », le tour suivant le demande. Toujours factuel.
+Une fois les rôles connus, quel fait observable conduirait à arrêter les échanges ?
 
 ## 5. Marquer ce qui n'est pas prouvé
 
@@ -48,7 +48,7 @@ Issue écrite d'avance : hypothèse → geste observable (étape datée, documen
 
 ## 7. Quand s'arrêter
 
-Dès qu'une trame utile existe, la rendre. Une incertitude devient **une** question. Une sortie vide est une panne.
+La trame peut être préparée avec les rôles connus. Si le décideur reste à identifier, c'est un point à éclaircir pendant le rendez-vous.
 
 ## 8. Ce que le système impose encore
 

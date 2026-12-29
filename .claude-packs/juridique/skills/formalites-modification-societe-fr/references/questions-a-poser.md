@@ -1,6 +1,6 @@
 # Questions à poser
 
-Une question n'est posée que si la réponse change la règle ou le résultat, jamais en tête de réponse, une seule d'abord, après un début de réponse avec l'hypothèse retenue.
+La forme de la société oriente vers l'organe qui décide. Selon le cas, la date de création ou les statuts peuvent modifier la majorité requise. Préciser sur quelle hypothèse repose le calcul.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

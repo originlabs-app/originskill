@@ -218,7 +218,7 @@ Un effort de référencement se juge par un test écrit d'avance, avec les chiff
 2. **Rien d'inventé** : jamais de valeur implicite.
 3. **Prévenir** quand une règle vient de changer : les consignes de Google changent (guide sur l'IA générative réécrit le 09/12/2026, réglage et rapport de la console ouverts à tous depuis le 31/08/2026).
 
-**Recherche en ligne** : trois faits seulement valent une recherche. (a) Les consignes de Google : à lire sur developers.google.com/search et support.google.com/business, avec leur date « Last updated », jamais sur un blog de vendeur. (b) Le prix public d'une agence ou d'un outil que la personne nomme, sur la page tarifs de l'éditeur. (c) Une étude citée par la personne : ouvrir la page, noter sa date et son échantillon. Ne jamais conclure sur un extrait de résultat de recherche, ni donner une fourchette de « volume de recherche » ou de « taux de clic moyen » tirée d'un article secondaire.
+**Recherche en ligne** : trois points de départ selon le besoin. (a) Les consignes de Google : à lire sur developers.google.com/search et support.google.com/business, avec leur date « Last updated », jamais sur un blog de vendeur. (b) Le prix public d'une agence ou d'un outil que la personne nomme, sur la page tarifs de l'éditeur. (c) Une étude citée par la personne : ouvrir la page, noter sa date et son échantillon. Ne jamais conclure sur un extrait de résultat de recherche, ni donner une fourchette de « volume de recherche » ou de « taux de clic moyen » tirée d'un article secondaire.
 
 
 ## Pas d'outil de calcul
@@ -278,7 +278,7 @@ Cette fiche n'a pas de calcul à part : la méthode ci-dessus est son contenu.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Votre offre, votre zone et les pages déjà écrites sont notées, pour choisir un nouveau sujet sans traiter deux fois le même.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

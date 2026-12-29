@@ -341,7 +341,7 @@ Ordre de la question décisive : le fait qui change le choix (condition ou souha
 
 Commencer par lire la mémoire avec l'outil `originskill_memoire_lire`, couche « tout » : l'offre, la clientèle visée, les décisions de produit passées et leurs résultats, les listes de demandes déjà enregistrées. Ne rien redemander de ce qui s'y trouve ; dire « d'après votre mémoire : ... » quand elle apporte quelque chose.
 **Mémoire vide, non lue ou non disponible : ne pas l'annoncer** ; partir de ce que la personne dit. Exceptions : elle demande ce que l'assistant retient d'elle, ou s'il peut se souvenir (dire alors en une phrase ce qui a été lu).
-Après un tri abouti, **noter**, sauf réglage contraire, ce que la personne a donné ou décidé, avec son origine (ne demander confirmation que pour une déduction, une contradiction ou une pièce ancienne) : les chantiers retenus avec la date et la raison, les chantiers écartés avec la raison (page avec `originskill_memoire_wiki`, dépôt brut avec `originskill_memoire_brut`, type `autre`), et plus tard le résultat constaté, pour apprendre si les estimations tenaient. Les faits de la liste fermée (offre, cible, canal préféré) que la personne affirme se notent avec `originskill_memoire`. Ne jamais y noter de donnée de santé ni de secret. La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+Après un tri abouti, **noter**, sauf réglage contraire, ce que la personne a donné ou décidé, avec son origine (ne demander confirmation que pour une déduction, une contradiction ou une pièce ancienne) : les chantiers retenus avec la date et la raison, les chantiers écartés avec la raison (page avec `originskill_memoire_wiki_ecrire`, dépôt brut avec `originskill_memoire_brut_deposer`, type `autre`), et plus tard le résultat constaté, pour apprendre si les estimations tenaient. Les faits de la liste fermée (offre, cible, canal préféré) que la personne affirme se notent avec `originskill_memoire_ecrire`. Ne jamais y noter de donnée de santé ni de secret. La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
 
 ## Quatre usages
 
@@ -390,7 +390,7 @@ Cette fiche n'a pas de calcul à part : la méthode ci-dessus est son contenu.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Les choix faits et leur raison restent notés : quand une demande écartée revient, vous retrouvez ce qui avait pesé.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

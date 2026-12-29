@@ -28,10 +28,9 @@ l'effet de chaque répartition sur le net, l'impôt sur les sociétés et les pr
 
 Si la question ne dit pas que le gérant de SARL est majoritaire, ne pas le supposer : chiffrer les deux cas (sans cotisations s'il est minoritaire ou égalitaire, avec seuil de 10 % s'il est majoritaire), dire que tout dépend de ce fait et le demander en tête de réponse. L'impôt de 12,8 % de la flat tax porte sur tout le dividende brut dans les deux cas ; seuls les prélèvements sociaux de 18,6 % ne portent que sur la fraction non soumise aux cotisations.
 
-Le taux officiel de cotisations du gérant n'est pas relevé. Demander le taux (simulateur de l'Urssaf, expert-comptable) et sa
-base (sur la rémunération nette ou sur l'assiette). Sans taux, l'outil NE chiffre PAS : ni net ni coût du salaire, la question décisive est posée (un ordre de grandeur
-autour de 40 à 45 % du net selon les sources secondaires, à vérifier, est dit en clair sans être appliqué à un montant ; ne jamais en
-tirer un net mensuel). Avec le taux de la personne, le calcul se fait. Le même taux sur
+Pour une petite rémunération isolée en 2026, le barème poste par poste suffit, y compris à zéro.
+Pour comparer les trois scénarios, le taux global et sa base (rémunération nette ou assiette) restent nécessaires.
+L'ordre de grandeur de 40 à 45 % du net, issu de sources secondaires, ne permet pas de déduire un net mensuel. Le même taux sur
 l'assiette est appliqué à la part des dividendes au-delà de 10 % du capital, des primes et des comptes courants du foyer, ce
 qui est une approximation à dire.
 

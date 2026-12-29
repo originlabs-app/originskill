@@ -1,6 +1,6 @@
 # Questions à poser
 
-Une question n'est posée que si la réponse change le résultat, jamais en tête de réponse, une seule d'abord (la plus décisive). Le début de réponse est rendu avant, avec l'hypothèse dite.
+Le calendrier dépend de l'effectif et des dates des derniers entretiens. Une échéance calculée sous hypothèse se distingue d'une date établie.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

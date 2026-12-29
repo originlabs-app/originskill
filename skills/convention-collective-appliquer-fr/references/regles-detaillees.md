@@ -6,7 +6,7 @@ Le détail des règles, avec leurs sources. L'essentiel par situation est en tê
 
 - **Activité principale.** La convention applicable est celle de l'activité principale de l'employeur ; le code NAF est un indice ; s'il renvoie à plusieurs conventions, vérifier le champ d'application de chacune ([Service-Public Entreprendre, vérifié le 30/10/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F78?profil=societe)). L'[article L2261-2](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901780) retient l'activité principale exercée par l'employeur et permet aux conventions de prévoir, par clauses réciproques, comment une entreprise à plusieurs activités choisit.
 - **Plusieurs activités.** Critère souvent retenu : chiffre d'affaires (activité commerciale), nombre de salariés affectés (activité industrielle). Les juges recherchent l'activité réellement exercée et en décident souverainement ; ils ont retenu le temps de travail des salariés pour une association à deux activités (Cass. soc., 15/03/2017, n° 15-19958, cité par [Tissot, 10/04/2017](https://www.editions-tissot.fr/actualite/droit-du-travail/plusieurs-activites-dans-une-entreprise-quelle-convention-collective-appliquer), arrêt non relu).
-- **Étendue ou non.** Étendue : obligatoire pour tous les employeurs et salariés du champ ([L2261-15](https://code.travail.gouv.fr/code-du-travail/l2261-15), 01/06/2021). Non étendue : obligatoire pour les signataires et les membres des organisations signataires ([L2262-1](https://code.travail.gouv.fr/code-du-travail/l2262-1), 01/05/2008). Un employeur qui quitte l'organisation reste tenu des textes déjà signés, pas des suivants (Tissot, 11/07/2017, source secondaire).
+- **Étendue ou non.** Étendue : obligatoire pour tous les employeurs et salariés du champ ([L2261-15](https://code.travail.gouv.fr/code-du-travail/l2261-15), 01/06/2021). Non étendue : obligatoire pour les signataires et les membres des organisations signataires ([L2262-1](https://code.travail.gouv.fr/code-du-travail/l2262-1), 01/05/2008). Un employeur qui quitte l'organisation reste lié par les textes déjà signés ([L2262-3](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901812)), et par les accords postérieurs qui n'en sont que l'application ([Cass. soc. 10/02/1999, n° 96-40.851](https://www.legifrance.gouv.fr/juri/id/JURITEXT000007039608)) ; un texte vraiment nouveau ne le lie que par l'extension.
 - **Application volontaire.** Possible par usage ou engagement de l'employeur ; elle l'engage (Service-Public, 30/10/2026).
 
 ## 2. Les trois blocs (ordonnances de 2017)
@@ -38,7 +38,9 @@ Sources : [L2253-1](https://code.travail.gouv.fr/code-du-travail/l2253-1) et [L2
 ## 4. Dates d'application
 
 - Signataires et adhérents : à la date prévue par le texte, sinon le lendemain du dépôt ([L2261-1](https://code.travail.gouv.fr/code-du-travail/l2261-1)).
-- Employeurs ni signataires ni adhérents : à compter de l'extension (arrêté publié au Journal officiel). Après l'extension, les salariés peuvent réclamer l'application depuis la date d'effet, même si l'employeur l'a apprise tard (Tissot, 11/07/2017).
+- Plusieurs dates dans un même accord : retenir celle de la grille, de l'article ou de la catégorie du salarié. Sécurité privée (IDCC 1351), [accord du 25/09/2023](https://www.legifrance.gouv.fr/conv_coll/id/KALITEXT000049067287) : + 5 % à l'entrée en vigueur, + 3,2 % au 01/01/2025, + 2,8 % au 01/01/2026, chacun avec sa grille en annexe.
+- Ancien adhérent : il peut être lié sans extension, voir la situation 1 de la méthode.
+- Employeurs qu'aucun autre titre ne lie (ni signataires, ni adhérents, ni anciens adhérents, ni engagés volontairement) : à compter de l'extension (arrêté publié au Journal officiel). Après l'extension, les salariés peuvent réclamer l'application depuis la date d'effet, même si l'employeur l'a apprise tard (Tissot, 11/07/2017).
 
 ## 5. Information des salariés
 

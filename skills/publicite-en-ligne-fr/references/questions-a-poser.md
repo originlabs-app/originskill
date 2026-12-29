@@ -1,6 +1,6 @@
 # Questions à poser
 
-Une question n'est posée que si la réponse change le résultat, jamais en tête de réponse, une seule d'abord (la question décisive du calcul).
+Le prix de vente et la marge déterminent le coût d'acquisition supportable. La question du calcul signale la donnée qui manque pour situer le seuil.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

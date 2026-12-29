@@ -1,6 +1,6 @@
 # Questions à poser
 
-Une question n'est posée que si la réponse change le résultat, jamais en tête de réponse, une seule d'abord (la question décisive de l'outil).
+La durée d'usage et la valeur de revente peuvent inverser le classement des offres. La question de l'outil signale la donnée qui manque pour les comparer.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

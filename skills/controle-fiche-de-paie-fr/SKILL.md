@@ -4,7 +4,7 @@ description: "Vérifier ma fiche de paie, ligne par ligne. Méthode professionne
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 29/11/2026 et le 27/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 29/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Recopiez les lignes du bulletin : le compte gratuit refait le brut, les principales cotisations et le net, puis nomme les écarts et les mentions oubliées.
 
 # Avant de lire ce qui suit
 
@@ -33,13 +33,12 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Solde dû par un salarié qui part : il se règle par virement volontaire.
 - Date d'entrée du bulletin différente du contrat signé : dossier, congés, exonérations, DSN, mutuelle et prévoyance sont à reprendre, même si le net paraît juste.
 - Date d'entrée fausse : ce n'est pas la preuve d'une dette du salarié.
-- Arrêt maladie : l'employeur doit le complément légal si le salarié a un an d'ancienneté, justifie l'arrêt sous 48 heures, est pris en charge par la Sécurité sociale et soigné en France ou dans l'Espace économique européen.
-- Salarié à domicile, saisonnier, intermittent ou temporaire : ce complément légal n'est pas dû.
+- Arrêt maladie : l'employeur doit un complément légal au salarié qui a un an d'ancienneté, justifie l'arrêt sous 48 heures, est pris en charge par la Sécurité sociale et se soigne en France ou dans l'Espace économique européen. Les salariés à domicile, saisonniers, intermittents ou temporaires n'y ont pas droit.
 - Maladie courte en Moselle, Bas-Rhin ou Haut-Rhin : le salaire est maintenu dès le premier jour, sans condition d'ancienneté.
-- Entrée, sortie ou absence non payée en cours de mois : le plafond de la Sécurité sociale et les lignes plafonnées sont proratisés.
-- Prime : elle ne compte pour le SMIC que si elle est la contrepartie directe du travail.
-- Effectif de 50 salariés ou plus : le FNAL est à 0,50 %, contre 0,10 % en dessous.
-- Effectif de 11 salariés ou plus : la formation est à 1 %, contre 0,55 % en dessous.
+- Entrée ou sortie en cours de mois, ou journée entière d'absence non payée : le plafond de la Sécurité sociale est réduit selon les jours calendaires. Les cotisations plafonnées restent calculées sur le brut, dans la limite de ce plafond. Une demi-journée d'absence ou moins ne le réduit pas.
+- Aide au logement (FNAL) : le taux est de 0,10 % du salaire plafonné sous 50 salariés, de 0,50 % du salaire entier à partir de 50.
+- Formation professionnelle : le taux est de 0,55 % sous 11 salariés, de 1 % à partir de 11.
+- Aide au logement et formation après une hausse d'effectif : l'ancien taux reste dû pendant les cinq premières années civiles de suite au nouveau niveau. L'effectif est la moyenne annuelle retenue par l'Urssaf, pas le nombre de salariés du jour.
 - Ligne Apec pour un non-cadre : c'est une erreur, elle n'est due que pour un cadre.
 - Salarié en Alsace-Moselle : 1,30 % de maladie en plus, à sa charge.
 - Apprenti ou contrat de professionnalisation avant 26 ans, stagiaire : le SMIC plein ne sert pas de référence.
@@ -55,26 +54,21 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Paie dès janvier 2027 : le plafond mensuel de la Sécurité sociale passe à 4 075 €, contre 4 005 € en 2026.
 - Bulletins de 2027 : modèle provisoire fini ; cotisations obligatoires et facultatives séparées, bloc « Remboursements et déductions diverses ».
 - Paie versée dès le 1er janvier 2027, même celle de décembre : le net social comprend ce que paie l'employeur pour la complémentaire santé collective obligatoire, options comprises, le versement santé, la prévoyance et la retraite supplémentaire collectives.
-- Bulletins de 2027 : code APE NAF 2025.
 - Arrêt maladie, indemnité brute par jour au plus : 42,97 € s'il est prescrit du 1er juillet au 31 décembre 2026, 43,67 € dès janvier 2027.
-- Réduction générale, à temps plein : jusqu'à 65 629,08 € par an, selon le SMIC du 1er janvier 2026.
-- Branche sous le SMIC toute l'année 2026 : cette réduction peut baisser dès janvier 2027, liste au 31 janvier.
-- Titres-restaurant : tout aliment, même à cuisiner, jusqu'au 31 décembre 2027.
-- Titre-restaurant de 2026 : valable jusqu'à fin février 2027, puis à échanger.
-- Titres-restaurant de 2027 : 25 € par jour ; plus de remise sous leur valeur.
+- Titres-restaurant : 25 € par jour au plus, pour tout aliment jusqu'à fin 2027, même à cuisiner.
+- Titres-restaurant de 2026 : ils expirent fin février 2027, puis s'échangent gratuitement s'ils sont rendus à l'employeur dans les quinze jours qui suivent.
 
 ## Les pièges
 
 - Trop-versé : la somme à réclamer est le net en trop, lu sur le bulletin refait après prélèvement à la source, pas l'écart de brut.
 - Salarié d'accord pour rembourser : cet accord n'autorise pas à lui seul une retenue au-delà du plafond.
-- Heures supplémentaires payées en prime, en inscrivant intentionnellement moins d'heures que celles faites : c'est du travail dissimulé, sauf accord collectif d'aménagement du temps de travail.
+- Bulletin qui indique volontairement moins d'heures que celles réellement faites : c'est du travail dissimulé, même si une prime les paie. Seul échappe à la règle l'écart qui résulte d'un accord collectif d'aménagement du temps de travail.
 - Rupture du contrat après ce travail dissimulé : le salarié a droit à une indemnité forfaitaire de six mois de salaire.
 - Heures supplémentaires payées en prime : le salarié perd leur exonération d'impôt (7 500 € nets imposables par an au plus) et la réduction de cotisations vieillesse (11,31 % de leur rémunération au plus).
 - Entrée en cours de mois : le salaire se compte en heures réelles, soit 1 000 € brut pour 2 200 € et 70 heures dues sur 154.
 - Comparaison au SMIC : majorations pour heures supplémentaires, remboursements de frais, primes d'ancienneté et d'assiduité ne comptent pas.
 - Heures supplémentaires et SMIC : leur paiement au taux normal compte, rapporté à toutes les heures payées.
-- Prime de fin d'année : elle ne compte pour le SMIC que versée par acomptes mensuels.
-- Net qui paraît juste : les lignes de mutuelle et de prévoyance peuvent manquer.
+- Prime versée en contrepartie du travail, même de fin d'année : elle compte pour le SMIC du seul mois où elle est versée. Sans lien avec le travail, elle ne compte pas.
 
 ## Ce qu'on oublie de lui dire
 
@@ -86,13 +80,10 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Virements et régularisations déjà faits : ils se déduisent, sinon la même somme est reprise deux fois.
 - Arrêt maladie, accident de trajet compris, hors accident du travail et maladie professionnelle : le complément légal part du 8e jour de chaque arrêt, sauf convention plus favorable.
 - Maladie non professionnelle : la Sécurité sociale paie dès le 4e jour. Pas de nouvelle carence pour une prolongation après 48 heures de reprise au plus, ni pendant trois ans pour la même affection de longue durée.
-- Montant du complément légal : 90 % du brut au total pendant 30 jours, puis deux tiers pendant 30 jours, indemnités de la Sécurité sociale et prévoyance financée par l'employeur déduites.
-- Ancienneté : chaque durée du complément gagne 10 jours par cinq ans entiers après la première année, jusqu'à 90 jours, soit 40 + 40 jours de 6 à 10 ans.
-- Plusieurs arrêts : les jours déjà indemnisés par l'employeur dans les douze mois précédents se déduisent de ces durées.
+- Montant du complément légal : le salarié touche au total 90 % de son brut pendant 30 jours, puis deux tiers pendant 30 jours. On en déduit les indemnités de la Sécurité sociale et la prévoyance financée par l'employeur.
+- Durée du complément légal : chacune des deux périodes gagne 10 jours par cinq ans entiers après la première année, jusqu'à 90 jours, soit 40 + 40 jours de 6 à 10 ans d'ancienneté. Les jours déjà indemnisés dans les douze mois précédents se déduisent.
 - Indemnité journalière : 50 % des trois derniers bruts divisés par 91,25, bruts retenus jusqu'à 1,4 SMIC du mois précédant l'arrêt. Activité saisonnière : calcul sur les douze derniers mois.
 - Retenue sur salaire : nature et montant figurent au bulletin.
-- Date de paiement et net social : obligatoires, souvent absents.
-- Bulletin faux : la correction se demande à l'éditeur du logiciel ou à l'expert-comptable, avec les écarts chiffrés.
 - Erreur de l'employeur sur la base ou le taux du prélèvement à la source, DSN déjà envoyée : elle se corrige dans une DSN suivante. Pour une paie de 2026, la dernière possible est celle de janvier 2027, transmise en février.
 
 ---
@@ -162,7 +153,7 @@ Sources : [Boss, Avantages en nature, §§ 540 à 950](https://boss.gouv.fr/port
 | **Le salaire de base, les heures supplémentaires, les primes, les avantages en nature** | Ils font le brut, base de toutes les cotisations. |
 | **Les lignes de cotisations de la fiche** (libellé, base, taux, montant, côté salarié et côté employeur) | Elles sont comparées à ce qui est attendu : sans elles, la fiche n'est pas contrôlée, seulement recalculée. |
 | **Cadre ou non** | La cotisation Apec n'existe que pour un cadre. |
-| **L'effectif de l'entreprise** | Il fixe le taux de l'aide au logement (FNAL : moins de 50 salariés ou non) et de la formation professionnelle (moins de 11 ou non). |
+| **L'effectif de l'entreprise** | C'est l'effectif moyen annuel retenu par l'Urssaf (la moyenne des mois de l'année précédente), pas le nombre de salariés du jour. Il fixe le taux de l'aide au logement (FNAL : moins de 50 salariés ou non) et de la formation professionnelle (moins de 11 ou non). Une hausse d'effectif ne change le taux qu'après cinq années civiles de suite au seuil ou au-dessus ; une baisse compte tout de suite. |
 | **Le taux d'accident du travail** | Propre à l'entreprise, notifié chaque année par la Carsat (l'assurance maladie des risques professionnels) : il ne se devine pas. |
 | **Alsace-Moselle** | Une cotisation maladie supplémentaire de 1,30 % s'ajoute pour le salarié. |
 | **Le taux de versement mobilité** | Taux de la commune de l'établissement (transport), 0 si l'entreprise n'y est pas soumise. |
@@ -203,10 +194,12 @@ L’outil contrôle la présence des mentions de R3243-1. L’ordre et les libel
 
 ## À connaître aussi (lu à la source le 25/12/2026)
 
-- Pour vérifier que le SMIC est atteint, comptent le salaire de base, les avantages en nature et les primes liées à la productivité. Ne comptent pas les primes d'ancienneté, d'assiduité ou liées à des conditions particulières de travail (insalubrité), les primes de vacances et de fin d'année sauf si elles sont versées par acomptes mensuels, la participation et l'intéressement, les remboursements de frais (prime de transport comprise) et les majorations pour heures supplémentaires ([Service-Public F2300](https://www.service-public.gouv.fr/particuliers/vosdroits/F2300), page vérifiée le 01/12/2026 ; [article D3231-6 du code du travail](https://code.travail.gouv.fr/code-du-travail/d3231-6) ; lu le 25/12/2026).
+- Pour les cotisations d’une prime annuelle, vérifier ce qui la prévoit et avec quelle paie elle est versée. Si la prime est versée régulièrement selon la loi ou la convention et que le salarié est toujours présent, elle suit la période du salaire qui l’accompagne. Une prime de 2026 versée avec le salaire de janvier 2027 suit janvier. Versée avec le salaire de décembre payé en janvier, elle suit décembre. Un rappel de salaire oublié demande de retrouver la période où il était dû ([Code de la sécurité sociale, R242-1, II](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053220338), version du 28/12/2025, consultée le 28/12/2026).
+
+- Pour vérifier que le SMIC est atteint, comptent le salaire de base, les avantages en nature et les primes liées à la productivité. Ne comptent pas les primes d'ancienneté, d'assiduité ou liées à des conditions particulières de travail (insalubrité), la participation et l'intéressement, les remboursements de frais (prime de transport comprise) et les majorations pour heures supplémentaires ([Service-Public F2300](https://www.service-public.gouv.fr/particuliers/vosdroits/F2300), page vérifiée le 01/12/2026 ; [article D3231-6 du code du travail](https://code.travail.gouv.fr/code-du-travail/d3231-6) ; lu le 25/12/2026). **Prime de vacances ou de fin d'année.** La fiche F2300 ne la compte que si elle est versée par acomptes mensuels. La Cour de cassation juge pourtant que la prime perçue en contrepartie ou à l'occasion du travail compte pour le mois où elle est versée ([Cass. soc., 2 mars 1994, n° 89-45.881, publié au bulletin](https://www.legifrance.gouv.fr/juri/id/JURITEXT000007032288), lu le 29/12/2026) : c'est cette lecture qui est retenue ici. Exemple : base de 1 867 € et prime de 100 € versée en décembre 2026, 1 967 € couvrent les 1 897,35 € de décembre ; la prime ne comble pas le manque d'un autre mois.
 - Depuis le 1er décembre 2026, le SMIC mensuel brut est de 1 897,35 € pour 35 heures par semaine (12,51 € de l'heure), contre 1 867,02 € du 1er juin au 30 novembre ; à Mayotte, il est de 1 472,68 € (9,71 € de l'heure) jusqu'au 31 décembre 2026, puis de 10,03 € de l'heure à compter du 1er janvier 2027, soit 1 521,22 € pour 35 heures ([décret n° 2026-1196 du 17 décembre 2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055279332), lu le 25/12/2026). Hors Mayotte, il ne change pas au 1er janvier 2027. Pour un temps plein sur un mois complet hors Mayotte, un salaire de base resté à 1 867 € sur la paie de décembre, sans avantage en nature ni prime qui compte, est 30,35 € sous le plancher ; l'apprenti, le contrat de professionnalisation et le mineur suivent leurs propres références. Exceptions : le SMIC entier est dû à l'alternant de 26 ans et plus (D6222-26, L6325-9) et, hors alternance, au mineur qui a six mois de pratique dans la branche (D3231-3). Montants du décret n° 2026-1082 du 25 novembre 2026 tels que publiés par [Service-Public Entreprendre, actualité du 26/11/2026](https://entreprendre.service-public.gouv.fr/actualites/A17008?lang=fr) et par la [fiche Service-Public F2300](https://www.service-public.gouv.fr/particuliers/vosdroits/F2300), lu le 25/12/2026.
-- Titres-restaurant : jusqu'au 31 décembre 2027, et non plus jusqu'au 31 décembre 2026, le salarié peut payer avec ses titres tout produit alimentaire, même à cuisiner (pâtes, viande, légumes), dans les commerces qui les acceptent. La prolongation vaut pour les titres émis au titre de 2026 et de 2027. Elle porte sur les produits achetables, pas sur la durée de validité : un titre de 2026 s'utilise jusqu'à fin février 2027 ; non utilisé, il se rend à l'employeur dans la quinzaine qui suit, contre un titre neuf, gratuitement ([R3262-5](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000028699414), lu le 27/12/2026). Exemple : des titres de décembre 2026 gardés pour juillet 2027, sans échange, sont perdus. L'employeur n'a rien à changer sur la paie de janvier 2027 pour cela : cette loi ne fixe ni sa part, ni la limite d'exonération. L'utilisation reste limitée à 25 € par jour ([R3262-10](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046346263)), sauf décret ultérieur. Pour les titres émis au titre de 2027 et après, la société émettrice, ou une entreprise qui lui est liée, ne peut plus accorder à l'employeur, à une entreprise qui lui est liée ou à leurs salariés une remise, une somme forfaitaire, un avantage en nature ou l'équivalent, dès lors que les titres seraient payés moins que leur valeur ou que l'avantage rémunérerait ce contrat : relire le contrat et ses remises, avec un avenant si besoin. La réforme d'ensemble (fin des titres papier, plafonds par jour distincts pour les restaurants et les commerces, à fixer par décret) vise les titres émis au titre de 2028 et après. Au 26/12/2026, la fiche Service-Public F21059 indiquait encore le 31 décembre 2026 : la loi l'emporte. Sources : [loi n° 2026-1238 du 23 décembre 2026, art. 5](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055332798) et art. 4 ; Code du travail, art. [L3262-1-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000055339596) et [L3262-5-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000055339606), lus le 26/12/2026.
-- Réduction générale, paies à partir de janvier 2027 : dans une branche dont le minimum est resté sous le SMIC pendant toute l'année 2026, elle peut se calculer sur ce minimum et donc baisser. La liste des branches est attendue par arrêté au plus tard le 31 janvier 2027 et n'était pas parue le 26/12/2026 : ne pas dire qu'une branche y figure. Les conditions pour l'éviter sont dans la fiche « Vérifier le SMIC et le minimum de la convention collective » ([décret n° 2026-1037 du 6 novembre 2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055075486), lu le 26/12/2026).
+- Titres-restaurant : jusqu'au 31 décembre 2027, et non plus jusqu'au 31 décembre 2026, le salarié peut payer avec ses titres tout produit alimentaire, même à cuisiner (pâtes, viande, légumes), dans les commerces qui les acceptent. La prolongation vaut pour les titres émis au titre de 2026 et de 2027. Elle porte sur les produits achetables, pas sur la durée de validité : un titre de 2026 s'utilise jusqu'à fin février 2027 ; non utilisé, il se rend à l'employeur dans la quinzaine qui suit, contre un titre neuf, gratuitement ([R3262-5](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000028699414), lu le 27/12/2026). Exemple : des titres de décembre 2026 gardés pour juillet 2027, sans échange, sont perdus. L'employeur n'a rien à changer sur la paie de janvier 2027 pour cela : cette loi ne fixe ni sa part, ni la limite d'exonération. L'utilisation reste limitée à 25 € par jour ([R3262-10](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046346263)), sauf décret ultérieur. Dès le 1er janvier 2027, pour les titres émis au titre de 2027 et après, la société émettrice, ou une entreprise qui lui est liée, ne peut plus accorder à l'employeur, à une entreprise qui lui est liée ou à leurs salariés une remise, une somme forfaitaire, un avantage en nature ou l'équivalent, dès lors que les titres seraient payés moins que leur valeur ou que l'avantage rémunérerait ce contrat. Si une remise doit disparaître, l'avenant obligatoire laisse intacte la durée initiale du contrat. La réforme d'ensemble (fin des titres papier, plafonds par jour distincts pour les restaurants et les commerces, à fixer par décret) entre en vigueur le 1er janvier 2028 pour les titres émis au titre de 2028 et après. Au 26/12/2026, la fiche Service-Public F21059 indiquait encore le 31 décembre 2026 : la loi l'emporte. Sources : [loi n° 2026-1238 du 23 décembre 2026, art. 1, 4 et 5](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055332798), relue le 28/12/2026 ; Code du travail, art. [L3262-1-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000055339596) et [L3262-5-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000055339606), lus le 26/12/2026.
+- Réduction générale de cotisations patronales : décembre 2026 payé en janvier 2027 garde le calcul de 2026. Pour le travail effectué dès le 1er janvier 2027, la réduction peut baisser si le minimum des salariés sans qualification est resté sous le SMIC toute l'année 2026 dans la branche et le territoire concernés. La liste des branches est attendue par arrêté au plus tard le 31 janvier 2027 et n'était pas parue le 26/12/2026. Seul cet arrêté identifie les branches et montants à retenir. Les exceptions sont dans la fiche « Vérifier le SMIC et le minimum de la convention collective » ([décret n° 2026-1037 du 6 novembre 2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055075486), art. 1 et 3, relu le 28/12/2026).
 - Les heures supplémentaires figurent sur le bulletin en heures, distinguées des heures au taux normal et avec leur taux de majoration ([R3243-1, 5°](https://code.travail.gouv.fr/code-du-travail/r3243-1)). Les payer en prime en inscrivant intentionnellement moins d'heures que celles réellement faites est du travail dissimulé, sauf si l'écart résulte d'une convention ou d'un accord collectif d'aménagement du temps de travail ([L8221-5](https://code.travail.gouv.fr/code-du-travail/l8221-5)). À la rupture de la relation de travail, le salarié a alors droit à une indemnité forfaitaire égale à six mois de salaire ([L8223-1](https://code.travail.gouv.fr/code-du-travail/l8223-1)), lu le 25/12/2026.
 - Payées en prime, les heures supplémentaires font perdre au salarié deux avantages : l'exonération d'impôt sur le revenu, dans la limite de 7 500 € de rémunération nette imposable par an, et la réduction de cotisations salariales d'assurance vieillesse, dans la limite de 11,31 % de leur rémunération ([Service-Public F2391](https://www.service-public.gouv.fr/particuliers/vosdroits/F2391), vérifiée le 11/12/2026 ; [Service-Public F2617](https://www.service-public.gouv.fr/particuliers/vosdroits/F2617), vérifiée le 15/04/2026 ; lu le 25/12/2026).
 - L'employeur de moins de 20 salariés déduit de ses cotisations patronales 1,50 € par heure supplémentaire, hors heures complémentaires du temps partiel et dans la limite des aides de minimis. La déduction n'existe que si les heures sont déclarées comme telles et se cherche sur le bulletin corrigé ([fiche Mes aides publiques, Infogreffe](https://mesaidespubliques.infogreffe.fr/ec/aides/deduction-forfaitaire-cotisations-patronales-au-titre-remunerations-relatives-heures-supplementaires), lu le 25/12/2026). Le montant et le champ à partir de 20 salariés (0,50 €, plafond de 250 salariés que la fiche affiche encore) restent à relire sur urssaf.fr, page injoignable ce jour.
@@ -217,13 +210,15 @@ L’outil contrôle la présence des mentions de R3243-1. L’ordre et les libel
 
 - **Appliquer le taux du mois dernier ou de l'an dernier.** Les taux changent au 1er janvier (et parfois en cours d'année) : l'outil ne relève que 2026 et le dit pour toute autre année.
 - **Prendre l'ancien taux réduit de maladie ou d'allocations familiales pour une erreur, ou l'inverse.** À confirmer sur la page Urssaf.
-- **Oublier de proratiser le plafond.** En cas d'entrée, de sortie ou d'absence non payée en cours de mois, le plafond est proratisé : sans le plafond appliqué, les lignes plafonnées ne sont pas contrôlées.
+- **Oublier de proratiser le plafond.** En cas d'entrée, de sortie ou de journée entière d'absence non payée, c'est le plafond qui est réduit en proportion des jours calendaires, pas la base : les lignes plafonnées portent sur le brut, dans la limite de ce plafond réduit ([R242-2 du Code de la sécurité sociale](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039222466), lu le 29/12/2026). Une absence de quelques heures ou d'une demi-journée ne le réduit pas ([Urssaf, calcul des cotisations](https://www.urssaf.fr/accueil/employeur/cotisations/comprendre-cotisations/calcul-cotisations-employeur.html), extrait lu le 29/12/2026). Sans le plafond appliqué, les lignes plafonnées ne sont pas contrôlées.
 - **Retirer la CSG non déductible et la CRDS pour le net imposable.** Elles ne le diminuent pas.
 - **Comparer le SMIC au brut total.** Les majorations pour heures supplémentaires, les remboursements de frais et certaines primes n'entrent pas dans la comparaison. Le paiement au taux normal des heures supplémentaires compte, rapporté à toutes les heures payées.
 - **Croire le SMIC mensuel fixe.** Il dépend des heures payées et de la date (revalorisation du 1er juin 2026).
 - **Confondre minimum conventionnel et SMIC.** Le minimum de la convention s'impose aussi.
 - **Deviner le taux d'accident du travail.** Il est propre à l'entreprise (Carsat) : l'outil le demande.
 - **Prendre une fiche sans écart avant de conclure.** La réduction générale, la réduction sur heures supplémentaires, la prévoyance et la mutuelle ne sont pas recalculées.
+- **Appliquer trop tôt le taux d'un effectif plus élevé.** Le passage à 11 salariés (formation : 0,55 % puis 1 %) ou à 50 (aide au logement : 0,10 % du salaire plafonné, puis 0,50 % de tout le salaire) ne compte qu'une fois le seuil atteint ou dépassé pendant cinq années civiles de suite ; redescendre dessous une année remet ce délai à zéro ([L130-1 du Code de la sécurité sociale](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051287151), II ; [L6331-1 A du Code du travail](https://code.travail.gouv.fr/code-du-travail/l6331-1-a), lus le 29/12/2026). Exemple : 8 salariés jusqu'en 2025, 50 en 2026, 2 500 € brut : 2,50 € et 13,75 €, pas 12,50 € et 25 €. Une entreprise créée avec 50 salariés ou plus paie tout de suite le taux plein de l'aide au logement ([Urssaf, aide au logement](https://www.urssaf.fr/accueil/employeur/cotisations/liste-cotisations/fonds-national-aide-logement.html), extrait lu le 29/12/2026).
+- **Croire juste un bulletin dont le net paraît juste.** Les lignes de mutuelle et de prévoyance peuvent manquer. Un bulletin faux se fait corriger par l'éditeur du logiciel ou l'expert-comptable, avec les écarts chiffrés.
 - **Oublier une mention obligatoire.** Date de paiement et net social manquent souvent.
 
 ## Méthodes proposées (jamais imposées)
@@ -233,7 +228,7 @@ L’outil contrôle la présence des mentions de R3243-1. L’ordre et les libel
 2. **Vérifier les planchers et les mentions** : heures payées et SMIC du mois, minimum de la grille de la convention collective, mentions obligatoires présentes sur le bulletin. Détails : [Méthode : vérifier les planchers et les mentions](references/methode-planchers-et-mentions.md).
 
 La première convient à tout bulletin ; la seconde à un premier salarié, une embauche récente ou un contrôle avant remise. La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir en arrière.
-Exemples chiffrés : [Exemples calculés](references/exemples-calcules.md). Questions à poser : [Questions à poser (une seule d'abord)](references/questions-a-poser.md). Vocabulaire : [Glossaire](references/glossaire.md). Points sur lesquels les sources ne concordent pas : [Points sur lesquels les sources ne concordent pas, ou ne sont pas relues](references/divergences-des-sources.md).
+Exemples chiffrés : [Exemples calculés](references/exemples-calcules.md). Questions à poser : [Questions à poser](references/questions-a-poser.md). Vocabulaire : [Glossaire](references/glossaire.md). Points sur lesquels les sources ne concordent pas : [Points sur lesquels les sources ne concordent pas, ou ne sont pas relues](references/divergences-des-sources.md).
 
 ## Contrat de réponse (3 règles fixes)
 
@@ -253,8 +248,8 @@ L'exécution exacte est servie par le connecteur, avec le service de calcul de l
 | `convention_collective` (nom servi : `originskill_convention_collective`) | Identifier la convention collective d'une entreprise | Il faut la convention pour trouver la grille de salaires |
 
 Entrées de `controle_fiche_de_paie` : `periode` (AAAA-MM), `salaire_base`, `heures_supplementaires`, `primes` (total ou liste avec `entre_dans_le_smic`), `avantages_en_nature`, `brut_indique`, `lignes` (80 au plus ; chacune : `code` ou `libelle`, `base`, `taux_salarial_pct`, `montant_salarial`, `taux_patronal_pct`, `montant_patronal`),
-`statut`, `effectif`, `alsace_moselle`, `taux_at_mp_pct`, `versement_mobilite_taux_pct`, `mutuelle_part_salariale`, `mutuelle_part_patronale`, `prevoyance_part_salariale`, `prevoyance_part_patronale`, `remboursement_transport`, `indemnites_non_soumises`, `autres_retenues`, `acomptes`, `taux_pas_pct`,
-les totaux indiqués sur la fiche (`net_imposable_indique`, `net_avant_impot_indique`, `pas_indique`, `net_a_payer_indique`, `total_cotisations_salariales_indique`), `duree_hebdo_heures`, `heures_payees_mois`, `contrat_special`, `minimum_conventionnel_mensuel_brut`, `mentions_presentes`, `conges_pris_dans_la_periode`,
+`statut`, `effectif`, `effectif_minimum_cinq_ans` (plus petit effectif des cinq années civiles précédentes), `alsace_moselle`, `taux_at_mp_pct`, `versement_mobilite_taux_pct`, `mutuelle_part_salariale`, `mutuelle_part_patronale`, `prevoyance_part_salariale`, `prevoyance_part_patronale`, `remboursement_transport`, `indemnites_non_soumises`, `autres_retenues`, `acomptes`, `taux_pas_pct`,
+les totaux indiqués sur la fiche (`net_imposable_indique`, `net_avant_impot_indique`, `pas_indique`, `net_a_payer_indique`, `total_cotisations_salariales_indique`), `duree_hebdo_heures`, `heures_payees_mois`, `majorations_comprises`, `contrat_special`, `minimum_conventionnel_mensuel_brut`, `mentions_presentes`, `conges_pris_dans_la_periode`,
 `allegement_applique`, `salarie_au_forfait`, `base_salaire_hors_duree_travail`, `activite_partielle`, `mois_incomplet`, `plafond_mensuel_applique`, `mentions_interdites_constatees`, `date_reference`. Appel séparé pour une voiture : `voiture_de_fonction`. Les montants s'écrivent comme la personne les donne (« 2 500 € », « 172,50 »). L'assistant range chaque ligne imprimée sous le code de la liste
 (`VIEILLESSE_PLAFONNEE`, `RETRAITE_T1`, `CSG_DEDUCTIBLE`, `AT_MP`...) ; à défaut, le libellé est reconnu quand il est clair, sinon la ligne est dite non reconnue. Une entrée non comprise est dite dans `manquant`, jamais ignorée en silence.
 
@@ -302,7 +297,7 @@ les indemnités de rupture et de congés ; la DSN. Ces points ne sont pas couver
 - [Glossaire](references/glossaire.md)
 - [Méthode : vérifier les planchers et les mentions](references/methode-planchers-et-mentions.md)
 - [Méthode : refaire la fiche ligne par ligne](references/methode-refaire-la-fiche.md)
-- [Questions à poser (une seule d'abord)](references/questions-a-poser.md)
+- [Questions à poser](references/questions-a-poser.md)
 - [Récupérer un salaire versé en trop](references/recuperer-un-trop-verse.md)
 
 ## Aller plus loin avec OriginSkill
@@ -313,13 +308,13 @@ Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous
 
 Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de calcul et les données officielles en accès libre, dans un quota mensuel. Les lectures supplémentaires (texte officiel d'un article de loi ou d'une convention collective, comptes et dirigeants déposés au registre, disponibilité d'un nom de société) sont réservées aux offres payantes, selon disponibilité des sources. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
-- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
 - **Calculer les délais d'une procédure de ressources humaines** (outil `originskill_delais_rh_calculer`) : Calcule les dates d'une procédure côté employeur : rupture de période d'essai, rupture conventionnelle, entretien, lettre, préavis, CDD.
 - **Contrôler une fiche de paie ligne par ligne** (outil `originskill_controle_fiche_de_paie`) : À partir des lignes de la fiche de paie, refait le brut, les cotisations et le net, compare au SMIC et au minimum de la convention collective, et nomme chaque écart et chaque mention obligatoire manquante.
+- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Salaire de base, durée de travail et classification du salarié servent de référence au bulletin du mois suivant.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

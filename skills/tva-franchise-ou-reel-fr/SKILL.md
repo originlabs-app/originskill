@@ -4,7 +4,7 @@ description: "Dois-je facturer la TVA, et à partir de quand ?. Méthode profess
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 29/11/2026 et le 27/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 29/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Le compte gratuit dit combien vous pouvez encore facturer sans TVA et, si un plafond est franchi, à partir de quelle date l'ajouter.
 
 # Avant de lire ce qui suit
 
@@ -24,22 +24,17 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 # Le carnet
 
 ## Le fait qui décide
-- Services facturés mais impayés : seul l'encaissé de l'année, acomptes compris, compte pour les plafonds.
-- Facture de services de l'an dernier payée cette année : elle compte cette année.
+- Services : seul l'encaissé de l'année, acomptes compris, compte pour les plafonds, sauf option pour les débits. Une facture de l'an dernier payée cette année compte cette année.
+- Service vendu à un client professionnel étranger : en principe taxé dans son pays, il ne compte pas dans les plafonds.
+- Ventes et services ensemble : le total se compare aux plafonds des ventes, et les services seuls à ceux des services. Un seul plafond dépassé met fin à la franchise.
 - Chiffre de l'an dernier au-dessus du plafond majoré : TVA due depuis le jour du franchissement, l'an dernier.
 - Chiffre de l'an dernier entre plafond de base et plafond majoré : TVA due depuis le 1er janvier de cette année.
-- Activité commencée en cours d'année : les deux plafonds se réduisent au prorata des jours d'activité.
-- Activité saisonnière ou intermittente : les plafonds restent entiers.
-- Services commencés le 12 juin : au-dessus de 22 942 €, TVA due dès l'opération qui franchit ce plafond.
-- Services commencés le 12 juin : entre 20 856 € et 22 942 €, TVA due au 1er janvier suivant.
+- Activité commencée en cours d'année : les deux plafonds se réduisent au prorata des jours d'activité, sauf activité saisonnière ou intermittente.
+- Services non saisonniers commencés le 12 juin : au-dessus de 22 942 €, TVA due dès l'opération qui franchit ce plafond ; entre 20 856 € et 22 942 €, TVA due au 1er janvier suivant.
 - Option pour la TVA en cours : la TVA se facture même sous les plafonds.
 - Aucune option et une année sous le plafond de base : la franchise revient de plein droit au 1er janvier suivant.
-- Artisan du bâtiment fournissant les matériaux principaux : plafonds de 85 000 € au total et 37 500 € pour les services.
-- Artisan du bâtiment sans fourniture de matériaux : tout relève du plafond des services, 37 500 €.
+- Artisan du bâtiment : les plafonds sont de 85 000 € au total et 37 500 € pour les services s'il fournit les matériaux principaux ; sans matériaux, tout relève des 37 500 €.
 - Vente de biens : c'est le livré qui compte, plus l'acompte encaissé avant la livraison.
-- Service payé par chèque : encaissé le jour où il est remis, ou reçu par la poste, même déposé plus tard.
-- Service payé par virement : encaissé le jour où la somme est inscrite au compte.
-- Recette de services à décaler : le chèque doit être remis, ou le virement arriver, en janvier.
 - Recette décalée, mais chiffre de cette année encore au-dessus du plafond de base : TVA dès le 1er janvier ; sinon, au jour où le plafond majoré est franchi.
 - Clients professionnels : l'option est souvent favorable s'ils déduisent la TVA ; un client en franchise ne la récupère pas.
 - Clients particuliers, à prix TTC inchangé : la TVA à 20 % se prend sur la marge, 1 200 € ne laissent que 1 000 €.
@@ -50,46 +45,39 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Services, depuis le 01/01/2025 : plafond de base 37 500 € (avant 36 800 €), majoré 41 250 € (avant 39 100 €).
 - Ventes de biens, logement et consommation sur place, depuis le 01/01/2025 : plafond de base 85 000 € (avant 91 900 €), majoré 93 500 € (avant 101 000 €).
 - Plafond majoré franchi depuis le 01/01/2025 : la TVA part du jour du dépassement, et non plus du premier jour du mois.
-- Plafond unique de 25 000 € : il est supprimé par la loi du 03/11/2025.
-- Factures en franchise dès le 01/01/2027 : la mention devient « TVA non applicable, article L. 233-3 du Code des impositions sur les biens et services (CIBS) ».
-- Ancienne mention « art. 293 B du CGI » : elle reste admise jusqu'au 30/06/2028.
+- Plafond unique de 25 000 € : supprimé (loi du 03/11/2025).
+- Factures en franchise dès le 01/01/2027 : la mention devient « TVA non applicable, article L. 233-3 du Code des impositions sur les biens et services (CIBS) ». L'ancienne, « art. 293 B du CGI », reste admise jusqu'au 30/06/2028.
 - Franchise en 2027 : les plafonds ne changent pas.
 - Régime simplifié de TVA (CA12) : en 2026, 15 000 € de TVA exigible en 2025 restent admis, au-delà le réel normal s’impose. Passage automatique au réel normal le 01/01/2027 en exercice civil. En exercice décalé, le simplifié dure jusqu'à la clôture de l'exercice comprenant le 31/12/2026.
-- Hors franchise en 2027 : CA3 trimestrielle jusqu'à 1 000 000 € de chiffre d'affaires l'année précédente et 1 100 000 € l'année en cours, mensuelle au-delà.
+- Hors franchise en 2027 : CA3 trimestrielle si le chiffre d'affaires, achats autoliquidés et importations compris, ne dépasse ni 1 000 000 € l'année précédente ni 1 100 000 € l'année en cours ; mensuelle au-delà, ou sur option. Une CA3 déjà mensuelle en 2026 le reste tant que le trimestre n'a pas été demandé (à vérifier auprès du service des impôts).
 - Ventes ou prestations à des particuliers ou à des clients étrangers : dès le 01/09/2027, données envoyées à l'administration par plateforme agréée, même en franchise.
 - Achats imposables en France à des fournisseurs étrangers, hors importations : même transmission dès le 01/09/2027, même en franchise.
 - Ventes et achats à transmettre en 2027 : tous les deux mois en franchise, chaque mois en CA3 trimestrielle.
 
 ## Les pièges
 - 40 000 € de ventes et 40 000 € de services sur une année entière : la franchise cesse au 1er janvier suivant, car les services dépassent 37 500 €, mais pas 41 250 €.
-- TVA facturée en franchise, sans option écrite : elle est due à l'État.
-- TVA facturée en franchise, sans option écrite : ni le client ni le vendeur ne peuvent rien déduire.
+- TVA facturée en franchise, sans option écrite : elle est due à l'État, et ni le client ni le vendeur ne peuvent rien déduire.
 - TVA facturée à tort : la régulariser suppose d'abord une facture rectificative au client.
-- Logiciel ou publicité en ligne achetés à un prestataire étranger : même en franchise, TVA française à déclarer et à payer dès le premier euro.
+- Logiciel ou publicité en ligne achetés à un prestataire étranger : même en franchise, TVA française à déclarer sur une CA3 et à payer dès le premier euro, sans la déduire.
 - Paiement tardif qui fait franchir le plafond majoré : la prestation exécutée avant ce jour reste sans TVA.
 - TVA commencée au 1er janvier : une prestation exécutée avant reste sans TVA, même payée après.
 - Franchise perdue en cours d'année : elle ne revient pas en janvier, car le plafond de base est dépassé aussi.
-- Micro-entrepreneur qui sort de la franchise : il reste en micro-entreprise, jusqu'à 203 100 € (ventes) ou 83 600 € (services) en 2026.
+- Micro-entrepreneur qui sort de la franchise : il reste en micro-entreprise en 2026 jusqu'à 203 100 € de ventes ou 83 600 € de services (activité mixte : 203 100 € au total, dont 83 600 € de services au plus ; meublé de tourisme non classé : 15 000 €), et n'en sort qu'après deux années civiles de suite au-dessus.
 - Formation avec attestation, soins ou location nue exonérés : ils restent sans TVA même après l'option.
+- Marchandises achetées dans l'Union, plus de 10 000 € HT l'année précédente : même en franchise, TVA française due dès le premier achat, sans déduction.
+- Seuil de 10 000 € HT franchi en cours d'année : TVA sur tout l'achat qui le franchit et sur les suivants, pas sur les précédents.
+- Véhicule neuf, alcool, tabac ou huile minérale achetés dans l'Union : règles à part, hors de ce seuil.
 
 ## Ce qu'on oublie de lui dire
 - Franchise perdue en cours d'année : factures rectificatives aux clients assujettis depuis le dépassement, acomptes compris.
 - Plafond majoré franchi en cours d'année : informer le service des impôts des entreprises dès l'opération en cause, par simple lettre ou par l'espace professionnel.
 - Première facture avec TVA : le numéro de TVA intracommunautaire s'obtient avant.
-- Stock détenu au passage à la TVA : sa TVA d'achat se déduit dès la première déclaration, selon le coefficient de déduction.
-- TVA du stock à déduire : il faut un inventaire au jour du passage, gardé avec les factures d'achat.
-- Stock acheté à 20 % : seule la TVA inscrite sur la facture se déduit, un sixième du prix TTC.
-- Crédit sur stock supérieur à la TVA collectée : le solde est un crédit, pas une somme à payer.
-- Matériel immobilisé en cours d'usage : la sortie de franchise ouvre aussi un crédit de TVA.
+- Stock détenu au passage à la TVA : la TVA inscrite sur ses factures d'achat se déduit dès la première déclaration, selon le coefficient de déduction. Il faut un inventaire au jour du passage, gardé avec ces factures.
+- Matériel acheté avant la sortie de franchise : un cinquième de sa TVA se récupère par année restant à courir sur cinq, année d'achat comprise. La part de l'année de sortie vient de la régularisation annuelle.
 - Activité mixte ou travaux immobiliers en franchise : les factures et le livre des recettes séparent biens et services.
-- Contrôle d'une activité mixte ou de travaux : le livre des recettes, daté et justifié, prouve la part des services.
 - TVA oubliée : l'administration remonte jusqu'à la fin de la troisième année suivant l'exigibilité.
-- Activité occulte : l'administration remonte sur dix ans.
 - Devis sans « hors taxes, TVA en plus » : le prix se discute avec le client avant facturation.
-- Tarifs affichés aux particuliers : TTC dès le premier jour de TVA.
-- Prix mal affichés aux particuliers : amende jusqu'à 3 000 €, 15 000 € pour une société.
-- Option pour la TVA : effet au premier jour du mois de la demande.
-- Option exercée : elle engage deux années civiles, celle de la demande comprise.
+- Option pour la TVA : elle prend effet au premier jour du mois de la demande et engage deux années civiles, celle de la demande comprise.
 - Option à arrêter : dénonciation écrite au plus tard à la fin de la période, sinon deux ans de plus.
 - Remboursement de TVA pendant l'option : la reconduction de deux ans est obligatoire.
 - Création : l'option déposée dans les quinze jours avec la déclaration de début d'activité vaut dès l'origine.
@@ -144,6 +132,8 @@ Pour les échéances, préférer `calendrier-obligations-fr`. Pour fixer un prix
 
 ## Ordre des calculs et interdits
 
+**Pour la seule date de fin du simplifié**, la clôture suffit. En exercice civil, le changement intervient le 1er janvier 2027. Pour une entreprise au simplifié le 31 décembre 2026 qui clôture le 30 juin 2027, il intervient le 1er juillet 2027 ([loi de finances pour 2025, article 38, VI](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000051173121/2025-02-16)). Les chiffres d'affaires servent ensuite à déterminer la franchise ou la fréquence des déclarations.
+
 1. **Rien de mémoire.** Un plafond, un taux, une date, un régime ou un calendrier que cette fiche ne donne pas ne s'avance pas de mémoire : il se lit à la source officielle (page officielle, article, BOFiP) ou se demande au service des impôts des entreprises. Sur 2027 (régime, périodicité, mention de facture), seules valent la section « Après la franchise » et l'état incertain ci-dessous, avec leurs sources.
 2. **Ordre.** D'abord ranger l'activité : plafonds ordinaires, ou plafonds propres (auteurs d'œuvres de l'esprit,
    artistes-interprètes, avocats). Puis le chiffre d'affaires de l'année précédente (ramené à douze mois si l'activité a
@@ -193,7 +183,13 @@ dès le 01/01/2027.
 
 - **services** : ce qui est **encaissé** dans l'année, acomptes compris (sauf option pour les débits). Une facture non payée
   ne compte pas encore ; une facture de l'an dernier payée cette année compte cette année ;
-- **ventes de biens** : ce qui est **livré**, et l'acompte encaissé avant la livraison.
+- **ventes de biens** : ce qui est **livré**, et l'acompte encaissé avant la livraison ;
+- **opérations taxées à l'étranger** : elles ne comptent pas, seules entrent dans le calcul celles dont le lieu d'imposition est en France
+  (même page, § 180, relue le 29/12/2026). Un service vendu à un client professionnel étranger est en principe taxé dans son pays : 30 000 € de conseil à des
+  sociétés françaises et 20 000 € à une société allemande font 30 000 € à comparer à 37 500 €. Des services suivent d'autres règles (immeuble, restauration, événement) : vérifier leur lieu.
+
+**Ventes et services ensemble.** Le total se compare aux plafonds des ventes (85 000 €, puis 93 500 €) et les services seuls à ceux des services
+(37 500 €, puis 41 250 €) : la franchise tient seulement si les deux sont respectés.
 
 Exemple : 30 000 € de services encaissés en 2025 ; en 2026, 43 400 € facturés mais 41 050 € encaissés au 22/12. C'est 41 050 € qui
 se compare à 41 250 € : la franchise tient en 2026, il reste 200 € à encaisser avant le plafond majoré, et la TVA
@@ -300,6 +296,9 @@ clients ne sont pas chiffrés ; les factures rectificatives sont traitées dans 
 **Franchise en base et micro-entreprise : deux choses.** Le plafond de TVA est distinct du plafond de la
 micro-entreprise (impôt sur le revenu et cotisations) : dépasser la franchise ne fait pas sortir du statut de
 micro-entrepreneur, dont les plafonds propres sont plus hauts (203 100 € et 83 600 € en 2026, [Service-Public, F23267](https://entreprendre.service-public.gouv.fr/vosdroits/F23267)).
+En activité mixte, le total ne dépasse pas 203 100 €, dont 83 600 € au plus de services : les deux plafonds ne s'additionnent pas ([Service-Public, A18813](https://entreprendre.service-public.gouv.fr/actualites/A18813), lu le 29/12/2026).
+Ces plafonds sont ceux du cas général : la location de meublés de tourisme non classés a le sien, 15 000 €.
+Le régime micro ne s'arrête qu'après **deux années civiles de suite** au-dessus de ce plafond, au 1er janvier suivant : une seule année de dépassement ne fait pas sortir (même page, relue le 28/12/2026). La TVA, elle, peut être due dès le jour du dépassement du plafond majoré.
 
 **Ce que la franchise change concrètement.** Les factures portent la mention « TVA non applicable, art. 293 B du
 CGI » (version de l'article 293 B en vigueur depuis le 01/03/2025, relevée sur Légifrance le 20/07/2026). L'entreprise ne dépose pas de
@@ -321,7 +320,10 @@ inférieure à 4 000 €, règle valable jusqu'au 31/12/2026). L'outil applique 
 impots.gouv.fr du 22/09/2026, modifiée le 23/09/2026, lue le 19/11/2026) : toute entreprise hors franchise est alors au
 réel normal, avec une CA3 **trimestrielle** quand son chiffre d'affaires majoré des acquisitions taxables n'excède ni
 1 000 000 € l'année civile précédente ni 1 100 000 € l'année en cours ([CGI art. 287, 3, version du 01/01/2027](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051190827),
-lu le 29/11/2026), et une CA3 mensuelle au-delà ; option possible pour la mensuelle. La règle des 4 000 € de TVA annuelle ne
+lu le 29/11/2026), et une CA3 mensuelle au-delà ; option possible pour la mensuelle. Les acquisitions taxables sont les achats dont l'entreprise déclare elle-même la TVA
+(biens achetés dans l'Union, importations, services étrangers) : près du plafond, l'outil les demande. **Entreprise déjà au réel normal en CA3
+mensuelle en 2026** : elle garde ce rythme en 2027 tant qu'elle n'a pas demandé le trimestre au service des impôts (actualité d'impots.gouv.fr du 22/09/2026,
+à relire, le site étant en maintenance le 29/12/2026 : à vérifier auprès du service des impôts) ; donner `periodicite_tva` à l'outil. La règle des 4 000 € de TVA annuelle ne
 vaut plus à partir de 2027. La bascule est faite d'office par l'administration, sans démarche : elle choisit la
 périodicité sur la dernière déclaration annuelle déposée, trimestrielle s'il n'y en a pas. En exercice civil : dernière
 CA12 pour 2026 au plus tard le 04/05/2027, première CA3 pour janvier ou pour le 1er trimestre 2027
@@ -385,7 +387,8 @@ se redonne. Le mini-réel (option du simplifié pour la TVA au réel normal) n'a
 - Une entreprise en franchise qui mentionne la TVA sur une facture en devient redevable du seul fait de cette facturation (CGI, art. 283, 3) ; son client ne peut pas la déduire, et cette mention ne vaut pas option : sans option écrite expresse, l'entreprise ne déduit rien non plus sur ses achats ([BOFiP BOI-TVA-DECLA-40-10-20, § 53, 60 et 240](https://bofip.impots.gouv.fr/bofip/1079-PGP.html/identifiant=BOI-TVA-DECLA-40-10-20-20260701), version du 01/07/2026, lu le 25/12/2026). La régularisation d'une TVA facturée à tort suppose l'émission préalable d'une facture rectificative adressée au client, pour éliminer le risque de perte de recettes fiscales ([BOFiP BOI-TVA-DECLA-30-20-20-30, § 370 à 390](https://bofip.impots.gouv.fr/bofip/1531-PGP.html/identifiant=BOI-TVA-DECLA-30-20-20-30-20250108), version du 08/01/2025, lu le 25/12/2026).
 - Pour les plafonds, un service payé par chèque est encaissé le jour où le chèque est remis (reçu, s'il arrive par la poste), même déposé en banque plus tard, et un virement le jour où la somme est inscrite au compte ([BOFiP BOI-TVA-BASE-20-20, § 40 et 50](https://bofip.impots.gouv.fr/bofip/283-PGP.html), version du 07/11/2018, lu le 25/12/2026) : pour décaler une recette sur l'année suivante, c'est la remise du chèque ou l'arrivée du virement qui doit tomber en janvier. La somme reportée entre alors dans le chiffre d'affaires de l'année suivante : si, après report, le chiffre d'affaires de l'année quittée dépasse encore le plafond de base, la TVA commence dès le 1er janvier ; sinon, la franchise continue et la TVA ne commence en cours d'année qu'à la date où le plafond majoré est franchi ([BOI-TVA-DECLA-40-10-10, § 130](https://bofip.impots.gouv.fr/bofip/849-PGP.html), version du 01/07/2026, lu le 25/12/2026).
 - En franchise, les assujettis qui ont une activité mixte ou réalisent des travaux immobiliers font apparaître distinctement, sur leur livre-journal des recettes et sur leurs factures, la part des livraisons de biens et celle des services ([BOFiP BOI-TVA-DECLA-40-10-20, § 290 et 300](https://bofip.impots.gouv.fr/bofip/1079-PGP.html), version du 01/07/2026, lu le 25/12/2026). Ce livre, tenu chronologiquement et appuyé des justificatifs, se présente à la demande du service des impôts : c'est cette ventilation écrite qui justifie que la part des services est restée sous son plafond.
-- À la sortie de la franchise, la TVA des biens non immobilisés détenus en stock à la date où l'entreprise devient redevable est déductible à proportion de leur coefficient de déduction, dès la déclaration du premier mois d'imposition, à condition d'établir un inventaire des produits en stock à cette date ([BOFiP BOI-TVA-DED-60-40, § 40 et 50](https://bofip.impots.gouv.fr/bofip/1417-PGP.html), version du 12/09/2012, lu le 25/12/2026). Seule la TVA mentionnée sur une facture d'achat se déduit, soit un sixième du prix TTC à 20 % : l'inventaire se conserve avec ces factures ([BOI-TVA-DED-40-10-10, § 30 à 55](https://bofip.impots.gouv.fr/doctrine/BOI-TVA-DED-40-10-10), version du 08/01/2025, lu le 25/12/2026). Si ce crédit dépasse la TVA collectée de la première période, le solde est un crédit de TVA et non une somme à payer.
+- À la sortie de la franchise, la TVA des biens non immobilisés détenus en stock à la date où l'entreprise devient redevable est déductible à proportion de leur coefficient de déduction, dès la déclaration du premier mois d'imposition, à condition d'établir un inventaire des produits en stock à cette date ([BOFiP BOI-TVA-DED-60-40, § 40 et 50](https://bofip.impots.gouv.fr/bofip/1417-PGP.html), version du 12/09/2012, lu le 25/12/2026). Seule la TVA mentionnée sur une facture d'achat se déduit, soit un sixième du prix TTC à 20 % : l'inventaire se conserve avec ces factures ([BOI-TVA-DED-40-10-10, § 30 à 55](https://bofip.impots.gouv.fr/doctrine/BOI-TVA-DED-40-10-10), version du 08/01/2025, lu le 25/12/2026). Pour un matériel immobilisé acheté avant la sortie et encore utilisé, le crédit ne porte que sur les années restant à courir sur cinq, année d'achat comprise, car la période d'utilisation sans droit à déduction est perdue ([même page, § 70 et 80](https://bofip.impots.gouv.fr/bofip/1417-PGP.html/identifiant=BOI-TVA-DED-60-40-20120912) et [BOI-TVA-DED-60-20-10](https://bofip.impots.gouv.fr/bofip/1654-PGP.html/identifiant=BOI-TVA-DED-60-20-10-20180103), lu le 29/12/2026) : un matériel acheté en 2024 avec 1 000 € de TVA, pour une sortie au 01/01/2027, garde deux années sur cinq, 2027 et 2028, qui ne se récupèrent pas ensemble. Le crédit de départ anticipe seulement les années qui suivent celle de la sortie : 200 € pour 2028. La part de 2027, 200 €, vient de la régularisation annuelle, faite avant le 25 avril 2028 ([BOI-TVA-DED-60-20-40](https://bofip.impots.gouv.fr/bofip/7649-PGP.html/identifiant=BOI-TVA-DED-60-20-40-20120912), lu le 29/12/2026). Au-delà de cinq ans, rien. Si ce crédit dépasse la TVA collectée de la première période, le solde est un crédit de TVA et non une somme à payer.
+- **Marchandises achetées à un professionnel d'un autre pays de l'Union** : une entreprise en franchise ne paie pas la TVA française sur ces achats tant que leur total ne dépasse **10 000 €** hors taxes ni l'année civile précédente ni l'année en cours. Seuil dépassé l'année précédente : TVA française dès le premier achat de l'année. Seuil franchi en cours d'année : TVA sur la totalité de l'achat qui le franchit et sur les suivants, pas sur les précédents. Elle la déclare et la paie sans la déduire, tout en gardant la franchise sur ses ventes. Véhicules neufs, alcools, tabacs et huiles minérales ne comptent pas dans ce seuil et suivent leurs propres règles ; une entreprise peut aussi opter pour la taxation de tous ses achats ([BOFiP BOI-TVA-CHAMP-10-10-40-20, § 380 à 410](https://bofip.impots.gouv.fr/bofip/537-PGP.html/identifiant=BOI-TVA-CHAMP-10-10-40-20-20220119), version du 19/01/2022). Elle utilise son numéro de TVA intracommunautaire ou le demande au service des impôts des entreprises ([BOFiP BOI-TVA-DECLA-40-10-20, § 30 et 35](https://bofip.impots.gouv.fr/bofip/1079-PGP.html/identifiant=BOI-TVA-DECLA-40-10-20-20260701), version du 01/07/2026 ; [Service-Public F23570](https://entreprendre.service-public.gouv.fr/vosdroits/F23570), lus le 29/12/2026). Exemple : 15 000 € de marchandises achetées en Espagne en une seule fois coûtent 3 000 € de TVA à 20 %. Détail : fiche `tva-autoliquidation-encaissements-fr`.
 
 ## Pièges fréquents
 
@@ -455,7 +458,7 @@ L'exécution exacte est servie par le connecteur.
 Entrées : `ca_n_moins_1` et `ca_en_cours` (objets `ventes` et `services`, en euros hors taxes, les deux clés à donner, 0 s'il n'y en a pas : une clé absente
 n'est jamais lue comme 0, le chiffre est refusé et la question est posée ; services : sommes encaissées), `services_encaisses` (true : encaissées ; false : facturées, l'outil demande alors les encaissements), ou `operations_en_cours` (liste de `date` (encaissement d'un service, livraison d'une vente), `montant_ht`, `nature`, `taux_tva` facultatif, `date_execution` : fin de la prestation, à donner sur chaque paiement, acompte compris) ; `date_debut_activite`,
 `activite_saisonniere`, `date_depassement`, `date_reference` (défaut : aujourd'hui) ; `regime_tva`, `option_tva_depuis` (date passée : option en cours, la TVA se facture ; date à venir : option envisagée, effet et engagement comptés depuis cette date), `option_tva_denoncee` (option de plus de deux ans : true si elle est terminée, false si elle court ; régime réel déclaré sans date d'option : true si aucune option ne court),
-`tva_exigible_n_moins_1`, `acquisitions_taxables_n_moins_1`, `ca_annuel_previsionnel` (un objet `{"ventes": nombre, "services": nombre}`, les deux clés, 0 s'il n'y en a pas : un nombre seul est refusé),
+`tva_exigible_n_moins_1`, `acquisitions_taxables_n_moins_1` (achats dont l'entreprise déclare elle-même la TVA, importations comprises), `acquisitions_taxables_en_cours` (les mêmes, depuis le 1er janvier), `periodicite_tva` (rythme des déclarations de l'année précédente : `mensuelle`, `trimestrielle` ou `annuelle`), `ca_annuel_previsionnel` (un objet `{"ventes": nombre, "services": nombre}`, les deux clés, 0 s'il n'y en a pas : un nombre seul est refusé),
 `ca_fin_d_annee_prevu` (même forme : le total prévu de l'année en cours au 31 décembre, ramené à douze mois l'année de création), `factures_sans_tva` (liste de `montant_ht`, `taux_tva` et `date_execution` : la TVA à rattraper, seulement sans `operations_en_cours`) ; pour l'option,
 `investissements_ht`, `achats_ht_annuels`, `taux_tva`, `clientele`. `cas_particulier` (liste parmi `exclusion_293b`, `avocat`, `auteur_artiste`,
 `outre_mer`, `exercice_non_civil`) : à poser dès que l'activité est dans l'un de ces cas, que l'outil ne calcule pas ; il rend alors le calcul de droit
@@ -525,12 +528,12 @@ Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous
 
 Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de calcul et les données officielles en accès libre, dans un quota mensuel. Les lectures supplémentaires (texte officiel d'un article de loi ou d'une convention collective, comptes et dirigeants déposés au registre, disponibilité d'un nom de société) sont réservées aux offres payantes, selon disponibilité des sources. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
-- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
 - **Savoir si vous êtes en franchise de TVA, au réel simplifié ou au réel normal** (outil `originskill_tva_franchise_regime`) : À partir du chiffre d'affaires de l'année précédente et de l'année en cours, dit dans quel régime de TVA vous êtes, la date de bascule et ses conséquences.
+- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Date de début, activité et chiffre d'affaires de l'an dernier sont connus : pour savoir où vous en êtes, donnez celui de l'année en cours.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

@@ -1,10 +1,10 @@
 # Questions à poser
 
-Une question n'est posée que si la réponse change le résultat, jamais en tête de réponse, une seule d'abord (la question décisive de l'outil).
+La date de naissance exacte peut changer l'âge et la durée d'assurance applicables. La question de l'outil signale la donnée qui manque au calcul.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |
-| Date de naissance (la première à poser quand rien n'est précisé) | Quelle est votre date de naissance (jour, mois et année) ? | L'âge légal et la durée d'assurance, qui changent selon le mois pour 1961 et 1965. |
+| Date de naissance | Quelle est votre date de naissance (jour, mois et année) ? | L'âge légal et la durée d'assurance, qui changent selon le mois pour 1961 et 1965. |
 | Statut | Êtes-vous président de SAS ou SASU, gérant de SARL ou d'EURL (majoritaire ou non), ou entrepreneur individuel ? | La base des trimestres : rémunération ou cotisations de base. |
 | Rémunération ou cotisations | Quelle rémunération brute (ou quelles cotisations d'assurance vieillesse de base) pour l'année ? | Les trimestres validés. |
 | Trimestres déjà validés | Combien de trimestres figurent sur votre relevé de carrière, tous régimes ? | Les trimestres manquants et la décote. |

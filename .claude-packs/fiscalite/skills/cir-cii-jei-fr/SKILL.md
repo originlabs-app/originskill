@@ -4,7 +4,7 @@ description: "Crédit d'impôt recherche, crédit d'impôt innovation et statut 
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 29/11/2026 et le 27/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 28/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Avant de lire ce qui suit
 
@@ -78,7 +78,8 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Même crédit oublié, exercice clos au 31/12/2023 : par prudence, envoi au plus tard le 31/12/2026.
 - Réclamation pour un crédit oublié : la date d'envoi fait foi, pas celle d'arrivée.
 - Exonération sociale JEI oubliée : remboursement à demander à l'Urssaf dans les 3 ans de chaque paiement ; chaque mois d'attente peut en faire perdre un.
-- CIR ou CII à l'IS : déclaration 2069-A-SD au plus tard le 15 du 4e mois après la clôture.
+- CIR ou CII à l'IS : déclaration 2069-A-SD à déposer avec le relevé de solde, au plus tard le 15 du 4e mois après la clôture.
+- Clôture au 31/12/2026 : cette date est le 18/05/2027, pas le 15 avril.
 - Surplus de CIR à l'IS : la 2069-A-SD seule ne suffit pas, la créance doit figurer sur le relevé de solde 2572-SD.
 - Surplus de CIR d'une société : remboursement à demander par formulaire 2573-SD.
 - Société qui demande ce remboursement : 2573-SD à adresser au service des impôts des entreprises.
@@ -176,7 +177,7 @@ Calcul pas à pas (CIR) : (1) personnel affecté au prorata du temps ; (2) dotat
 ### Déclaration et calendrier
 
 - **Formulaire** : déclaration spéciale 2069-A-SD, télédéclarée avec la liasse, avec la liste des sous-traitants sur le 2069-A-2-SD et, au-delà de 10 M EUR de dépenses, l'état 2069-A-1-SD (amende s'il manque ou s'il est inexact, article 1729 B du CGI) ; le montant se reporte sur le relevé de solde 2572-SD (IS) ou la déclaration de revenus (IR) et sur le formulaire 2069-RCI-SD (BOI-BIC-RICI-10-10-60 §1 à 25).
-- **Date** : IS, au plus tard le 15 du 4e mois suivant la clôture (15 mai pour un exercice clos au 31/12) ; IR, avec la déclaration de résultats (Service-Public F23533, vérifié le 21/02/2025).
+- **Date** : IS, au plus tard le 15 du 4e mois suivant la clôture (15 mai pour un exercice clos au 31/12, et non 15 avril : l'exception est fixée par l'article 1668 du CGI), déposée avec le relevé de solde ([annexe III, article 49 septies M](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046055244), lu le 28/12/2026) ; clôture au 31/12/2026 : 18/05/2027, car le 15 est un samedi et le lundi 17 est férié ; IR, avec la déclaration de résultats (Service-Public F23533, vérifié le 21/02/2025).
 - **Imputation** : sur l'impôt dû de l'année N, soldé en N+1 ; le surplus se reporte sur les 3 années suivantes, puis est remboursé (Service-Public F23533).
 - **Remboursement immédiat** : la PME européenne, la JEI (y compris créée depuis 2024) et l'entreprise nouvelle (année de création et 4 suivantes) obtiennent le surplus dès N+1, après liquidation de l'IS, s'il figure sur le 2572-SD (BOI-BIC-RICI-10-10-50 §40 et 160). La société à l'IS doit aussi demander ce remboursement avec le formulaire 2573-SD (Service-Public R19866). L'entreprise en conciliation ou en procédure collective peut le demander dès la décision ou le jugement d'ouverture, sans attendre la liquidation de l'impôt (même BOI, §40 et 340 à 360). Entreprise créée depuis moins de 2 ans : joindre des pièces prouvant la réalité de la recherche (BOI-BIC-RICI-10-10-60 §50 à 70).
 - **Délai de reprise** de l'administration : jusqu'à la fin de la 3e année suivant celle du **dépôt** de la déclaration spéciale (LPF L172 G) ; CIR 2026 déposé en 2027 : jusqu'au 31/12/2030. La date d'imputation ou de restitution ne compte pas (BOI-BIC-RICI-10-10-60 §180).
@@ -247,7 +248,7 @@ Avantages :
 | Exonérations locales JEI | pour les entreprises créées jusqu'à fin 2025 | prorogées pour les créées **jusqu'au 31/12/2028** | entreprises créées à compter du 01/01/2026 | loi 2026-103, art. 40 ; CGI art. 1383 D en vigueur depuis le 21/02/2026 |
 | Crédit d'impôt recherche collaborative (hors fiche) | échéance 2025 | échéance portée à 2028 | contrats conclus depuis le 01/01/2026 | loi 2026-103, art. 37 |
 
-La loi de finances pour 2026 (loi 2026-103 du 19/02/2026, publiée au Journal officiel du 20/02/2026) **n'a pas modifié** les taux du CIR et du CII ni le forfait de fonctionnement : son article 42 n'ajoute à l'article 244 quater B qu'un renvoi au nouveau régime des quartiers prioritaires (article 44 octies B), et l'article applicable au 01/01/2027, lu le 27/12/2026, donne toujours 30 %, 20 % et 40 %. Le projet de loi de finances pour 2027 (n° 3210, déposé le 01/10/2026) a été adopté définitivement le 18/12/2026 ([texte adopté n° 413](https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire), lu le 27/12/2026) ; ce texte ne modifie ni l'article 244 quater B, ni les articles du statut JEI (44 sexies-0 A, 1383 D et 1466 D). La loi n'était pas parue au Journal officiel du 27/12/2026 : vérifier sa parution et relire l'article 244 quater B sur Légifrance avant de conclure pour 2027.
+La loi de finances pour 2026 (loi 2026-103 du 19/02/2026, publiée au Journal officiel du 20/02/2026) **n'a pas modifié** les taux du CIR et du CII ni le forfait de fonctionnement : son article 42 n'ajoute à l'article 244 quater B qu'un renvoi au nouveau régime des quartiers prioritaires (article 44 octies B), et l'article applicable au 01/01/2027, lu le 27/12/2026, donne toujours 30 %, 20 % et 40 %. Le projet de loi de finances pour 2027 (n° 3210, déposé le 01/10/2026) a été adopté définitivement le 18/12/2026 ([texte adopté n° 413](https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire), lu le 27/12/2026) ; ce texte ne modifie ni l'article 244 quater B, ni les articles du statut JEI (44 sexies-0 A, 1383 D et 1466 D). La loi a été déférée au Conseil constitutionnel le 21/12/2026 ([affaire n° 2026-919 DC](https://www.conseil-constitutionnel.fr/actualites), en instance, lue le 28/12/2026) : non promulguée, elle n'est pas en vigueur. Vérifier sa parution et relire l'article 244 quater B sur Légifrance avant de conclure pour 2027.
 
 ## Où chercher (et quoi éviter)
 
@@ -319,7 +320,7 @@ La fiche ne produit aucun fichier. Si la personne veut une trame de dossier just
 
 - Plafond de 4,5 Smic : calculé avec le Smic horaire de 12,31 EUR (01/06/2026) puis 12,51 EUR (01/12/2026, décret n° 2026-1082) ; le refaire si le Smic change.
 - Liste des organismes agréés : non relevée ; la lire sur le site du ministère de la recherche, enseignementsup-recherche.gouv.fr avant de déclarer une sous-traitance.
-- Loi de finances pour 2027 : texte adopté lu le 27/12/2026 pour les articles 244 quater B, 44 sexies-0 A, 1383 D et 1466 D seulement ; elle n'était pas parue au Journal officiel du 27/12/2026.
+- Loi de finances pour 2027 : texte adopté lu le 27/12/2026 pour les articles 244 quater B, 44 sexies-0 A, 1383 D et 1466 D seulement ; elle est devant le Conseil constitutionnel au 28/12/2026, donc pas en vigueur.
 - Crédit d'impôt recherche collaborative (CICo) et réduction d'impôt pour souscription au capital d'une JEI : hors périmètre.
 - **Quand un professionnel devient nécessaire** : proposition de rectification ou avis défavorable du ministère de la recherche reçu (délais de 30 jours, comité consultatif) ; sous-traitance de recherche à plusieurs rangs ; groupe de sociétés ; cession de créance ; montants élevés pour lesquels une qualification scientifique doit être défendue. Avant cela, la fiche suffit à cadrer et à documenter.
 
@@ -343,7 +344,7 @@ Cette fiche n'a pas de calcul à part : la méthode ci-dessus est son contenu.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Une page par projet garde les travaux menés, les dates et les sous-traitants : le dossier se remplit au fil de l'année plutôt que la veille de la déclaration.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

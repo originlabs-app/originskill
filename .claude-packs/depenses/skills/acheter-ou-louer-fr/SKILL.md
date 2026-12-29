@@ -4,7 +4,7 @@ description: "Acheter, financer ou louer un équipement. Méthode professionnell
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 07/10/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 07/10/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Achat, crédit, crédit-bail ou location : le compte gratuit compare vos devis après impôt, en coût total, en coût par mois d'usage et en argent à sortir le premier jour.
 
 # Avant de lire ce qui suit
 
@@ -310,7 +310,7 @@ Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de ca
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Les offres comparées et la raison de votre choix restent sur la page du projet, à rouvrir quand il faudra renouveler ou revendre l'équipement.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

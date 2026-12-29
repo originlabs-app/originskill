@@ -1,6 +1,6 @@
 # Questions à poser
 
-Une question n'est posée que si la réponse change le résultat, jamais en tête de réponse, une seule d'abord.
+La marge de l'affaire borne le coût d'une concession. Le taux de signature sans concession aide à juger si elle vaut la peine.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

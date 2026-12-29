@@ -25,8 +25,8 @@ Cotisations salariales : 521,01 €. Net à payer avant impôt : 1 978,99 €. N
 
 ## 2. Un cadre à 5 000 € brut
 
-Entreprise de 120 salariés, accident du travail 0,9 %, versement mobilité 1,75 %. Tranche 1 : 4 005 € ; tranche 2 : 995 €. Retraite complémentaire tranche 2 : 8,64 % de 995 € = 85,97 € pour le salarié, 12,95 % = 128,85 € pour l'employeur.
-Contribution d'équilibre technique sur 5 000 € : 7 € et 10,50 €. Apec : 1,20 € et 1,80 €. CSG et CRDS sur 4 912,50 €. Cotisations salariales : 1 038,38 €. Net à payer avant impôt : 3 961,62 €. Cotisations patronales : 2 193,40 € (FNAL à 0,50 % et formation à 1 % car plus de 50 et 11 salariés).
+Entreprise de 120 salariés, qui dépasse 50 depuis plus de cinq ans, accident du travail 0,9 %, versement mobilité 1,75 %. Tranche 1 : 4 005 € ; tranche 2 : 995 €. Retraite complémentaire tranche 2 : 8,64 % de 995 € = 85,97 € pour le salarié, 12,95 % = 128,85 € pour l'employeur.
+Contribution d'équilibre technique sur 5 000 € : 7 € et 10,50 €. Apec : 1,20 € et 1,80 €. CSG et CRDS sur 4 912,50 €. Cotisations salariales : 1 038,38 €. Net à payer avant impôt : 3 961,62 €. Cotisations patronales : 2 193,40 € (FNAL à 0,50 % et formation à 1 % car plus de 50 et 11 salariés depuis cinq années civiles de suite).
 
 ## 3. Le SMIC en septembre 2026
 

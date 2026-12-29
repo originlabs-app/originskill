@@ -1,6 +1,6 @@
 # Questions à poser
 
-Une question n'est posée que si la réponse change le résultat, jamais en tête de réponse, une seule d'abord (la question décisive de l'outil). Donner d'abord ce que l'on peut avec ce que la personne a dit.
+Le rythme tenable dépend du temps disponible et des minutes nécessaires par contenu. La question de l'outil précise ce qui manque pour établir le calendrier.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

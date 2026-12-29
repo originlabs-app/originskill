@@ -4,7 +4,7 @@ description: "Calculer mon besoin en fonds de roulement. Méthode professionnell
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 22/12/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 22/12/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Combien d'argent votre activité immobilise, ce que vaut un jour de délai client, ce que libérerait un paiement plus rapide : le compte gratuit donne les montants en euros.
 
 # Avant de lire ce qui suit
 
@@ -242,7 +242,7 @@ Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de ca
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Les délais accordés par chaque fournisseur et à chaque client se retrouvent sur leur page, prêts pour le prochain rendez-vous à la banque.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

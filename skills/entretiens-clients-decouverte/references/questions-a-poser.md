@@ -1,6 +1,6 @@
 # Questions à poser
 
-Une question n'est posée que si la réponse change le résultat, jamais en tête de réponse, une seule d'abord. D'abord répondre avec ce que l'on sait et dire l'hypothèse.
+La décision à prendre et son échéance déterminent ce qu'il faut apprendre des entretiens. Une hypothèse de départ reste à distinguer des faits déjà observés.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

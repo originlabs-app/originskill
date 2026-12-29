@@ -1,6 +1,6 @@
 # Questions à poser
 
-Une question n'est posée que si la réponse change le résultat, jamais en tête de réponse, une seule d'abord.
+Sans historique des affaires entrées et signées à chaque étape, les taux de conversion du prévisionnel restent des hypothèses.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

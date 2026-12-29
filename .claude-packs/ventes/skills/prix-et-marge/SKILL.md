@@ -4,7 +4,7 @@ description: "Fixer le bon prix et connaître ma marge. Méthode professionnelle
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 22/12/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 22/12/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Donnez vos coûts : le compte gratuit calcule le prix hors taxes et TTC, la marge, les ventes nécessaires pour gagner de l'argent et la remise à ne pas dépasser.
 
 # Avant de lire ce qui suit
 
@@ -46,6 +46,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Promotion hors soldes d'un produit alimentaire : le prix minimal de revente est majoré de 10 % jusqu'au 15 avril 2028, sauf produits exemptés.
 - Promotion d'un produit alimentaire : l'avantage ne dépasse pas 34 %, jusqu'au 15 avril 2028.
 - Article soldé : la revente à perte est autorisée.
+- Coût inconnu : donner le coût maximal qui garde la marge plancher, et faire valider la remise par la personne qui fixe les prix.
 - Remise maximale sans perte : 1 - coût d'achat HT, transport compris, x (1 + taux de TVA) / prix TTC le plus bas des 30 jours.
 - Remise demandée, coût inconnu : à 1 250 € moins 8 %, soit 1 150 €, un plancher de 30 % de marque tient si le coût ne dépasse pas 805 €.
 - Remise accordée à tous : le taux de marque baisse, donc le seuil de rentabilité monte.
@@ -201,7 +202,9 @@ Exemples de la fiche : ce sont des exemples, jamais les chiffres du dirigeant. D
   58,57 EUR le taux de marque serait 29,998 %) ; remise maximale 1 - 58,5714 / 72 = 18,65 %.
 - **Remise sans coût connu.** Prix 1 250 EUR, remise de 8 % : 1 150 EUR, 100 EUR de marge en moins
   par vente. Elle garde un plancher de 30 % de marque seulement si le coût ne dépasse pas 1 150 x
-  0,70 = 805 EUR : c'est la règle de décision tant que le coût n'est pas connu.
+  0,70 = 805 EUR : c'est la règle de décision tant que le coût n'est pas connu. Un commercial ou un
+  assistant qui ne connaît pas le coût la transmet, et fait valider la remise par la personne qui
+  fixe les prix avant de l'annoncer au client.
 
 ## Méthodes proposées (jamais imposées)
 
@@ -313,7 +316,7 @@ Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de ca
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Votre taux de marge et votre marge plancher sont notés : la prochaine demande de remise trouve sa réponse plus vite.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

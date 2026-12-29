@@ -14,8 +14,8 @@ texte (« légale »), un calcul (« calculée ») ou un repère de bonne pratiq
 ## Étapes
 
 1. **Poser les faits.** Le premier jour de travail, le type de contrat (CDI ou CDD), la catégorie du salarié, la
-   durée d'essai prévue, l'effectif après l'embauche. Sans l'un d'eux, le plan est donné quand même (plafonds des trois
-   catégories, délais en durée) et la question est posée en fin de réponse.
+   durée d'essai prévue, l'effectif après l'embauche. Si la catégorie manque, les plafonds des trois catégories restent utiles.
+   Sans date de début, les délais peuvent déjà être exprimés en durée.
 2. **Faire calculer le plan** (`premiere_embauche_plan`). Lire d'abord ce qui est à faire maintenant et les dates
    passées, puis les étapes par ordre de date.
 3. **Avant le contrat.** Identifier la convention collective et la lire (méthode suivante) : elle peut changer

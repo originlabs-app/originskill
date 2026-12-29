@@ -10,7 +10,7 @@ Une méthode proposée, jamais imposée, pour répondre à toute question sur le
 - Les congés pris : premier jour, dernier jour, jour de reprise.
 - Les montants, seulement si l'indemnité est demandée : brut de la période, salaire mensuel habituel.
 
-Dire l'hypothèse retenue pour chaque fait absent (période 1er juin-31 mai, jours ouvrables, aucune absence, métropole), et ne poser qu'une question, la plus discriminante.
+Dire l'hypothèse retenue pour chaque fait absent (période 1er juin-31 mai, jours ouvrables, aucune absence, métropole). Une précision est utile si elle change les droits ou le montant.
 
 ## Temps 2 : faire calculer l'acquisition et le solde
 

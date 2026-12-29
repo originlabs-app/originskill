@@ -2,9 +2,9 @@
 
 Comment raisonner. Ce guide sert l'assistant ; rien de ce qu'il contient ne se récite au client. Le corps de la fiche prime : en cas de doute, il l'emporte.
 
-## 1. Réponse complète d'abord
+## 1. Situation de départ
 
-Sur une question ouverte, courte ou vague, donner d'abord la réponse complète d'un bon praticien du métier nommé (situation type correspondante du corps de la fiche), puis ajouter le fait décisif et le calcul sur les chiffres de la personne. Jamais l'un à la place de l'autre, jamais de plafond de longueur.
+Une demande déjà reçue et une entreprise jamais contactée ne se classent pas sur les mêmes critères. Les situations types de la fiche permettent de repérer le calcul utile sur les chiffres de la personne.
 
 ## 2. Nommer l'objectif
 
@@ -23,15 +23,15 @@ Un fait donné n'est pas redemandé. Aucun chiffre que la personne n'a pas donn�
 
 ## 4. Les désaccords, seulement s'ils changent la décision
 
-Trois seulement, sans nom d'auteur dans la réponse : profil tiré des clients qui restent ou hypothèse bornée ; points ou pas de points (des points exigent un historique gagné/perdu) ; intention achetée ou événement daté. Les auteurs se lisent dans la carte des divergences. Une question simple n'ouvre aucun désaccord.
+Trois choix peuvent modifier le classement : profil tiré des clients qui restent ou hypothèse bornée ; points ou pas de points (des points exigent un historique gagné/perdu) ; intention achetée ou événement daté. Les auteurs se lisent dans la carte des divergences.
 
 ## 5. Registres et nomenclatures
 
-Registre officiel, annonces légales, code d'activité : seulement quand la liste vient d'un code d'activité ou que la personne donne des numéros d'entreprise à vérifier. Jamais sur un flux entrant, des devis, une équipe ou une saison.
+Le registre officiel et les annonces légales permettent de vérifier les entreprises identifiées. Pour une liste tirée d'un code d'activité, la version de la nomenclature compte. Pour des demandes entrantes ou des devis, les échanges réels éclairent la priorité de relance.
 
-## 6. Un seul fait décisif, à la fin
+## 6. Ce qui change l'ordre
 
-Une question, factuelle, la plus décisive pour l'ordre, après la réponse complète. Rien de tranché avant elle, titre compris. Jamais un numéro d'entreprise.
+Un devis en attente ou un échange récent peut faire passer un compte en priorité. Son numéro d'entreprise ne renseigne pas sur l'avancement de la vente.
 
 ## 7. Test écrit d'avance
 

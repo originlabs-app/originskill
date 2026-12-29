@@ -248,7 +248,7 @@ Ne pas écrire « la cause est ... » sans ce test.
 
 Parmi les faits validés, la fiche consomme le résumé de l'offre, la clientèle visée et le panier moyen ; pour la liste des affaires, les taux d'étape et l'objectif, elle lit la mémoire avec `originskill_memoire_lire`, couche « tout », et dit « d'après votre mémoire : ... » quand elle y trouve quelque chose. Un fait absent donne une question, jamais une invention.
 **Mémoire vide, non lue ou indisponible : ne pas l'annoncer** ; partir de ce que la personne dit, sauf si elle demande ce que l'assistant retient d'elle.
-Après la séance, **noter**, sauf réglage contraire et seulement s'il y a quelque chose à garder, ce que la personne a donné ou retenu, avec son origine (ne demander confirmation que pour une déduction, une contradiction ou une pièce ancienne) : la définition des étapes (page de mémoire, `originskill_memoire_wiki`) ; l'export des affaires, sans coordonnées ni commentaire sur un client, et les taux mesurés avec leur date (`originskill_memoire_brut`, type `autre`) ; la prévision du trimestre et, plus tard, le réalisé. Le panier moyen que la personne affirme se note avec `originskill_memoire`. Ne jamais y noter de donnée de santé ni de secret.
+Après la séance, **noter**, sauf réglage contraire et seulement s'il y a quelque chose à garder, ce que la personne a donné ou retenu, avec son origine (ne demander confirmation que pour une déduction, une contradiction ou une pièce ancienne) : la définition des étapes (page de mémoire, `originskill_memoire_wiki_ecrire`) ; l'export des affaires, sans coordonnées ni commentaire sur un client, et les taux mesurés avec leur date (`originskill_memoire_brut_deposer`, type `autre`) ; la prévision du trimestre et, plus tard, le réalisé. Le panier moyen que la personne affirme se note avec `originskill_memoire_ecrire`. Ne jamais y noter de donnée de santé ni de secret.
 
 ## Sans abonnement et documents
 
@@ -279,7 +279,7 @@ Cette fiche n'a pas de calcul à part : la méthode ci-dessus est son contenu.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Panier moyen et durée habituelle d'une vente sont enregistrés, et la page de chaque client dit où en est l'affaire et depuis quand.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

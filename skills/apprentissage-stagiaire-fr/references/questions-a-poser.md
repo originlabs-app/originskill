@@ -1,6 +1,6 @@
 # Questions à poser
 
-Une question n'est posée que si la réponse change le résultat, jamais en tête de réponse, une seule d'abord (la question décisive de l'outil).
+Le calcul change entièrement selon qu'il s'agit d'un stage ou d'un apprentissage. La question de l'outil précise ce qui manque pour le cas retenu.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

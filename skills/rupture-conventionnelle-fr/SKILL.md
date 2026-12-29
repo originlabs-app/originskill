@@ -4,7 +4,7 @@ description: "Se séparer d'un salarié d'un commun accord (rupture conventionne
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/07/2026 et le 27/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/07/2026 et le 29/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Fin de la rétractation, date de départ au plus tôt, indemnité minimale, contribution à payer : le compte gratuit établit le calendrier et le coût.
 
 # Avant de lire ce qui suit
 
@@ -42,11 +42,11 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Convention collective comptant la maladie : sa clause se lit avant de retirer ces mois.
 - Arrêt pour accident du travail ou maladie professionnelle, ou congé de maternité : il compte en entier dans l'ancienneté.
 - Congé parental à temps plein : il compte pour moitié dans l'ancienneté.
-- Autre congé : sa règle propre se lit avant toute déduction.
 - Prime annuelle ou exceptionnelle versée dans les 3 derniers mois : elle compte au prorata dans leur moyenne.
 - Prime versée plus tôt, dans les 12 derniers mois : elle ne compte que dans la moyenne des 12 mois.
 - Prime non confirmée par la paie : elle ne s'inscrit pas comme acquise dans la convention.
-- Travail en Alsace-Moselle, commune avec temple protestant ou église mixte : le Vendredi saint est férié et peut repousser la fin d'un délai.
+- Clause de non-concurrence au contrat : sa contrepartie s'ajoute à l'indemnité de rupture, sauf renonciation claire dans les formes du contrat ou de la convention collective ; si rien n'est prévu, avec l'accord du salarié.
+- Renoncer à cette clause : au plus tard à la date de rupture convenue, même si le contrat laisse plus de temps ; plus tôt si le contrat ou la convention fixe un délai plus court.
 ## Ce qui vient de changer
 - Contribution patronale : 40 % de la part exonérée de cotisations depuis le 01/01/2026, et non plus 30 %.
 - Contrat finissant à compter du 01/09/2026, avant 55 ans : chômage de 15 mois au plus (20 dans les départements d'outre-mer hors Mayotte), même si la convention a été signée avant.
@@ -69,9 +69,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - « Le samedi ne compte pas dans l'instruction » : il compte, seuls dimanches et jours fériés sont exclus.
 - « Le silence vaut accord au quinzième jour ouvrable » : si c'est un samedi, l'homologation n'est acquise qu'au premier jour ouvrable suivant.
 - « Sa rétractation est arrivée trop tard » : envoyée dans les 15 jours calendaires, elle est valable ; sa date d'envoi se vérifie avant la demande d'homologation.
-- « J'envoie ma rétractation à l'administration » : la lettre s'adresse à l'autre partie.
 - « Une convention homologuée est définitive » : elle peut être annulée si le consentement n'était pas libre.
-- « Il y a un préavis » : aucun, le contrat se poursuit jusqu'à la rupture.
 - « Un arrêt ou des congés repoussent le départ » : la date convenue ne change pas.
 ## Ce qu'on oublie de lui dire
 - Convention signée : un exemplaire est remis au salarié, sans quoi elle peut être annulée.
@@ -218,6 +216,7 @@ pas le délai général de L1471-1.
 - Une rupture conventionnelle peut être conclue pendant une suspension du contrat pour maladie, accident du travail ou maladie professionnelle, ou congé de maternité : il n'y a pas à attendre la reprise, et la date de fin convenue n'est pas repoussée par la suspension ([Service-Public F19030](https://www.service-public.gouv.fr/particuliers/vosdroits/F19030) et [fiche employeur F23261](https://entreprendre.service-public.gouv.fr/vosdroits/F23261), vérifiés le 07/12/2026, lus le 25/12/2026). Le consentement doit rester libre : dans ces situations, il est plus facilement contesté.
 - Pour la rétractation, c'est la date d'envoi de la lettre qui compte : envoyée dans les 15 jours calendaires, elle produit ses effets même si l'autre partie la reçoit après le délai, que la rétractation vienne du salarié (Cass. soc., 14 février 2018, n° 17-10.035) ou de l'employeur (Cass. soc., 19 juin 2019, n° 18-22.897, d'après [LégiSocial](https://www.legisocial.fr/jurisprudences-sociales/1017-cas-rupture-conventionnelle-lettre-retractation-produit-effets-recue-delai-legal.html), lu le 25/12/2026). La lettre s'adresse à l'autre partie, pas à l'administration, par un moyen qui prouve la date de réception ([L1237-13](https://code.travail.gouv.fr/code-du-travail/l1237-13), lu le 25/12/2026) : la preuve de dépôt se conserve. À l'inverse, une lettre de l'autre partie reçue après le délai peut encore être valable : sa date d'envoi se vérifie avant de demander l'homologation.
 - Après une rétractation faite dans le délai, la demande d'homologation ne se dépose pas : elle ne se fait qu'en l'absence de rétractation, et la validité de la convention est subordonnée à son homologation ([L1237-14](https://code.travail.gouv.fr/code-du-travail/l1237-14) ; [Service-Public F23261](https://entreprendre.service-public.gouv.fr/vosdroits/F23261), vérifié le 07/12/2026 ; lus le 25/12/2026). Il s'en déduit que la convention ne produit aucun effet : le contrat se poursuit aux mêmes conditions et l'indemnité convenue n'est pas due. Une nouvelle rupture conventionnelle suppose de reprendre la procédure depuis l'entretien.
+- **Clause de non-concurrence oubliée** : avant de signer la convention de rupture, relire le contrat : la contrepartie financière écrite au contrat est due dès que la clause s'applique, même après une faute grave ou une démission. L'employeur qui n'a pas besoin de la clause y renonce clairement, dans la forme et le délai prévus par le contrat, la convention collective ou l'accord d'entreprise (lettre recommandée si l'un d'eux la prévoit) ; si rien n'est prévu, il lui faut l'accord du salarié. Pour une rupture conventionnelle, la renonciation doit intervenir au plus tard à la date de rupture convenue, même si le contrat ou la convention collective laisse plus de temps ; si l'un d'eux fixe un délai plus court, c'est ce délai qui compte ([Cass. soc., 26/01/2022](https://www.courdecassation.fr/decision/61f0f2387743e3330ccf075f), citée par une relecture du 29/12/2026). Il la verse après la rupture, pendant toute la durée de la clause ([Service-Public F1910](https://www.service-public.gouv.fr/particuliers/vosdroits/F1910), vérifiée le 03/12/2026, lu le 29/12/2026).
 
 ## Pièges fréquents
 
@@ -299,17 +298,17 @@ Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous
 
 Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de calcul et les données officielles en accès libre, dans un quota mensuel. Les lectures supplémentaires (texte officiel d'un article de loi ou d'une convention collective, comptes et dirigeants déposés au registre, disponibilité d'un nom de société) sont réservées aux offres payantes, selon disponibilité des sources. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
-- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
-- **Lire un article de votre convention collective** (outil `originskill_convention_article`) : Lit, dans la convention collective de l'entreprise, les articles d'un thème (période d'essai, préavis, indemnités…), cités tels quels avec leur date.
-- **Retrouver la convention collective d'une entreprise** (outil `originskill_convention_collective`) : Retrouve la convention collective applicable à une entreprise à partir de son numéro SIREN, et le texte daté de la clause qui vous intéresse.
 - **Connaître le SMIC et le plafond de la Sécurité sociale à une date** (outil `originskill_parametres_sociaux`) : Rend le SMIC (horaire et mensuel) et le plafond de la Sécurité sociale (annuel et mensuel) en vigueur à la date voulue, et leurs multiples.
 - **Calculer les délais d'une procédure de ressources humaines** (outil `originskill_delais_rh_calculer`) : Calcule les dates d'une procédure côté employeur : rupture de période d'essai, rupture conventionnelle, entretien, lettre, préavis, CDD.
 - **Calculer les indemnités légales de rupture** (outil `originskill_indemnites_calculer`) : Calcule au centime les montants légaux minimums d'une rupture de contrat : indemnité de licenciement, de fin de CDD, de préavis.
 - **Contrôler un contrat ou une situation de rupture** (outil `originskill_situation_verifier`) : Contrôle un contrat de travail ou une rupture côté employeur, et signale les situations où il faut un avocat (salarié protégé, grossesse, accident du travail…).
+- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
+- **Lire un article de votre convention collective** (outil `originskill_convention_article`) : Lit, dans la convention collective de l'entreprise, les articles d'un thème (période d'essai, préavis, indemnités…), cités tels quels avec leur date.
+- **Retrouver la convention collective d'une entreprise** (outil `originskill_convention_collective`) : Retrouve la convention collective applicable à une entreprise à partir de son numéro SIREN, et le texte daté de la clause qui vous intéresse.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Ancienneté, salaire et convention collective étant connus, vous n'apportez que la date d'entretien et le montant envisagé.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

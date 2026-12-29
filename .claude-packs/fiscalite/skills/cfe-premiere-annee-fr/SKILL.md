@@ -4,7 +4,7 @@ description: "Quand et combien je paie de CFE après la création. Méthode prof
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 29/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Le compte gratuit dit quelle année arrive votre première CFE, si votre chiffre d'affaires vous en dispense et à quoi vous attendre avec le taux de votre commune.
 
 # Avant de lire ce qui suit
 
@@ -210,7 +210,7 @@ Détail : [Divergences des sources](references/divergences-des-sources.md).
    arrondis, valeur locative) ; savoir quand interroger le service des impôts des entreprises. Détails : [Méthode : relire son premier avis de CFE](references/methode-relire-son-avis.md).
 
 La première convient à la création et à la première année ; la seconde, dès qu'un avis arrive. La personne peut ignorer les méthodes, en changer, sauter une
-étape ou revenir en arrière. Exemples chiffrés : [Exemples chiffrés](references/exemples-calcules.md). Questions à poser : [Questions à poser (une seule d'abord)](references/questions-a-poser.md). Vocabulaire :
+étape ou revenir en arrière. Exemples chiffrés : [Exemples chiffrés](references/exemples-calcules.md). Questions à poser : [Questions à poser](references/questions-a-poser.md). Vocabulaire :
 [Glossaire](references/glossaire.md).
 
 ## Contrat de réponse (3 règles fixes)
@@ -288,7 +288,7 @@ exercée à domicile ; la modulation de l'acompte. Aucun de ces points n'est cou
 - [Glossaire](references/glossaire.md)
 - [Méthode : les dates de la première CFE, pas à pas](references/methode-dates-de-la-premiere-cfe.md)
 - [Méthode : relire son premier avis de CFE](references/methode-relire-son-avis.md)
-- [Questions à poser (une seule d'abord)](references/questions-a-poser.md)
+- [Questions à poser](references/questions-a-poser.md)
 
 ## Aller plus loin avec OriginSkill
 
@@ -298,12 +298,12 @@ Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous
 
 Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de calcul et les données officielles en accès libre, dans un quota mensuel. Les lectures supplémentaires (texte officiel d'un article de loi ou d'une convention collective, comptes et dirigeants déposés au registre, disponibilité d'un nom de société) sont réservées aux offres payantes, selon disponibilité des sources. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
-- **Connaître le taux de CFE d'une commune** (outil `originskill_cfe_taux_commune`) : Donne le taux de cotisation foncière des entreprises d'une commune, parts de la commune et de l'intercommunalité comprises, d'après les données publiques des impôts.
 - **Calculer la cotisation foncière (CFE) d'un créateur** (outil `originskill_cfe_premiere_annee`) : À partir de la date de création et du chiffre d'affaires, calcule la CFE des premières années, les exonérations, la réduction et les dates à retenir.
+- **Connaître le taux de CFE d'une commune** (outil `originskill_cfe_taux_commune`) : Donne le taux de cotisation foncière des entreprises d'une commune, parts de la commune et de l'intercommunalité comprises, d'après les données publiques des impôts.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Date de début d'activité, commune et chiffre d'affaires de chaque année serviront aussi à relire l'avis de l'an prochain.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

@@ -4,7 +4,7 @@ description: "Rédiger le mémoire technique d'un marché public. Méthode profe
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Critère par critère, le compte gratuit contrôle que votre plan répond au règlement et propose combien de pages donner à chacun selon son poids.
 
 # Avant de lire ce qui suit
 
@@ -233,7 +233,7 @@ Un coût, un taux ou une note ne se pose pas « par hypothèse » : quand un chi
 4. Un prix de concurrent inconnu ne se suppose pas : montrer deux cas (le candidat est le moins-disant ou non).
    L'acheteur contrôle les offres anormalement basses.
 
-## Réponse complète d'abord
+## Ce qui rend le mémoire convaincant
 
 Un mémoire convainc par les livrables et les preuves propres au métier (traiteur, paysagiste, architecte, peintre,
 formateur). Les faits qui décident : critères et pondération, limite de pages, date d'envoi de l'avis, procédure,
@@ -345,15 +345,15 @@ Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous
 
 Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de calcul et les données officielles en accès libre, dans un quota mensuel. Les lectures supplémentaires (texte officiel d'un article de loi ou d'une convention collective, comptes et dirigeants déposés au registre, disponibilité d'un nom de société) sont réservées aux offres payantes, selon disponibilité des sources. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
-- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
 - **Connaître les seuils et les délais d'un marché public** (outil `originskill_marche_delais`) : Situe un montant par rapport aux seuils, contrôle le délai minimal de remise d'une offre et donne le compte à rebours jusqu'à la date limite.
 - **Lister les pièces d'une réponse à un marché public** (outil `originskill_marche_pieces`) : Liste les pièces de la candidature et de l'offre, chacune exigée, non exigée ou à confirmer, avec la règle qui la fonde.
 - **Contrôler un dossier de réponse avant de le déposer** (outil `originskill_marche_dossier_verifier`) : Contrôle un dossier de réponse à un marché public avant dépôt : pièces absentes, date limite, signature, sous-traitance, critères.
+- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
 - **Chercher les avis de marchés publics** (outil `originskill_boamp_avis`) : Lit les avis de marchés publics publiés au bulletin officiel selon vos mots-clés, votre département et la date limite de réponse.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Chantiers de référence, moyens et méthodes déjà décrits se conservent en pages, à adapter d'un marché au suivant.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

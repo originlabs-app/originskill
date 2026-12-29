@@ -4,7 +4,7 @@ description: "Affecter le résultat et distribuer des dividendes. Méthode profe
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 10/10/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 10/10/2026 et le 29/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. À partir du bénéfice et des capitaux propres, le compte gratuit calcule la réserve obligatoire, le dividende maximum et le calendrier fiscal du versement.
 
 # Avant de lire ce qui suit
 
@@ -24,66 +24,55 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 # Le carnet
 
 ## Le fait qui décide
-- Gérant majoritaire de SARL ou d'EURL à l'IS : les dividendes du foyer au-delà de 10 % de son capital, de ses primes et de ses comptes courants supportent les cotisations sociales.
+- Gérant majoritaire de SARL ou d'EURL à l'IS : les dividendes et les intérêts de comptes courants que reçoivent dans l'année lui-même, son conjoint ou partenaire de Pacs et ses enfants mineurs s'additionnent. Au-delà de 10 % de leur capital, de leurs primes et de leurs comptes courants, ils supportent les cotisations sociales.
 - Gérance minoritaire ou égalitaire, président de SAS ou de SASU : 0 € de cotisations sociales sur les dividendes.
 - Gérant à 50 % dont le conjoint détient 20 % : il est majoritaire, car les parts du foyer comptent comme les siennes (CSS L311-3, 11°).
 - Deux cogérants à 30 % chacun : la gérance est majoritaire, car leurs parts s'additionnent.
 - Gérant unique à 50 %, sans autre part au foyer : il est égalitaire.
-- Associé personne physique résidente qui veut 20 000 € nets : il faut voter environ 29 155 € (net ÷ 0,686), hors part du gérant majoritaire soumise aux cotisations.
-- Associé personne physique résidente, hors gérant majoritaire : 20 000 € votés lui laissent 13 720 €.
+- Associé personne physique résidente, sans dispense des 12,8 %, hors part soumise aux cotisations sociales du dirigeant indépendant : 20 000 € votés lui laissent 13 720 € ; pour lui verser 20 000 €, voter environ 29 155 € (net ÷ 0,686).
+- Même associé, dispense des 12,8 % obtenue, hors part soumise aux cotisations sociales du dirigeant indépendant : 20 000 € votés lui laissent 16 280 € au paiement ; pour lui verser 20 000 €, voter environ 24 570 € (net ÷ 0,814). L'impôt sur le revenu reste à payer ensuite.
 - Société à l'impôt sur le revenu : ce schéma de dividende ne s'applique pas.
-- Bénéfice annoncé avant impôt : l'IS se retire avant de calculer réserve légale et dividende, au taux normal de 25 %.
-- Société sous conditions de chiffre d'affaires et de capital : l'IS est de 15 % jusqu'à 42 500 € de bénéfice pour un exercice de douze mois (plafond au prorata pour une autre durée), 25 % au-delà.
+- Bénéfice annoncé avant impôt : l'IS se retire avant de calculer réserve légale et dividende. Taux de 25 %, ou de 15 % jusqu'à 42 500 € de bénéfice par période de douze mois si la société remplit les conditions de chiffre d'affaires et de capital.
 - Pertes antérieures : elles réduisent le distribuable et la base de la réserve légale.
-- Réserve légale sous 10 % du capital : la dotation est d'au moins 5 % du bénéfice net des pertes antérieures, limitée au reste à doter (C. com. L232-10).
-- Réserve légale déjà à 10 % du capital : la dotation est nulle.
+- Réserve légale sous 10 % du capital : la dotation est d'au moins 5 % du bénéfice net des pertes antérieures, limitée au reste à doter, et nulle une fois ces 10 % atteints (C. com. L232-10).
 - Report à nouveau : seule l'assemblée qui approuve les comptes de l'exercice suivant peut le distribuer, sous peine d'annulation (Cass. com., 12 février 2025).
 - Réserves libres : une assemblée peut les distribuer en nommant les postes prélevés.
 - Dividende voté puis payé plus tard : la date de paiement réelle fixe le taux et l'échéance de la 2777, pas le vote.
 - Revenu fiscal de référence de l'avant-dernière année sous 50 000 € (personne seule) ou 75 000 € (couple en imposition commune) : l'associé peut demander la dispense des 12,8 %.
-- Associé société : ni prélèvement de 31,4 %, ni 2777.
-- Associé non-résident : retenue à la source, avec un taux à vérifier dans la convention fiscale.
+- Associé société établie en France : ni prélèvement de 31,4 %, ni 2777.
+- Associé établi à l'étranger, personne ou société : retenue à la source possible, avec un taux à vérifier dans la convention fiscale.
 
 ## Ce qui vient de changer
-- Dividende payé depuis le 01/01/2026 à une personne physique résidente : le prélèvement est de 31,4 %, dont 18,6 % de prélèvements sociaux.
-- Dividende payé en 2025 : le prélèvement reste de 30 %.
+- Dividende payé depuis le 01/01/2026 à une personne physique résidente, hors part soumise aux cotisations sociales du dirigeant indépendant : le prélèvement est de 31,4 %, dont 18,6 % de prélèvements sociaux, seuls retenus en cas de dispense des 12,8 %.
 - Décision sociale irrégulière, depuis le 1er octobre 2025 : le juge n'annule que s'il y a un grief, une influence sur la décision et des conséquences non excessives pour la société (C. civ. 1844-12-1).
 
 ## Les pièges
 - Dividende inscrit au compte courant non bloqué de l'associé : cela vaut paiement pour l'impôt, dû au titre de l'année de l'inscription, même si rien n'est retiré.
-- Dividende inscrit au compte courant non bloqué d'une personne physique résidente : la société doit quand même décaisser les 31,4 % avec la 2777, dans les quinze premiers jours du mois suivant.
-- Même inscription, avec dispense des 12,8 % demandée à temps : la société ne décaisse que les 18,6 %.
+- Dividende inscrit au compte courant non bloqué d'une personne physique résidente, hors part soumise aux cotisations sociales du dirigeant indépendant : la société décaisse quand même les 31,4 % avec la 2777, dans les quinze premiers jours du mois suivant, ou les seuls 18,6 % si la dispense des 12,8 % a été demandée à temps.
 - Montant à inscrire au compte courant : seul le net, après prélèvements, est crédité.
 - Dividende laissé en compte courant pour ménager la trésorerie : vérifier d'abord que l'argent restant, prélèvements payés, couvre salaires et charges.
 - Inscription en compte courant pour tenir le délai de neuf mois : aucune source officielle ouverte ne confirme qu'elle suffit, à faire confirmer avant le terme.
 - Gérant majoritaire : les 18,6 % ne portent que sur la part sous le seuil de 10 % ; les retenir sur tout le dividende fait payer deux fois.
 - Dividende dans la limite du distribuable : il ne doit pas faire descendre les capitaux propres sous le capital augmenté des réserves indisponibles (C. com. L232-11).
 - Avance en attendant le vote, en SARL ou EURL : un emprunt ou découvert consenti à un gérant ou associé personne physique est nul (C. com. L223-21).
-- Acompte avant l'approbation des comptes : il exige un bilan certifié par un commissaire aux comptes (C. com. L232-12).
-- Plafond de l'acompte : le bénéfice constaté après pertes antérieures et dotations obligatoires, report bénéficiaire compris.
+- Acompte avant l'approbation des comptes : il exige un bilan certifié par un commissaire aux comptes (C. com. L232-12) et ne peut dépasser le bénéfice constaté après pertes antérieures et dotations obligatoires, report bénéficiaire compris.
 - Versement au-delà du distribuable, ou acompte sans bilan certifié : c'est un dividende fictif (C. com. L232-12).
 - Délai de neuf mois dépassé : le dividende voté reste dû et se paie sans délai.
 - Dividende voté irrégulièrement : il reste dû tant qu'un juge n'a pas annulé la décision ; consulter un avocat avant le versement.
-- Dispense des 12,8 % obtenue : l'impôt reste dû avec la déclaration de revenus, donc le net final ne change pas.
-- Dispense des 12,8 % obtenue : la société doit quand même déposer la 2777.
-- Seuil de 10 % du gérant majoritaire, comptes courants : la notice Urssaf des revenus 2026 retient le solde moyen annuel.
-- Seuil de 10 % du gérant majoritaire, capital : la même notice le prend au dernier jour de l'exercice précédant la distribution.
-- SAS aux statuts muets sur la réserve légale : elle est obligatoire quand même.
+- Dispense des 12,8 % obtenue : l'impôt reste dû avec la déclaration de revenus, et la société dépose quand même la 2777.
+- Seuil de 10 % du gérant majoritaire : la notice Urssaf des revenus 2026 retient le solde moyen annuel des comptes courants, et le capital au dernier jour de l'exercice précédant la distribution.
 
 ## Ce qu'on oublie de lui dire
 - Dividende voté : il se paie au plus tard neuf mois après la clôture, soit le 30/09/2026 pour une clôture au 31/12/2025 (C. com. L232-13).
-- Dividende payé à une personne physique résidente : la 2777 se déclare et se paie au plus tard le 15 du mois suivant.
-- Clôture au 30/06/2026 : payer au plus tard le 30/03/2027, car la lecture au 31/03/2027 est discutable.
+- Dividende payé à une personne physique résidente : la 2777 se dépose et se paie au plus tard le 15 du mois suivant, ou au premier jour ouvrable suivant si le 15 est un samedi, un dimanche ou un jour férié.
 - Délai de neuf mois intenable : la prolongation se demande en justice avant son terme.
 - Besoin d'argent avant l'approbation des comptes : l'associé peut demander à tout moment, sans vote, le remboursement de son compte courant, dans la limite du solde créditeur, sauf clause, blocage ou procédure collective. La société ne peut pas refuser, mais elle peut demander jusqu'à 2 ans de délai.
-- Dividende prévu l'année suivante : l'attestation de dispense des 12,8 % se remet à la société au plus tard le 30 novembre précédant l'année du paiement (CGI 242 quater).
-- Dividende payé en janvier 2027 : l'attestation devait être remise au plus tard le 30/11/2026, sur le revenu de 2025.
-- Vote du dividende en SARL, EURL, SA ou SASU : les comptes s'approuvent d'abord, dans les six mois après la clôture.
+- Dividende prévu l'année suivante : l'attestation de dispense des 12,8 % se remet à la société au plus tard le 30 novembre précédant l'année du paiement (CGI 242 quater) : pour un paiement en 2027, le 30/11/2026, sur le revenu de 2025.
+- Vote du dividende en SARL, EURL, SA ou SASU : les comptes s'approuvent d'abord, dans les six mois après la clôture, sauf prolongation par le juge en SARL à plusieurs associés ou en SA.
 - Vote du dividende en SAS à plusieurs associés : les comptes s'approuvent d'abord, dans le délai des statuts.
 - Dividende payé à une personne physique : la société dépose l'IFU (formulaire 2561) au plus tard le 15 février de l'année suivante.
 - Associé sans dispense et peu imposé : la part des 12,8 % qui dépasse l'impôt dû est remboursée après la déclaration de revenus.
-- Associé peu imposé : l'option pour le barème (case 2OP) ouvre un abattement de 40 % sur le dividende.
-- Option pour le barème : elle est globale, donc à comparer avec les 12,8 % sur tous les revenus concernés.
+- Associé peu imposé : l'option pour le barème (case 2OP) ouvre un abattement de 40 % sur le dividende. Elle est globale : la comparer aux 12,8 % sur tous les revenus concernés.
 - Résolution d'affectation d'une société à l'IS : elle rappelle les dividendes des trois exercices précédents, éligibles ou non à l'abattement de 40 % (CGI 243 bis).
 - 2777 déposée en retard : 10 % des sommes dues (40 % sans dépôt 30 jours après mise en demeure), 5 % de plus sans paiement intégral joint, et 0,20 % par mois dès le mois suivant l'échéance.
 
@@ -130,7 +119,7 @@ Repères clés (détail et sources plus bas) :
 - Mise en paiement au plus tard 9 mois après la clôture ; ce délai dépassé, le dividende
   voté reste dû (voir plus bas).
 - Personne physique résidente, paiement depuis le 01/01/2026 : 12,8 % + 18,6 % = 31,4 % ;
-  2777 au plus tard le 15 du mois qui suit le paiement ; IFU au plus tard le 15 février.
+  2777 au plus tard le 15 du mois qui suit le paiement, ou au premier jour ouvrable suivant ; IFU au plus tard le 15 février.
 - Cotisations : seul le gérant majoritaire de SARL ou d'EURL, sur la part de ses dividendes
   qui dépasse 10 % du capital, des primes et des comptes courants de son foyer ; la part
   sous ce seuil n'en supporte pas.
@@ -180,11 +169,11 @@ et les prélèvements sociaux, puis remet un imprimé fiscal unique l'année sui
 - Le résultat à affecter est un bénéfice après impôt sur les sociétés : d'un bénéfice annoncé avant impôt, l'IS se retire d'abord, à 25 %, ou à 15 % sur la part allant jusqu'à 42 500 € par période de douze mois (plafond réduit au prorata si l'exercice est plus court) quand le chiffre d'affaires ne dépasse pas 10 M€ et que le capital est entièrement libéré et détenu de manière continue à 75 % au moins par des personnes physiques, directement ou par une société remplissant elle-même les conditions. Exemple : 42 000 € de bénéfice imposable, 6 300 € d'IS, 35 700 € à affecter avant pertes antérieures et réserve légale ; l'IS se calcule sur le résultat fiscal, qui peut différer du résultat comptable. Sources : [Service-Public Entreprendre, F23575](https://entreprendre.service-public.gouv.fr/vosdroits/F23575) (page vérifiée le 17/02/2026) et [BOFiP BOI-IS-LIQ-20-20](https://bofip.impots.gouv.fr/bofip/2065-PGP.html/identifiant=BOI-IS-LIQ-20-20-20230621), lus le 25/12/2026 ; la loi de finances pour 2027, adoptée le 18/12/2026, n'était pas promulguée à cette date.
 - Un compte courant d'associé créditeur est une créance sur la société, remboursable à tout moment sans vote de dividende, sauf clause des statuts, convention de blocage ou décision unanime des associés : la société ne peut pas refuser, même en difficulté, mais elle peut demander des délais de paiement limités à 2 ans, et une procédure collective arrête tout remboursement (créance à déclarer). Le remboursement ne dépasse jamais le solde créditeur : le compte débiteur est interdit aux dirigeants et associés personnes physiques de SARL (C. com. L223-21) ainsi qu'aux administrateurs, directeurs généraux et présidents de SA et de SAS (C. com. L227-12 pour la SAS). Source : [Service-Public Entreprendre, F32966](https://entreprendre.service-public.gouv.fr/vosdroits/F32966), page vérifiée le 16/10/2026, lu le 25/12/2026.
 - Sans dispense, les 12,8 % retenus au paiement ne sont pas perdus : c'est un acompte qui s'impute sur l'impôt sur le revenu de l'année du paiement, et l'excédent est remboursé à l'associé après sa déclaration de revenus. Un foyer peu imposé a donc intérêt à comparer le taux fixe de 12,8 % et l'option globale pour le barème (case 2OP de la déclaration 2042, abattement de 40 %) ; les 18,6 % de prélèvements sociaux ne sont pas un acompte et restent acquis. Source : [Service-Public Entreprendre, F32963](https://entreprendre.service-public.gouv.fr/vosdroits/F32963), page vérifiée le 21/02/2026, lu le 25/12/2026.
-- Pour un dividende payé depuis le 01/01/2026 à une personne physique résidente, la société retient 31,4 % du montant brut (12,8 % + 18,6 %) : l'associé reçoit 68,6 % de la somme votée, soit 13 720 € pour 20 000 € votés, et il faut voter environ 29 155 € (net voulu ÷ 0,686) pour en recevoir 20 000 €, si le distribuable le permet. Avec la dispense des 12,8 %, il reçoit 81,4 % au paiement (environ 24 570 € votés pour 20 000 € reçus), mais l'impôt reste dû avec la déclaration de revenus (environ 3 145 € au taux de 12,8 %), si bien que le net final retombe à environ 16 855 €. Ce calcul ne vaut pas pour la part du dividende d'un gérant majoritaire soumise aux cotisations sociales (calcul à partir des taux de [Service-Public Entreprendre, F32963](https://entreprendre.service-public.gouv.fr/vosdroits/F32963), page vérifiée le 21/02/2026, lu le 25/12/2026).
+- Pour un dividende payé depuis le 01/01/2026 à une personne physique résidente, hors part soumise aux cotisations sociales du dirigeant indépendant, la société retient 31,4 % du montant brut (12,8 % + 18,6 %) : l'associé reçoit 68,6 % de la somme votée, soit 13 720 € pour 20 000 € votés, et il faut voter environ 29 155 € (net voulu ÷ 0,686) pour en recevoir 20 000 €, si le distribuable le permet. Avec la dispense des 12,8 %, il reçoit 81,4 % au paiement (16 280 € pour 20 000 € votés ; environ 24 570 € votés pour 20 000 € reçus, soit net voulu ÷ 0,814), mais l'impôt reste dû avec la déclaration de revenus (environ 3 145 € au taux de 12,8 %), si bien que le net final retombe à environ 16 855 €. Ce calcul ne vaut pas pour la part du dividende d'un gérant majoritaire soumise aux cotisations sociales (calcul à partir des taux de [Service-Public Entreprendre, F32963](https://entreprendre.service-public.gouv.fr/vosdroits/F32963), page vérifiée le 21/02/2026, lu le 25/12/2026).
 - La prolongation du délai de neuf mois s'obtient par ordonnance du président du tribunal de commerce statuant sur requête, à la demande des gérants, du conseil d'administration ou du directoire selon la forme sociale ([C. com. R232-18, lu dans une reproduction](https://french-business-law.com/rench-legislation-art/article-r232-18-of-the-french-commercial-code) le 25/12/2026, Légifrance étant inaccessible ce jour-là : texte officiel à rouvrir avant d'agir). La requête expose les motifs, le plus souvent une trésorerie temporairement insuffisante, et la date demandée ; le juge est libre d'accorder ou de refuser, et mieux vaut la déposer avant le terme du délai ([commentaire d'avocat](https://penilletavocat.com/delai-paiement-dividendes), lu le 25/12/2026).
-- Inscrire la part de chaque associé au crédit de son compte courant non bloqué vaut paiement pour l'impôt, même si rien n'est retiré et même si le retrait est volontairement différé pour ménager la trésorerie : le dividende est imposé au titre de l'année de l'inscription ([BOFiP BOI-RPPM-RCM-20-10-10](https://bofip.impots.gouv.fr/bofip/820-PGP.html), [BOI-RPPM-RCM-10-20-20-10, § 50](https://bofip.impots.gouv.fr/bofip/2362-PGP.html/identifiant=BOI-RPPM-RCM-10-20-20-10-20120912) et [BOI-IR-BASE-10-10-10-40, § 100 à 130](https://bofip.impots.gouv.fr/bofip/3392-PGP.html/identifiant=BOI-IR-BASE-10-10-10-40-20120912), lus le 25/12/2026). Pour un associé personne physique résidente, la société doit donc quand même décaisser les 31,4 % avec la 2777 dans les quinze premiers jours du mois qui suit l'inscription, ou seulement les 18,6 % si l'associé a demandé à temps la dispense des 12,8 %, et seul le net est crédité ([BOFiP BOI-RPPM-RCM-30-20-50](https://bofip.impots.gouv.fr/bofip/7080-PGP.html) et [Service-Public Entreprendre, F32963](https://entreprendre.service-public.gouv.fr/vosdroits/F32963), lus le 25/12/2026) : vérifier avant de choisir cette voie que la trésorerie restante couvre salaires et charges. L'accord de l'associé est une précaution relevée chez un avocat seulement, et aucune source officielle ouverte ne confirme que cette inscription vaut mise en paiement dans le délai de neuf mois de L232-13 : à faire confirmer.
+- Inscrire la part de chaque associé au crédit de son compte courant non bloqué vaut paiement pour l'impôt, même si rien n'est retiré et même si le retrait est volontairement différé pour ménager la trésorerie : le dividende est imposé au titre de l'année de l'inscription ([BOFiP BOI-RPPM-RCM-20-10-10](https://bofip.impots.gouv.fr/bofip/820-PGP.html), [BOI-RPPM-RCM-10-20-20-10, § 50](https://bofip.impots.gouv.fr/bofip/2362-PGP.html/identifiant=BOI-RPPM-RCM-10-20-20-10-20120912) et [BOI-IR-BASE-10-10-10-40, § 100 à 130](https://bofip.impots.gouv.fr/bofip/3392-PGP.html/identifiant=BOI-IR-BASE-10-10-10-40-20120912), lus le 25/12/2026). Pour un associé personne physique résidente, hors part soumise aux cotisations sociales du dirigeant indépendant, la société doit donc quand même décaisser les 31,4 % avec la 2777 dans les quinze premiers jours du mois qui suit l'inscription, ou seulement les 18,6 % si l'associé a demandé à temps la dispense des 12,8 %, et seul le net est crédité ([BOFiP BOI-RPPM-RCM-30-20-50](https://bofip.impots.gouv.fr/bofip/7080-PGP.html) et [Service-Public Entreprendre, F32963](https://entreprendre.service-public.gouv.fr/vosdroits/F32963), lus le 25/12/2026) : vérifier avant de choisir cette voie que la trésorerie restante couvre salaires et charges. L'accord de l'associé est une précaution relevée chez un avocat seulement, et aucune source officielle ouverte ne confirme que cette inscription vaut mise en paiement dans le délai de neuf mois de L232-13 : à faire confirmer.
 - Un dividende laissé en compte courant devient remboursable à tout moment si rien n'est prévu : pour protéger la trésorerie, fixer la date de retrait dans les statuts, dans une convention de blocage signée entre la société et l'associé ou par décision unanime des associés ([Service-Public Entreprendre, F32966](https://entreprendre.service-public.gouv.fr/vosdroits/F32966), page vérifiée le 16/10/2026, lu le 25/12/2026). Différer volontairement le retrait ne retarde pas l'imposition du dividende inscrit. Un blocage du compte ou une clause d'indisponibilité peut la retarder, mais l'administration ne l'admet pas toujours, par exemple quand le dirigeant bloque la somme pour garantir un emprunt de la société : à faire confirmer par l'expert-comptable ([BOFiP BOI-IR-BASE-10-10-10-40, § 120 à 140](https://bofip.impots.gouv.fr/bofip/3392-PGP.html/identifiant=BOI-IR-BASE-10-10-10-40-20120912), lu le 25/12/2026).
-- Une 2777 déposée après le 15 du mois qui suit le paiement du dividende coûte une majoration de 10 % des prélèvements dus (40 % si elle n'est toujours pas déposée trente jours après réception d'une mise en demeure), plus 5 % si le paiement intégral ne l'accompagne pas ; déposée à temps mais payée en retard, elle coûte seulement les 5 %. S'y ajoute dans tous les cas l'intérêt de retard de 0,20 % par mois, compté du premier jour du mois qui suit l'échéance au dernier jour du mois du paiement : payer avant la fin du mois de l'échéance évite donc l'intérêt, pas les majorations. Exemple : 6 280 € de prélèvements dus le 15 septembre, déclarés et payés ensemble le 20 octobre sans mise en demeure : 628 € de majoration et 12,56 € d'intérêt. La société déclare et verse sous sa responsabilité : ne pas retenir ces pénalités sur le dividende de l'associé sans l'avis de l'expert-comptable. Elles ne sont pas déductibles du résultat fiscal de la société. Sources : CGI art. 1727, 1728 et 1731 ; [BOFiP BOI-RPPM-RCM-30-20-50, § 70 et 200 à 220](https://bofip.impots.gouv.fr/bofip/7080-PGP.html), [BOI-CF-INF-10-10-20, § 60](https://bofip.impots.gouv.fr/doctrine/BOI-CF-INF-10-10-20), [BOI-CF-INF-10-20-10, § 20](https://bofip.impots.gouv.fr/doctrine/BOI-CF-INF-10-20-10), [BOI-CF-INF-10-30, § 140 à 180](https://bofip.impots.gouv.fr/doctrine/BOI-CF-INF-10-30) et [BOI-BIC-CHG-60-20-20, § 30 et 50](https://bofip.impots.gouv.fr/doctrine/BOI-BIC-CHG-60-20-20), lus le 25/12/2026.
+- Une 2777 déposée après le 15 du mois qui suit le paiement du dividende (ou après le premier jour ouvrable suivant, quand le 15 est un samedi, un dimanche ou un jour férié) coûte une majoration de 10 % des prélèvements dus (40 % si elle n'est toujours pas déposée trente jours après réception d'une mise en demeure), plus 5 % si le paiement intégral ne l'accompagne pas ; déposée à temps mais payée en retard, elle coûte seulement les 5 %. S'y ajoute dans tous les cas l'intérêt de retard de 0,20 % par mois, compté du premier jour du mois qui suit l'échéance au dernier jour du mois du paiement : payer avant la fin du mois de l'échéance évite donc l'intérêt, pas les majorations. Exemple : 6 280 € de prélèvements dus le 15 septembre, déclarés et payés ensemble le 20 octobre sans mise en demeure : 628 € de majoration et 12,56 € d'intérêt. La société déclare et verse sous sa responsabilité : ne pas retenir ces pénalités sur le dividende de l'associé sans l'avis de l'expert-comptable. Elles ne sont pas déductibles du résultat fiscal de la société. Sources : CGI art. 1727, 1728 et 1731 ; [BOFiP BOI-RPPM-RCM-30-20-50, § 70 et 200 à 220](https://bofip.impots.gouv.fr/bofip/7080-PGP.html), [BOI-CF-INF-10-10-20, § 60](https://bofip.impots.gouv.fr/doctrine/BOI-CF-INF-10-10-20), [BOI-CF-INF-10-20-10, § 20](https://bofip.impots.gouv.fr/doctrine/BOI-CF-INF-10-20-10), [BOI-CF-INF-10-30, § 140 à 180](https://bofip.impots.gouv.fr/doctrine/BOI-CF-INF-10-30) et [BOI-BIC-CHG-60-20-20, § 30 et 50](https://bofip.impots.gouv.fr/doctrine/BOI-BIC-CHG-60-20-20), lus le 25/12/2026.
 
 ## Les valeurs, avec leur source et leur date
 
@@ -196,9 +185,9 @@ et les prélèvements sociaux, puis remet un imprimé fiscal unique l'année sui
 | Prélèvement forfaitaire unique (associé personne physique résidente) | 31,4 % pour les dividendes payés depuis le 01/01/2026 : 12,8 % d'impôt sur le revenu + 18,6 % de prélèvements sociaux ; pour ceux payés en 2025, 30 % (12,8 % + 17,2 %). Le taux se lit à la date de mise en paiement. Option globale pour le barème : abattement de 40 % | CGI art. 200 A, page impots.gouv « Les revenus mobiliers » relevée le 13/07/2026 |
 | Prélèvement à la source au paiement | la société retient 12,8 % (acompte d'impôt) et 18,6 % (prélèvements sociaux) ; dispense des 12,8 % pour un associé dont le revenu fiscal de référence est sous 50 000 € (personne seule) ou 75 000 € (couple soumis à une imposition commune), sur demande faite au plus tard le 30 novembre de l'année précédant le paiement : l'associé remet à la société ou à l'établissement qui paie les dividendes une attestation sur l'honneur, et le revenu regardé est celui de l'avant-dernière année (pour un dividende payé en janvier 2027 : attestation remise au plus tard le 30/11/2026, revenu fiscal de référence de 2025). Cette date tombe avant l'année du paiement : elle compte dès qu'une distribution est prévue pour l'année suivante | CGI art. 117 quater, I, 1 et art. 242 quater (lus le 19/11/2026) ; page impots.gouv relevée le 13/07/2026 ; BOFiP BOI-RPPM-RCM-30-20-10 relevé le 14/07/2026 |
 | Résolution d'affectation : rappel des dividendes (société à l'impôt sur les sociétés) | les rapports présentés et les projets de résolution d'affectation mentionnent le montant des dividendes mis en distribution au titre des trois exercices précédents, et pour ces exercices le montant des revenus distribués éligibles à l'abattement de 40 % et celui des revenus non éligibles, par catégorie de parts ou d'actions. Demander ces montants avant de rédiger la résolution ; s'il n'y a eu aucune distribution, l'écrire (précaution : le texte ne prévoit pas ce cas). SCI à l'impôt sur le revenu : les textes lus ne disent pas si la mention s'impose | CGI art. 243 bis ; art. 158, 3, 2° (lus le 19/11/2026) |
-| Déclaration 2777-SD | télédéclarée et payée au plus tard le 15 du mois qui suit la mise en paiement | CGI art. 117 quater, page impots.gouv du formulaire 2777-SD relevée le 08/07/2026 |
+| Déclaration 2777-SD | télédéclarée et payée au plus tard le 15 du mois qui suit la mise en paiement ; si le 15 est un samedi, un dimanche ou un jour férié, le dépôt et le paiement passent au premier jour ouvrable suivant : 17/08/2026 pour un paiement de juillet 2026, 17/03/2025 pour février 2025 (paiement : CGI, annexe IV, art. 199-0 ; dépôt : calendrier fiscal d'impots.gouv.fr, à relire, le site étant en maintenance le 29/12/2026) | CGI art. 117 quater, page impots.gouv du formulaire 2777-SD relevée le 08/07/2026 |
 | IFU (formulaire 2561) | au plus tard le 15 février de l'année qui suit le paiement (report au jour ouvré suivant possible : à vérifier à chaque campagne) | CGI art. 242 ter, page impots.gouv tiers déclarants relevée le 08/07/2026 |
-| Gérant majoritaire de SARL ou d'EURL (société à l'impôt sur les sociétés) | cotisations sociales sur la part des dividendes (du gérant, de son conjoint ou partenaire de Pacs et de ses enfants mineurs non émancipés) qui dépasse 10 % d'un montant fait du capital social et des primes d'émission qu'ils détiennent en pleine propriété ou en usufruit et des sommes inscrites dans leurs comptes courants d'associés : c'est le texte. La notice Urssaf des revenus 2026 (lue le 13/07/2026, injoignable le 19/11/2026) retient le solde moyen annuel de ces comptes et apprécie le capital au dernier jour de l'exercice qui précède la distribution. La gérance est majoritaire quand les gérants détiennent ensemble plus de la moitié du capital, les parts que le conjoint, le partenaire de Pacs et les enfants mineurs non émancipés de chaque gérant ont en pleine propriété ou en usufruit comptant comme les siennes : un gérant unique à 50 % dont le conjoint détient 20 % est majoritaire ; deux cogérants à 30 % chacun le sont aussi (60 % à eux deux) ; un gérant unique à 50 % sans autre part dans son foyer est égalitaire | CSS art. L136-3, II, 2° (auquel renvoie L131-6) et L311-3, 11° (lus le 19/11/2026 ; le 11° est identique dans la version applicable au 01/01/2027) ; notice Urssaf des revenus 2026 relevée le 13/07/2026 |
+| Gérant majoritaire de SARL ou d'EURL (société à l'impôt sur les sociétés) | cotisations sociales sur la part des dividendes et des intérêts de comptes courants versés dans l'année (au gérant, à son conjoint ou partenaire de Pacs et à ses enfants mineurs non émancipés ; notice Urssaf des revenus 2026, page 3, relue le 29/12/2026) qui dépasse 10 % d'un montant fait du capital social et des primes d'émission qu'ils détiennent en pleine propriété ou en usufruit et des sommes inscrites dans leurs comptes courants d'associés : c'est le texte. La notice Urssaf des revenus 2026 (lue le 13/07/2026, injoignable le 19/11/2026) retient le solde moyen annuel de ces comptes et apprécie le capital au dernier jour de l'exercice qui précède la distribution. La gérance est majoritaire quand les gérants détiennent ensemble plus de la moitié du capital, les parts que le conjoint, le partenaire de Pacs et les enfants mineurs non émancipés de chaque gérant ont en pleine propriété ou en usufruit comptant comme les siennes : un gérant unique à 50 % dont le conjoint détient 20 % est majoritaire ; deux cogérants à 30 % chacun le sont aussi (60 % à eux deux) ; un gérant unique à 50 % sans autre part dans son foyer est égalitaire | CSS art. L136-3, II, 2° (auquel renvoie L131-6) et L311-3, 11° (lus le 19/11/2026 ; le 11° est identique dans la version applicable au 01/01/2027) ; notice Urssaf des revenus 2026 relevée le 13/07/2026 |
 
 ## Règles d'application
 
@@ -240,7 +229,9 @@ foyer 20 000 € : seuil 2 000 € ; 28 000 € soumis aux cotisations ; prélè
 **La règle des 10 % du gérant majoritaire, sans inversion.** Seuil = 10 % × (capital,
 primes d'émission et solde moyen des comptes courants détenus par le foyer). La part des
 dividendes **au-dessus** du seuil supporte les cotisations sociales ; la part **en dessous**
-n'en supporte pas et ne supporte que les prélèvements sociaux. Calcul : soumis aux cotisations = dividendes du foyer − seuil.
+n'en supporte pas et ne supporte que les prélèvements sociaux. Calcul : soumis aux cotisations = dividendes du foyer +
+intérêts de ses comptes courants − seuil. Exemple : seuil 2 000 €, 1 500 € d'intérêts et 3 000 € de dividendes, 2 500 €
+soumis aux cotisations, alors que les dividendes seuls en donneraient 1 000 €. Donner ces intérêts et les autres dividendes de l'année à l'outil (`interets_et_autres_dividendes_foyer`, 0 s'il n'y en a pas) : sans eux, il ne conclut pas.
 
 **Qui est concerné par les cotisations sur dividendes.** Seuls les gérants d'une SARL à
 gérance majoritaire (ou l'associé unique gérant d'EURL), avec leur foyer. Ne sont pas
@@ -261,9 +252,10 @@ restitution par les associés et à la responsabilité pénale des dirigeants : 
 
 Aucun changement de ces règles n'est annoncé à la date des relevés ; le taux du prélèvement
 forfaitaire unique a changé le 01/01/2026 (30 % avant, 31,4 % depuis) : un dividende payé en
-2025 garde l'ancien taux. Associés sociétés : ni prélèvement forfaitaire unique ni 2777 de
-personnes physiques (régime mère-fille éventuel à vérifier) ; associé non-résident : retenue
-à la source et convention fiscale à vérifier.
+2025 garde l'ancien taux. Associés sociétés établies en France : ni prélèvement forfaitaire unique ni 2777 de
+personnes physiques (régime mère-fille éventuel à vérifier) ; associé établi à l'étranger, personne
+ou société : retenue à la source possible, convention fiscale et exonérations à vérifier
+([BOI-RPPM-RCM-30-30-10](https://bofip.impots.gouv.fr/bofip/2753-PGP.html/identifiant=BOI-RPPM-RCM-30-30-10-20220629), lu le 29/12/2026).
 
 **Exemples chiffrés.**
 
@@ -272,15 +264,15 @@ personnes physiques (régime mère-fille éventuel à vérifier) ; associé non-
   plafonnée à 1 000 − 400 = 600 € (10 % du capital moins l'existant). Bénéfice distribuable :
   48 000 − 3 000 − 600 = 44 400 € ; un dividende proposé de 20 000 € tient dedans.
   Mise en paiement au plus tard le 30/09/2026. Payé le 10/07/2026 à un associé personne
-  physique résidente : 2777 et paiement au plus tard le 15/08/2026 (un samedi férié : report
-  éventuel à vérifier), IFU au plus tard le 15/02/2027. Sur 20 000 € : 12,8 % = 2 560 € et
+  physique résidente : 2777 et paiement au plus tard le lundi 17/08/2026 (le 15 est un
+  samedi férié), IFU au plus tard le 15/02/2027. Sur 20 000 € : 12,8 % = 2 560 € et
   18,6 % = 3 720 €, soit 6 280 € retenus (31,4 %).
 - SA au capital de 100 000 €, réserve légale déjà à 10 000 € (plafond atteint), bénéfice
   30 000 €, aucune perte antérieure : dotation 0 €, distribuable 30 000 € ; un dividende de
   35 000 € dépasse de 5 000 € et doit être réduit.
 - SARL, gérant majoritaire dont le foyer reçoit 60 % d'un dividende de 20 000 € (12 000 €) et
   détient 15 000 € de capital, primes et comptes courants : 12 000 − 10 % × 15 000 =
-  10 500 € soumis aux cotisations (estimation, à confirmer par l'expert-comptable).
+  10 500 € soumis aux cotisations, si le foyer ne reçoit ni intérêts de comptes courants ni autre dividende dans l'année (estimation, à confirmer par l'expert-comptable).
 
 ## Pièges fréquents
 
@@ -310,7 +302,7 @@ personnes physiques (régime mère-fille éventuel à vérifier) ; associé non-
   d'une éventuelle restitution (C. com. L232-17, lu le 04/12/2026).
 - **Prélever sur des réserves sans le dire** dans la résolution.
 - **Rater l'échéance du prélèvement à la source** : le 15 du mois qui suit la mise en
-  paiement (2777).
+  paiement, ou le premier jour ouvrable suivant (2777).
 - **Oublier les cotisations** sur la part des dividendes d'un gérant majoritaire de SARL
   au-delà de 10 % du capital, des primes et des comptes courants de son foyer, **ou retenir
   en plus les 18,6 %** sur cette même part.
@@ -357,8 +349,9 @@ Entrées utiles : `forme`, `resultat`, `capital`, `reserve_legale_existante`,
 `reserves_statutaires_a_doter` (0 si les statuts n'imposent rien), `beneficiaires`
 (`personne_physique_residente`, `personne_morale`, `non_resident`), `cloture`,
 `date_mise_en_paiement`, et en SARL ou EURL `gerant_majoritaire`,
-`quote_part_foyer_gerant` (part des dividendes revenant au gérant et à son foyer, de 0 à 1)
-et `capital_primes_comptes_courants` (détenus par ce foyer). Une entrée mal nommée est
+`quote_part_foyer_gerant` (part des dividendes revenant au gérant et à son foyer, de 0 à 1),
+`capital_primes_comptes_courants` (détenus par ce foyer) et `interets_et_autres_dividendes_foyer`
+(intérêts de comptes courants et autres dividendes de l'année). Une entrée mal nommée est
 signalée dans `prudence`. Réponse sous la forme unique `resultat` / `regles` /
 `manquant` / `prudence` / `garanti`.
 
@@ -396,12 +389,12 @@ Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous
 
 Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de calcul et les données officielles en accès libre, dans un quota mensuel. Les lectures supplémentaires (texte officiel d'un article de loi ou d'une convention collective, comptes et dirigeants déposés au registre, disponibilité d'un nom de société) sont réservées aux offres payantes, selon disponibilité des sources. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
-- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
 - **Répartir le résultat et calculer les dividendes** (outil `originskill_affectation_resultat`) : Calcule la réserve légale, le bénéfice distribuable, le dividende maximum et les dates fiscales du versement selon les bénéficiaires.
+- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). La forme de la société, sa clôture et la présence d'un ou de plusieurs associés n'ont plus à être rappelées pour répartir le bénéfice suivant.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

@@ -1,6 +1,6 @@
 # Carte des divergences
 
-Matière de la fiche, pas de la réponse : ne nommer un auteur au dirigeant que si le désaccord change sa décision (une ligne, avec la conséquence). Pas un consensus. Des désaccords **réels**, avec l'auteur qui parle sur **sa** surface.
+Les sources divergent. Chaque position est attribuée à son auteur et au texte où il la défend.
 
 ## 1. Par quoi on commence
 

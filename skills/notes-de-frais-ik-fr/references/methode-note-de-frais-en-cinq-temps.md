@@ -6,17 +6,17 @@ ce qui serait requalifié avant de payer, elle ne change pas les règles.
 ## Principe
 
 Une note de frais répond à trois questions : combien peut-on rembourser sans cotisations, qu'est-ce qui deviendrait du salaire, et quelle TVA l'entreprise récupère. Elle est sensible à peu de
-faits : le statut de la personne, le véhicule (puissance, électrique), le cumul de kilomètres de l'année, le justificatif de chaque frais. On les pose dans cet ordre, on fait calculer, on lit.
+faits : le statut de la personne, le véhicule (puissance, électrique), le cumul de kilomètres de l'année, le justificatif de chaque frais.
 
 ## Les étapes
 
 1. **Poser le cadre** : statut (salarié, dirigeant assimilé salarié, dirigeant non salarié), régime de TVA (franchise en base ou non), véhicules (type, puissance fiscale, électrique, personnel ou de l'entreprise),
-   effectif et mois de paie si l'on veut dater les cotisations. Si le statut est inconnu, le dire : c'est la première question.
+   effectif et mois de paie si l'on veut dater les cotisations. Si le statut est inconnu, préciser quels montants en dépendent.
 2. **Poser les déplacements** : date (AAAA-MM-JJ), kilomètres, véhicule. Indiquer les kilomètres déjà faits dans l'année avant la liste et ce que l'entreprise verse au kilomètre. Mettre à part les trajets
    domicile-travail.
 3. **Poser les frais** : nature (repas, hébergement, carburant d'un véhicule de l'entreprise, péage, stationnement), montant TTC, taux de TVA lu sur le justificatif, situation du repas, zone et rang du mois de
    séjour pour une nuit, justificatif oui ou non, facture au nom de l'entreprise oui ou non.
-4. **Faire calculer**, puis lire dans cet ordre : le total non soumis à cotisations, le total requalifié, le reste à confirmer, la TVA récupérable (et ce qu'elle deviendrait avec les justificatifs), puis le détail
+4. **Faire calculer** et distinguer : le total non soumis à cotisations, le total requalifié, le reste à confirmer, la TVA récupérable (et ce qu'elle deviendrait avec les justificatifs), puis le détail
    ligne par ligne.
 5. **Décider** : retrouver les justificatifs qui manquent (l'outil dit combien ils exonèrent), baisser un taux au kilomètre ou verser la part au-dessus du barème comme un salaire, faire mettre les factures au nom de
    l'entreprise, dater le paiement des cotisations sur la part requalifiée. La décision reste à la personne.

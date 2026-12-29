@@ -32,7 +32,7 @@ Source : notice 3310-NOT-CA3-SD de la CA3, millésime 2026, et impots.gouv ; pou
 | Régimes | CA3 pour le réel normal et le mini-réel ; franchise en base : pas de déclaration de TVA, sauf pour les acquisitions intracommunautaires taxables, les importations de biens et les services imposables en France achetés à un prestataire établi hors de France, dès le premier euro (articles 259, 1°, 259 A et 283, 2 du CGI). |
 | Dépôt | Dans le mois qui suit la période, à la date propre à l'entreprise (entre le 15 et le 24), lue dans son espace professionnel. |
 | Livraisons intracommunautaires exonérées | Reprises hors lignes de taux, en « opérations sans TVA ». Ligne F2 du cadre A (biens) ; un service non imposable en France rendu à un preneur établi à l'étranger va en ligne E2 (notice lue le 22/12/2026) ; un service taxable en France (article 259 A du CGI : immeuble situé en France, restauration sur place, accès à une manifestation, transport de passagers, location de véhicule de trente jours au plus) reste dans la ligne de son taux. |
-| État récapitulatif (biens) et DES (services dont le client est redevable dans son pays, sauf service qui y est exonéré) | Dans les dix jours ouvrables qui suivent le mois où la TVA est devenue exigible, par voie électronique, client par client (notice ; article 289 B du CGI). Sans état récapitulatif complet, l'exonération de la livraison ne s'applique pas, sauf manquement justifié (article 262 ter du CGI). Amende de 750 €, 1 500 € après mise en demeure, 15 € par erreur dans la limite de 1 500 € (article 1788 A du CGI). Textes lus le 22/12/2026. |
+| État récapitulatif (biens) et DES (services dont le client est redevable dans son pays, sauf service rattaché à un lieu ou service qui y est exonéré) | Dans les dix jours ouvrables qui suivent le mois où la TVA est devenue exigible, par voie électronique, client par client (notice ; article 289 B du CGI). Sans état récapitulatif complet, l'exonération de la livraison ne s'applique pas, sauf manquement justifié (article 262 ter du CGI). Amende de 750 €, 1 500 € après mise en demeure, 15 € par erreur dans la limite de 1 500 € (article 1788 A du CGI). Textes lus le 22/12/2026. |
 
 ## Vigilance : recodification de la TVA au CIBS
 
@@ -53,7 +53,11 @@ d'émission relève d'un arrêté prévu à L. 216-34 (non relevé : jusqu'à lu
 289 s'applique) ; la facture électronique (289 bis) repose sur L. 215-39 et L. 216-36, les données
 de transaction (290) et de paiement (290 A) sur L. 216-47 et L. 216-48 ; la franchise (293 B) est
 reprise à L. 233-3, L. 233-9 et L. 233-10. Le numéro de l'article qui reprend l'article 269 n'est
-pas relevé : ne pas le deviner, lire l'article en direct.
+pas relevé : ne pas le deviner, lire l'article en direct. Lu le 27/12/2026 dans la même version : la livraison
+exonérée (262 ter, I) est reprise à L. 213-12, 1° et L. 213-13, la perte de l'exonération à L. 216-8,
+le lieu du service rendu à un professionnel (259, 1°) à L. 211-92, l'état récapitulatif à L. 216-46.
+La franchise ne couvre que les opérations situées en France (L. 233-18), et une livraison sous franchise
+n'est pas une livraison intra-européenne (L. 233-20).
 
 ## Ce qui n'est pas relevé
 
@@ -61,9 +65,6 @@ pas relevé : ne pas le deviner, lire l'article en direct.
 
 - Les preuves de transport acceptées par l'administration, leur liste et leur force probante.
 - La durée de conservation de la preuve de la consultation VIES.
-- L'article qui fixe le lieu d'une prestation de services rendue à un client professionnel d'un
-  autre État membre, et ses exceptions ; seul le pendant côté acheteur (articles 259-1 et 283-2)
-  est relevé.
 - Le mois de CA3 qui porte une livraison intracommunautaire (exigibilité de la livraison).
 - L'effet d'une facture émise après le délai sur l'exonération, et les sanctions de ce retard.
 - Le traitement des ventes B2B à un client de l'Union par la réforme de la facturation

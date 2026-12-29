@@ -21,7 +21,7 @@ effectif retenu : 1.
 - Fin d'essai : le 01/03/2027 à minuit (4 mois de quantième à quantième) ; avec un renouvellement prévu par un accord
   de branche, au plus tard le 01/07/2027.
 - Entretien de parcours professionnel : au plus tard le 01/11/2027.
-- Question posée en fin de réponse : la convention collective applicable.
+- Point à vérifier pour le renouvellement de l’essai : la convention collective applicable.
 
 ## 2. Un ouvrier embauché le jeudi 01/10/2026, plan fait le 30/09/2026
 

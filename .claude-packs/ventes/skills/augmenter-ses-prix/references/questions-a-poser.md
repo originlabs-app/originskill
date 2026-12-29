@@ -1,6 +1,6 @@
 # Questions à poser
 
-Une question n'est posée que si la réponse change le résultat, jamais en tête de réponse, une seule d'abord.
+La nature du client, le prix déjà convenu et la clause de révision peuvent changer la façon d'appliquer une hausse.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

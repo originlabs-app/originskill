@@ -4,7 +4,7 @@ description: "Facturer un client professionnel d'un autre pays de l'Union europ�
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 11/12/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 11/12/2026 et le 27/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Le compte gratuit vérifie en direct le numéro de TVA de votre client européen, contrôle les mentions de la facture et convertit une devise au taux de la BCE.
 
 # Avant de lire ce qui suit
 
@@ -26,11 +26,11 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 ## Le fait qui décide
 
 - Biens expédiés de France vers un autre État membre : facture sans TVA française si le client a donné, avant le départ, un numéro de TVA d'un autre État membre, actif dans VIES le jour de l'opération.
-- Numéro de TVA non valide : TVA française en principe, même si le client se dit professionnel.
+- Numéro non valide : TVA française en principe, même si le client se dit professionnel.
 - Biens restés en France ou transport non prouvé : TVA française due, même avec un numéro valide.
 - Service à un professionnel de l'Union : en règle générale, facture sans TVA française, mention « Autoliquidation », TVA due par le client dans son pays.
 - Service rattaché à un immeuble en France (travaux, architecte, agence, hôtel) : TVA française, même pour un client étranger.
-- Restauration sur place, accès à un salon ou à un spectacle en France : TVA française, même pour un client étranger.
+- Restauration sur place, accès à un salon ou à un spectacle en France : TVA française aussi.
 - Transport de passagers : TVA française sur la distance parcourue en France.
 - Véhicule terrestre remis en France pour trente jours au plus : TVA française. Vérifier lieu, dates et heures sur les bons de remise et retour.
 - VIES ou pays en panne : rien n'est tranché ; relancer plus tard, ou obtenir une attestation d'assujettissement du fisc du client.
@@ -42,14 +42,15 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Nettoyage, engins ou études dans le contrat des travaux sous-traités : autoliquidation pour le tout.
 - Maintenance sous-traitée limitée à l'intervention, pièces facturées à part : facture avec TVA.
 - Vendeur en franchise en base : pas d'exonération des livraisons intracommunautaires.
+- Même vendeur, service à un professionnel de l'Union : « Autoliquidation », la franchise ne couvre que les opérations situées en France.
 - Acheteur sans activité réelle, ce que le vendeur ne pouvait ignorer : exonération perdue.
 
 ## Ce qui vient de changer
 
-- Facture ou pièce fiscale dont le délai de conservation expire après le 1er janvier 2027 : ce délai passe de six à dix ans le 01/01/2027.
-- Règles de TVA : elles passent du CGI au CIBS à droit constant le 01/01/2027, et non plus le 01/09/2026.
-- Mention « art. 262 ter I du CGI » : admise jusqu'au 30/06/2028, son numéro pourra ensuite changer.
-- Facturation électronique : le report du CIBS ne change pas son calendrier, 01/09/2026 et 01/09/2027.
+- Facture ou pièce fiscale dont le délai de conservation expire après le 1er janvier 2027 : il passe de six à dix ans le 01/01/2027.
+- Règles de TVA : du CGI au CIBS à droit constant le 01/01/2027, et non plus le 01/09/2026.
+- Facture de biens exonérée dès le 01/01/2027 : « art. L. 213-12 et L. 213-13 du CIBS » ; « art. 262 ter I du CGI » admise jusqu'au 30/06/2028.
+- Facturation électronique : calendrier inchangé, 01/09/2026 et 01/09/2027.
 - Facture entre professionnels dès le 01/01/2027 : échéance, pénalités de retard et indemnité de 40 € restent obligatoires.
 
 ## Les pièges
@@ -57,7 +58,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - État récapitulatif absent ou incomplet : l'exonération tombe, sauf manquement justifié auprès de l'administration.
 - Numéro de TVA demandé au moment de facturer : trop tard, l'acheteur doit l'avoir communiqué avant le départ des biens, sinon la TVA est due en principe.
 - Preuve du numéro reçu à temps : courriel ou bon de commande daté, à garder.
-- Numéro déjà vérifié : son statut peut changer, à revérifier si la livraison ou la facture est décalée.
+- Livraison ou facture décalée : numéro à revérifier.
 - Acheteur qui envoie son transporteur : transport présumé avec sa déclaration écrite et deux preuves concordantes, de deux parties indépendantes entre elles, du vendeur et de l'acheteur : deux documents de transport (CMR signée, facture du transporteur), ou un seul avec l'assurance ou la preuve bancaire du paiement du transport. S'il transporte lui-même : aucune présomption.
 - Déclaration écrite de cet acheteur : à recevoir au plus tard le 10 du mois suivant la livraison.
 - Présomption non remplie : le transport se prouve encore par tout moyen.
@@ -65,41 +66,38 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Client régulier qui enlève en France : obtenir à chaque livraison sa confirmation de réception dans l'autre État, ou copie des documents de transport ou d'assurance.
 - Client occasionnel qui enlève en France : réunir avant la livraison pièce d'identité, justificatif d'établissement et certificat d'immatriculation du véhicule.
 - Client occasionnel, justificatifs insuffisants, par exemple en paiement comptant : facturer la TVA.
-- Client occasionnel, justificatifs attendus : le vendeur peut se faire remettre en garantie une somme égale à la TVA.
+- Client occasionnel, justificatifs attendus : une garantie égale à la TVA peut être demandée.
 - Livraison avec son propre véhicule : faire signer à l'arrivée une confirmation de réception et apposer le cachet de l'acheteur sur un double de la facture.
 - CA3 déposée : l'état récapitulatif (biens) et la déclaration européenne de services (DES) restent à transmettre aux douanes.
-- Service taxé en France ou exonéré dans le pays du client : pas de DES.
+- Service taxé en France, rattaché à un lieu ou exonéré dans le pays du client : pas de DES.
+- Immeuble, repas ou salon hors de France : règles de ce pays à vérifier, « Autoliquidation » non automatique.
 - Livraison de biens exonérée : référence de l'exonération sur la facture, pas « Autoliquidation ».
-- Facture jusqu'à 150 € HT : aucune dispense de mentions pour une livraison exonérée.
+- Livraison exonérée jusqu'à 150 € HT : aucune dispense de mentions.
 - Acompte sur une livraison exonérée : aucune obligation de le facturer.
-- Livraison exonérée dans la CA3 : ligne F2.
-- Service non imposable en France dans la CA3 : ligne E2.
+- Dans la CA3 : livraison exonérée ligne F2, service non imposable en France ligne E2.
 
 ## Ce qu'on oublie de lui dire
 
 - État récapitulatif ou DES : dépôt sur pro.douane.gouv.fr dans les dix jours ouvrables suivant le mois où la TVA est devenue exigible.
-- Date limite exacte : la douane la publie mois par mois.
-- Dépôt anticipé : impossible avant le premier jour du mois suivant.
+- Date limite exacte : publiée mois par mois par la douane ; pas de dépôt avant le premier jour du mois suivant.
 - État récapitulatif oublié : le déposer et justifier le manquement avant de refacturer avec TVA.
 - État récapitulatif ou DES en retard : déposer sans attendre, l'amende est de 750 €.
 - Déclaration non déposée dans les trente jours d'une mise en demeure : amende de 1 500 €.
-- Erreur ou oubli dans l'une de ces déclarations : 15 € chacun, 1 500 € au plus.
+- Erreur ou oubli dans ces déclarations : 15 € chacun, 1 500 € au plus.
 - Service de faible montant : DES due dès le premier euro.
-- Acompte sur un service : DES du mois de l'encaissement.
-- Solde d'un service : DES du mois de l'exécution.
+- DES d'un service : mois de l'encaissement pour un acompte, mois de l'exécution pour le solde.
 - Livraison exonérée ou service autoliquidé : facture au plus tard le 15 du mois suivant le fait générateur.
 - Plusieurs opérations du mois pour un client : une facture périodique suffit, au plus tard à la fin du mois.
 - Preuve VIES : saisir son propre numéro de TVA donne un numéro de consultation, à garder avec date, heure et résultat.
-- Consultation VIES oubliée : la refaire et la noter comme faite après coup, elle ne vaut pas pour le jour de la vente.
-- Nom rendu par VIES : à rapprocher de celui du client.
-- Nom non publié par VIES : un autre document établit l'identité.
+- Consultation VIES oubliée : la noter faite après coup, sans valeur pour le jour de la vente.
+- Nom rendu par VIES : à rapprocher de celui du client ; non publié, un autre document établit l'identité.
 - TVA française due, client ayant droit à déduction dans son pays : remboursement, dans la limite de ce droit, sur le portail de son pays, au plus tard le 30 septembre de l'année suivante.
-- Même client, voiture de tourisme louée ou hébergement de ses salariés : TVA française non remboursable.
+- Même client, voiture de tourisme louée ou salariés hébergés : TVA non remboursable.
 - Client établi en France ou y devant la TVA sur ses opérations : pas de remboursement, il la déduit en France.
 - TVA facturée par erreur : facture rectificative, après renonciation du client au remboursement par courrier postal et justificatif du service.
 - TVA déjà remboursée au client : facture rectificative interdite.
 - Facture dans une autre monnaie : admise si la TVA est déterminée en euros.
-- Facture en langue étrangère : admise, traduction exigible en contrôle.
+- Facture en langue étrangère : admise, traduction exigible.
 - Livraison intracom : état récapitulatif du mois de la facture, hors facture d'acompte, ou du mois suivant la livraison si aucune facture avant le 15 de ce mois.
 
 ---
@@ -150,7 +148,7 @@ TVA du client. **Le pays du client ne suffit pas : c'est la nature du service qu
 en France, même pour un client allemand ([article 259 A du CGI](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048835181), lu le
 22/12/2026) : un service rattaché à un immeuble situé en France (travaux, architecte, agence, hôtel),
 la restauration sur place en France, l'accès à un salon ou à un spectacle en France, le transport de
-passagers pour la distance parcourue en France, un véhicule remis en France pour une location de trente jours au plus. Numéro non valide, client particulier ou preuve de transport manquante : pas
+passagers pour la distance parcourue en France, un véhicule remis en France pour une location de trente jours au plus. Même liste, mais lieu situé hors de France (immeuble à Bruxelles, salon à Berlin) : ni la TVA française ni la règle générale ne s'appliquent d'office, ce sont les règles du pays du lieu qu'il faut vérifier, y compris qui y déclare la TVA. Numéro non valide, client particulier ou preuve de transport manquante : pas
 d'exonération sur cette base, la TVA française s'applique en principe.
 
 **Ce qui conditionne l'exonération.** Le numéro de TVA du client conditionne l'exonération d'une
@@ -209,7 +207,7 @@ facturer les acomptes ne s'applique pas à une livraison intracommunautaire exon
 
 - Livraisons de biens : **état récapitulatif de TVA**. Services dont la TVA est due
   par le client dans son pays : **déclaration européenne de services (DES)**. N'y vont ni un service taxé en
-  France (immeuble situé en France, par exemple), ni un service exonéré dans le pays du client. Ce sont des déclarations distinctes de la CA3,
+  France (immeuble situé en France, par exemple), ni un service rattaché à un lieu (immeuble, passagers, accès à une manifestation, repas sur place, courte location de véhicule), où qu'il soit, ni un service exonéré dans le pays du client ([Douane, vendre des prestations de services dans d'autres États membres](https://www.douane.gouv.fr/demarche/vendre-des-prestations-de-services-dans-dautres-etats-membres-de-lue), lu le 27/12/2026). Ce sont des déclarations distinctes de la CA3,
   transmises aux douanes par voie électronique (pro.douane.gouv.fr) **dans les dix jours ouvrables qui
   suivent le mois où la TVA est devenue exigible** ([notice de la CA3 2026](https://www.impots.gouv.fr/sites/default/files/formulaires/3310-ca3-sd/2026/3310-ca3-sd_5426.pdf)) : client par
   client, son numéro de TVA et le montant total. Retard : amende de 750 €, puis 1 500 € si rien
@@ -239,9 +237,15 @@ et services (CIBS), à droit constant, et non plus dans le CGI ; d'ici là, ce s
 qui s'appliquent. Les anciennes références du CGI restent admises jusqu'au 30/06/2028 (ordonnance
 n° 2025-1247 du 17/12/2025, art. 46, dans sa rédaction de 2026-671, texte lu le 03/10/2026 ; doctrine
 BOFiP du 18/02/2026, antérieure au report). Les articles
-cités ici (262 ter, 289, 242 nonies A, 259-1, 283-2) sont des références CGI,
-et la mention « art. 262 ter I du CGI » d'une facture pourra devoir changer de numéro. Les nouveaux
-numéros ne sont pas relevés : ils ne se devinent pas, ils se lisent en direct sur Légifrance.
+cités ici (262 ter, 289, 242 nonies A, 259-1, 283-2) sont des références CGI. Pour une vente à
+l'Union, les textes du CIBS à citer à partir du 01/01/2027 (lus sur Légifrance le 27/12/2026) :
+
+- Exonération de la livraison de biens (262 ter, I du CGI) : [L. 213-12, 1°](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054526455) et [L. 213-13](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054526453).
+- Perte de cette exonération (état récapitulatif, acheteur sans activité réelle) : [L. 216-8](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054525471).
+- Service situé dans le pays du client professionnel (259, 1° du CGI) : [L. 211-92](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054526698).
+- État récapitulatif : [L. 216-46](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054525360).
+- Mentions de la facture : l'article 242 nonies A de l'annexe II au CGI reste en vigueur au 01/01/2027.
+- Référence écrite sur une facture de biens en 2027 : « Exonération de TVA, art. L. 213-12 et L. 213-13 du CIBS ». « Art. 262 ter I du CGI » reste admise jusqu'au 30/06/2028.
 
 ## À connaître aussi (lu à la source le 25/12/2026)
 
@@ -309,7 +313,7 @@ L'exécution exacte est servie par le connecteur, avec les services de calcul po
 | --- | --- | --- |
 | `vies_tva` (nom servi : `originskill_vies_tva`) | Interroger VIES (Commission européenne) en direct : le numéro de TVA du client est-il actif à l'instant T ? Statut valide, non valide ou non vérifié, date et heure de consultation, source, nom et adresse quand le pays les publie, numéro de consultation si le numéro de TVA du vendeur est donné ; un pays en panne sort en non vérifié, jamais en oui deviné | Avant de facturer sans TVA, et à chaque nouveau client de l'Union. **Outil ouvert progressivement : il n'existe que s'il figure dans la liste `outils` rendue par `originskill_fiche` ; sinon, demander au client de vérifier le numéro sur le site de VIES (ec.europa.eu/taxation_customs/vies) et de conserver la preuve (date, heure, résultat), sans le déclarer valide de mémoire.** |
 | `taux_change_bce` (nom servi : `originskill_taux_change_bce`) | Lire le taux de change de référence de la BCE d'une devise contre l'euro (dernier taux publié, ou celui d'un jour passé), avec sa source et la date réelle de consultation, et convertir un montant au centième ; il ne dit pas la règle de conversion d'une facture ou d'une TVA | Une devise étrangère entre dans la facture ou le plan. **Outil ouvert progressivement : il n'existe que s'il figure dans la liste `outils` rendue par `originskill_fiche` ; sinon, le taux se lit sur le site de la BCE, pas de mémoire.** |
-| `facture_verifier` (nom servi : `originskill_facture_verifier`) | Contrôler une facture mention par mention (présente, absente, invalide, à confirmer) et refaire les totaux ; ne connaît pas la référence d'exonération ni le numéro de TVA d'un client étranger : ces points se contrôlent avec les mentions de la fiche | Un projet de facture est à relire |
+| `facture_verifier` (nom servi : `originskill_facture_verifier`) | Contrôler une facture mention par mention (présente, absente, invalide, à confirmer) et refaire les totaux ; pour un client professionnel d'un autre pays de l'Union, il distingue biens et service, contrôle la forme des deux numéros de TVA, la référence d'exonération ou la mention « Autoliquidation », et ne conclut sur la TVA que si les faits décisifs sont donnés (nature, départ des biens, lieu du service, numéro du client, qui doit la TVA, franchise) ; sinon il pose une question. Une TVA facturée alors que la vente n'en porte pas sort en écart ; une mention contraire au régime sort en réserve, à vérifier ou à retirer. Il ne conclut pas pour un service rattaché à un lieu hors de France, ni pour un service à un client sans numéro : réunir alors la preuve que ce client est une entreprise. Il n'interroge pas VIES et ne contrôle pas la preuve du transport | Un projet de facture est à relire |
 | `tva_ca3` (nom servi : `originskill_tva_ca3`) | Calculer la CA3 du mois : ventes par taux, autoliquidations, TVA brute et déductible, TVA due ; une vente à taux 0 sort en « opérations sans TVA » | Les montants du mois sont connus et il faut voir l'effet de la vente sur la CA3 |
 | `article_texte` (nom servi : `originskill_article_texte`) | Lire en direct sur Légifrance le texte d'un article à la date du jour, avec sa version en vigueur | Une condition précise d'un article non relevé est en jeu (262 ter, articles de l'état récapitulatif ou de la DES) |
 
@@ -322,8 +326,12 @@ Entrées de `tva_ca3` pour voir l'effet d'une vente : `regime`, `periode`, `vent
 `base_ht`, `taux` : 0 pour la livraison exonérée, 20 pour une vente taxée), `tva_deductible`
 (`immobilisations`, `biens_services`, `autres`, zéro compris), `credit_anterieur`. Entrées de
 `facture_verifier` : `facture` (`vendeur.tva_intracom`, `client.tva_intracom`, `lignes`,
-`totaux`, `mentions`) et `contexte` (`client_professionnel`, `vendeur_societe`,
-`franchise_en_base`, `autoliquidation`).
+`totaux`, `mentions`, dont `mentions.exoneration` pour la référence d'exonération et
+`mentions.autoliquidation`) et `contexte` (`client_professionnel`, `vendeur_societe`,
+`franchise_en_base`, `autoliquidation` : la TVA française est due par le client, et pour l'Union `client_autre_pays_ue`, `nature_operation` : `biens`,
+`services` ou `mixte`, `biens_expedies_autre_etat`,
+`numero_tva_client_communique` : numéro valable d'un autre pays que la France reçu avant la vente, et `lieu_du_service` :
+`regle_generale`, ou le code du pays, `FR` ou `BE` par exemple, pour un service rattaché à un lieu).
 
 Lire la réponse : `manquant` liste ce qui manque à l'outil ; `prudence` signale ses réserves (relevé
 ancien, règle en cours de changement, preuve à conserver) ; le statut VIES se cite avec sa date et
@@ -369,15 +377,15 @@ Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous
 
 Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de calcul et les données officielles en accès libre, dans un quota mensuel. Les lectures supplémentaires (texte officiel d'un article de loi ou d'une convention collective, comptes et dirigeants déposés au registre, disponibilité d'un nom de société) sont réservées aux offres payantes, selon disponibilité des sources. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
+- **Vérifier une facture mention par mention** (outil `originskill_facture_verifier`) : Contrôle une facture française mention par mention (numéro, dates, vendeur, client, TVA, lignes, totaux, conditions de règlement) et recalcule les montants.
+- **Calculer ou contrôler une déclaration de TVA mensuelle ou trimestrielle** (outil `originskill_tva_ca3`) : Calcule ou contrôle une déclaration de TVA au réel à partir des ventes par taux et de la TVA déductible : TVA due ou crédit, remboursement, arrondis.
 - **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
 - **Vérifier un numéro de TVA européen** (outil `originskill_vies_tva`) : Interroge le service de la Commission européenne pour dire si un numéro de TVA intracommunautaire est valide à l'instant de la demande.
 - **Connaître le taux de change officiel de la Banque centrale européenne** (outil `originskill_taux_change_bce`) : Donne le taux de change officiel d'une devise contre l'euro (dernier taux publié ou celui d'un jour passé) et convertit un montant.
-- **Vérifier une facture mention par mention** (outil `originskill_facture_verifier`) : Contrôle une facture française mention par mention (numéro, dates, vendeur, client, TVA, lignes, totaux, conditions de règlement) et recalcule les montants.
-- **Calculer ou contrôler une déclaration de TVA mensuelle ou trimestrielle** (outil `originskill_tva_ca3`) : Calcule ou contrôle une déclaration de TVA au réel à partir des ventes par taux et de la TVA déductible : TVA due ou crédit, remboursement, arrondis.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). La page du client garde son pays, son numéro de TVA et la date de votre dernière vérification, à renouveler avant de facturer.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

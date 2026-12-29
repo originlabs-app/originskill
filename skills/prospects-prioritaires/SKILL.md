@@ -4,7 +4,7 @@ description: "Savoir quels prospects contacter en premier. Méthode professionne
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 09/08/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 19/09/2026 et le 27/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Pour chaque prospect dont vous avez le SIREN, le compte gratuit lit l'activité, la taille et les annonces légales : cession, changement, procédure en cours.
 
 # Avant de lire ce qui suit
 
@@ -66,7 +66,9 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Économies d'énergie, production renouvelable ou adaptation du logement, courrier postal : ce canal n'est pas visé par l'interdiction.
 - Particulier, offre CPF : SMS, courriel et réseaux sociaux sont interdits, sauf message lié à une action de formation en cours (L6323-8-1).
 - Particulier, hors économies d'énergie, production renouvelable, adaptation du logement et CPF : courriel et SMS exigent son accord préalable.
-- Particulier déjà client, hors économies d'énergie, production renouvelable, adaptation du logement et CPF : courriel et SMS sont permis sans accord pour des produits analogues de la même entreprise, s'il a donné ses coordonnées lors d'un achat et peut refuser sans frais, alors et à chaque message (L34-5).
+- Courriel ou SMS au client particulier hors ces secteurs : offre analogue de la même entreprise sans accord si collecte directe lors d'une vente ou prestation, information et refus simple et gratuit dès la collecte puis à chaque envoi (L34-5).
+- Compte seul insuffisant.
+- Une prestation gratuite peut compter (CNIL, 10/06/2026).
 - Bon profil sans signe d'intérêt : il ne vaut qu'un courrier ou un message ; l'appel vient s'il répond. Particulier : une simple réponse ne vaut pas accord pour être appelé.
 - Coordonnée trouvée : elle ne donne aucun droit de contacter la personne.
 - Petit test à 20 % : le vrai taux va de 7 à 45 % pour 3 rendez-vous sur 15, de 10 à 37 % pour 6 sur 30.
@@ -126,7 +128,7 @@ extraite avant et utilisée après voit chaque code repris dans la nouvelle nome
 l'INSEE). Entre l'extraction et le lancement, le BODACC publie cinq fois par semaine : relire les annonces de
 chaque compte (procédures collectives, cessions, radiations) juste avant de lancer.
 
-### Réponse complète d'abord
+### Priorité aux échanges déjà engagés
 
 Les fondamentaux :
 
@@ -260,7 +262,7 @@ en retardant des demandes déjà chaudes.
 
 ## Chercher en ligne
 
-Seuls trois faits valent une recherche : le prix public d'une alternative nommée par la
+Trois pistes utiles pour situer un prospect : le prix public d'une alternative nommée par la
 personne, une donnée officielle datée, la règle de démarchage ci-dessous. Les prendre à la
 source (site de l'éditeur, registre, administration), les dater, et ne jamais conclure sur un
 extrait de recherche ou une source secondaire. Une affirmation de calendrier ou de marché
@@ -273,7 +275,7 @@ est en rapport avec la profession de la personne contactée ; elle doit être in
 vous êtes, d'où vient son contact) et pouvoir s'opposer simplement et gratuitement, et
 l'opposition se respecte (liste d'exclusion). Pour un particulier, l'accord préalable est requis pour le courriel et le SMS, et pour le téléphone depuis le 11/08/2026, même s'il s'agit d'un ancien client, sauf appel lié à l'objet d'un contrat en cours (Code de la consommation, [L223-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051830285)) ; pour les économies d'énergie, la production d'énergie renouvelable, l'adaptation du logement au vieillissement ou au handicap et le CPF, l'appel de prospection est interdit même avec cet accord, sauf, pour le logement, dans le cadre de l'exécution d'un contrat en cours et en rapport avec son objet, ou pour rappeler sous 5 jours ouvrables un particulier qui l'a lui-même demandé, demande que le professionnel doit pouvoir prouver, sur le seul produit ou service demandé, et sauf, pour le CPF, appel lié à une action de formation en cours (L223-1 ; Code du travail, L6323-8-1 ; [service-public.gouv.fr](https://www.service-public.gouv.fr/particuliers/vosdroits/F33267), lu le 25/12/2026). Source : cnil.fr, pages « la prospection commerciale par
 courrier électronique » et « par téléphone ». À reconfirmer avant d'agir ; cette fiche ne tranche pas un cas précis. **Exception utile, pour le courriel et le SMS seulement, et jamais pour les économies d'énergie, la production d'énergie renouvelable ou l'adaptation du logement au vieillissement ou au handicap, où courriel, SMS, messagerie et réseaux sociaux sont interdits sauf message lié à l'objet d'un contrat en cours (Code de la consommation, L223-8), ni pour le CPF, où ces canaux sont interdits sauf sollicitation liée à une action de formation en cours (Code du travail, L6323-8-1)** : l'accord préalable n'est pas exigé d'un particulier déjà client si ses coordonnées ont été recueillies auprès de lui lors d'une vente ou d'une prestation, si le message porte sur des produits ou services analogues de la même entreprise, et s'il peut s'y opposer sans frais, à la collecte puis dans chaque message
-([Code des postes, L34-5](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042155961), lu le 25/12/2026).
+([Code des postes, L34-5](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042155961), lu le 25/12/2026). Le compte seul ne suffit pas. L'accès gratuit à des articles et à une lettre, financé par les abonnements qu'il vise à vendre, peut ouvrir cette exception ([CNIL, 10/06/2026](https://www.cnil.fr/fr/communication-electronique-quelles-regles)).
 
 ## Désaccords qui changent la décision (sans nom dans la réponse)
 
@@ -302,7 +304,7 @@ La personne peut ignorer les méthodes, en changer ou sauter une étape.
 2. **Ne jamais inventer** : ni chiffre, ni client, ni date.
 3. **Prévenir** quand une règle vient de changer.
 
-Si la mémoire OriginSkill est disponible (outil originskill_memoire), lire d'abord les faits
+Si la mémoire OriginSkill est disponible (outil originskill_memoire_lire), lire d'abord les faits
 commerciaux validés au lieu de les redemander. Le filtre par code d'activité ne concerne
 qu'une liste tirée d'un code d'activité ; il dit alors la révision de nomenclature utilisée
 (la date de bascule est dans [Filtres d’activité en France](references/filtres-activite-france.md)).
@@ -376,7 +378,7 @@ Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de ca
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). La page d'une entreprise dit pourquoi elle a été retenue ou écartée ; votre cible et vos clients types s'appliquent au tri suivant.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

@@ -4,7 +4,7 @@ description: "Faire financer une formation par l'OPCO. Méthode professionnelle 
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 04/08/2026 et le 27/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 04/08/2026 et le 29/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Le compte gratuit vérifie que l'organisme est certifié Qualiopi, date votre demande et dit si l'OPCO le paie directement ou vous rembourse.
 
 # Avant de lire ce qui suit
 
@@ -25,6 +25,11 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 
 ## Le fait qui décide
 
+- Dirigeant non salarié (gérant majoritaire, entrepreneur individuel, micro) : sa propre formation relève en général d'un fonds d'assurance formation, inscrit sur son attestation de contribution Urssaf, et non de l'OPCO.
+- Ce fonds : AGEFICE (commerce, industrie, services), FAFCEA (artisan) ou FIF PL (libéral) ; règles propres pour médecins, agriculture et activités mixtes ; OPCO pour pêche et artistes-auteurs.
+- AGEFICE en 2026 : demande passée par un point d'accueil, au plus tôt 4 mois et au plus tard 15 jours calendaires avant le début.
+- FAFCEA : dossier complet reçu au plus tôt 3 mois avant, au plus tard le jour du début.
+- FIF PL, formation débutée en 2026 : 15 janvier 2027 selon le fonds, dix jours après le début selon Service-Public ; à faire confirmer.
 - Formation déjà commencée sans demande à l'OPCO : en principe, il est trop tard pour la prise en charge.
 - OPCO Mobilités, plan des moins de 50 salariés, formation débutée en 2026 : la demande peut encore s'envoyer après le début, au plus tard le 31/12/2026, sans garantie d'accord. Délai lu pour les grossistes en boissons, à vérifier pour une autre branche.
 - OPCO Mobilités, même plan, formation débutée du 15 au 31/12/2026 : demande jusqu'au 15/01/2027, à vérifier aussi.
@@ -36,8 +41,8 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Argent de l'OPCO, du CPF, de la région ou de France Travail : sans organisme certifié Qualiopi, pas de financement.
 - Formation payée sur les fonds propres de l'entreprise : Qualiopi n'est pas exigé.
 - Contrat d'apprentissage : la signature fixe la prise en charge et la participation. Le début compte aussi pour l'aide exceptionnelle.
-- Salarié qui utilise son CPF : 150 € par formation à sa charge depuis le 02/04/2026.
-- Les 150 € ne sont pas dus : demandeur d'emploi, abondement de l'employeur, compte professionnel de prévention, incapacité permanente d'au moins 10 %.
+- CPF hors exonération : 150 € par demande de souscription du 02/04 au 31/12/2026. Pour janvier 2027, vérifier sur Mon Compte Formation le forfait revalorisé par arrêté (R6323).
+- Le forfait n’est pas dû : demandeur d'emploi, abondement de l'employeur, compte professionnel de prévention, incapacité permanente d'au moins 10 %.
 - Loi votée, non parue le 27/12/2026 : abondement au moins égal à la participation, même pour une demande faite depuis le 01/10/2026. Vérifier.
 
 ## Ce qui vient de changer
@@ -52,8 +57,6 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Dès 250 salariés : envoyer l'engagement à l'ASP dans les 8 mois de la signature. Quota apprécié au 31/12/2027, déclaration à l'ASP au plus tard le 31/05/2028, sinon remboursement.
 - Permis A1, A2, B1, B ou BE par le CPF, sans être inscrit à France Travail : depuis le 21/02/2026, un tiers (employeur, OPCO, région, État) doit payer au moins 100 €.
 - Permis A1, A2, B1, B ou BE : le CPF ne paie jamais plus de 900 €, quel que soit le solde du compte.
-- Employeur qui cofinance ce permis : il peut verser plus de 100 €, jusqu'à couvrir tout le reste du prix.
-- Prix de ce permis au-delà des 900 € et de la part de l'employeur : le salarié paie le surplus.
 - Permis C, D et leurs variantes par le CPF : ni plafond de 900 €, ni cofinancement obligatoire.
 - Contrat d'apprentissage signé depuis le 01/09/2026 : la prise en charge suit le référentiel de France compétences, que la branche peut moduler de 30 % en plus ou en moins.
 - Contrat d'apprentissage signé avant le 01/09/2026 : il garde son ancien niveau de prise en charge.
@@ -68,12 +71,10 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Prise en charge annoncée au CFA : rien n'est acquis sans accord exprès de l'OPCO.
 - Avance de frais : la trésorerie doit couvrir toute la facture TTC jusqu'au remboursement.
 - Avance de frais chez AKTO : le remboursement se limite au hors taxe ou au forfait ; la TVA avancée ne se récupère que si l'entreprise y a droit.
-- Organisme certifié Qualiopi : sans certificat pour la catégorie d'action visée, pas de financement.
 - OPCO deviné d'après le métier : c'est la convention collective (IDCC) qui le fixe, l'activité principale ne compte qu'à défaut.
 - Demande chez AKTO : elle se fait 30 jours calendaires avant le démarrage.
 - Organisme qui monte le dossier : la demande et la trésorerie restent à la charge de l'entreprise.
 - Plan des moins de 50 salariés : l'OPCO peut fixer un plafond annuel par entreprise.
-- Moins de 11 salariés chez OPCO Mobilités, plan 2026 : plafond annuel de 1 500 € HT, hors salaires et frais annexes.
 
 ## Ce qu'on oublie de lui dire
 
@@ -87,11 +88,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Rupture de ce contrat dans les 45 premiers jours : les 750 € sont ramenés à 50 %, au prorata.
 - Services de l'automobile, entreprise à jour de ses contributions : le programme ProPulsion (2026-2028) peut payer 100 % du coût pédagogique, dans la limite de plafonds, pour les salariés seulement. Le dirigeant non salarié n'y a pas droit.
 - Session ProPulsion : aucune demande à l'OPCO, mais l'éligibilité est à faire confirmer par l'organisme.
-- Contribution formation : 0,55 % de la masse salariale sous 11 salariés, 1 % à partir de 11.
-- Salariés en CDD : la contribution formation augmente de 1 % de leurs salaires.
 - Taxe d'apprentissage : 0,68 % de la masse salariale, mais 0,44 % en Alsace-Moselle.
-- Dossier de demande : convention, programme, devis et attestation Qualiopi.
-- OPCO inconnu : il se trouve avec l'IDCC sur le site « Quel est mon OPCO ».
 
 ---
 
@@ -144,21 +141,24 @@ début ; les niveaux de prise en charge ont changé pour les contrats conclus de
 | Participation de l'employeur (apprentissage) | 750 € versés au CFA pour un diplôme de niveau 6 ou plus, contrats conclus depuis le 01/07/2025 ; 50 % au prorata en cas de rupture dans les 45 premiers jours | décret n° 2025-585 du 27/06/2025 (27/09/2026) |
 | Aide unique à l'embauche d'un apprenti | contrats conclus depuis le 01/11/2025, y compris du 01/11/2025 au 07/03/2026 et pour un début en 2027 : moins de 250 salariés, 5 000 € au plus en première année jusqu'au niveau 4 (bac). Jusqu'au niveau 5 en Guadeloupe, en Guyane, en Martinique, à Mayotte, à La Réunion, à Saint-Barthélemy, à Saint-Martin et à Saint-Pierre-et-Miquelon. Pour un niveau 5, vérifier le lieu avant de retenir le montant du calcul, qui ne tient pas compte du territoire. | C. trav. [D6243-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041461005), [D6243-2](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000052476041) et [L6522-4](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038983745), lus le 26/12/2026 |
 | Aide exceptionnelle à l'embauche d'un apprenti | signature à partir du 08/03/2026 et début effectif au plus tard le 31/12/2026. Sans date de début, ne pas la compter comme acquise. Moins de 250 salariés : 4 500 € (niveau 5), 2 000 € (niveau 6 ou 7). Dès 250 salariés : 2 000 € (niveau 3 ou 4), 1 500 € (niveau 5), 750 € (niveau 6 ou 7). Plafonds de première année, sans cumul avec l'aide unique. Pour chacune des deux aides, plafond porté à 6 000 € si l'apprenti est reconnu travailleur handicapé. | [Décret n° 2026-168 du 06/03/2026, art. 1 et 2](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053634597), lu le 26/12/2026 |
-| CPF : reste à charge du salarié | 150 € par formation depuis le 02/04/2026 (103,20 € du 01/01 au 01/04/2026) ; aucun reste à charge pour un demandeur d'emploi, en cas d'abondement de l'employeur, avec le compte professionnel de prévention ou une incapacité permanente d'au moins 10 %. La loi de finances pour 2027 (article 179), votée le 18/12/2026, n'était pas parue au Journal officiel du 27/12/2026 : pour les demandes faites depuis le 01/10/2026, elle demanderait un abondement au moins égal à la participation, limiterait la dispense du demandeur d'emploi à certaines formations et majorerait la participation pour d'autres. Vérifiez sa parution avant de conclure | décret n° 2026-234 du 30/03/2026 (sources professionnelles concordantes relevées le 27/09/2026) ; [texte adopté n° 413](https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire) (S24) |
-| Contribution à la formation professionnelle | 0,55 % de la masse salariale brute sous 11 salariés, 1 % à partir de 11 (effectif moyen de l'année précédente) ; plus 1 % sur les salaires des CDD ; collectée par l'Urssaf chaque mois en DSN | C. trav. L6331-1 et suivants ; Service-Public F22570 (27/09/2026) |
+| CPF : reste à charge du salarié | Demandes de souscription du 02/04 au 31/12/2026, 150 € par formation (103,20 € du 01/01 au 01/04/2026). Au 1er janvier, vérifier le montant revalorisé par arrêté sur Mon Compte Formation ; aucun reste à charge pour un demandeur d'emploi, en cas d'abondement de l'employeur, avec le compte professionnel de prévention ou une incapacité permanente d'au moins 10 %. La loi de finances pour 2027 (article 179), votée le 18/12/2026, n'était pas parue au Journal officiel du 27/12/2026 : pour les demandes faites depuis le 01/10/2026, elle demanderait un abondement au moins égal à la participation, limiterait la dispense du demandeur d'emploi à certaines formations et majorerait la participation pour d'autres. Vérifiez sa parution avant de conclure | [Code du travail, R6323](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053744158), décret n° 2026-234 du 30/03/2026 (lu le 28/12/2026) ; [texte adopté n° 413](https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire) (S24) |
+| Contribution à la formation professionnelle | 0,55 % de la masse salariale brute sous 11 salariés, 1 % à partir de 11, selon l'effectif moyen annuel retenu par l'Urssaf (la moyenne des mois de l'année précédente). Après une hausse d'effectif, le taux de 0,55 % reste dû tant que le seuil de 11 n'a pas été atteint ou dépassé pendant cinq années civiles de suite ; plus 1 % sur les salaires des CDD ; collectée par l'Urssaf chaque mois en DSN | C. trav. L6331-1 et suivants ; Service-Public F22570 (27/09/2026) ; [L6331-1 A](https://code.travail.gouv.fr/code-du-travail/l6331-1-a) et [L130-1 du Code de la sécurité sociale](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051287151), lus le 29/12/2026 |
 | Taxe d'apprentissage | 0,68 % de la masse salariale (0,59 % + solde de 0,09 %) ; 0,44 % en Alsace-Moselle | loi de finances pour 2026, art. 135 ; page Urssaf (27/09/2026) |
 
 **Exemples chiffrés.**
 
-- Entreprise de 35 salariés, masse salariale 1 200 000 € : contribution formation
+- Entreprise de 35 salariés depuis plus de cinq ans, masse salariale 1 200 000 € : contribution formation
   1 % × 1 200 000 = 12 000 € ; taxe d'apprentissage 0,68 % × 1 200 000 = 8 160 €. Plan de
   développement : fonds mutualisés possibles (moins de 50), paiement direct de l'organisme
   maintenu hors cofinancement.
+- Entreprise passée de 10 à 11 salariés cette année, masse salariale 330 000 € : contribution
+  formation 0,55 % × 330 000 = 1 815 €, et non 3 300 €. Le taux de 1 % n'arrive qu'après cinq
+  années civiles de suite à 11 salariés ou plus.
 - Contrat d'apprentissage d'un niveau 6, conclu le 20/09/2026, qui débute le 01/10/2026,
   entreprise de 12 salariés : transmission à l'OPCO au plus tard le 07/10/2026 (5 jours
   ouvrables, dimanche exclu) ; participation de 750 € au CFA ; aide de 2 000 € la première
   année.
-- Salarié qui mobilise son CPF sans abondement de l'employeur : 150 € à sa charge.
+- Demande du 31/12/2026 sans exonération, formation en janvier : le forfait de référence est celui de décembre, 150 €.
 
 **Toute règle à date d'effet se dit relativement au jour de la demande.**
 L'outil expose `fin_subrogation` : `entre_en_vigueur_le`, `en_vigueur_le_jour_de_la_demande`
@@ -183,6 +183,8 @@ est `false`, dire « à partir du 01/10/2026 (dans N jours) », au futur, et ne 
 ### Absence à un examen de certification financé par le CPF
 
 Une absence aux épreuves prévues par le certificateur ou le ministère, sans motif légitime, prive le titulaire du financement CPF et la Caisse des dépôts lui réclame les sommes déjà utilisées ([L6323-6, I, loi du 25/06/2026, art. 59](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054309429)). À partir du 27/12/2026, la Caisse juge les faits et les justificatifs du titulaire. La circonstance doit échapper à sa volonté et être imprévisible, irrésistible ou extérieure. La situation personnelle, familiale, professionnelle ou médicale du titulaire ou des membres de son foyer et toute autre circonstance exceptionnelle comptent ([D6323-1 B, décret n° 2026-1250 du 22/12/2026, art. 1](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055345909)).
+- **Le dirigeant non salarié ne passe en général pas par l'OPCO pour lui-même, mais par un fonds d'assurance formation.** Gérant majoritaire, entrepreneur individuel, micro-entrepreneur : sa contribution à la formation, payée avec ses cotisations, va à un fonds propre à son activité. Commerce, industrie et services : **AGEFICE**. Artisan, artisan-commerçant compris : **FAFCEA**. Profession libérale : **FIF PL**. Deux exceptions relèvent d'un OPCO : la pêche (**OCAPIAT**) et les artistes-auteurs (**Afdas**). Règles propres pour les médecins, l'agriculture et les activités mixtes : l'attestation de contribution indique le fonds compétent. Son conjoint collaborateur y a droit aussi si sa contribution a été payée. L'attestation de contribution, à joindre à la demande, se télécharge sur l'espace Urssaf. Un micro-entrepreneur à 0 € de chiffre d'affaires sur 12 mois de suite n'a droit à rien ([Service-Public F31148](https://entreprendre.service-public.gouv.fr/vosdroits/F31148), vérifiée le 01/09/2025, lu le 29/12/2026).
+- **Délais de ces fonds** (lus le 29/12/2026). AGEFICE : demande passée par un point d'accueil, qui la transmet au siège au plus tôt 4 mois et au moins **15 jours calendaires avant** le début ([étapes 2026](https://communication-agefice.fr/les-etapes-clefs-2026/)). FAFCEA : dossier complet reçu au plus tôt 3 mois avant et **au plus tard le jour du début** ([procédure](https://www.fafcea.com/je-depose-ma-demande/)). FIF PL : 10 jours calendaires après le premier jour selon Service-Public, 15 janvier 2027 pour toute formation débutée en 2026 selon [fifpl.fr](https://fifpl.fr/) : faire confirmer par le fonds. Plafonds et thèmes financés : propres à chaque fonds, à lire avant de signer le devis.
 
 ## Pièges fréquents
 
@@ -194,7 +196,7 @@ Une absence aux épreuves prévues par le certificateur ou le ministère, sans m
 - **Organisme non certifié Qualiopi** pour la catégorie d'action.
 - **Oublier les 750 €** dus au CFA pour un diplôme de niveau 6 ou plus (contrats conclus
   depuis le 01/07/2025).
-- **Citer un reste à charge CPF de 102,23 € ou 103,20 €** : c'est 150 € depuis le 02/04/2026.
+- **Reconduire les 150 € de 2026 en janvier 2027.** Si le nouveau montant manque, laisser la somme à confirmer et vérifier la demande sur Mon Compte Formation.
 - **Promettre le financement** : seul l'OPCO décide.
 
 ## Méthodes proposées (jamais imposées)
@@ -221,11 +223,12 @@ L'exécution exacte est servie par le connecteur, avec le service de calcul pour
 | `qualiopi_organisme` (nom servi : `originskill_qualiopi_organisme`) | Lire en direct la liste publique des organismes de formation (DGEFP) : le prestataire, à partir de son SIREN, est-il déclaré et certifié Qualiopi ? Date et source ; numéro de déclaration d'activité et certificateur non lus (dits en manquant) ; absent de la liste ne veut pas dire non déclaré | Le prestataire est-il déclaré et certifié Qualiopi ? Sans certification, la prise en charge peut sauter |
 
 Entrées utiles : `dispositif` (`plan_developpement`, `contrat_apprentissage`,
-`contrat_professionnalisation`, `cpf`, `autre`), `effectif`, `organisme_qualiopi`,
+`contrat_professionnalisation`, `cpf`, `autre`), `effectif` (moyenne annuelle retenue par l'Urssaf),
+`effectif_minimum_cinq_ans` (la plus basse des cinq années précédentes, ou depuis la première embauche), `organisme_qualiopi`,
 `date_demande`, `date_debut_formation`, `cofinancement`, `masse_salariale`,
 `masse_salariale_cdd`, `alsace_moselle`, et pour l'apprentissage `niveau_diplome`,
 `date_debut_contrat` et `date_conclusion_contrat` (date de signature, qui fixe les niveaux de
-prise en charge et la participation, le début compte aussi pour l'aide exceptionnelle ; pour un contrat de professionnalisation, donner aussi `date_debut_contrat`) et `travailleur_handicape`, pour le CPF `abondement_employeur`,
+prise en charge et la participation, le début compte aussi pour l'aide exceptionnelle ; pour un contrat de professionnalisation, donner aussi `date_debut_contrat`) et `travailleur_handicape`, pour le CPF `date_demande` (demande de souscription), `abondement_employeur`,
 `demandeur_emploi`, `compte_prevention` et `incapacite_permanente`. Formats : dates `AAAA-MM-JJ`, réponses oui/non en `true` ou `false`, montants en nombres. Réponse sous la forme unique `resultat` / `regles` / `manquant` / `prudence` / `garanti`.
 
 ## Quatre usages
@@ -261,14 +264,14 @@ Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous
 
 Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de calcul et les données officielles en accès libre, dans un quota mensuel. Les lectures supplémentaires (texte officiel d'un article de loi ou d'une convention collective, comptes et dirigeants déposés au registre, disponibilité d'un nom de société) sont réservées aux offres payantes, selon disponibilité des sources. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
-- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
-- **Vérifier qu'un organisme de formation est certifié Qualiopi** (outil `originskill_qualiopi_organisme`) : Dit, à partir du numéro SIREN d'un prestataire, s'il figure sur la liste publique des organismes de formation et s'il est certifié Qualiopi.
 - **Préparer l'audit Qualiopi et le renouvellement de la certification** (outil `originskill_qualiopi_cycle`) : Dit sur quel référentiel portera l'audit, quels indicateurs préparer selon vos actions de formation, et les dates de l'audit de surveillance et de l'échéance du certificat.
 - **Préparer une demande de financement de formation** (outil `originskill_opco_financement`) : Prépare une demande de financement par l'organisme qui finance la formation de vos salariés : conditions, calendrier de la demande, paiement direct ou avance de frais.
+- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
+- **Vérifier qu'un organisme de formation est certifié Qualiopi** (outil `originskill_qualiopi_organisme`) : Dit, à partir du numéro SIREN d'un prestataire, s'il figure sur la liste publique des organismes de formation et s'il est certifié Qualiopi.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Convention collective et effectif, qui orientent la demande, sont déjà connus ; la page de l'organisme garde les formations suivies.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

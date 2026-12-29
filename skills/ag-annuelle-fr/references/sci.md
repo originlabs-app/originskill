@@ -7,9 +7,9 @@ plus exigeants que la loi : les lire.
 
 | Point | Valeur | Source |
 | --- | --- | --- |
-| SCI : reddition annuelle | les gérants rendent compte au moins une fois par an, par un rapport écrit d'ensemble sur l'activité, les bénéfices réalisés ou prévisibles et les pertes encourues ou prévues ; la loi ne fixe aucun délai d'approbation, ni pour la reddition ni pour la décision des associés : le délai éventuel est celui des statuts (une date comme le 30 juin n'est qu'un usage, jamais une échéance légale) ; pas de réserve légale ; aucun des textes lus n'impose à une SCI de déposer ses comptes au greffe | C. civ. 1856 (version du 01/07/1978, relu le 18/11/2026) |
+| SCI : reddition annuelle | les gérants rendent compte au moins une fois par an, par un rapport écrit d'ensemble sur l'activité, les bénéfices réalisés ou prévisibles et les pertes encourues ou prévues ; hors régime des seuils décrit ci-dessous, seul un délai des statuts fixe la date d’approbation ; pas de réserve légale ; aucun des textes lus n'impose à une SCI de déposer ses comptes au greffe | C. civ. 1856 (version du 01/07/1978, relu le 18/11/2026) |
 | SCI : comptes annuels obligatoires | une SCI n'est pas tenue d'établir des comptes annuels sauf si elle a une activité commerciale, a opté pour l'impôt sur les sociétés, est soumise à la TVA, a un associé soumis à l'impôt sur les sociétés ou aux bénéfices industriels et commerciaux, a une clause de dépôt des comptes dans ses statuts, ou dépasse 2 des 3 seuils de la ligne suivante ; le dépôt au greffe reste non obligatoire | service-public.fr, fiche F31214 (vérifiée le 11/06/2025, lue le 18/11/2026) |
-| SCI qui a une activité économique | comptes annuels (bilan, compte de résultat, annexe) et commissaire aux comptes si elle dépasse à la clôture 2 des 3 seuils : 50 salariés, 3 100 000 € de chiffre d'affaires ou de ressources, 1 550 000 € de total de bilan ; ces seuils portent sur l'établissement des comptes et le commissaire aux comptes, pas sur le dépôt au greffe. Dans ce seul cas, les comptes sont approuvés dans les 6 mois de la clôture, transmis au commissaire aux comptes 45 jours au moins avant la réunion, et le président du tribunal judiciaire peut proroger le délai sur requête | C. com. L612-1 (version du 01/01/2024), R612-1 (version du 11/05/2012), R612-2 (version du 01/01/2020) |
+| SCI qui a une activité économique | comptes annuels (bilan, compte de résultat, annexe) et commissaire aux comptes si elle dépasse à la clôture 2 des 3 seuils : 50 salariés en CDI en moyenne aux fins de trimestre, 3 100 000 € de chiffre d'affaires hors taxes ou de ressources, 1 550 000 € de total de bilan ; ces seuils portent sur l'établissement des comptes et le commissaire aux comptes, pas sur le dépôt au greffe. Le régime cesse après deux exercices successifs sans dépassement de deux seuils. Sous ce régime, les comptes sont approuvés dans les 6 mois de la clôture au plus (respecter le délai des statuts s’il est plus court), transmis au commissaire aux comptes 45 jours au moins avant la réunion, et le président du tribunal judiciaire peut prolonger les six mois sur requête du gérant | C. com. L612-1 (version du 01/01/2024), R612-1 (version du 11/05/2012), R612-2 (version du 01/01/2020), lus le 28/12/2026 |
 | SCI : qui décide et à quelle majorité | les décisions qui excèdent les pouvoirs des gérants se prennent selon les statuts, et à défaut à l'unanimité des associés ; trois modes : assemblée, consultation écrite (y compris par voie électronique) seulement si les statuts la prévoient, ou acte unique signé de tous les associés (sans clause nécessaire). Le gérant peut faire seul les actes de gestion que demande l'intérêt de la société. La loi ne dit pas expressément si l'approbation des comptes excède ces pouvoirs : la question est discutée, lire la clause des statuts d'abord et ne pas conclure d'office, ni à l'unanimité, ni à la majorité simple | C. civ. 1852 (version du 01/07/1978), 1853 (version du 14/09/2024), 1854 (version du 01/07/1978), 1848 ; lus le 18/11/2026 |
 | SCI : convocation et documents | les associés sont convoqués 15 jours au moins avant l'assemblée par lettre recommandée, avec un ordre du jour clair ; quand l'ordre du jour porte sur la reddition des comptes, les comptes, le rapport écrit d'ensemble (C. civ. 1856), le texte des résolutions et les rapports éventuels sont envoyés à chaque associé par lettre simple 15 jours au moins avant, et tenus au siège pendant ce délai. Calcul retenu ici : date limite d'envoi = date de l'assemblée moins 15 jours (assemblée le 10/12/2026 : envoi au plus tard le 25/11/2026), envoyer plus tôt par prudence ; ne pas mêler envoi et réception. Consultation écrite : documents envoyés à chacun par lettre recommandée avec accusé de réception, au moins 15 jours à compter de la réception pour voter, date limite fixée par les statuts. Rien de cela ne s'applique si tous les associés sont gérants. Les statuts peuvent être plus exigeants | décret 78-704 du 3 juillet 1978, art. 40, 41, 42, 43 (lus sur Légifrance le 18/11/2026) |
 | SCI : procès-verbal | toute délibération est constatée par un procès-verbal établi et signé par les gérants (et le président de l'assemblée s'il y en a un), qui mentionne les associés présents et leurs parts, les documents soumis, les résolutions et les résultats des votes, avec date, lieu et résumé des débats pour une assemblée, et la justification de la consultation écrite annexée à celle-ci ; le décret ne parle pas de registre : le tenir au registre des décisions est la pratique, les statuts peuvent l'exiger | décret 78-704, art. 44 (lu le 18/11/2026) |
@@ -21,85 +21,16 @@ plus exigeants que la loi : les lire.
 | SCI : dissolution demandée au tribunal | pour justes motifs (inexécution par un associé, mésentente qui paralyse la société), à la demande d'un associé seulement : un créancier ne peut pas la demander sur ce fondement. « Tout intéressé » vise un autre cas : toutes les parts réunies en une seule main sans régularisation dans l'année | C. civ. 1844-7, 5° et 6° ; 1844-5 (lus le 29/11/2026) |
 | SCI qui ne peut plus payer | en cessation des paiements, l'ouverture d'un redressement ou d'une liquidation judiciaire se demande au plus tard dans les quarante-cinq jours qui la suivent, sauf conciliation demandée dans ce délai | C. com. L631-4, L640-4, L640-2 (lus le 29/11/2026) |
 
-# Formalités post-AG : dépôt des comptes (France)
+## Dépôt des comptes
 
-Référence commune à toutes les formes de société (SAS, SARL/EURL, SA, SCI...). Elle décrit
-la procédure de dépôt APRÈS l'approbation des comptes. Le plan de dépôt est calculé par
-OriginSkill. RIEN n'est envoyé ni déposé à votre place : la fiche produit un plan, une
-liste de contrôle et les projets de déclaration.
-
-## Quand
-
-Après l'approbation des comptes (AGOA ou décision de l'associé unique), dans le délai de
-dépôt. La SCI fait exception : aucun des textes lus (C. com. L232-21 à L232-23, L612-1) ne lui impose
-de déposer ses comptes au greffe (cf. la fiche SCI).
-
-## Où et comment
-
-- Guichet unique des formalités (INPI): https://formalites.entreprises.gouv.fr (norme
-  dématérialisée depuis 2023). Navigateur recommandé: Chrome. PDF individuels < 10 Mo.
-- Authentification forte requise: **FranceConnect+** (gratuit, via Identité Numérique La
-  Poste) ou **signature électronique avancée** (certificat qualifié, payant). Sans elle, le
-  dossier est rejeté.
-
-## Délais (après l'approbation)
-
-- Voie électronique: **2 mois**. Voie papier (correspondance): **1 mois**.
-- La date limite se calcule selon le canal choisi.
-
-## Frais (à revérifier en ligne)
-
-Ordre de grandeur **~44 EUR** tout compris (émoluments greffe + INPI + BODACC + TVA).
-Relevé greffe TAE Paris (01/2025): 42,58 EUR au guichet / 44,14 EUR par correspondance.
-**À REVÉRIFIER avant de l'annoncer** : variable par greffe, canal et année. Ne pas étiqueter un
-montant "en ligne" sans vérifier le canal exact.
-
-## Pièces à joindre
-
-- Comptes annuels (bilan + compte de résultat + annexe), un PDF.
-- PV d'AGOA (ou décision de l'associé unique) certifié conforme, avec l'affectation.
-- Rapport du commissaire aux comptes si la société en a un (seuils du commissaire aux comptes : à revérifier en ligne).
-
-## Confidentialité (option exercée AU dépôt)
-
-Selon la catégorie comptable de la société (seuils de l'article D.123-200, à revérifier en ligne) :
-- **micro** (bilan 450k / CA 900k / 10 sal.): confidentialité **totale** (bilan + CR +
-  annexe), déclaration jointe -> pas de publication BODACC.
-- **petite** (bilan 7,5M / CA 15M / 50 sal.): confidentialité du **compte de résultat**.
-- au-delà: pas de confidentialité. Exclusions possibles (groupe, établissement de
-  credit/assurance): à confirmer en ligne.
-
-## BODACC
-
-Publication automatique par le greffe, SAUF confidentialité totale (micro).
+La SCI n’a pas à déposer ses comptes au greffe, même au-delà des seuils.
+Voir les [formalités après l’assemblée](formalites-depot.md) pour les sociétés commerciales.
 
 ## Retard / prorogation
 
 En SCI, pas de délai légal, donc rien à proroger ; seule la SCI à activité économique qui dépasse
 les seuils de L612-1 peut demander au président du tribunal judiciaire de prolonger les six mois
 (R612-2), de préférence avant l'échéance (cf. le calendrier et la fiche de la forme de société).
-
-## Garde-fous
-
-La fiche produit des projets (déclaration de confidentialité, attestation de conformité,
-checklist de dépôt). Il ne se connecte pas au guichet unique, ne téléverse rien, ne paie
-rien, ne signe rien. L'humain dépose et valide.
-
-## Points à revérifier en ligne avant de les annoncer
-
-- Frais de dépôt et canal exact (greffe compétent, année).
-- Délais de dépôt (1 mois / 2 mois) et règles d'authentification du guichet unique.
-- Seuils de confidentialité micro/petite (D.123-200) et exclusions.
-- Seuils de nomination du CAC (décret 2024-152: bilan 5M / CA 10M / 50 sal., 2 sur 3).
-
-## Sources vérifiées (2026-06-26, liens résolus)
-
-- Dépôt des comptes (société): https://entreprendre.service-public.gouv.fr/vosdroits/F31214
-- Confidentialité (L.232-25): https://www.legifrance.gouv.fr (Code de commerce)
-- Seuils D.123-200: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049216681
-- Seuils CAC: https://entreprendre.service-public.gouv.fr/vosdroits/F31440
-- Frais (greffe TAE Paris): https://www.greffe-tae-paris.fr/procedure/depot_comptes_sociaux
-- Guichet unique (INPI): https://formalites.entreprises.gouv.fr
 
 # Ressources : assemblée annuelle d'approbation des comptes
 
@@ -188,9 +119,7 @@ documents 15 jours avant par lettre simple, procès-verbal signé des gérants (
 3 juillet 1978, art. 40, 41, 44) ; consultation écrite si les statuts la prévoient (C. civ.
 1853, décret art. 42). Comptes annuels obligatoires dans les cas listés sur la fiche
 Service-Public F31214. À l'impôt sur le revenu, chaque associé est imposé sur sa quote-part,
-distribuée ou non. Aucun des textes lus n'impose à une SCI de déposer ses comptes au greffe ; les
-seuils de L.612-1 obligent seulement à établir des comptes annuels et à nommer un commissaire aux
-comptes.
+distribuée ou non. Aucun des textes lus n'impose à une SCI de déposer ses comptes au greffe.
 
 ## Guides pédagogiques (secondaires, à recouper)
 

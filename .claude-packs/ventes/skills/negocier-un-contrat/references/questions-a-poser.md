@@ -1,6 +1,6 @@
 # Questions à poser
 
-Une question n'est posée que si la réponse change le résultat, jamais en tête de réponse, une seule d'abord.
+Le délai pour remplacer une affaire et le prix auquel la capacité libérée trouvera preneur changent le plancher de négociation.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

@@ -4,7 +4,7 @@ description: "Vérifier un client ou un fournisseur avant de signer. Méthode pr
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 29/11/2026 et le 26/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 26/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Un SIREN ou toute votre liste : le compte gratuit dit qui est encore en activité. Pour une entreprise, il lit aussi ses dirigeants et les procédures collectives publiées.
 
 # Avant de lire ce qui suit
 
@@ -111,6 +111,7 @@ Quand **ne pas** l'utiliser : relancer ou recouvrer une facture (`relances-impay
 
 ## Les vérifications à faire en premier
 
+- **Pour vérifier l’existence et l’état de plusieurs fournisseurs**, donner leurs références et numéros dans `sirens` à `originskill_entreprise_profil`, puis suivre `suite.debut` jusqu’à la dernière ligne.
 - **Avant de signer ou de livrer à crédit**, rattacher le devis ou la commande à la bonne société et confirmer la demande par un canal indépendant. Si la personne demande une vérification et fournit le SIREN, appeler `originskill_entreprise_profil` puis `originskill_bodacc_annonces` si disponibles. `originskill_fiche_confiance`, si exposé, regroupe ces lectures ; `originskill_rne_comptes_dirigeants` lit les comptes. En cas de panne, indiquer la source non lue et renvoyer à l’annuaire ou au BODACC. Un constat daté, un registre non consulté et une précaution commerciale sont trois choses différentes. Numéro de TVA fourni : `originskill_vies_tva` rend l'état au jour de l'appel.
 - **Procédure collective** : retrouver l'annonce officielle et distinguer jugement, publication et clôture. Pour une créance : la date limite depuis la publication au BODACC, le destinataire, le contenu, **ce qui arrive en cas de retard et le relevé de forclusion** (situation 2). Un historique sans annonce ne garantit ni l'absence de procédure ni le paiement.
 - **Vigilance** : pour un contrat entrant dans le dispositif, comparer son montant total au seuil de 5 000 € HT, même en cas de factures fractionnées. Vérifier les pièces à la signature et tous les six mois ; dire quoi faire si une pièce manque ou ne s'authentifie pas. Signalement écrit reçu sur le sous-traitant : injonction le jour même (situation 5).
@@ -313,7 +314,7 @@ Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de ca
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). L'abonnement ajoute les comptes déposés, quand ils sont publics ; la page du client ou du fournisseur garde ce qui a été vérifié, et quand.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

@@ -48,7 +48,9 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - BOFiP - Dispense de prélèvement forfaitaire non libératoire <https://bofip.impots.gouv.fr/bofip/3747-PGP.html/identifiant=BOI-RPPM-RCM-30-20-10-20210706>, relevée le 11/12/2026
 - BOFiP BOI-RPPM-RCM-20-10-10, fait générateur <https://bofip.impots.gouv.fr/bofip/820-PGP.html>, relevée le 25/12/2026
 - BOFiP BOI-RPPM-RCM-30-20-50, § 70 et 200 à 220 <https://bofip.impots.gouv.fr/bofip/7080-PGP.html>, relevée le 25/12/2026
+- BOFiP BOI-RPPM-RCM-30-30-10, version du 29/06/2022 <https://bofip.impots.gouv.fr/bofip/2753-PGP.html/identifiant=BOI-RPPM-RCM-30-30-10-20220629>, relevée le 29/12/2026
 - Code de commerce, art. R232-18 (reproduction, Légifrance inaccessible) <https://french-business-law.com/rench-legislation-art/article-r232-18-of-the-french-commercial-code>, relevée le 25/12/2026
+- Code général des impôts, annexe IV, article 199-0 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006301997>, relevée le 22/12/2026
 - Compte courant d'associé (Service-Public Entreprendre, F32966) <https://entreprendre.service-public.gouv.fr/vosdroits/F32966>, relevée le 25/12/2026
 - Conseil national de l'ordre des experts-comptables <https://www.experts-comptables.fr/>, relevée le 10/10/2026
 - Cour de cassation, chambre commerciale, 12 février 2025, n° 23-11.410 <https://www.courdecassation.fr/decision/67ac552f91acc6fabdb2cf1b>, relevée le 04/12/2026
@@ -62,6 +64,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Légifrance - Code civil 1844-12-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051317310/2026-09-08>, relevée le 04/12/2026
 - Légifrance - Code de commerce L232-17 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006229037/2026-06-18>, relevée le 04/12/2026
 - Légifrance - Code de commerce R232-17 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006264205>, relevée le 04/12/2026
+- Notice Urssaf des revenus 2026, page 3 (dividendes et intérêts de comptes courants) <https://www.urssaf.fr/files/live/sites/urssaffr/files/outils-documentation/formulaires-modeles/independant-notice-revenus-2026.pdf>, relevée le 29/12/2026
 - PFNL au paiement, dispense et prelevements sociaux selon la date de paiement <https://www.impots.gouv.fr/particulier/les-revenus-mobiliers>, relevée le 11/12/2026
 - Qui sont les tiers déclarants ? Quels revenus et comment les déclarer ? (impots.gouv.fr) <https://www.impots.gouv.fr/qui-sont-les-tiers-declarants-quels-revenus-et-comment-les-declarer>, relevée le 11/12/2026
 - base TNS de 10% avec soldes moyens annuels et date de reference <https://www.urssaf.fr/files/live/sites/urssaffr/files/outils-documentation/formulaires-modeles/independant-notice-revenus-2026.pdf>, relevée le 22/12/2026
@@ -73,6 +76,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 
 ## Approuver les comptes de l'année en assemblée (`ag-annuelle-fr`)
 
+- BOFiP BOI-BIC-BASE-50-20-10, § 280 et 290, version du 29/01/2013 <https://bofip.impots.gouv.fr/bofip/4601-PGP.html/identifiant=BOI-BIC-BASE-50-20-10-20130129>, relevée le 29/12/2026
 - BOFiP BOI-RFPI-CHAMP-30-20, sociétés immobilières non soumises à l'IS <https://bofip.impots.gouv.fr/bofip/1237-PGP.html/identifiant=BOI-RFPI-CHAMP-30-20-20200812>, relevée le 25/12/2026
 - C. com. L223-19 (copie Juritravail) <https://www.juritravail.com/codes/code-commerce/article/L223-19.html>, relevée le 25/12/2026
 - C. com. L223-27 (copie Juritravail) <https://www.juritravail.com/codes/code-commerce/article/L223-27.html>, relevée le 25/12/2026
@@ -133,6 +137,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Service-Public - Décisions en société anonyme <https://entreprendre.service-public.gouv.fr/vosdroits/F36715>, relevée le 11/12/2026
 - Service-Public - Dépôt des comptes annuels (F31214) <https://entreprendre.service-public.gouv.fr/vosdroits/F31214>, relevée le 22/12/2026
 - Service-Public - Perte de la moitié des capitaux propres (F36700) <https://entreprendre.service-public.gouv.fr/vosdroits/F36700>, relevée le 22/12/2026
+- Service-Public - Perte de la moitié des capitaux propres, seuil de la SA (F36700) <https://entreprendre.service-public.gouv.fr/vosdroits/F36700>, relevée le 29/12/2026
 - Service-Public - Prise de decisions SARL/EURL (F36714) <https://entreprendre.service-public.gouv.fr/vosdroits/F36714>, relevée le 11/12/2026
 - capital minimum de la SA 37 000 EUR <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000020148425>, relevée le 29/11/2026
 - communications electroniques aux actionnaires nominatifs pour les assemblees convoquees a compter du 1er juillet 2026; o <https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000053486253/2026-02-16>, relevée le 22/12/2026
@@ -256,6 +261,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Autorité des normes comptables, recueil des normes comptables françaises, entreprises industrielles et commerciales, version du 1er janvier 2026 (plan comptable général consolidé et doctrine en commentaire, mis en ligne le 12/10/2026) <https://www.anc.gouv.fr/files/anc/files/1_Normes_fran%C3%A7aises/recueil/2026/Recueil-PCG-Janvier-2026-2-.pdf>, relevée le 11/12/2026
 - Autorité des normes comptables, règlement ANC n° 2014-03, plan comptable général, articles 213-8 (coût d'acquisition, taxes non récupérables comprises) et 214-12 et 214-13 (plan d'amortissement selon la durée et le mode propres à chaque actif, linéaire à défaut de mode mieux adapté ; version du 1er janvier 2026, réédition mise en ligne le 21/04/2026) <https://www.anc.gouv.fr/files/anc/files/1_Normes_fran%C3%A7aises/recueil/2026/PCG--1er-janvier-2026.pdf>, relevée le 11/12/2026
 - BOFiP, BOI-BIC-AMT-20-10 (régime de l'amortissement linéaire : point de départ à la mise en service, prorata temporis en nombre de jours, version du 12/09/2012) <https://bofip.impots.gouv.fr/bofip/4543-PGP.html/identifiant=BOI-BIC-AMT-20-10-20120912>, relevée le 12/12/2026
+- BOFiP, BOI-BIC-AMT-20-10, § 250 <https://bofip.impots.gouv.fr/bofip/4543-PGP.html>, relevée le 27/12/2026
 - BOFiP, BOI-BIC-AMT-20-20-20 (régime de l'amortissement dégressif, biens concernés : biens non usagés à l'acquisition, durée normale d'utilisation d'au moins trois ans, version du 12/09/2012) <https://bofip.impots.gouv.fr/bofip/4684-PGP.html/identifiant=BOI-BIC-AMT-20-20-20-20120912>, relevée le 23/12/2026
 - BOFiP, BOI-BIC-AMT-20-20-20-10 (amortissement dégressif, biens éligibles en raison de leur nature : voitures de tourisme exclues, micro-informatique parmi les machines de bureau, locaux exclus sauf bâtiments industriels dont la durée d'utilisation n'excède pas quinze ans, version du 12/09/2012) <https://bofip.impots.gouv.fr/bofip/4698-PGP.html/identifiant=BOI-BIC-AMT-20-20-20-10-20120912>, relevée le 29/11/2026
 - BOFiP, BOI-BIC-AMT-20-20-30 (amortissement dégressif : point de départ au premier jour du mois d'acquisition, prorata en mois, faculté de passer au linéaire, version du 12/09/2012) <https://bofip.impots.gouv.fr/bofip/4699-PGP.html/identifiant=BOI-BIC-AMT-20-20-30-20120912>, relevée le 23/12/2026
@@ -267,6 +273,10 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - BOFiP, BOI-TVA-DED-30-30-20 (TVA : véhicules ou engins de transport de personnes exclus du droit à déduction, version du 02/07/2025) <https://bofip.impots.gouv.fr/bofip/1192-PGP.html/identifiant=BOI-TVA-DED-30-30-20-20250702>, relevée le 29/11/2026
 - BOI-BIC-AMT-20-40-50, amortissement des véhicules de tourisme (version du 18/12/2019) <https://bofip.impots.gouv.fr/bofip/4582-PGP.html>, relevée le 25/12/2026
 - BOI-TVA-DED-30-30-20, exclusion du droit à déduction des véhicules (version du 23/07/2025) <https://bofip.impots.gouv.fr/bofip/1192-PGP.html>, relevée le 25/12/2026
+- CGI, article 151 septies <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051216302>, relevée le 27/12/2026
+- CGI, article 219, I, a quater <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053542939>, relevée le 27/12/2026
+- CGI, article 39 duodecies <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051203546>, relevée le 27/12/2026
+- CGI, article 39 quaterdecies, 1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046860376>, relevée le 27/12/2026
 - Code général des impôts, article 39 A (amortissement dégressif : coefficients 1,25 de 3 à 4 ans, 1,75 de 5 à 6 ans, 2,25 au-delà de 6 ans) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037987291>, relevée le 22/12/2026
 - Code général des impôts, article 50-0 (micro-BIC : l'abattement forfaitaire est réputé tenir compte des amortissements) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054373853/>, relevée le 23/12/2026
 - Légifrance, code de commerce, article D123-200 (seuils des micro, petites et moyennes entreprises, en vigueur depuis le 01/03/2024) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049216681>, relevée le 11/12/2026
@@ -303,6 +313,10 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Code de la commande publique L2152-7 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043975064>, relevée le 04/12/2026
 - Code de la commande publique, R2152-4, offre anormalement basse <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037730495>, relevée le 25/12/2026
 - Code de la commande publique, R2182-4, notification du marché <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037729981>, relevée le 25/12/2026
+- Code de la commande publique, R2191-11 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053218162>, relevée le 28/12/2026
+- Code de la commande publique, R2191-3 à R2191-6 <https://www.legifrance.gouv.fr/codes/id/LEGISCTA000037729903/>, relevée le 28/12/2026
+- Code de la commande publique, R2191-7 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050930246>, relevée le 28/12/2026
+- Code de la commande publique, R2191-8 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042436218/2026-10-08>, relevée le 28/12/2026
 - Code de la commande publique, article L2141-2 (reproduction par marche-public.fr) <https://www.marche-public.fr/ccp/L2141-02-exclusions-plein-droit-declarations-fiscale-sociale-impots-taxes-contributions-cotisations.htm>, relevée le 25/12/2026
 - Code du travail numérique, convention propreté (IDCC 3043) : transfert des contrats de travail en cas de perte de marché <https://code.travail.gouv.fr/contribution/3043-en-cas-de-perte-de-marche-par-lemployeur-quelles-sont-les-conditions-dun-transfert-des-contrats-de-travail>, relevée le 25/12/2026
 - Conseil d'État, 7e chambre, 12 octobre 2023, n° 462994 <https://juricaf.org/arret/FRANCE-CONSEILDETAT-20231012-462994>, relevée le 25/12/2026
@@ -335,7 +349,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Service-Public Entreprendre F32137 - Répondre en groupement ou en sous-traitance <https://entreprendre.service-public.gouv.fr/vosdroits/F32137>, relevée le 11/12/2026
 - Service-Public Entreprendre F32154 - Préparer le dossier offre <https://entreprendre.service-public.gouv.fr/vosdroits/F32154>, relevée le 11/12/2026
 - Service-Public F23384, attestations de régularité fiscale et de vigilance <https://entreprendre.service-public.gouv.fr/vosdroits/F23384>, relevée le 25/12/2026
-- Service-Public F23386, avance et acomptes dans un marché public <https://entreprendre.service-public.gouv.fr/vosdroits/F23386>, relevée le 25/12/2026
+- Service-Public F23386, avance et acomptes dans un marché public <https://entreprendre.service-public.gouv.fr/vosdroits/F23386>, relevée le 28/12/2026
 - Service-Public F32073, demander le paiement et facturer un marché public <https://entreprendre.service-public.gouv.fr/vosdroits/F32073>, relevée le 25/12/2026
 - Service-Public F38100, délais de paiement auprès de l'Urssaf en tant qu'employeur <https://entreprendre.service-public.gouv.fr/vosdroits/F38100>, relevée le 25/12/2026
 
@@ -365,9 +379,11 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Code du travail, art. L1221-24 : embauche après un stage <https://code.travail.gouv.fr/code-du-travail/l1221-24>, relevée le 25/12/2026
 - Code du travail, art. L3121-41 (1 607 heures sur une période de référence annuelle) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020315>, relevée le 29/11/2026
 - Code du travail, art. L6222-1 (apprenti : seize ans au moins et vingt-neuf ans révolus au plus au début de l'apprentissage ; quinze ans après la scolarité du premier cycle) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037385936>, relevée le 22/12/2026
+- Code du travail, art. L6222-18-2 <https://code.travail.gouv.fr/code-du-travail/l6222-18-2>, relevée le 29/12/2026
 - Code du travail, art. L6222-27 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037385939>, relevée le 16/12/2026
 - Code du travail, art. L6222-7-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038951821>, relevée le 16/12/2026
 - Code du travail, art. L6243-2 et Service-Public F2918 : exonération de cotisations salariales de l'apprenti <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051284811>, relevée le 29/11/2026
+- Code du travail, art. R6332-25-1 <https://code.travail.gouv.fr/code-du-travail/r6332-25-1>, relevée le 29/12/2026
 - Code général des impôts, art. 81 bis (exonération d'impôt sur le revenu des salaires d'apprentis et des gratifications de stage) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029236245>, relevée le 22/12/2026
 - Décret n° 2019-14 du 8 janvier 2019, art. 2 <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000037964754>, relevée le 16/12/2026
 - Décret n° 2025-290 du 28 mars 2025 relatif à l'abaissement du seuil d'exonération des cotisations salariales des apprentis <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000051393046>, relevée le 29/11/2026
@@ -378,6 +394,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Service-Public (entreprises), Aides à l'embauche en contrat d'apprentissage (montants depuis le 8 mars 2026 selon l'effectif et le niveau du diplôme, 6 000 € pour un travailleur handicapé, versement mensuel pendant douze mois au plus) <https://entreprendre.service-public.gouv.fr/vosdroits/F23556>, relevée le 22/12/2026
 - Service-Public (entreprises), Contrat de professionnalisation : rémunération minimale selon l'âge <https://entreprendre.service-public.gouv.fr/vosdroits/F15478>, relevée le 22/12/2026
 - Service-Public (entreprises), Gratification minimale d'un stagiaire (4,50 € par heure en 2026, soit 15 % du plafond horaire de la Sécurité sociale de 30 €) <https://entreprendre.service-public.gouv.fr/vosdroits/F32131>, relevée le 22/12/2026
+- Service-Public Entreprendre, F39190 : participation forfaitaire de l’entreprise (vérifiée le 02/07/2025) <https://entreprendre.service-public.gouv.fr/vosdroits/F39190>, relevée le 29/12/2026
 - Service-Public F20559, Stagiaire en entreprise : quelles sont les obligations de l'employeur ? <https://entreprendre.service-public.gouv.fr/vosdroits/F20559>, relevée le 25/12/2026
 - Service-Public, Contrat d'apprentissage (durée du contrat : six mois au moins, trois ans au plus ou durée indéterminée) <https://www.service-public.gouv.fr/particuliers/vosdroits/F2918>, relevée le 22/12/2026
 - Service-Public, Sécurité sociale : quel sera le plafond annuel en 2027 ? (publié le 19/10/2026) <https://www.service-public.gouv.fr/particuliers/actualites/A15386>, relevée le 22/12/2026
@@ -397,7 +414,9 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Code de la sécurité sociale, art. R323-4 (revenu d'activité antérieur : 1/91,25 des trois dernières paies ; version en vigueur depuis le 22/02/2025) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029396172>, relevée le 02/12/2026
 - Code de la sécurité sociale, art. R323-4 (revenu d'activité antérieur : 1/91,25 des trois dernières paies, plafond de 1,4 fois le SMIC du dernier jour du mois précédant l'arrêt) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051226486>, relevée le 22/12/2026
 - Code de la sécurité sociale, art. R323-5 (l'indemnité journalière est égale à la moitié du revenu d'activité antérieur) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043356746>, relevée le 22/12/2026
+- Code de la sécurité sociale, art. R433-12 (accident du travail : subrogation de l'employeur) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029396211>, relevée le 27/12/2026
 - Code de la sécurité sociale, art. R433-3 (taux de 80 % à partir du vingt-neuvième jour après l'arrêt) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006750310>, relevée le 23/12/2026
+- Code de la sécurité sociale, art. R433-6 (salarié qui travaillait depuis moins d'un mois : salaire journalier reconstitué) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006750318>, relevée le 27/12/2026
 - Code de la sécurité sociale, art. R441-3 (déclaration de l'accident par l'employeur sous quarante-huit heures, dimanches et jours fériés non compris) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038423383>, relevée le 22/12/2026
 - Code du travail numérique : maintien de salaire, boulangerie-pâtisserie artisanale (IDCC 843) <https://code.travail.gouv.fr/contribution/843-en-cas-darret-maladie-du-salarie-lemployeur-doit-il-assurer-le-maintien-de-salaire>, relevée le 25/12/2026
 - Code du travail numérique, Indemnisation en cas d'arrêt maladie : ce qui change au 15 octobre 2026 (décret n° 2026-866 du 16 septembre 2026 ; publié le 18/09/2026) <https://code.travail.gouv.fr/actualite/indemnisation-arret-maladie-ce-qui-change-au-15-octobre-2026>, relevée le 12/12/2026
@@ -414,6 +433,9 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Code du travail, art. L1226-23 (Alsace-Moselle : maintien du salaire ; version du 27/06/2026) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054336510>, relevée le 22/12/2026
 - Code du travail, art. L1226-23 (Code du travail numérique) <https://code.travail.gouv.fr/code-du-travail/l1226-23>, relevée le 25/12/2026
 - Code du travail, art. L1226-24 (Alsace-Moselle : commis commercial accidenté ; version du 01/05/2008) <https://code.travail.gouv.fr/code-du-travail/l1226-24>, relevée le 22/12/2026
+- Code du travail, art. L3141-19-1 et L3141-19-3 <https://code.travail.gouv.fr/code-du-travail/l3141-19-3>, relevée le 29/12/2026
+- Code du travail, art. L3141-19-2 <https://code.travail.gouv.fr/code-du-travail/l3141-19-2>, relevée le 29/12/2026
+- Code du travail, art. L3141-5-1 <https://code.travail.gouv.fr/code-du-travail/l3141-5-1>, relevée le 29/12/2026
 - Code du travail, art. R4624-31 (visite de reprise et dispense ; version en vigueur depuis le 15/06/2026) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054250639>, relevée le 22/12/2026
 - Décret n° 2026-1082 du 25 novembre 2026 portant relèvement du salaire minimum de croissance <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055143987>, relevée le 22/12/2026
 - Décret n° 2026-503 du 12 juin 2026 relatif aux modalités des visites de préreprise et de reprise <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054248175>, relevée le 29/11/2026
@@ -430,7 +452,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 
 - BOFiP BOI-IR-RICI-150-20 et BOI-IR-RICI-150-10 (crédit d'impôt services à la personne) <https://bofip.impots.gouv.fr/bofip/3968-PGP.html/identifiant=BOI-IR-RICI-150-20-20260812>, relevée le 25/12/2026
 - CNIL, la prospection commerciale par courrier postal <https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-postal>, relevée le 25/12/2026
-- CNIL, prospection commerciale par courrier électronique <https://www.cnil.fr/fr/communication-electronique-quelles-regles>, relevée le 25/12/2026
+- CNIL, prospection commerciale par courrier électronique <https://www.cnil.fr/fr/communication-electronique-quelles-regles>, relevée le 28/12/2026
 - Entreprendre.Service-Public A17952 (dates des soldes d'hiver 2027) <https://entreprendre.service-public.gouv.fr/actualites/A17952>, relevée le 25/12/2026
 - Entreprendre.Service-Public F34344 (information sur les prix, annonces de réduction) <https://entreprendre.service-public.gouv.fr/vosdroits/F34344>, relevée le 25/12/2026
 - Frederick Reichheld et W. Earl Sasser, Zero Defections: Quality Comes to Services (Harvard Business Review, septembre 1990), page de présentation de Bain & Company <https://www.bain.com/insights/zero-defections-quality-comes-to-services-harvard-business-review-hbr/>, relevée le 22/12/2026
@@ -452,6 +474,9 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Bpifrance Création, Relations contractuelles et hausse du prix des matières premières : comment réviser le prix d'un contrat ? (février 2026) <https://bpifrance-creation.fr/encyclopedie/piloter-lentreprise/relations-commerciales/relations-contractuelles-hausse-du-prix>, relevée le 29/11/2026
 - CCI Paris Île-de-France, La clause d'imprévision en matière contractuelle <https://www.entreprises.cci-paris-idf.fr/fiches-pratiques/la-clause-dimprevision-en-matiere-contractuelle>, relevée le 29/11/2026
 - CCI Paris Île-de-France, Les clauses de variation de prix <https://www.entreprises.cci-paris-idf.fr/fiches-pratiques/les-clauses-de-variation-de-prix>, relevée le 29/11/2026
+- CGI, article 39 bis <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000028434561>, relevée le 27/12/2026
+- Code de la consommation, article L221-10 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032226864>, relevée le 27/12/2026
+- Code du travail, article L7231-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006904693>, relevée le 27/12/2026
 - Direction des affaires juridiques (ministère de l'Économie), Guide sur le prix dans les marchés publics (novembre 2023), début du document seulement <https://www.economie.gouv.fr/files/2024-04/Guide%20prix%202023_20230929-VF.pdf>, relevée le 29/11/2026
 - HubSpot, Comment justifier la hausse de ses prix sans perdre de clients ? <https://blog.hubspot.fr/sales/justifier-hausse-prix>, relevée le 29/11/2026
 - INSEE, Indexer un contrat <https://insee.fr/fr/information/1300606>, relevée le 29/11/2026
@@ -576,7 +601,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 
 - BOI-TVA-CHAMP-30-10-20-50 (formation professionnelle continue, exonération de TVA) <https://bofip.impots.gouv.fr/bofip/943-PGP.html/identifiant=BOI-TVA-CHAMP-30-10-20-50-20191016>, relevée le 25/12/2026
 - Centre Inffo - Droit de la formation <https://www.centre-inffo.fr/site-droit-formation/>, relevée le 05/08/2026
-- Code du travail - Article R6352-19 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048909744>, relevée le 22/12/2026
+- Code du travail - Article R6352-19 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048909744>, relevée le 28/12/2026
 - Code du travail - Article R6352-22 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039355607>, relevée le 22/12/2026
 - Code du travail - Article R6352-23 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043766609>, relevée le 22/12/2026
 - Code du travail, article R6351-1 (Code du travail numérique) <https://code.travail.gouv.fr/code-du-travail/r6351-1>, relevée le 25/12/2026
@@ -667,6 +692,8 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 
 - Code du travail L1226-4-3 et L1226-20 : inaptitude d'un salarié en CDD <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000024024758>, relevée le 22/12/2026
 - Code du travail numérique : carence entre deux CDD, IDCC 1517 <https://code.travail.gouv.fr/contribution/1517-faut-il-respecter-un-delai-de-carence-entre-deux-cdd-si-oui-quelle-est-sa-duree>, relevée le 25/12/2026
+- Code du travail, art. L1242-5 <https://code.travail.gouv.fr/code-du-travail/l1242-5>, relevée le 29/12/2026
+- Code du travail, art. L1242-6 <https://code.travail.gouv.fr/code-du-travail/l1242-6>, relevée le 29/12/2026
 - Code du travail, article L1234-20 <https://code.travail.gouv.fr/code-du-travail/l1234-20>, relevée le 25/12/2026
 - Code du travail, article L1242-10 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901204>, relevée le 22/12/2026
 - Code du travail, article L1242-13 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901207>, relevée le 22/12/2026
@@ -695,14 +722,17 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 
 ## Céder ou racheter des parts entre associés (`cession-parts-sociales-fr`)
 
+- Assemblée nationale, réponse ministérielle n° 17718 (JO du 08/12/2026), forme de l'acte de cession de titres d'une société à prépondérance immobilière <https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE17718>, relevée le 28/12/2026
 - BOFiP BOI-BIC-CESS-10-20-30, cessation d'entreprise et changement de régime fiscal <https://bofip.impots.gouv.fr/doctrine/BOI-BIC-CESS-10-20-30>, relevée le 25/12/2026
 - BOFiP BOI-CF-INF-10-20-10, défaut ou retard de production d'une déclaration ou d'un acte <https://bofip.impots.gouv.fr/doctrine/BOI-CF-INF-10-20-10>, relevée le 25/12/2026
+- BOFiP BOI-ENR-DMTOM-40-10-10, § 100 à 120, définition de la société à prépondérance immobilière <https://bofip.impots.gouv.fr/doctrine/BOI-ENR-DMTOM-40-10-10>, relevée le 29/12/2026
 - BOFiP BOI-RPPM-PVBMI-10-10-10, § 20 et 80 <https://bofip.impots.gouv.fr/doctrine/BOI-RPPM-PVBMI-10-10-10>, relevée le 25/12/2026
 - BOFiP BOI-RPPM-PVBMI-20-40-20, abattement fixe des dirigeants partant à la retraite <https://bofip.impots.gouv.fr/bofip/11408-PGP.html>, relevée le 25/12/2026
 - BOFiP-Impôts, BOI-ENR-DMTOM-40-10-20 : cessions de droits sociaux, taux et assiette (version en vigueur à compter du 24/04/2024 ; version du 08/04/2013 aussi ouverte) <https://bofip.impots.gouv.fr/bofip/3262-PGP.html/identifiant=BOI-ENR-DMTOM-40-10-20-20240424>, relevée le 11/12/2026
 - Bpifrance Création, SARL : gérant majoritaire <https://bpifrance-creation.fr/encyclopedie/structures-juridiques/entreprendre-a-plusieurs/sarl-societe-a-responsabilite-limitee?espace=1&tp=1>, relevée le 25/12/2026
 - CCI Paris Île-de-France, Comment céder des parts de SARL <https://www.entreprises.cci-paris-idf.fr/web/reglementation/developpement-entreprise/droit-affaires/comment-ceder-des-parts-de-sarl>, relevée le 11/12/2026
 - CG Legal, cession de parts sociales de SARL : procédure d'agrément L223-14 <https://www.cglegal.fr/actualites/cession-parts-sociales-sarl.html>, relevée le 11/12/2026
+- Code civil, article 1865-1 (forme de l'acte de cession des titres d'une personne morale à prépondérance immobilière) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054318785>, relevée le 29/12/2026
 - Code civil, articles 1843-4 (expert), 1424 (droits sociaux non négociables et conjoint), 1321 à 1324 (cession de créance), 1593 (frais de la vente) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038790979>, relevée le 22/12/2026
 - Code de commerce, articles L223-13 à L223-17 (cession de parts de SARL), L223-29 et L223-30 (majorités) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006223059>, relevée le 22/12/2026
 - Code de commerce, articles L227-13 à L227-19 (cession d'actions de SAS) et L228-1 (inscription en compte) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006227152>, relevée le 22/12/2026
@@ -820,9 +850,11 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - BOI-BIC-RICI-10-10-30-20, version du 13/08/2025 <https://bofip.impots.gouv.fr/bofip/4680-PGP.html/identifiant=BOI-BIC-RICI-10-10-30-20-20250813>, relevée le 25/12/2026
 - BOSS, rubrique Jeunes entreprises innovantes (mise à jour du 01/06/2026) <https://boss.gouv.fr/portail/accueil/allegements-et-exonerations/jeunes-entreprises-innovantes.html>, relevée le 22/12/2026
 - CE, 22/10/2018, n° 405420, Financière Lucia <https://juricaf.org/arret/FRANCE-CONSEILDETAT-20181022-405420>, relevée le 25/12/2026
+- Conseil constitutionnel, affaires en instance : saisine du 21/12/2026, n° 2026-919 DC, loi de finances pour 2027 <https://www.conseil-constitutionnel.fr/actualites>, relevée le 28/12/2026
 - Décret n° 2026-1082 du 25 novembre 2026 portant relèvement du salaire minimum de croissance (12,51 € brut de l'heure et 1 897,35 € pour 35 heures par semaine à compter du 1er décembre 2026 ; minimum garanti de 4,39 €) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055143987>, relevée le 29/11/2026
 - Délais de prescription en matière de cotisations sociales <https://www.justice.fr/fiche/delais-prescription-matiere-cotisations-sociales>, relevée le 25/12/2026
 - Légifrance, Code général des impôts, article 244 quater B (version en vigueur depuis le 01/01/2026, LEGIARTI000053544409, modifiée par la loi 2026-103, art. 42) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053544409>, relevée le 27/12/2026
+- Légifrance, annexe III au CGI, article 49 septies M (version en vigueur depuis le 17/07/2022) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046055244>, relevée le 28/12/2026
 - Légifrance, article 131 de la loi n° 2003-1311 du 30 décembre 2003 (exonération sociale JEI), version en vigueur au 18/11/2026 <https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000037075129/2026-11-18/>, relevée le 29/11/2026
 - Légifrance, article 1383 D du CGI, version en vigueur depuis le 21/02/2026 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053544061>, relevée le 27/12/2026
 - Légifrance, article 1466 D du CGI, version en vigueur depuis le 21/02/2026 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053544073>, relevée le 27/12/2026
@@ -846,11 +878,11 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - April Dunford positioning expertise <https://www.aprildunford.com/post/a-quickstart-guide-to-positioning>, relevée le 11/12/2026
 - Assemblée nationale, rapport n° 429 du 29 novembre 2017 sur la ratification de la réforme du droit des contrats <https://www.assemblee-nationale.fr/dyn/opendata/RAPPANR5L15B0429.html>, relevée le 25/12/2026
 - BOFiP BOI-IR-RICI-150-10, § 190 et 207 <https://bofip.impots.gouv.fr/bofip/3971-PGP.html/identifiant=BOI-IR-RICI-150-10-20260812>, relevée le 25/12/2026
-- Competing Against Luck: The Story of Innovation and Customer Choice <https://www.christenseninstitute.org/book/competing-against-luck/>, relevée le 06/08/2026
-- Competition in a Positioning Exercise <https://www.youtube.com/watch?v=BDkpuQps4nk>, relevée le 19/09/2026
-- Customer Development Manifesto: The Path of Warriors and Winners (part 5) <https://steveblank.com/2009/09/17/the-path-of-warriors-and-winners/>, relevée le 10/10/2026
-- Customer Development is Not a Focus Group <https://steveblank.com/2009/11/30/customer-development-is-not-a-focus-group/>, relevée le 19/09/2026
-- Demand-Side Sales <https://www.demandsidesales.com/>, relevée le 02/09/2026
+- Competing Against Luck: The Story of Innovation and Customer Choice <https://www.christenseninstitute.org/book/competing-against-luck/>, relevée le 27/12/2026
+- Competition in a Positioning Exercise <https://www.youtube.com/watch?v=BDkpuQps4nk>, relevée le 27/12/2026
+- Customer Development Manifesto: The Path of Warriors and Winners (part 5) <https://steveblank.com/2009/09/17/the-path-of-warriors-and-winners/>, relevée le 27/12/2026
+- Customer Development is Not a Focus Group <https://steveblank.com/2009/11/30/customer-development-is-not-a-focus-group/>, relevée le 27/12/2026
+- Demand-Side Sales <https://www.demandsidesales.com/>, relevée le 27/12/2026
 - Demand-Side Sales 101 bibliographic record <https://openlibrary.org/books/OL30458968M/Demand-Side_Sales_101>, relevée le 10/10/2026
 - How to capture Customer Jobs, Pains, and Gains that are not subjective <https://www.strategyzer.com/library/how-to-capture-customer-jobs-pains-gains-that-arent-subjective>, relevée le 11/12/2026
 - INC, les pratiques commerciales déloyales <https://www.inc-conso.fr/content/les-pratiques-commerciales-deloyales>, relevée le 25/12/2026
@@ -858,20 +890,20 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Outcome-Driven Innovation <https://strategyn.com/outcome-driven-innovation/>, relevée le 11/12/2026
 - Service-Public, arrhes, acompte, avoir <https://www.service-public.gouv.fr/particuliers/vosdroits/F31187>, relevée le 25/12/2026
 - Service-Public, crédit d'impôt pour l'emploi à domicile <https://www.service-public.gouv.fr/particuliers/vosdroits/F12>, relevée le 25/12/2026
-- Simon Sinek start-with-why expertise <https://www.youtube.com/@SimonSinek>, relevée le 07/08/2026
-- Start with WHY in ALL Your Conversations <https://www.youtube.com/watch?v=h2YDOKBwiGg>, relevée le 07/08/2026
+- Simon Sinek start-with-why expertise <https://www.youtube.com/@SimonSinek>, relevée le 27/12/2026
+- Start with WHY in ALL Your Conversations <https://www.youtube.com/watch?v=h2YDOKBwiGg>, relevée le 27/12/2026
 - The Golden Circle <https://simonsinek.com/golden-circle>, relevée le 11/12/2026
 - The Mom Test bibliographic record <https://openlibrary.org/books/OL31683609M/The_mom_test>, relevée le 19/09/2026
 - The Value Proposition Canvas <https://www.strategyzer.com/library/the-value-proposition-canvas>, relevée le 11/12/2026
 - The minimum viable audience <https://seths.blog/2019/03/the-minimum-viable-audience-2/>, relevée le 23/12/2026
-- The smallest viable audience <https://seths.blog/2022/05/the-smallest-viable-audience/>, relevée le 10/10/2026
-- Value Proposition Design publisher record <https://www.wiley.com/en-us/Value+Proposition+Design%3A+How+to+Create+Products+and+Services+Customers+Want-p-9781118968055>, relevée le 03/09/2026
+- The smallest viable audience <https://seths.blog/2022/05/the-smallest-viable-audience/>, relevée le 27/12/2026
+- Value Proposition Design publisher record <https://www.wiley.com/en-us/shop/general-introductory-business-management/value-proposition-design-how-to-create-products-and-services-customers-want-p-9781118968055>, relevée le 27/12/2026
 - Ways to test your value proposition and business model <https://www.strategyzer.com/library/ways-to-test-your-value-proposition-and-business-model>, relevée le 11/12/2026
 - What Customers Want bibliographic record <https://openlibrary.org/books/OL7299544M/What_Customers_Want>, relevée le 10/10/2026
 - What great value propositions look like <https://www.strategyzer.com/library/great-value-propositions>, relevée le 11/12/2026
-- What to Do When You Can’t Choose Between Two Business Ideas <https://www.youtube.com/watch?v=UETM5U2-ZzU>, relevée le 07/08/2026
+- What to Do When You Can’t Choose Between Two Business Ideas <https://www.youtube.com/watch?v=UETM5U2-ZzU>, relevée le 27/12/2026
 - Why we created Value Proposition Design <https://www.strategyzer.com/library/value-proposition-design>, relevée le 11/12/2026
-- [The Mom Test] If your interviews feel irrelevant, your prep was weak <https://www.youtube.com/watch?v=JWKHXzNrLo8>, relevée le 19/09/2026
+- [The Mom Test] If your interviews feel irrelevant, your prep was weak <https://www.youtube.com/watch?v=JWKHXzNrLo8>, relevée le 27/12/2026
 
 ## Réussir sa clôture annuelle (`cloture-annuelle-fr`)
 
@@ -885,6 +917,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Assemblée nationale, projet de loi de finances pour 2027, texte adopté définitivement le 18/12/2026 (n° 413), non paru au Journal officiel du 27/12/2026 <https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire>, relevée le 27/12/2026
 - BOFiP BOI-BIC-PDSTK-20-20-10-20, cours du jour des stocks <https://bofip.impots.gouv.fr/bofip/1491-PGP.html>, relevée le 25/12/2026
 - BOFiP BOI-BIC-PROV-30-20-10-20, gratifications au personnel <https://bofip.impots.gouv.fr/bofip/2118-PGP.html>, relevée le 25/12/2026
+- BOFiP, BOI-BIC-DECLA-30-70-20, déclaration des honoraires, commissions et courtages <https://bofip.impots.gouv.fr/bofip/8661-PGP.html>, relevée le 28/12/2026
 - Bofip BOI-BIC-PROV-20-20, conditions de forme des provisions <https://bofip.impots.gouv.fr/doctrine/BOI-BIC-PROV-20-20>, relevée le 25/12/2026
 - Bofip BOI-CF-INF-10-20-10, majorations pour défaut ou retard de déclaration <https://bofip.impots.gouv.fr/doctrine/BOI-CF-INF-10-20-10>, relevée le 25/12/2026
 - Bofip BOI-TVA-BASE-20-20, fait générateur et exigibilité, prestations de services <https://bofip.impots.gouv.fr/doctrine/BOI-TVA-BASE-20-20>, relevée le 25/12/2026
@@ -892,6 +925,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Bofip, BOI-BIC-CHG-20-30-10, dépenses d'acquisition de biens de faible valeur (version en vigueur depuis le 01/03/2017) <https://bofip.impots.gouv.fr/bofip/2109-PGP.html/identifiant=BOI-BIC-CHG-20-30-10-20170301>, relevée le 22/12/2026
 - Bofip, BOI-BIC-PROV-20-10-10, provisions, conditions de fond (version en vigueur depuis le 02/08/2017) <https://bofip.impots.gouv.fr/bofip/6408-PGP.html/identifiant=BOI-BIC-PROV-20-10-10-20170802>, relevée le 22/12/2026
 - Bofip, BOI-BIC-PROV-40-20, dépréciation des stocks et des créances douteuses (version en vigueur depuis le 01/04/2015) <https://bofip.impots.gouv.fr/bofip/1284-PGP.html/identifiant=BOI-BIC-PROV-40-20-20150401>, relevée le 22/12/2026
+- Conseil constitutionnel, affaires en instance : saisine du 21/12/2026, n° 2026-919 DC, loi de finances pour 2027 <https://www.conseil-constitutionnel.fr/actualites>, relevée le 28/12/2026
 - Justice.fr, compte courant d'associé : fonctionnement et fiscalité <https://www.justice.fr/fiche/compte-courant-associe-fonctionnement-fiscalite>, relevée le 25/12/2026
 - Légifrance, CGI, annexe III, articles 38 nonies (en vigueur depuis le 30/12/2005) et 38 decies (en vigueur depuis le 17/03/1984) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006296564>, relevée le 29/11/2026
 - Légifrance, CGI, annexe IV, article 199-0 (en vigueur depuis le 01/01/2004) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006301997>, relevée le 29/11/2026
@@ -903,7 +937,12 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Légifrance, code de commerce, article L123-16-2 (entités exclues des régimes micro et petite entreprise, en vigueur depuis le 03/07/2021) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043757746>, relevée le 11/12/2026
 - Légifrance, code de commerce, article L123-18 (évaluation des biens, en vigueur depuis le 21/09/2000) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006219310>, relevée le 11/12/2026
 - Légifrance, code de commerce, article L123-25 (régime simplifié d'imposition, en vigueur depuis le 02/02/2014) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000028556295>, relevée le 11/12/2026
+- Légifrance, code de commerce, articles D221-5, L223-35 et L227-9-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049216674>, relevée le 28/12/2026
+- Légifrance, code de commerce, articles L223-42, L225-248 et L227-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047292166>, relevée le 28/12/2026
+- Légifrance, code de commerce, articles L232-25 et L123-16-2 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038611013>, relevée le 28/12/2026
+- Légifrance, code général des impôts, article 1736 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054373979>, relevée le 28/12/2026
 - Service-Public A19171, suppression du régime simplifié de TVA au 01/01/2027 <https://entreprendre.service-public.gouv.fr/actualites/A19171>, relevée le 25/12/2026
+- Service-Public Entreprendre, « Déclaration d'honoraires ou de commissions » (F31431), vérifiée le 14/02/2025 <https://entreprendre.service-public.gouv.fr/vosdroits/F31431>, relevée le 28/12/2026
 - Service-Public Entreprendre, « Dépôt des comptes annuels d'une entreprise » (F31214), vérifiée le 11/06/2025 <https://entreprendre.service-public.gouv.fr/vosdroits/F31214>, relevée le 22/12/2026
 - Service-Public Entreprendre, « Impôt sur les sociétés (IS) : taux, déclaration, paiement » (F23575), vérifiée le 17/02/2026 <https://entreprendre.service-public.gouv.fr/vosdroits/F23575>, relevée le 22/12/2026
 - Service-Public F22359, déclaration de créance en procédure collective <https://entreprendre.service-public.gouv.fr/vosdroits/F22359>, relevée le 25/12/2026
@@ -918,6 +957,9 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Code du travail, art. D3141-5 (information des salariés sur la période de prise des congés, au moins deux mois avant son ouverture) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033515945>, relevée le 29/11/2026
 - Code du travail, art. L3141-11 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020780>, relevée le 22/12/2026
 - Code du travail, art. L3141-13 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020772>, relevée le 22/12/2026
+- Code du travail, art. L3141-14 (congé simultané des conjoints et partenaires de Pacs) <https://code.travail.gouv.fr/code-du-travail/l3141-14>, relevée le 28/12/2026
+- Code du travail, art. L3141-15 (accord : période et ordre des départs) <https://code.travail.gouv.fr/code-du-travail/l3141-15>, relevée le 28/12/2026
+- Code du travail, art. L3141-16 (à défaut d'accord : période et ordre des départs) <https://code.travail.gouv.fr/code-du-travail/l3141-16>, relevée le 28/12/2026
 - Code du travail, art. L3141-19-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049459071>, relevée le 22/12/2026
 - Code du travail, art. L3141-19-2 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049459073>, relevée le 22/12/2026
 - Code du travail, art. L3141-19-3 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049459075>, relevée le 22/12/2026
@@ -1068,6 +1110,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Arrêté du 25 février 2025 relatif à l'évaluation des avantages en nature, articles 3, 6 et 8 <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000051254024>, relevée le 27/12/2026
 - Bulletin officiel de la sécurité sociale (Boss), Allègements généraux, Réduction générale dégressive unique (version en vigueur au 01/08/2026, §§ 10, 160, 210 et 670) et actualité du Boss du 01/12/2026 (revalorisation du SMIC) <https://boss.gouv.fr/portail/accueil/allegements-et-exonerations/allegements-generaux.html>, relevée le 04/12/2026
 - Bulletin officiel de la sécurité sociale (Boss), Avantages en nature, chapitre 4 : mise à disposition d'un véhicule <https://boss.gouv.fr/portail/accueil/autres-elements-de-remuneration/avantages-en-nature.html>, relevée le 27/12/2026
+- Code de la sécurité sociale, art. L130-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051287151>, relevée le 29/12/2026
 - Code de la sécurité sociale, art. L242-1 (assiette des cotisations : rémunérations versées au salarié) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053282401>, relevée le 22/12/2026
 - Code du travail, L1226-1 et D1226-3 ; Service-Public F3053 <https://code.travail.gouv.fr/code-du-travail/l1226-1>, relevée le 25/12/2026
 - Code du travail, L8221-5, L8223-1 et R3243-1 <https://code.travail.gouv.fr/code-du-travail/l8221-5>, relevée le 25/12/2026
@@ -1079,11 +1122,12 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Code du travail, article R3262-10 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046346263>, relevée le 27/12/2026
 - Code du travail, article R3262-5 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000028699414>, relevée le 27/12/2026
 - Code général des impôts, article 54 bis <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044873799>, relevée le 27/12/2026
-- Décret n° 2026-1037 du 6 novembre 2026 (réduction générale, branches dont le minimum est sous le SMIC) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055075486>, relevée le 26/12/2026
+- Cour de cassation, chambre sociale, 2 mars 1994, n° 89-45.881 <https://www.legifrance.gouv.fr/juri/id/JURITEXT000007032288>, relevée le 29/12/2026
+- Décret n° 2026-1037 du 6 novembre 2026 (réduction générale, branches dont le minimum est sous le SMIC) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055075486>, relevée le 28/12/2026
 - Décret n° 2026-1082 du 25 novembre 2026 portant relèvement du salaire minimum de croissance (12,51 € brut de l'heure et 1 897,35 € pour 35 heures par semaine à compter du 1er décembre 2026 ; minimum garanti de 4,39 €) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055143987>, relevée le 29/11/2026
 - Décret n° 2026-1129 du 2 décembre 2026 (montant net social) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055194799>, relevée le 27/12/2026
 - Décret n° 2026-1196 du 17 décembre 2026 portant relèvement du salaire minimum de croissance à Mayotte <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055279332>, relevée le 25/12/2026
-- Loi n° 2026-1238 du 23 décembre 2026 (titres-restaurant) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055332798>, relevée le 26/12/2026
+- Loi n° 2026-1238 du 23 décembre 2026 (titres-restaurant) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055332798>, relevée le 28/12/2026
 - Légifrance, Code du travail, article L2253-1 (LEGIARTI000036761771, version en vigueur depuis le 01/04/2018) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036761771>, relevée le 22/12/2026
 - Mes aides publiques (Infogreffe), déduction forfaitaire patronale <https://mesaidespubliques.infogreffe.fr/ec/aides/deduction-forfaitaire-cotisations-patronales-au-titre-remunerations-relatives-heures-supplementaires>, relevée le 25/12/2026
 - Net-entreprises, Montant net social : évolution de son mode de calcul au 1er janvier 2027 <https://www.net-entreprises.fr/montant-net-social-evolution-de-son-mode-de-calcul-au-1er-janvier-2027/>, relevée le 27/12/2026
@@ -1152,8 +1196,12 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 ## Préparer et traverser un contrôle URSSAF (`controle-urssaf-fr`)
 
 - Boss, « La charte du cotisant contrôlé » <https://boss.gouv.fr/portail/charte>, relevée le 22/12/2026
+- Code du travail, art. L8222-1 et L8222-2 <https://code.travail.gouv.fr/code-du-travail/l8222-2>, relevée le 29/12/2026
+- Code du travail, art. L8222-3 et D8222-5 <https://code.travail.gouv.fr/code-du-travail/l8222-3>, relevée le 29/12/2026
 - Justice.fr, obtenir des délais de paiement auprès de la CCSF <https://www.justice.fr/fiche/obtenir-delais-paiement-aupres-commission-chefs-services-financiers-ccsf>, relevée le 25/12/2026
+- Légifrance, Code de la sécurité sociale, article L243-13 (durée du contrôle) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046804900>, relevée le 28/12/2026
 - Légifrance, Code de la sécurité sociale, article R243-59 (version du 01/01/2026 au 20/12/2026, à conserver pour les contrôles engagés avant le 01/01/2027) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053220874>, relevée le 29/11/2026
+- Légifrance, Code de la sécurité sociale, article R243-59 (version du 21/12/2026) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000055307858>, relevée le 28/12/2026
 - Légifrance, Code de la sécurité sociale, articles L244-1 à L244-14 <https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006073189/LEGISCTA000006156312/>, relevée le 18/11/2026
 - Légifrance, Code de la sécurité sociale, articles R243-16 à R243-21 (majorations, remise, délais de paiement) <https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006073189/LEGISCTA000006186436/>, relevée le 27/12/2026
 - Légifrance, Code de la sécurité sociale, articles R243-59-1 à R243-60-1 (section Contrôle) <https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006073189/LEGISCTA000006173356/>, relevée le 27/12/2026
@@ -1187,6 +1235,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Légifrance, loi n° 2026-534 du 25/06/2026 relative à la lutte contre les fraudes sociales et fiscales (JORF du 26/06/2026) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054309429>, relevée le 29/11/2026
 - Légifrance, section R142-1 à R142-9-1, recours préalable obligatoire <https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006073189/LEGISCTA000006173659/>, relevée le 27/12/2026
 - Légifrance, échéancier de la loi n° 2026-534 du 25/06/2026 (dernière modification le 11/08/2026) <https://www.legifrance.gouv.fr/dossierlegislatif/JORFDOLE000052390061/?detailType=ECHEANCIER&detailId=>, relevée le 18/11/2026
+- Service-Public Entreprendre, F31422 : attestation de vigilance <https://entreprendre.service-public.gouv.fr/vosdroits/F31422>, relevée le 29/12/2026
 - Service-Public Entreprendre, attestation de vigilance (F31422) <https://entreprendre.service-public.gouv.fr/vosdroits/F31422>, relevée le 25/12/2026
 - Service-Public Entreprendre, durée du contrôle Urssaf, moins de 20 salariés (04/01/2023) <https://entreprendre.service-public.gouv.fr/actualites/A16227>, relevée le 25/12/2026
 - Service-Public, cadeaux et bons d'achat aux salariés <https://entreprendre.service-public.gouv.fr/actualites/A17879>, relevée le 25/12/2026
@@ -1248,7 +1297,14 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Code du travail, article R2262-1 <https://code.travail.gouv.fr/code-du-travail/r2262-1>, relevée le 29/11/2026
 - Code du travail, article R2262-3 <https://code.travail.gouv.fr/code-du-travail/r2262-3>, relevée le 29/11/2026
 - Conseil d'État, Salaires minima hiérarchiques : le Conseil d'État fixe les règles (décision n° 433053 du 07/10/2021) <https://conseil-etat.fr/site/actualites/salaires-minima-hierarchiques-smh-le-conseil-d-etat-fixe-les-regles>, relevée le 29/11/2026
+- Convention du commerce de détail de l'habillement (IDCC 1483), article 1er <https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000043666465>, relevée le 27/12/2026
+- Cour de cassation, chambre sociale, 10 février 1999, n° 96-40.851, publié <https://www.legifrance.gouv.fr/juri/id/JURITEXT000007039608>, relevée le 27/12/2026
 - GHR, Les jours fériés (HCR) <https://www.ghr.fr/social/les-obligations-liees-a-l-execution-du-contrat-de-travail/l-encadrement-de-la-duree-du-travail/les-jours-feries>, relevée le 25/12/2026
+- IDCC 1351, accord du 25 septembre 2023, revalorisations 2024 à 2026 <https://www.legifrance.gouv.fr/conv_coll/id/KALITEXT000049067287>, relevée le 27/12/2026
+- IDCC 1483, accord du 12 juin 2026, salaires minima à Mayotte <https://www.legifrance.gouv.fr/conv_coll/id/KALITEXT000055100788>, relevée le 27/12/2026
+- IDCC 1483, accord du 7 mai 2026, adaptation à Mayotte <https://www.legifrance.gouv.fr/conv_coll/id/KALITEXT000054886362>, relevée le 27/12/2026
+- IDCC 1483, avenant n° 30 du 18 septembre 2026, salaires minima <https://www.legifrance.gouv.fr/conv_coll/id/KALITEXT000055249337>, relevée le 27/12/2026
+- IDCC 2098, accord du 8 avril 2025, salaires et valeur du point <https://www.legifrance.gouv.fr/conv_coll/id/KALITEXT000051843359>, relevée le 27/12/2026
 - Légifrance, Code du travail, article L1226-1, version en vigueur depuis le 27/06/2026 (modifié par la loi n° 2026-534 du 25/06/2026, art. 20) <https://www.legifrance.gouv.fr/codes/id/LEGIARTI000054331868/2026-11-29>, relevée le 29/11/2026
 - Légifrance, Code du travail, article L2261-2 (activité principale ; pluralité d'activités, clauses réciproques) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901780>, relevée le 22/12/2026
 - Légifrance, article D1226-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018537770>, relevée le 29/11/2026
@@ -1273,6 +1329,8 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Légifrance, article L1234-17-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018764638>, relevée le 29/11/2026
 - Légifrance, article L1237-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901174>, relevée le 29/11/2026
 - Légifrance, article L1243-11 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901222>, relevée le 29/11/2026
+- Légifrance, article L2222-1 du Code du travail <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033023242>, relevée le 27/12/2026
+- Légifrance, article L2222-4 du Code du travail <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033022856>, relevée le 27/12/2026
 - Légifrance, article L2232-12 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035652760>, relevée le 29/11/2026
 - Légifrance, article L2232-23 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036761858>, relevée le 29/11/2026
 - Légifrance, article L2253-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036761771>, relevée le 29/11/2026
@@ -1281,9 +1339,11 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Légifrance, article L2261-14 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036762210>, relevée le 29/11/2026
 - Légifrance, article L2261-14-2 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033009603>, relevée le 29/11/2026
 - Légifrance, article L2261-14-3 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033009605>, relevée le 29/11/2026
+- Légifrance, article L2261-15 du Code du travail <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042654539>, relevée le 27/12/2026
 - Légifrance, article L2261-2 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901780>, relevée le 29/11/2026
 - Légifrance, article L2261-9 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901787>, relevée le 29/11/2026
 - Légifrance, article L2262-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901810>, relevée le 29/11/2026
+- Légifrance, article L2262-3 du Code du travail <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901812>, relevée le 27/12/2026
 - Légifrance, article L3121-33 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038610166>, relevée le 29/11/2026
 - Légifrance, article L3121-36 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020341>, relevée le 29/11/2026
 - Légifrance, article L3133-2 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020898>, relevée le 29/11/2026
@@ -1295,6 +1355,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Légifrance, article R1234-4 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644695>, relevée le 29/11/2026
 - Légifrance, article R2262-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048288541>, relevée le 29/11/2026
 - Légifrance, article R3243-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048841718>, relevée le 29/11/2026
+- Présidence de la République, compte rendu du Conseil des ministres du 17 décembre 2026 <https://www.elysee.fr/emmanuel-macron/2026/12/17/compte-rendu-du-conseil-des-ministres-du-17-decembre-2026>, relevée le 27/12/2026
 - Service-Public Entreprendre, Convention collective (vérifié le 30/10/2026) <https://entreprendre.service-public.gouv.fr/vosdroits/F78?profil=societe>, relevée le 29/11/2026
 - Service-Public Entreprendre, Salaire, primes et avantages (vérifié le 01/06/2026) <https://entreprendre.service-public.gouv.fr/vosdroits/F2301?language=fr>, relevée le 29/11/2026
 - Service-Public, Indemnité de licenciement du salarié en CDI (F987, vérifié le 20/11/2026) <https://www.service-public.gouv.fr/particuliers/vosdroits/F987>, relevée le 02/12/2026
@@ -1403,6 +1464,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Droit de rétractation : achat à distance ou hors établissement (Service-Public F10485) <https://www.service-public.gouv.fr/particuliers/vosdroits/F10485>, relevée le 25/12/2026
 - Décret n° 2020-1817 du 29/12/2020, informations des devis sur l'enlèvement et la gestion des déchets (AIDA-Ineris) <https://aida.ineris.fr/node/26348>, relevée le 25/12/2026
 - INC (Institut national de la consommation), « Prestations de dépannage, de réparation et d'entretien : une meilleure information sur les prix » (arrêté du 24 janvier 2017) <https://www.inc-conso.fr/content/prestations-de-depannage-de-reparation-et-dentretien-une-meilleure-information-sur-les-prix>, relevée le 11/12/2026
+- INC, Les devis <https://www.inc-conso.fr/content/les-devis>, relevée le 29/12/2026
 - INC, vente hors établissement et à distance (L221-1) <https://www.inc-conso.fr/content/la-vente-hors-etablissement-ou-demarchage-domicile>, relevée le 25/12/2026
 - Légifrance, Code civil, article 1103 (LEGIARTI000032040777, version en vigueur depuis le 01/10/2016) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032040777>, relevée le 29/11/2026
 - Légifrance, Code civil, article 1114 (LEGIARTI000032040891, version en vigueur depuis le 01/10/2016) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032040891>, relevée le 29/11/2026
@@ -1462,6 +1524,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Service-Public Entreprendre, « Devis obligatoire : activités concernées » (fiche F31144) <https://entreprendre.service-public.gouv.fr/vosdroits/F31144>, relevée le 27/12/2026
 - Service-Public Entreprendre, « Démarchage à domicile : règles à respecter » (F23224) <https://entreprendre.service-public.gouv.fr/vosdroits/F23224>, relevée le 27/12/2026
 - Service-Public Entreprendre, « Maçon : conditions d'accès et d'exercice » (F39037, vérifiée le 21/02/2026), partie assurance décennale <https://entreprendre.service-public.gouv.fr/vosdroits/F39037>, relevée le 11/12/2026
+- Service-Public, F10037 : achat à distance, livraison ou exécution (vérifiée le 05/09/2025) <https://www.service-public.gouv.fr/particuliers/vosdroits/F10037>, relevée le 29/12/2026
 - Service-Public, « Acompte, avance, arrhes, avoir : quelles différences ? » (F31187) <https://www.service-public.gouv.fr/particuliers/vosdroits/F31187>, relevée le 11/12/2026
 - Service-Public, « Quel contrat conclure avec une entreprise pour des travaux dans le logement ? » (F2533) <https://www.service-public.gouv.fr/particuliers/vosdroits/F2533>, relevée le 11/12/2026
 - gdroit.fr, « La preuve des actes juridiques : le montant des actes soumis à l'exigence d'écrit » (art. 1359 C. civ.) <https://gdroit.fr/droit-des-obligations/preuve-des-actes-juridiques-le-montant-des-actes-soumis-a-lexigence-decrit/>, relevée le 29/11/2026
@@ -1504,10 +1567,14 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Légifrance, Code de commerce L640-1, L640-4, L641-2, L641-3, L641-10, R641-18, L643-11, L644-5, D641-10, L663-1, L663-3 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041553434>, relevée le 29/11/2026
 - Légifrance, Code de commerce L645-1, L645-2, L645-4, L645-6, L645-9, L645-11, R645-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044096270>, relevée le 29/11/2026
 - Légifrance, Code de commerce L651-2, L653-1, L653-3, L653-4, L653-5, L653-8, L653-11 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045178209>, relevée le 29/11/2026
+- Légifrance, arrêté du 18/11/2026 portant fixation du plafond de la sécurité sociale pour 2027 <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159295>, relevée le 28/12/2026
 - Légifrance, code de procédure civile, article 853 (version en vigueur depuis le 01/11/2021, LEGIARTI000044200291) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044200291>, relevée le 29/11/2026
+- Légifrance, code du travail, articles L3253-2 et D3253-1 (superprivilège des salaires) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006902896>, relevée le 28/12/2026
+- Légifrance, code du travail, articles R5122-1, R5122-2, R5122-3, R5122-4, R5122-9, R5122-18 et D5122-13 (activité partielle) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042487814>, relevée le 28/12/2026
 - Légifrance, loi n° 2025-1403 du 30/12/2025 de financement de la sécurité sociale pour 2026, article 4 <https://www.legifrance.gouv.fr/loda/id/LEGIARTI000053265250/2025-12-31>, relevée le 29/11/2026
 - Service-Public Entreprendre, actualité « L'ouverture d'une liquidation judiciaire n'entraîne plus la clôture du compte courant » (A17875) <https://entreprendre.service-public.gouv.fr/actualites/A17875>, relevée le 22/12/2026
 - Service-Public Entreprendre, actualité « Tribunaux des activités économiques » (A17504) <https://entreprendre.service-public.gouv.fr/actualites/A17504>, relevée le 22/12/2026
+- Service-Public Entreprendre, « Activité partielle » (F23503), vérifiée le 01/12/2026 <https://entreprendre.service-public.gouv.fr/vosdroits/F23503>, relevée le 28/12/2026
 - Service-Public Entreprendre, « Déclaration de cessation des paiements (dépôt de bilan) » (F22352) <https://entreprendre.service-public.gouv.fr/vosdroits/F22352>, relevée le 22/12/2026
 - Service-Public Entreprendre, « Liquidation judiciaire d'un entrepreneur individuel » (F22330) <https://entreprendre.service-public.gouv.fr/vosdroits/F22330>, relevée le 22/12/2026
 - Service-Public Entreprendre, « Liquidation judiciaire d'une société » (F37436) <https://entreprendre.service-public.gouv.fr/vosdroits/F37436>, relevée le 22/12/2026
@@ -1533,19 +1600,21 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 
 - Article D223-9 du code de la consommation, version en vigueur jusqu'au 10 août 2026 inclus <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046422695>, relevée le 03/12/2026
 - Article L223-1 du code de la consommation, version en vigueur jusqu'au 11 août 2026 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042155931>, relevée le 22/12/2026
-- CNIL, Communications par voie électronique aux prospects et clients : quelles règles respecter ? <https://www.cnil.fr/fr/communication-electronique-quelles-regles>, relevée le 22/12/2026
+- CJUE, Inteligo Media, C-654/23 <https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:62023CJ0654>, relevée le 28/12/2026
+- CNIL, Communications par voie électronique aux prospects et clients : quelles règles respecter ? <https://www.cnil.fr/fr/communication-electronique-quelles-regles>, relevée le 28/12/2026
 - CNIL, Reconstitution d'adresses électroniques professionnelles : dans quel cadre est-ce autorisé ? <https://www.cnil.fr/fr/reconstitution-adresses-professionnelles-quel-cadre>, relevée le 22/12/2026
 - CNIL, cession ou échange de fichiers entre organismes commerciaux <https://www.cnil.fr/fr/cnil-direct/question/cession-ou-echange-de-fichiers-entre-organismes-commerciaux-est-ce-legal>, relevée le 25/12/2026
 - CNIL, délibération SAN-2022-021 du 24 novembre 2022 <https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000046650733>, relevée le 22/12/2026
 - CNIL, délibération SAN-2024-020 du 5 décembre 2024 concernant KASPR <https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000050791828>, relevée le 22/12/2026
 - CNIL, informer les personnes <https://www.cnil.fr/fr/informer-les-personnes>, relevée le 11/12/2026
 - CNIL, prospection commerciale par courrier postal <https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-postal>, relevée le 11/12/2026
-- CNIL, prospection commerciale par courrier électronique, SMS-MMS et automate d'appel <https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique-sms-mms-et-automate-dappel>, relevée le 11/12/2026
+- CNIL, prospection commerciale par courrier électronique, SMS-MMS et automate d'appel <https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique-sms-mms-et-automate-dappel>, relevée le 28/12/2026
 - CNIL, prospection commerciale par téléphone hors automate d'appel <https://www.cnil.fr/fr/prospection-commerciale-par-telephone-hors-automate-dappel-quelles-sont-les-regles>, relevée le 11/12/2026
 - CNIL, prospection par téléphone hors automate ; Service-Public, jour ouvrable <https://cnil.fr/fr/prospection-commerciale-par-telephone-hors-automate-dappel-quelles-sont-les-regles>, relevée le 25/12/2026
 - CNIL, publicité par voie postale <https://cnil.fr/fr/node/832>, relevée le 25/12/2026
 - CNIL, questions-réponses sur les référentiels de gestion commerciale <https://www.cnil.fr/fr/questions-reponses-sur-les-referentiels-relatifs-la-gestion-des-activites-commerciales-et-des>, relevée le 11/12/2026
 - CNIL, recommandations aux réutilisateurs de données publiées sur internet, document du 12 juin 2024 <https://www.cnil.fr/sites/default/files/2024-06/recommandations_reutilisateurs_donnees_publiees_sur_internet.pdf#page=47>, relevée le 11/12/2026
+- CNIL, transmission de données à des partenaires pour la prospection des particuliers <https://www.cnil.fr/fr/la-prospection-b-to-c-quelles-regles-pour-transmettre-des-donnees-des-partenaires>, relevée le 28/12/2026
 - CNIL, utiliser une liste repoussoir pour respecter l'opposition <https://www.cnil.fr/fr/comment-utiliser-une-liste-repoussoir-pour-respecter-lopposition-la-prospection>, relevée le 11/12/2026
 - CNIL, vente de fichiers clients <https://www.cnil.fr/fr/vente-de-fichiers-clients-la-cnil-rappelle-les-regles>, relevée le 11/12/2026
 - Code de la consommation, art. D223-9, version en vigueur depuis le 11/08/2026 (décret n° 2026-662 du 23/07/2026) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054491498>, relevée le 03/12/2026
@@ -1581,7 +1650,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Legifrance - Code de la commande publique R2143-13 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037730589>, relevée le 22/12/2026
 - Legifrance - Code de la commande publique R2143-14 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037730587>, relevée le 22/12/2026
 - Legifrance - Code de la commande publique R2143-3 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037730619>, relevée le 23/12/2026
-- Legifrance - Code de la commande publique R2143-4 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037730617>, relevée le 22/12/2026
+- Legifrance - Code de la commande publique R2143-4 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037730617>, relevée le 28/12/2026
 - Legifrance - Code de la commande publique R2143-6 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050930266>, relevée le 23/12/2026
 - Legifrance - Code de la commande publique R2143-9 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043531856>, relevée le 22/12/2026
 - Legifrance - Code de la commande publique R2144-4 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037730567>, relevée le 22/12/2026
@@ -1606,7 +1675,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Service-Public Entreprendre F32106 - Remettre la réponse à un marché public et échanger avec l'acheteur public <https://entreprendre.service-public.gouv.fr/vosdroits/F32106>, relevée le 30/11/2026
 - Service-Public Entreprendre F32137 - Répondre en groupement ou en sous-traitance <https://entreprendre.service-public.gouv.fr/vosdroits/F32137>, relevée le 22/12/2026
 - Service-Public Entreprendre F32137 - avance et paiement direct du sous-traitant <https://entreprendre.service-public.gouv.fr/vosdroits/F32137>, relevée le 22/12/2026
-- Service-Public Entreprendre F32144 - Préparer le dossier de candidature <https://entreprendre.service-public.gouv.fr/vosdroits/F32144>, relevée le 22/12/2026
+- Service-Public Entreprendre F32144 - Préparer le dossier de candidature <https://entreprendre.service-public.gouv.fr/vosdroits/F32144>, relevée le 28/12/2026
 - Service-Public Entreprendre, F38326 : délais de paiement auprès de la CCSF <https://entreprendre.service-public.gouv.fr/vosdroits/F38326>, relevée le 25/12/2026
 - Être informé et faire un recours en cas de rejet de l'offre à un marché public (F32213) <https://entreprendre.service-public.gouv.fr/vosdroits/F32213>, relevée le 25/12/2026
 
@@ -1732,6 +1801,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Baremetrics, Involuntary Churn: How to Reduce Payment-Failure Churn <https://baremetrics.com/blog/involuntary-churn>, relevée le 11/12/2026
 - Byron Sharp, The Hole in the Leaky Bucket Theory (Ehrenberg-Bass Institute, d'abord paru sur le blog Elevate de l'American Marketing Association) <https://marketingscience.info/news-and-insights/the-hole-in-the-leaky-bucket-theory>, relevée le 29/11/2026
 - CNIL, La prospection commerciale par SMS-MMS <https://www.cnil.fr/fr/la-prospection-commerciale-par-sms-mms>, relevée le 25/12/2026
+- CNIL, communications par voie électronique aux prospects et clients <https://www.cnil.fr/fr/communication-electronique-quelles-regles>, relevée le 28/12/2026
 - Chargebee, 23 Ways to Reduce Involuntary Churn (mise à jour juillet 2024) <https://blog.chargebee.com/blog/reduce-involuntary-churn-23-ways/>, relevée le 11/12/2026
 - Frederick Reichheld (Bain & Company), Prescription for cutting costs <https://media.bain.com/Images/BB_Prescription_cutting_costs.pdf>, relevée le 11/12/2026
 - Frederick Reichheld et W. Earl Sasser Jr, Zero Defections: Quality Comes to Services, Harvard Business Review, septembre-octobre 1990 <https://hbr.org/1990/09/zero-defections-quality-comes-to-services>, relevée le 29/11/2026
@@ -1798,29 +1868,43 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 ## Calculer les heures supplémentaires et complémentaires (`heures-supplementaires-fr`)
 
 - CDNA : extension de l'accord du 14 septembre 2021 (IDCC 1517, temps partiel) <https://cdna.pro/extension-accord-14-septembre-2021-temps-partiel-cdd>, relevée le 25/12/2026
+- Cass. soc., 14 novembre 2018, n° 17-16.959 (heures acceptées ou rendues nécessaires) <https://juricaf.org/arret/FRANCE-COURDECASSATION-20181114-1716959>, relevée le 28/12/2026
 - Cass. soc., 15 septembre 2021, n° 19-19.563, publié au bulletin <https://juricaf.org/arret/FRANCE-COURDECASSATION-20210915-1919563>, relevée le 25/12/2026
+- Cass. soc., 27 janvier 2021, n° 17-31.046 (relevé du salarié) <https://juricaf.org/arret/FRANCE-COURDECASSATION-20210127-1731046>, relevée le 28/12/2026
 - Code de la sécurité sociale, art. D241-24 (déduction forfaitaire patronale de 1,50 € ou 0,50 € par heure supplémentaire) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051434562>, relevée le 22/12/2026
+- Code de la sécurité sociale, art. L130-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051287151>, relevée le 29/12/2026
 - Code de la sécurité sociale, art. L241-17 (réduction des cotisations salariales sur la rémunération des heures supplémentaires et des heures complémentaires) et art. D241-21 (taux : somme des cotisations vieillesse salariales, dans la limite de 11,31 %) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037947458>, relevée le 22/12/2026
 - Code de la sécurité sociale, art. L241-18 (entreprises de moins de vingt salariés) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038610232>, relevée le 22/12/2026
 - Code de la sécurité sociale, art. L241-18-1 (entreprises d'au moins vingt salariés, version en vigueur depuis le 31/12/2025) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053278678>, relevée le 22/12/2026
+- Code du travail, art. D1234-8 (dénonciation du reçu) <https://code.travail.gouv.fr/code-du-travail/d1234-8>, relevée le 28/12/2026
 - Code du travail, art. D3121-24 (à défaut d'accord, contingent annuel de 220 heures supplémentaires par salarié) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033509251>, relevée le 22/12/2026
+- Code du travail, art. L1234-20 (reçu pour solde de tout compte) <https://code.travail.gouv.fr/code-du-travail/l1234-20>, relevée le 28/12/2026
+- Code du travail, art. L1411-1 (compétence du conseil de prud'hommes) <https://code.travail.gouv.fr/code-du-travail/l1411-1>, relevée le 28/12/2026
 - Code du travail, art. L3121-20 (quarante-huit heures par semaine au plus) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020414>, relevée le 22/12/2026
 - Code du travail, art. L3121-22 (quarante-quatre heures en moyenne sur douze semaines consécutives au plus) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020402>, relevée le 22/12/2026
 - Code du travail, art. L3121-27 à L3121-31 (durée légale de 35 heures, heure supplémentaire au-delà, décompte par semaine, contingent et contrepartie obligatoire en repos) <https://www.legifrance.gouv.fr/codes/id/LEGISCTA000033020379>, relevée le 22/12/2026
+- Code du travail, art. L3121-31 (durée collective au-dessus de 35 heures : le salaire mensuel peut déjà payer ces heures, majorations comprises) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020364>, relevée le 28/12/2026
 - Code du travail, art. L3121-33 (accord : taux de majoration d'au moins 10 %, contingent, contrepartie obligatoire en repos d'au moins 50 % ou 100 % des heures au-delà du contingent selon que l'entreprise compte vingt salariés au plus ou plus de vingt) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038610166>, relevée le 22/12/2026
 - Code du travail, art. L3121-35 à L3121-40 (dispositions supplétives : semaine du lundi au dimanche, 25 % puis 50 %, repos compensateur de remplacement, contrepartie obligatoire de 50 % ou 100 %) <https://www.legifrance.gouv.fr/codes/id/LEGISCTA000033020349>, relevée le 22/12/2026
 - Code du travail, art. L3121-36 (à défaut d'accord, majoration de 25 % pour chacune des huit premières heures supplémentaires, 50 % pour les suivantes) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020341>, relevée le 22/12/2026
+- Code du travail, art. L3121-55, L3121-63 et L3121-65 <https://code.travail.gouv.fr/code-du-travail/l3121-65>, relevée le 29/12/2026
+- Code du travail, art. L3121-58 <https://code.travail.gouv.fr/code-du-travail/l3121-58>, relevée le 29/12/2026
 - Code du travail, art. L3123-20 (accord : limite des heures complémentaires portée jusqu'au tiers de la durée du contrat) et L3123-21 (accord de branche étendu : majoration d'au moins 10 %) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033019991>, relevée le 22/12/2026
 - Code du travail, art. L3123-28 (à défaut d'accord, heures complémentaires limitées au dixième de la durée du contrat) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033019950>, relevée le 22/12/2026
 - Code du travail, art. L3123-29 (10 % jusqu'au dixième, 25 % entre le dixième et le tiers) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033019947>, relevée le 22/12/2026
 - Code du travail, art. L3123-8 (chaque heure complémentaire est majorée) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020061>, relevée le 22/12/2026
 - Code du travail, art. L3123-9 (les heures complémentaires ne portent jamais la durée au niveau de la durée légale) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020058>, relevée le 22/12/2026
+- Code du travail, art. L3171-4 (litige sur les heures : éléments de l'employeur et du salarié) <https://code.travail.gouv.fr/code-du-travail/l3171-4>, relevée le 28/12/2026
+- Code du travail, art. R1452-1 (saisine du conseil de prud'hommes) <https://code.travail.gouv.fr/code-du-travail/r1452-1>, relevée le 28/12/2026
+- Code du travail, art. R3243-1 (bulletin de paie : heures au taux normal et heures majorées distinguées) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048841718>, relevée le 28/12/2026
 - Code du travail, article D3171-11 <https://code.travail.gouv.fr/code-du-travail/d3171-11>, relevée le 25/12/2026
 - Code du travail, article L2311-2 <https://code.travail.gouv.fr/code-du-travail/l2311-2>, relevée le 25/12/2026
 - Code du travail, article L3123-22 <https://code.travail.gouv.fr/code-du-travail/l3123-22>, relevée le 25/12/2026
 - Code du travail, article L8115-3 <https://code.travail.gouv.fr/code-du-travail/l8115-3>, relevée le 25/12/2026
 - Code général des impôts, art. 81 quater (exonération d'impôt sur le revenu des rémunérations d'heures supplémentaires et complémentaires, dans la limite annuelle de 7 500 €) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046195916>, relevée le 22/12/2026
 - Service-Public : congés payés et heures supplémentaires (Cass. soc., 10 septembre 2025) <https://www.service-public.gouv.fr/particuliers/actualites/A18461>, relevée le 25/12/2026
+- Service-Public, F19261 : convention de forfait (vérifiée le 11/12/2026) <https://www.service-public.gouv.fr/particuliers/vosdroits/F19261>, relevée le 29/12/2026
+- Service-Public, F2360 (saisir le conseil de prud'hommes) <https://www.service-public.gouv.fr/particuliers/vosdroits/F2360>, relevée le 28/12/2026
 - Service-Public, fiche F32428 : heures complémentaires et complément d'heures <https://www.service-public.gouv.fr/particuliers/vosdroits/F32428>, relevée le 25/12/2026
 
 ## Créer une holding : quand, pourquoi, combien (`holding-fr`)
@@ -1834,12 +1918,15 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - BOFiP BOI-RPPM-PVBMI-30-10-10, § 1 et 60 (date du transfert de propriété) <https://bofip.impots.gouv.fr/doctrine/BOI-RPPM-PVBMI-30-10-10>, relevée le 25/12/2026
 - BOFiP BOI-RPPM-PVBMI-30-10-60-20 (version en vigueur depuis le 27/08/2026) et BOI-RPPM-PVBMI-30-10-60-40 (obligations déclaratives : imprimé 2074-I, attestations) <https://bofip.impots.gouv.fr/bofip/12039-PGP.html/identifiant=BOI-RPPM-PVBMI-30-10-60-20-20260827>, relevée le 22/12/2026
 - BOFiP BOI-RPPM-RCM-10-20-20-20, avances, prêts ou acomptes aux associés <https://bofip.impots.gouv.fr/doctrine/BOI-RPPM-RCM-10-20-20-20>, relevée le 25/12/2026
+- BOFiP, BOI-ENR-DMTOM-40-10-10, § 110 et 120, définition de la société à prépondérance immobilière <https://bofip.impots.gouv.fr/doctrine/BOI-ENR-DMTOM-40-10-10>, relevée le 29/12/2026
+- BOFiP, BOI-ENR-DMTOM-40-10-20, § 50 et 130, taux de 5 % et abattement réservé aux autres sociétés <https://bofip.impots.gouv.fr/doctrine/BOI-ENR-DMTOM-40-10-20>, relevée le 29/12/2026
 - BOFiP, BOI-IS-BASE-10-10-10-20, § 100, 140 et 150 <https://bofip.impots.gouv.fr/doctrine/BOI-IS-BASE-10-10-10-20>, relevée le 25/12/2026
 - BOFiP-Impôts, actualité du 10/08/2026 : aménagements de l'article 150-0 B ter par l'article 11 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026 (application aux cessions réalisées à compter du 21 février 2026) <https://bofip.impots.gouv.fr/bofip/15099-PGP.html/ACTU-2026-00099>, relevée le 11/12/2026
 - BOI-IR-CDHR-30, contribution différentielle sur les hauts revenus : déclaration, paiement, sanctions <https://bofip.impots.gouv.fr/bofip/15094-PGP.html/identifiant=BOI-IR-CDHR-30-20260630>, relevée le 25/12/2026
 - Code civil, art. 1124 (promesse unilatérale) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032040818>, relevée le 29/11/2026
 - Code civil, art. 1583 (vente parfaite dès l'accord sur la chose et le prix) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006441308>, relevée le 29/11/2026
 - Code civil, art. 1589 (la promesse de vente vaut vente) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006441324>, relevée le 29/11/2026
+- Code civil, article 1865-1 (forme de l'acte de cession des titres d'une personne morale à prépondérance immobilière), en vigueur depuis le 27/06/2026 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054318785>, relevée le 29/12/2026
 - Code de la sécurité sociale, art. L136-3, II, 2° (dividendes au-dessus de 10 % du capital, primes d'émission et comptes courants d'un travailleur indépendant d'une société à l'impôt sur les sociétés ; version en vigueur depuis le 28/02/2025) et entreprendre.service-public.gouv.fr, fiche F36065 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051284498>, relevée le 22/12/2026
 - Code général des impôts, art. 145 (régime des sociétés mères : participation d'au moins 5 % du capital, titres en pleine propriété ou nue-propriété, conservation de deux ans) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051203497>, relevée le 22/12/2026
 - Code général des impôts, art. 150-0 B ter (apport-cession, version applicable aux cessions jusqu'au 20/02/2026 : réinvestissement de 60 % sous deux ans, conservation de douze mois) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048806695>, relevée le 22/12/2026
@@ -1861,6 +1948,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - BOFiP, TVA, opérations réalisées au moyen de bons (BOI-TVA-CHAMP-10-10-40-50) <https://bofip.impots.gouv.fr/bofip/11738-PGP.html>, relevée le 25/12/2026
 - Bob Eberle, Developing Imagination Through SCAMPER, Journal of Creative Behavior 6 (3), 199-203, septembre 1972 <https://en.wikipedia.org/wiki/SCAMPER>, relevée le 11/12/2026
 - CNIL, La prospection commerciale par courrier électronique, SMS-MMS et automate d'appel <https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique-sms-mms-et-automate-dappel>, relevée le 25/12/2026
+- CNIL, communications par voie électronique aux prospects et clients <https://www.cnil.fr/fr/communication-electronique-quelles-regles>, relevée le 28/12/2026
 - Code de la consommation, article L121-2, 1° (Légifrance, version du 28/05/2022) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044563114>, relevée le 22/12/2026
 - Code de la consommation, article L121-4, 13° (Légifrance, version du 28/05/2022) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044563107>, relevée le 22/12/2026
 - Code de la consommation, article L132-2 (Légifrance, version du 12/05/2024) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049532070>, relevée le 22/12/2026
@@ -1937,6 +2025,8 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 
 - BOFiP BOI-CF-INF-10-30, § 150 et 160 <https://bofip.impots.gouv.fr/bofip/2428-PGP.html>, relevée le 25/12/2026
 - BOFiP BOI-IS-CESS-10, cession ou cessation d'entreprise (version du 02/08/2017) <https://bofip.impots.gouv.fr/bofip/2599-PGP.html/identifiant=BOI-IS-CESS-10-20170802>, relevée le 25/12/2026
+- BOFiP, BOI-BIC-DECLA-30-10, version du 17/02/2017 <https://bofip.impots.gouv.fr/bofip/4746-PGP.html/identifiant=BOI-BIC-DECLA-30-10-20170217>, relevée le 29/12/2026
+- BOFiP, BOI-BIC-DECLA-30-20-10, § 230, version du 19/08/2026 <https://bofip.impots.gouv.fr/bofip/2833-PGP.html/identifiant=BOI-BIC-DECLA-30-20-10-20260819>, relevée le 29/12/2026
 - BOFiP, BOI-IS-DECLA-20-10 (IS, obligations de paiement, versement d'acomptes provisionnels, version en vigueur depuis le 10/06/2020 ) <https://bofip.impots.gouv.fr/bofip/3558-PGP.html/identifiant=BOI-IS-DECLA-20-10-20200610>, relevée le 22/12/2026
 - BOFiP, BOI-IS-DEF-10-30 (déficits : modalités de report en avant, version du 10/04/2013) <https://bofip.impots.gouv.fr/bofip/2103-PGP.html/identifiant=BOI-IS-DEF-10-30-20130410>, relevée le 23/12/2026
 - BOFiP, BOI-IS-DEF-20 (déficits : report en arrière, article 220 quinquies du CGI, version du 24/02/2021) <https://bofip.impots.gouv.fr/bofip/5641-PGP.html/identifiant=BOI-IS-DEF-20-20210224>, relevée le 29/11/2026
@@ -1945,6 +2035,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - BOFiP, BOI-IS-GPE-30-30, régime fiscal des groupes, paiement de l'impôt, version du 26/06/2019 <https://bofip.impots.gouv.fr/bofip/6645-PGP.html/identifiant=BOI-IS-GPE-30-30-20190626>, relevée le 25/12/2026
 - BOFiP, BOI-IS-LIQ-20 (taux réduit applicable au bénéfice des petites et moyennes entreprises, version du 03/03/2021) <https://bofip.impots.gouv.fr/bofip/2063-PGP.html/identifiant=BOI-IS-LIQ-20-20210303>, relevée le 29/11/2026
 - BOFiP, BOI-IS-LIQ-20-10, taux réduit des PME, redevables concernés, version du 21/06/2023 <https://bofip.impots.gouv.fr/bofip/2062-PGP.html/identifiant=BOI-IS-LIQ-20-10-20230621>, relevée le 25/12/2026
+- BOFiP, BOI-IS-LIQ-20-10, § 90 et 100, version du 21/06/2023 <https://bofip.impots.gouv.fr/bofip/2062-PGP.html/identifiant=BOI-IS-LIQ-20-10-20230621>, relevée le 29/12/2026
 - CGI, art. 213 (l'impôt sur les sociétés n'est pas une charge déductible ; version en vigueur depuis le 01/07/2026) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054373444>, relevée le 02/12/2026
 - CGI, art. 39, 2 (sanctions pécuniaires et pénalités non déductibles ; article en vigueur depuis le 21/02/2026) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053542680>, relevée le 22/12/2026
 - Code général des impôts, annexe III, article 359 (version en vigueur depuis le 01/01/2007) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006299811>, relevée le 22/12/2026
@@ -2041,6 +2132,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - CJUE, 22 octobre 2009, Meerts, C-116/08 (congé parental à temps partiel) <https://publications.europa.eu/resource/celex/62008CJ0116>, relevée le 26/12/2026
 - Cass. soc., 14 avril 2021, n° 19-21.508 (texte reproduit par Doctrine) <https://www.doctrine.fr/d/CASS/2021/JURITEXT000043473620>, relevée le 26/12/2026
 - Cass. soc., 18 décembre 2013, n° 12-18.548 (extrait Legisocial) <https://www.legisocial.fr/jurisprudences-sociales/425-quand-une-mise-pied-conservatoire-nest-pas-suivie-dun-licenciement-pour-faute-grave-ou-lourde.html>, relevée le 25/12/2026
+- Cass. soc., 18/10/2017, renonciation à la non-concurrence <https://www.legifrance.gouv.fr/juri/id/JURITEXT000035850724>, relevée le 29/12/2026
 - Code de la sécurité sociale, article L242-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053282401>, relevée le 22/12/2026
 - Code du travail D1233-3 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000022348560>, relevée le 22/12/2026
 - Code du travail D1234-6 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029544357>, relevée le 22/12/2026
@@ -2054,7 +2146,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Code du travail L1232-4 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901002>, relevée le 22/12/2026
 - Code du travail L1232-6 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036762096>, relevée le 22/12/2026
 - Code du travail L1233-11 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901023>, relevée le 22/12/2026
-- Code du travail L1233-15 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032344944>, relevée le 22/12/2026
+- Code du travail L1233-15 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032344944>, relevée le 28/12/2026
 - Code du travail L1233-3 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036762081>, relevée le 22/12/2026
 - Code du travail L1233-4 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036261863>, relevée le 22/12/2026
 - Code du travail L1233-45 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029144908>, relevée le 22/12/2026
@@ -2084,6 +2176,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Code du travail, art. L1226-2-1 <https://code.travail.gouv.fr/code-du-travail/l1226-2-1>, relevée le 25/12/2026
 - Code du travail, art. L1226-4 <https://code.travail.gouv.fr/code-du-travail/l1226-4>, relevée le 25/12/2026
 - Code du travail, art. L1234-11 <https://code.travail.gouv.fr/code-du-travail/l1234-11>, relevée le 25/12/2026
+- Code du travail, art. L2411-5 et L2411-7 <https://code.travail.gouv.fr/code-du-travail/l2411-5>, relevée le 29/12/2026
 - Code du travail, article L1233-66 <https://code.travail.gouv.fr/code-du-travail/l1233-66>, relevée le 25/12/2026
 - Code du travail, article L1242-2 (Code du travail numérique) <https://code.travail.gouv.fr/code-du-travail/l1242-2>, relevée le 25/12/2026
 - Code du travail, article L1243-11 (Code du travail numérique) <https://code.travail.gouv.fr/code-du-travail/l1243-11>, relevée le 25/12/2026
@@ -2115,6 +2208,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Service-Public F31209, Abandon de poste par un salarié dans le secteur privé, vérifié le 06/08/2026 <https://www.service-public.gouv.fr/particuliers/vosdroits/F31209>, relevée le 22/12/2026
 - Service-Public F31225 <https://www.service-public.gouv.fr/particuliers/vosdroits/F31225>, relevée le 11/12/2026
 - Service-Public F987, Indemnité de licenciement du salarié en CDI <https://www.service-public.gouv.fr/particuliers/vosdroits/F987>, relevée le 02/12/2026
+- Service-Public, F1910 : clause de non-concurrence (vérifiée le 03/12/2026) <https://www.service-public.gouv.fr/particuliers/vosdroits/F1910>, relevée le 29/12/2026
 - Tripalio, avis d'agrément de l'avenant n° 12 sur le CSP <https://presse.tripalio.fr/avis-dagrement-dun-avenant-a-la-convention-relative-au-contrat-de-securisation-professionnelle/>, relevée le 25/12/2026
 
 ## Construire ma liste de prospects (`liste-de-prospects-fr`)
@@ -2122,14 +2216,16 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - API Recherche d’entreprises, contrat public <https://recherche-entreprises.api.gouv.fr/openapi.json>, relevée le 29/11/2026
 - CNIL, Aspiration de données : sanction de 240 000 euros à l'encontre de la société KASPR (19/12/2024) <https://www.cnil.fr/fr/aspiration-de-donnees-sanction-de-240-000-euros-lencontre-de-la-societe-kaspr>, relevée le 02/12/2026
 - CNIL, La prospection commerciale par courrier postal <https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-postal-et-appel-telephonique>, relevée le 25/12/2026
-- CNIL, La prospection commerciale par courrier électronique, SMS-MMS et automate d'appel (10/06/2026) <https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique-sms-mms-et-automate-dappel>, relevée le 02/12/2026
+- CNIL, La prospection commerciale par courrier électronique, SMS-MMS et automate d'appel (10/06/2026) <https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique-sms-mms-et-automate-dappel>, relevée le 28/12/2026
 - CNIL, Pixels de suivi dans les courriers électroniques : la CNIL publie ses recommandations (14/04/2026) <https://www.cnil.fr/fr/recommandation-pixel-suivi-courriels>, relevée le 06/12/2026
 - CNIL, Prospection commerciale par téléphone (hors automate d'appel) : quelles sont les règles ? (page datée du 10/06/2026) <https://www.cnil.fr/fr/prospection-commerciale-par-telephone-hors-automate-dappel-quelles-sont-les-regles>, relevée le 02/12/2026
 - CNIL, Questions-réponses sur la recommandation relative aux pixels dans les courriers électroniques (22/07/2026) <https://www.cnil.fr/fr/faq-recommandation-pixels-courriers-electroniques>, relevée le 06/12/2026
 - CNIL, Questions-réponses sur les référentiels relatifs à la gestion des activités commerciales (28/01/2022) <https://www.cnil.fr/fr/questions-reponses-sur-les-referentiels-relatifs-la-gestion-des-activites-commerciales-et-des>, relevée le 29/11/2026
 - CNIL, Recommandation relative aux pixels de suivi dans les courriers électroniques (version adoptée le 12/03/2026) <https://www.cnil.fr/sites/default/files/2026-04/recommandation-pixels_de_suivi.pdf>, relevée le 06/12/2026
+- CNIL, communications par voie électronique aux prospects et clients <https://www.cnil.fr/fr/communication-electronique-quelles-regles>, relevée le 28/12/2026
 - CNIL, reconstitution d’adresses professionnelles <https://www.cnil.fr/fr/reconstitution-adresses-professionnelles-quel-cadre>, relevée le 29/11/2026
 - CNIL, sanction de 900 000 euros contre un utilisateur de données de courtiers (délibération du 15/05/2025) <https://www.cnil.fr/fr/node/167181>, relevée le 25/12/2026
+- CNIL, transmission de données à des partenaires pour la prospection des particuliers <https://www.cnil.fr/fr/la-prospection-b-to-c-quelles-regles-pour-transmettre-des-donnees-des-partenaires>, relevée le 28/12/2026
 - Craig Elias, How to Find the Best Trigger Events For What You Sell (19/02/2008) <https://shiftselling.com/2008/02/19/how-to-find-the-trigger-events-for-what-you-sell/>, relevée le 29/11/2026
 - Insee, Consulter et télécharger la base Sirene Open data <https://www.insee.fr/fr/information/3591226>, relevée le 29/11/2026
 - Insee, Demander la modification de son statut de diffusion (mise à jour du 01/12/2026) <https://www.insee.fr/fr/information/7456564>, relevée le 22/12/2026
@@ -2250,6 +2346,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Article D911-8 du Code de la sécurité sociale (copie) <https://www.maitredata.com/app/code/securite-sociale/d911-8>, relevée le 25/12/2026
 - Article L911-7-1, II, du Code de la sécurité sociale (copie) <https://www.maitredata.com/app/code/securite-sociale/l911-7-1>, relevée le 25/12/2026
 - Bulletin officiel de la Sécurité sociale, Protection sociale complémentaire <https://boss.gouv.fr/portail/accueil/autres-elements-de-remuneration/protection-sociale-complementair.html>, relevée le 22/12/2026
+- Bulletin officiel de la Sécurité sociale, protection sociale complémentaire, catégories objectives <https://boss.gouv.fr/portail/accueil/autres-elements-de-remuneration/protection-sociale-complementair.html>, relevée le 28/12/2026
 - CMS Francis Lefebvre, Obligation de versement du 1,5 % TA en prévoyance pour les cadres : la Cour de cassation se prononce pour la première fois (14/06/2022) <https://cms.law/fr/fra/a-la-une/obligation-de-versement-du-1-5-ta-en-prevoyance-pour-les-cadres-la-cour-de-cassation-se-prononce-pour-la-premiere-fois>, relevée le 29/11/2026
 - Code de la sécurité sociale, article D242-1 (en vigueur depuis le 23/09/2022) <https://www.legifrance.gouv.fr/codes/id/LEGIARTI000046317928/2026-11-29>, relevée le 29/11/2026
 - Code de la sécurité sociale, article D911-2 (en vigueur depuis le 01/11/2019) <https://www.legifrance.gouv.fr/codes/id/LEGIARTI000038682723/2026-11-29>, relevée le 29/11/2026
@@ -2268,7 +2365,9 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Code général des impôts, article 83 (version en vigueur au 01/07/2026) <https://www.legifrance.gouv.fr/codes/id/LEGIARTI000049641925/2026-11-29>, relevée le 29/11/2026
 - Conseil constitutionnel, décision n° 2013-672 DC du 13/06/2013, communiqué de presse <https://www.conseil-constitutionnel.fr/actualites/communique/decision-n-2013-672-dc-du-13-juin-2013-communique-de-presse>, relevée le 29/11/2026
 - Légifrance, arrêté du 22/12/2025 portant fixation du plafond de la sécurité sociale pour 2026 <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053143451>, relevée le 22/12/2026
+- Légifrance, code de la sécurité sociale, article L130-1 (version en vigueur depuis le 01/01/2025) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051287151>, relevée le 28/12/2026
 - Légifrance, loi n° 2019-733 du 14/07/2019, article 2 <https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000038766569>, relevée le 29/11/2026
+- Légifrance, loi n° 89-1009 du 31/12/1989 (loi Évin), article 4 <https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000027563147>, relevée le 28/12/2026
 - Service-Public Entreprendre, Quelle obligation pour l'employeur en matière de complémentaire santé ? (vérifié le 20/01/2026) <https://entreprendre.service-public.gouv.fr/vosdroits/F33754>, relevée le 29/11/2026
 - Service-Public, Peut-on refuser la mutuelle ou la prévoyance de son entreprise ? (vérifié le 16/05/2024) <https://www.service-public.gouv.fr/particuliers/vosdroits/F20740?lang=fr>, relevée le 29/11/2026
 - Service-Public, Sécurité sociale : quel sera le plafond annuel en 2027 ? (publié le 19/10/2026) <https://www.service-public.gouv.fr/particuliers/actualites/A15386>, relevée le 29/11/2026
@@ -2296,16 +2395,18 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 
 - Amarris Expertise Comptable (expert-comptable-tpe.fr) : Gérants, les frais remboursés par votre société <https://www.expert-comptable-tpe.fr/articles/gerants-les-frais-rembourses-par-votre-societe/>, relevée le 29/11/2026
 - Arrêté du 4 septembre 2025 relatif aux frais professionnels déductibles pour le calcul des cotisations, art. 1, 2 et 5 <https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000052206411>, relevée le 22/12/2026
+- Assemblée nationale, réponse ministérielle n° 23202 (M. Préel), JO AN du 17/02/2004 <https://www.assemblee-nationale.fr/dyn/12/questions/QANR5L12QE23202>, relevée le 27/12/2026
 - BOFiP BOI-TVA-DED-30-30-10, dépenses engagées pour des tiers <https://bofip.impots.gouv.fr/bofip/1190-PGP.html>, relevée le 25/12/2026
 - BOFiP, BOI-BAREME-000001 : barèmes d'évaluation forfaitaire du prix de revient kilométrique, automobiles et deux-roues motorisés (version en vigueur depuis le 20/07/2023) <https://bofip.impots.gouv.fr/bofip/2185-PGP.html/identifiant%3DBOI-BAREME-000001-20230720>, relevée le 22/12/2026
 - BOFiP, BOI-BNC-BASE-40-60-40-20, § 1 et 110 à 130 (frais de voiture des titulaires de bénéfices non commerciaux : option pour le barème kilométrique ; version en vigueur depuis le 21/08/2019) <https://bofip.impots.gouv.fr/bofip/4634-PGP.html/identifiant=BOI-BNC-BASE-40-60-40-20-20190821>, relevée le 27/12/2026
 - BOFiP, BOI-REC-EVTS-30-20, interruption de la prescription <https://bofip.impots.gouv.fr/bofip/3669-PGP.html/identifiant=BOI-REC-EVTS-30-20-20210210>, relevée le 25/12/2026
 - BOFiP, BOI-RSA-BASE-30-50-30-20, § 400 à 430 et 510 <https://bofip.impots.gouv.fr/doctrine/BOI-RSA-BASE-30-50-30-20>, relevée le 25/12/2026
 - BOFiP, BOI-RSA-CHAMP-20-50-10-20 (allocations forfaitaires pour frais : cas des dirigeants de sociétés et assimilés, § 180, CGI art. 80 ter) <https://bofip.impots.gouv.fr/doctrine/pgp/5616-PGP>, relevée le 29/11/2026
-- BOFiP, BOI-TVA-DECLA-30-20-20-20, § 90 à 150 <https://bofip.impots.gouv.fr/doctrine/BOI-TVA-DECLA-30-20-20-20>, relevée le 25/12/2026
+- BOFiP, BOI-TVA-DECLA-30-20-20-20, § 90 à 150 <https://bofip.impots.gouv.fr/doctrine/BOI-TVA-DECLA-30-20-20-20>, relevée le 27/12/2026
 - BOFiP, BOI-TVA-DECLA-40-10-20 : franchise en base, conséquences (01/07/2026) <https://bofip.impots.gouv.fr/bofip/1079-PGP.html/identifiant=BOI-TVA-DECLA-40-10-20-20260701>, relevée le 22/12/2026
 - BOFiP, BOI-TVA-DED-30-30-10 (exclusions du droit à déduction : dépenses de logement des dirigeants et du personnel, CGI annexe II art. 206, IV-2-2°) <https://bofip.impots.gouv.fr/bofip/1190-PGP>, relevée le 22/12/2026
 - BOFiP, BOI-TVA-DED-30-30-40 (exclusions du droit à déduction : produits pétroliers, fractions de TVA déductible sur les carburants, CGI art. 298, 4-1°) <https://bofip.impots.gouv.fr/bofip/1194-PGP>, relevée le 23/12/2026
+- BOFiP, BOI-TVA-DED-40-10-10, § 20 à 55 (mentions sur les factures d'achat), version du 08/01/2025 <https://bofip.impots.gouv.fr/bofip/1111-PGP.html/identifiant=BOI-TVA-DED-40-10-10-20250108>, relevée le 27/12/2026
 - BOFiP, BOI-TVA-DED-40-40, § 330 (droits à déduction, régimes particuliers : situation des usagers des péages ; version du 12/09/2012, seule version, en vigueur) <https://bofip.impots.gouv.fr/bofip/1109-PGP.html/identifiant=BOI-TVA-DED-40-40-20120912>, relevée le 23/12/2026
 - BOSS, avantages en nature, § 560 et véhicules <https://boss.gouv.fr/portail/accueil/autres-elements-de-remuneration/avantages-en-nature.html>, relevée le 27/12/2026
 - BOSS, communiqué du 30/10/2026 sur l'évolution du traitement social des frais de trajet domicile-travail <https://boss.gouv.fr/portail/accueil/actualites-boss-et-rescrits/actualites-boss/2026/octobre/evolution-du-traitement-social-1.html>, relevée le 03/12/2026
@@ -2341,6 +2442,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 
 ## Obligations RH qui reviennent chaque année (`obligations-rh-periodiques-fr`)
 
+- Code du travail et Code de la santé publique, articles sur l'affichage et l'information des salariés <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018527636>, relevée le 27/12/2026
 - Code du travail numérique, article L4624-2-2 <https://code.travail.gouv.fr/code-du-travail/l4624-2-2>, relevée le 22/12/2026
 - Code du travail numérique, article L6315-1 <https://code.travail.gouv.fr/code-du-travail/l6315-1>, relevée le 22/12/2026
 - Code du travail numérique, article L6323-13 <https://code.travail.gouv.fr/code-du-travail/l6323-13>, relevée le 22/12/2026
@@ -2358,13 +2460,18 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Code du travail, article L1225-30 <https://code.travail.gouv.fr/code-du-travail/l1225-30>, relevée le 25/12/2026
 - Code du travail, article L4624-6 <https://code.travail.gouv.fr/code-du-travail/l4624-6>, relevée le 25/12/2026
 - Entreprendre Service-Public, actualité A18964, publiée le 18/06/2026 (décret 2026-503 du 12/06/2026) <https://entreprendre.service-public.gouv.fr/actualites/A18964>, relevée le 22/12/2026
-- Entreprendre Service-Public, « Affichages obligatoires dans l'entreprise » (F23106), vérifié le 08/07/2026 <https://entreprendre.service-public.gouv.fr/vosdroits/F23106>, relevée le 22/12/2026
+- Entreprendre Service-Public, « Affichages obligatoires dans l'entreprise » (F23106), vérifié le 08/07/2026 <https://entreprendre.service-public.gouv.fr/vosdroits/F23106>, relevée le 27/12/2026
 - Entreprendre Service-Public, « DUERP » (F35360), vérifié le 22/07/2026 <https://entreprendre.service-public.gouv.fr/vosdroits/F35360>, relevée le 22/12/2026
 - Entreprendre Service-Public, « Index de l'égalité professionnelle » (F35103), vérifié le 10/07/2025 <https://entreprendre.service-public.gouv.fr/vosdroits/F35103>, relevée le 22/12/2026
 - Entreprendre Service-Public, « Les manquements au DUERP sont désormais sanctionnés » (A18908) <https://entreprendre.service-public.gouv.fr/actualites/A18908>, relevée le 22/12/2026
 - Entreprendre Service-Public, « Qu'est-ce qu'un entretien de parcours professionnel (EPP) ? » (F32040), vérifié le 01/10/2026 <https://entreprendre.service-public.gouv.fr/vosdroits/F32040>, relevée le 22/12/2026
 - Entreprendre Service-Public, « Registres obligatoires » (F37373), vérifié le 21/02/2026 <https://entreprendre.service-public.gouv.fr/vosdroits/F37373>, relevée le 22/12/2026
+- INRS, « Autorisation de conduite et habilitation électrique : quel suivi individuel de l'état de santé ? » (QR 191) <https://www.inrs.fr/dam/inrs/CataloguePapier/DMT/TI-QR-191.pdf>, relevée le 28/12/2026
 - INRS, « Document unique d'évaluation des risques professionnels : quelles obligations ? » (focus juridique) <https://www.inrs.fr/publications/juridique/focus-juridiques/focus-juridique-document-unique-evaluation-risques.html>, relevée le 18/11/2026
+- Légifrance, code du travail, articles L4624-2-4, L1226-1-3 et D1226-8-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043891306>, relevée le 28/12/2026
+- Légifrance, code du travail, articles R4323-56 et R4544-10 (versions en vigueur depuis le 01/10/2025) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051500371>, relevée le 28/12/2026
+- Légifrance, code du travail, articles R4463-2, R4463-3 et R4463-6 (chaleur intense) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051676927>, relevée le 28/12/2026
+- Légifrance, décret n° 2025-355 du 18/04/2025, articles 1 à 3 <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000051491350>, relevée le 28/12/2026
 - Légifrance, loi n° 2025-989 du 24/10/2025 portant transposition des accords nationaux interprofessionnels en faveur de l'emploi des salariés expérimentés et relatif à l'évolution du dialogue social (JORF n° 0252 du 25/10/2025), article 3 <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052430940>, relevée le 29/11/2026
 - Légifrance, loi n° 2026-534 du 25/06/2026 relative à la lutte contre les fraudes sociales et fiscales (JORF n° 0148 du 26/06/2026), article 48 <https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000054309845>, relevée le 18/11/2026
 - Ministère du Travail, questions-réponses « L'entretien professionnel », mise à jour du 12/02/2026 (PDF) <https://travail-emploi.gouv.fr/sites/travail-emploi/files/2026-02/qr-entretien-professionnel.pdf>, relevée le 18/11/2026
@@ -2396,6 +2503,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 
 ## Faire financer une formation par l'OPCO (`opco-financement-fr`)
 
+- AGEFICE, étapes clefs 2026 <https://communication-agefice.fr/les-etapes-clefs-2026/>, relevée le 29/12/2026
 - AKTO : facturation électronique et réforme de la TVA des OPCO <https://www.akto.fr/facturation-electronique-tva/>, relevée le 25/12/2026
 - Arrete du 21 decembre 2018 - Pieces du controle de service fait <https://www.legifrance.gouv.fr/loda/id/JORFTEXT000037880305/>, relevée le 18/11/2026
 - C. trav. D6243-2, aide à l'embauche d'un apprenti <https://code.travail.gouv.fr/code-du-travail/d6243-2>, relevée le 25/12/2026
@@ -2413,20 +2521,25 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Code du travail, article L6321-6 <https://code.travail.gouv.fr/code-du-travail/l6321-6>, relevée le 25/12/2026
 - Communiqué Mobilians du 12/03/2026 sur ProPulsion <https://www.mobilians.fr/presse/communiques-de-presse/propulsion-le-nouveau-programme-triennal-de-formation-continue-au-service-des-entreprises-des-services-de-l-automobile/>, relevée le 25/12/2026
 - Décret n° 2026-1250 du 22 décembre 2026, article 1 (D6323-1 B) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055345909>, relevée le 26/12/2026
+- FAFCEA, procédure de demande <https://www.fafcea.com/je-depose-ma-demande/>, relevée le 29/12/2026
 - France competences - Trouver mon OPCO <https://www.francecompetences.fr/ameliorer/trouver-mon-opco/>, relevée le 11/12/2026
 - Loi de finances pour 2027, texte adopté n° 413 (18/12/2026), article 179, non paru au Journal officiel du 27/12/2026 <https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire>, relevée le 27/12/2026
 - Loi n° 2026-534 du 25 juin 2026, article 59, I (L6323-6) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054309429>, relevée le 26/12/2026
 - Monde de la propreté : budget conventionnel 2026 géré par l'entreprise <https://www.monde-proprete.com/demandes-conventionnelle>, relevée le 25/12/2026
 - OPCO EP - Criteres de financement 2026, branche Librairie 184 <https://www.opcoep.fr/criteres-de-financement?branche=184>, relevée le 04/08/2026
 - OPCO Mobilités : plan de développement des compétences, version de janvier 2026 <https://www.opcomobilites.fr/dispositifs-formation/le-plan-de-developpement-des-competences/?branche=29&region=metropolitan_all>, relevée le 25/12/2026
+- Service-Public Entreprendre, F31148 : formation des travailleurs indépendants (vérifiée le 01/09/2025) <https://entreprendre.service-public.gouv.fr/vosdroits/F31148>, relevée le 29/12/2026
 - Service-Public, CPF et permis de conduire depuis le 21/02/2026 <https://www.service-public.gouv.fr/particuliers/actualites/A17164>, relevée le 25/12/2026
 
 ## Tenir les délais et le budget d'un projet (`piloter-projet-delais-budget`)
 
 - BOI-TVA-LIQ-30-20-90-20, travaux dans les logements, équipements de cuisine et de salle de bains <https://bofip.impots.gouv.fr/bofip/1666-PGP.html/identifiant=BOI-TVA-LIQ-30-20-90-20-20260909>, relevée le 25/12/2026
 - Bent Flyvbjerg, From Nobel Prize to Project Management: Getting Risks Right, Project Management Journal 37(3), 2006 (version arXiv 1302.3642) <https://arxiv.org/pdf/1302.3642>, relevée le 18/11/2026
+- CGI, article 39 bis <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000028434561>, relevée le 27/12/2026
 - Cass. 3e civ., 8 juin 2023, n° 22-10.393 et 18 avril 2019, n° 18-18.801 <https://juricaf.org/arret/FRANCE-COURDECASSATION-20230608-2210393>, relevée le 25/12/2026
 - Code de la consommation, art. L241-4 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044142708/>, relevée le 25/12/2026
+- Code de la consommation, article L221-10 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032226864>, relevée le 27/12/2026
+- Code du travail, article L7231-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006904693>, relevée le 27/12/2026
 - Démarchage à domicile : règles à respecter <https://entreprendre.service-public.gouv.fr/vosdroits/F23224>, relevée le 25/12/2026
 - J. Laurenz Eveleens et Chris Verhoef, The Rise and Fall of the Chaos Report Figures, IEEE Software, janvier-février 2010 <https://www.cs.vu.nl/~x/chaos/chaos.pdf>, relevée le 18/11/2026
 - Principes du Manifeste agile <https://agilemanifesto.org/principles.html>, relevée le 18/11/2026
@@ -2532,11 +2645,14 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Code du travail, art. L1243-11 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901222>, relevée le 22/12/2026
 - Code du travail, art. L2261-2 (détermination de la convention collective applicable) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901780>, relevée le 22/12/2026
 - Code du travail, art. L4622-1 (organisation des services de prévention et de santé au travail) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043893834/>, relevée le 22/12/2026
+- Code du travail, art. L5221-8 <https://code.travail.gouv.fr/code-du-travail/l5221-8>, relevée le 29/12/2026
 - Code du travail, art. L6315-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053279288>, relevée le 22/12/2026
 - Code du travail, art. R1221-35 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048288640>, relevée le 22/12/2026
 - Code du travail, art. R1221-4 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000024214323>, relevée le 22/12/2026
 - Code du travail, art. R3243-1 (mentions du bulletin de paie dont l'intitulé de la convention collective) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048841718>, relevée le 23/12/2026
 - Code du travail, art. R4624-10 (visite d'information et de prévention) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033769085>, relevée le 22/12/2026
+- Code du travail, art. R4624-24 <https://code.travail.gouv.fr/code-du-travail/r4624-24>, relevée le 29/12/2026
+- Code du travail, art. R5221-41 et R5221-42 <https://code.travail.gouv.fr/code-du-travail/r5221-42>, relevée le 29/12/2026
 - Code du travail, article L1221-23 <https://code.travail.gouv.fr/code-du-travail/l1221-23>, relevée le 25/12/2026
 - Code du travail, article L1221-25 <https://code.travail.gouv.fr/code-du-travail/l1221-25>, relevée le 25/12/2026
 - Code du travail, article L3123-6 <https://code.travail.gouv.fr/code-du-travail/l3123-6>, relevée le 25/12/2026
@@ -2562,8 +2678,11 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 
 ## Préparer un premier rendez-vous avec un prospect (`preparer-mon-rendez-vous-decouverte`)
 
+- CGI, article 39 bis <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000028434561>, relevée le 27/12/2026
 - CNIL, RGPD chapitre III, article 13 <https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre3>, relevée le 25/12/2026
+- Code de la consommation, article L221-10 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032226864>, relevée le 27/12/2026
 - Code du travail numérique, transfert du contrat de travail en cas de perte de marché, entreprises de propreté (IDCC 3043) <https://code.travail.gouv.fr/contribution/3043-en-cas-de-perte-de-marche-par-lemployeur-quelles-sont-les-conditions-dun-transfert-des-contrats-de-travail>, relevée le 25/12/2026
+- Code du travail, article L7231-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006904693>, relevée le 27/12/2026
 - Competing Against Luck: The Story of Innovation and Customer Choice <https://www.christenseninstitute.org/book/competing-against-luck/>, relevée le 06/08/2026
 - Customer Development is Not a Focus Group <https://steveblank.com/2009/11/30/customer-development-is-not-a-focus-group/>, relevée le 19/09/2026
 - FFB, contrats hors établissement : ne signez pas chez le client <https://www.ffbatiment.fr/actualites-batiment/actualite-ba/contrats-hors-etablissement-ne-signez-pas-chez-client>, relevée le 25/12/2026
@@ -2788,7 +2907,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - 6sense Qualified Account (6QA) <https://6sense.com/glossary/6sense-qualified-account/>, relevée le 10/10/2026
 - API Offres d'emploi (accès restreint) <https://www.data.gouv.fr/dataservices/api-offres-demploi>, relevée le 11/12/2026
 - Annuaire des Entreprises - Sources de donnees <https://annuaire-entreprises.data.gouv.fr/donnees/sources>, relevée le 11/12/2026
-- BOAMP - Bulletin officiel des annonces des marches publics <https://www.boamp.fr/>, relevée le 25/08/2026
+- BOAMP - Bulletin officiel des annonces des marches publics <https://www.boamp.fr/>, relevée le 27/12/2026
 - BODACC, jeu de donnees ouvert de l'Etat <https://www.data.gouv.fr/fr/datasets/bodacc/>, relevée le 11/12/2026
 - Base Sirene des entreprises et de leurs etablissements <https://www.data.gouv.fr/datasets/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret>, relevée le 11/12/2026
 - Bob Moesta: Demand-Side Sales 101 <https://businessofsoftware.org/talks/demand-side-sales-101-bob-moesta-online/>, relevée le 11/12/2026
@@ -2796,9 +2915,9 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Code de la consommation, article L223-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051830285>, relevée le 22/12/2026
 - Communications par voie electronique aux prospects et clients : quelles regles respecter ? <https://www.cnil.fr/fr/communication-electronique-quelles-regles>, relevée le 11/12/2026
 - Communiqué du 09/10/2026, comité facturation électronique <https://presse.economie.gouv.fr/facturation-electronique-le-premier-comite-dresse-le-bilan-du-deploiement-et-engage-la-preparation-de-2027/>, relevée le 25/12/2026
-- Competition in a Positioning Exercise <https://www.youtube.com/watch?v=BDkpuQps4nk>, relevée le 19/09/2026
+- Competition in a Positioning Exercise <https://www.youtube.com/watch?v=BDkpuQps4nk>, relevée le 27/12/2026
 - Cookies et autres traceurs : que dit la loi ? <https://www.cnil.fr/fr/cookies-et-autres-traceurs/que-dit-la-loi>, relevée le 11/12/2026
-- Customer Development is Not a Focus Group <https://steveblank.com/2009/11/30/customer-development-is-not-a-focus-group/>, relevée le 19/09/2026
+- Customer Development is Not a Focus Group <https://steveblank.com/2009/11/30/customer-development-is-not-a-focus-group/>, relevée le 27/12/2026
 - Economic Buyer - MEDDPICC Explained <https://meddicc.com/what-is-meddpicc/economic-buyer>, relevée le 11/12/2026
 - How to Approach Your ABX Strategy <https://www.demandbase.com/blog/how-to-approach-your-abx-strategy/>, relevée le 11/12/2026
 - How to Find the Best Trigger Events For What You Sell <https://shiftselling.com/2008/02/19/how-to-find-the-trigger-events-for-what-you-sell/>, relevée le 11/12/2026
@@ -2811,30 +2930,30 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - La prospection commerciale par courrier electronique <https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique>, relevée le 11/12/2026
 - La prospection commerciale par courrier electronique, SMS-MMS et automate d'appel <https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique-sms-mms-et-automate-dappel>, relevée le 11/12/2026
 - Le Registre National des Entreprises <https://www.inpi.fr/le-registre-national-des-entreprises>, relevée le 11/12/2026
-- Legifrance, le service public de la diffusion du droit <https://www.legifrance.gouv.fr/>, relevée le 09/08/2026
+- Legifrance, le service public de la diffusion du droit <https://www.legifrance.gouv.fr/>, relevée le 27/12/2026
 - LinkedIn User Agreement <https://www.linkedin.com/legal/user-agreement>, relevée le 11/12/2026
 - MEDDIC Sales Methodology Checklist <https://meddic.academy/meddic-sales-methodology-checklist/>, relevée le 11/12/2026
-- Mentions obligatoires sur le site internet d'un entrepreneur individuel <https://entreprendre.service-public.gouv.fr/vosdroits/F31228>, relevée le 19/09/2026
+- Mentions obligatoires sur le site internet d'une entreprise <https://entreprendre.service-public.gouv.fr/vosdroits/F37351>, relevée le 27/12/2026
 - Nomenclature d'activites francaise <https://www.insee.fr/fr/information/2406147>, relevée le 11/12/2026
-- Preference Matters More Than In-Market Intent Alone In Modern B2B Buying <https://www.forrester.com/blogs/preference-matters-more-than-in-market-intent-alone-in-modern-b2b-buying/>, relevée le 10/10/2026
+- Preference Matters More Than In-Market Intent Alone In Modern B2B Buying <https://www.forrester.com/blogs/preference-matters-more-than-in-market-intent-alone-in-modern-b2b-buying/>, relevée le 27/12/2026
 - Prospection commerciale par telephone (hors automate d'appel) : quelles sont les regles ? <https://www.cnil.fr/fr/prospection-commerciale-par-telephone-hors-automate-dappel-quelles-sont-les-regles>, relevée le 11/12/2026
 - RFC 5321 - Simple Mail Transfer Protocol <https://www.rfc-editor.org/rfc/rfc5321>, relevée le 11/12/2026
 - Reaching the Real Decision-Makers in Complex B2B Sales <https://www.inflexion-point.com/blog/reaching-the-real-decision-makers-in-complex-b2b-sales>, relevée le 11/12/2026
 - Refine Labs Study Confirms Measurement Gap in Software-Based Attribution & Releases Hybrid Attribution Framework <https://www.refinelabs.com/article/hybrid-attribution-framework>, relevée le 11/12/2026
-- SHiFT! Harness the Trigger Events That Turn Prospects into Customers, first chapter <https://shiftselling.com/files/thebook/First_Chapter.pdf>, relevée le 10/10/2026
+- SHiFT! Harness the Trigger Events That Turn Prospects into Customers, first chapter <https://shiftselling.com/files/thebook/First_Chapter.pdf>, relevée le 27/12/2026
 - Service Public, Démarchage téléphonique abusif, spam vocal ou SMS : que faire ? (vérifié le 12/08/2026) <https://www.service-public.gouv.fr/particuliers/vosdroits/F33267>, relevée le 25/12/2026
 - Service-Public Entreprendre, seuils des marchés publics <https://entreprendre.service-public.gouv.fr/vosdroits/F23371>, relevée le 25/12/2026
 - Service-Public, convocation à l'assemblée générale de copropriété <https://www.service-public.gouv.fr/particuliers/vosdroits/F2615>, relevée le 25/12/2026
 - Sénat, texte adopté n° 127 (2024-2025), loi contre toutes les fraudes aux aides publiques, article 13 <https://www.senat.fr/leg/tas24-127.html>, relevée le 25/12/2026
-- TED - Tenders Electronic Daily <https://ted.europa.eu/en/>, relevée le 25/08/2026
+- TED - Tenders Electronic Daily <https://ted.europa.eu/en/>, relevée le 27/12/2026
 - The 10 Biggest Intent Data Mistakes For B2B Marketing And Sales <https://www.forrester.com/blogs/the-10-biggest-intent-data-mistakes-for-b2b-marketing-and-sales/>, relevée le 11/12/2026
 - The 7 best email verification tools (and why devs choose Mailgun) <https://www.mailgun.com/blog/email/best-email-verification-tools/>, relevée le 11/12/2026
-- The Challenger Books <https://challengerinc.com/the-challenger-books/>, relevée le 10/10/2026
+- The Challenger Books <https://challengerinc.com/the-challenger-books/>, relevée le 27/12/2026
 - The Dynamic Nature of Your ICP <https://predictablerevenue.com/the-dynamic-nature-of-your-icp/>, relevée le 11/12/2026
 - The Key To Influencing The 4 Types of Buyer in a Complex B2B Sale <https://www.g2msolutions.com.au/blog/influencing-4-types-of-buyers-in-a-complex-b2b-sale>, relevée le 11/12/2026
 - The Mom Test bibliographic record <https://openlibrary.org/books/OL31683609M/The_mom_test>, relevée le 19/09/2026
 - The New Sales Imperative <https://hbr.org/2017/03/the-new-sales-imperative>, relevée le 10/10/2026
-- The relevance of lead prioritization: a B2B lead scoring model <https://pmc.ncbi.nlm.nih.gov/articles/PMC11925937/>, relevée le 09/08/2026
+- The relevance of lead prioritization: a B2B lead scoring model <https://pmc.ncbi.nlm.nih.gov/articles/PMC11925937/>, relevée le 27/12/2026
 - Trigger Event Strategies That Lead to Top Performance <https://www.sellingpower.com/2010/08/06/9190/trigger-event-strategies-that-lead-to-top-performance/>, relevée le 11/12/2026
 - What's a good sample size for qualitative research? <https://wynter.com/post/a-good-sample-size-for-qualitative-research>, relevée le 11/12/2026
 - When and how fast to scale your business <https://www.stage2.capital/science-of-scaling>, relevée le 11/12/2026
@@ -2997,6 +3116,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Code civil, article 1231-6 (intérêts au taux légal à compter de la mise en demeure) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032010133>, relevée le 22/12/2026
 - Code civil, article 1353 (celui qui réclame l'exécution d'une obligation doit la prouver), version en vigueur depuis le 01/10/2016 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032042341>, relevée le 22/12/2026
 - Code civil, article 2241 (la demande en justice interrompt la prescription), version en vigueur depuis le 19/06/2008 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019017098>, relevée le 22/12/2026
+- Code de commerce, art. L133-6 (LEGIARTI000017853204) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000017853204>, relevée le 29/12/2026
 - Code de commerce, article D441-5, depuis le 27/02/2021 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043197457>, relevée le 17/12/2026
 - Code de commerce, article L110-4 (prescription de cinq ans des obligations nées du commerce), version en vigueur depuis le 17/06/2013 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000027725867>, relevée le 22/12/2026
 - Code de commerce, article L121-1 (définition du commerçant), version en vigueur depuis le 21/09/2000 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006219167>, relevée le 22/12/2026
@@ -3068,7 +3188,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Déclaration de revenus 2026 des indépendants - notice <https://www.urssaf.fr/files/live/sites/urssaffr/files/outils-documentation/formulaires-modeles/independant-notice-revenus-2026.pdf>, relevée le 22/12/2026
 - Décret n° 2025-1228 du 17 décembre 2025 (SMIC au 1er janvier 2026) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053042520>, relevée le 22/12/2026
 - Décret n° 2026-1082 du 25 novembre 2026 portant relèvement du salaire minimum de croissance (12,51 € brut de l'heure et 1 897,35 € pour 35 heures par semaine à compter du 1er décembre 2026 ; minimum garanti de 4,39 €) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055143987>, relevée le 29/11/2026
-- Décret n° 2026-1179 du 15 décembre 2026 (indemnités journalières des professions libérales) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055260043>, relevée le 26/12/2026
+- Décret n° 2026-1179 du 15 décembre 2026 (indemnités journalières des professions libérales) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055260043>, relevée le 28/12/2026
 - Fiscalité de la société par actions simplifiée unipersonnelle (SASU) : ce qu'il faut savoir (F36215) <https://entreprendre.service-public.gouv.fr/vosdroits/F36215>, relevée le 22/12/2026
 - France Travail, « Retraite » (protection sociale du demandeur d'emploi) <https://www.francetravail.fr/candidat/vos-droits-et-demarches/ma-protection-sociale/retraite.html>, relevée le 25/12/2026
 - Hausse de la CSG sur les revenus du capital : ce qui change en 2026 <https://legea-avocat.fr/hausse-de-la-csg-sur-les-revenus-du-capital-lfss-2026/>, relevée le 22/12/2026
@@ -3094,6 +3214,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Service-Public Entreprendre, F36613, cumul de l'ARE et création d'entreprise <https://entreprendre.service-public.gouv.fr/vosdroits/F36613>, relevée le 25/12/2026
 - Service-Public Entreprendre, F37383 et F36613 <https://entreprendre.service-public.gouv.fr/vosdroits/F37383>, relevée le 25/12/2026
 - Service-Public, Durée d'assurance retraite du salarié du secteur privé (fiche F1761) <https://www.service-public.gouv.fr/particuliers/vosdroits/F1761>, relevée le 22/12/2026
+- Service-Public, F13243 : cumul emploi-retraite du salarié (vérifiée le 12/11/2026) <https://www.service-public.gouv.fr/particuliers/vosdroits/F13243>, relevée le 29/12/2026
 - Service-Public, actualité A15386, plafond de la Sécurité sociale 2027 <https://www.service-public.gouv.fr/particuliers/actualites/A15386>, relevée le 25/12/2026
 - Simulateur de revenus pour dirigeant de SAS(U) (mon-entreprise.urssaf.fr) <https://mon-entreprise.urssaf.fr/simulateurs/sasu>, relevée le 22/12/2026
 - Sénat, réponse à la question écrite n° 08705, JO Sénat du 15 juillet 2021 <https://www.senat.fr/questions/base/2019/qSEQ190208705.html>, relevée le 25/12/2026
@@ -3110,6 +3231,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Cass. soc., 29 janvier 2002, n° 99-44.842, et 19 décembre 2007, n° 06-42.550 <https://juricaf.org/arret/FRANCE-COURDECASSATION-20020129-9944842>, relevée le 25/12/2026
 - Cass. soc., 3 avril 2007, n° 05-45.110 <https://juricaf.org/arret/FRANCE-COURDECASSATION-20070403-0545110>, relevée le 25/12/2026
 - Cass. soc., 30 novembre 2011, n° 09-43.183 <https://juricaf.org/arret/FRANCE-COURDECASSATION-20111130-0943183>, relevée le 25/12/2026
+- Cass. soc., 31 janvier 2024, n° 22-22.709 (objectifs fixés par l'employeur) <https://juricaf.org/arret/FRANCE-COURDECASSATION-20240131-52400112>, relevée le 28/12/2026
 - Chung, Steenburgh, Sudhir, Do Bonuses Enhance Sales Productivity? A Dynamic Structural Analysis of Bonus-Based Compensation Plans, document de travail HBS 13-066 (janvier 2013), publie dans Marketing Science 33(2):165-187 <https://core.ac.uk/download/28941854.pdf>, relevée le 18/11/2026
 - Code du travail numérique : calcul de l'indemnité de congés payés <https://code.travail.gouv.fr/fiche-service-public/comment-est-calculee-lindemnite-de-conges-payes-du-salarie>, relevée le 25/12/2026
 - Code du travail, art. L7313-13 (indemnité de clientèle du VRP) <https://code.travail.gouv.fr/code-du-travail/l7313-13>, relevée le 25/12/2026
@@ -3205,21 +3327,24 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 
 ## Tenir le registre des données personnelles (RGPD) (`rgpd-registre-traitements-fr`)
 
+- CJUE, Inteligo Media, C-654/23 <https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:62023CJ0654>, relevée le 28/12/2026
 - CNIL - texte du RGPD, chapitre IV, article 30 (registre des activités de traitement) <https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4>, relevée le 11/12/2026
 - CNIL, La géolocalisation des véhicules des salariés <https://www.cnil.fr/fr/la-geolocalisation-des-vehicules-des-salaries>, relevée le 25/12/2026
 - CNIL, Le registre des activités de traitement <https://www.cnil.fr/fr/le-registre-des-activites-de-traitement>, relevée le 25/12/2026
 - CNIL, Sous-traitants : la réutilisation de données confiées par un responsable de traitement <https://www.cnil.fr/fr/sous-traitants-la-reutilisation-de-donnees-confiees-par-un-responsable-de-traitement>, relevée le 25/12/2026
+- CNIL, communications par voie électronique aux prospects et clients <https://www.cnil.fr/fr/communication-electronique-quelles-regles>, relevée le 28/12/2026
 - CNIL, guide pratique des durées de conservation (version juillet 2020) <https://www.cnil.fr/sites/cnil/files/atoms/files/guide_durees_de_conservation.pdf>, relevée le 19/11/2026
 - CNIL, le registre des activités de traitement <https://www.cnil.fr/fr/RGDP-le-registre-des-activites-de-traitement>, relevée le 25/12/2026
 - CNIL, les durées de conservation des données <https://www.cnil.fr/fr/les-durees-de-conservation-des-donnees>, relevée le 22/12/2026
 - CNIL, les violations de données personnelles <https://www.cnil.fr/fr/les-violations-de-donnees-personnelles>, relevée le 25/12/2026
 - CNIL, notifier une violation de données personnelles <https://www.cnil.fr/fr/services-en-ligne/notifier-une-violation-de-donnees-personnelles>, relevée le 25/12/2026
 - CNIL, nouveau modèle de registre simplifié <https://www.cnil.fr/fr/la-cnil-publie-un-nouveau-modele-de-registre-simplifie>, relevée le 22/12/2026
-- CNIL, prospection commerciale par courrier électronique, SMS-MMS et automate d'appel (10/06/2026) <https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique-sms-mms-et-automate-dappel>, relevée le 22/12/2026
+- CNIL, prospection commerciale par courrier électronique, SMS-MMS et automate d'appel (10/06/2026) <https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique-sms-mms-et-automate-dappel>, relevée le 28/12/2026
 - CNIL, prospection commerciale par téléphone (hors automate d'appel) : quelles sont les règles ? (10/06/2026) <https://www.cnil.fr/fr/prospection-commerciale-par-telephone-hors-automate-dappel-quelles-sont-les-regles>, relevée le 22/12/2026
 - CNIL, recrutement et données personnelles dans les TPE/PME : cinq questions incontournables à se poser (30/01/2023) <https://www.cnil.fr/fr/recrutement-et-donnees-personnelles-dans-les-tpepme-cinq-questions-incontournables-se-poser>, relevée le 22/12/2026
 - CNIL, référentiel des durées de conservation, gestion des ressources humaines (PDF, mise à jour des lignes au 29/01/2026) <https://www.cnil.fr/sites/default/files/2026-04/referentiel_durees_de_conservation_gestion_des_ressources_humaines.pdf>, relevée le 23/12/2026
 - CNIL, référentiel relatif aux traitements de données mis en œuvre aux fins de gestion des activités commerciales <https://www.cnil.fr/sites/cnil/files/atoms/files/referentiel_traitements-donnees-caractere-personnel_gestion-activites-commerciales.pdf>, relevée le 23/12/2026
+- CNIL, transmission de données à des partenaires pour la prospection des particuliers <https://www.cnil.fr/fr/la-prospection-b-to-c-quelles-regles-pour-transmettre-des-donnees-des-partenaires>, relevée le 28/12/2026
 - Guide pratique de sensibilisation au RGPD pour les TPE et PME <https://www.cnil.fr/sites/default/files/atoms/files/bpi-cnil-rgpd_guide-tpe-pme.pdf>, relevée le 11/12/2026
 - Le registre des activites de traitement <https://www.cnil.fr/fr/RGPD-le-registre-des-activites-de-traitement>, relevée le 11/12/2026
 - Loi n° 2018-493 du 20 juin 2018 relative a la protection des donnees personnelles <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000037085952/>, relevée le 18/11/2026
@@ -3237,6 +3362,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 
 - Arrêté du 18 novembre 2026 portant fixation du plafond de la sécurité sociale pour l'année 2027 <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159295>, relevée le 25/12/2026
 - BOSS - Bulletin officiel de la sécurité sociale <https://boss.gouv.fr/portail/accueil.html>, relevée le 18/07/2026
+- Cass. soc., 26/01/2022, non-concurrence et rupture conventionnelle <https://www.courdecassation.fr/decision/61f0f2387743e3330ccf075f>, relevée le 29/12/2026
 - Code de la sécurité sociale, article L137-12 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053282399>, relevée le 22/12/2026
 - Code de la sécurité sociale, article L242-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053282401>, relevée le 22/12/2026
 - Code du travail - Articles R1234-1 à R1234-5 <https://www.legifrance.gouv.fr/codes/id/LEGIARTI000035644687/>, relevée le 22/12/2026
@@ -3266,6 +3392,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Service-Public - Rupture conventionnelle d'un salarié du privé <https://www.service-public.gouv.fr/particuliers/vosdroits/F19030>, relevée le 11/12/2026
 - Service-Public F31539 : indemnité de rupture conventionnelle, cotisations et impôt <https://www.service-public.gouv.fr/particuliers/vosdroits/F31539>, relevée le 25/12/2026
 - Service-Public F987, indemnité de licenciement <https://www.service-public.gouv.fr/particuliers/vosdroits/F987>, relevée le 25/12/2026
+- Service-Public, F1910 : clause de non-concurrence (vérifiée le 03/12/2026) <https://www.service-public.gouv.fr/particuliers/vosdroits/F1910>, relevée le 29/12/2026
 - Service-Public, Rupture conventionnelle d'un salarié du privé (F19030, vérifié le 26 juin 2026) <https://www.service-public.gouv.fr/particuliers/vosdroits/F19030>, relevée le 11/12/2026
 - Unédic : je démissionne pour mener un projet professionnel <https://www.unedic.org/l-assurance-chomage-et-vous/demandeur-d-emploi-ou-salarie/mes-droits-en-fonction-de-mon-parcours/je-demissionne-pour-mener-un-projet-professionnel-ai-je-droit-aux-allocations-chomage>, relevée le 25/12/2026
 - economie.gouv.fr - Ce qui change au 1er janvier 2026 (plafonds sociaux) <https://www.economie.gouv.fr/entreprises/entreprises-ce-qui-change-au-1er-janvier-2026-0>, relevée le 10/10/2026
@@ -3327,6 +3454,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Code du travail numérique, Modèle de mise en demeure pour abandon de poste <https://code.travail.gouv.fr/modeles-de-courriers/modele-de-mise-en-demeure-pour-abandon-de-poste>, relevée le 29/11/2026
 - Code du travail numérique, fiche « Arrêt maladie pendant la période d'essai », 28/04/2026 <https://code.travail.gouv.fr/fiche-service-public/arret-maladie-pendant-la-periode-dessai-quelles-sont-les-regles>, relevée le 02/12/2026
 - Code du travail, L1235-3 (barème) <https://code.travail.gouv.fr/code-du-travail/l1235-3>, relevée le 25/12/2026
+- Code du travail, art. L2411-5 et L2411-7 <https://code.travail.gouv.fr/code-du-travail/l2411-5>, relevée le 29/12/2026
 - Code du travail, article L1237-1 <https://code.travail.gouv.fr/code-du-travail/l1237-1>, relevée le 29/11/2026
 - Code du travail, article L1242-7 <https://code.travail.gouv.fr/code-du-travail/l1242-7>, relevée le 25/12/2026
 - Code du travail, article L1311-2 <https://code.travail.gouv.fr/code-du-travail/l1311-2>, relevée le 29/11/2026
@@ -3346,6 +3474,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Code du travail, article R1332-2 <https://code.travail.gouv.fr/code-du-travail/r1332-2>, relevée le 29/11/2026
 - Code du travail, article R1332-3 <https://code.travail.gouv.fr/code-du-travail/r1332-3>, relevée le 29/11/2026
 - Conseil d'État, décision n° 473640 et autres du 18/12/2024 (présomption de démission) <https://conseil-etat.fr/fr/arianeweb/CE/decision/2024-12-18/473640>, relevée le 29/11/2026
+- Cour de cassation, bulletin de juillet 2026, rupture du contrat de travail <https://www.courdecassation.fr/publications/bulletin-des-arrets-des-chambres-civiles/numero-7-juillet-2026/contrat-de-travail-rupture>, relevée le 29/12/2026
 - Cour de cassation, chambre sociale, 05/11/2025, n° 24-13.092 (Légifrance) <https://www.legifrance.gouv.fr/juri/id/JURITEXT000052587167>, relevée le 22/12/2026
 - Cour de cassation, chambre sociale, 15/01/2013, n° 11-28.109, publié au Bulletin (Légifrance) <https://www.legifrance.gouv.fr/juri/id/JURITEXT000026959929/>, relevée le 29/11/2026
 - Cour de cassation, chambre sociale, 18/12/2024, n° 23-18.274 (Légifrance) <https://www.legifrance.gouv.fr/juri/id/JURITEXT000050868535>, relevée le 22/12/2026
@@ -3389,6 +3518,8 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Service-Public Entreprendre, « Rédiger une offre ou une promesse de contrat de travail » (F39588), vérifié le 12/03/2026 <https://entreprendre.service-public.gouv.fr/vosdroits/F39588>, relevée le 02/12/2026
 - Service-Public, Abandon de poste par un salarié du secteur privé (vérifié le 06/08/2026) <https://www.service-public.gouv.fr/particuliers/vosdroits/F31209>, relevée le 29/11/2026
 - Service-Public, Démission d'un salarié (vérifié le 08/07/2026) <https://www.service-public.gouv.fr/particuliers/vosdroits/F2883>, relevée le 02/12/2026
+- Service-Public, F1910 : clause de non-concurrence (vérifiée le 03/12/2026) <https://www.service-public.gouv.fr/particuliers/vosdroits/F1910>, relevée le 29/12/2026
+- Service-Public, F21789 : documents de fin de contrat (vérifiée le 23/12/2026) <https://www.service-public.gouv.fr/particuliers/vosdroits/F21789>, relevée le 29/12/2026
 - Service-Public, Licenciement pour faute simple, grave ou lourde (vérifié le 21/11/2025) <https://www.service-public.gouv.fr/particuliers/vosdroits/F1137>, relevée le 29/11/2026
 - Service-Public, Sanctions disciplinaires d'un salarié du secteur privé (vérifié le 20/11/2026) <https://www.service-public.gouv.fr/particuliers/vosdroits/F2234>, relevée le 29/11/2026
 - Service-Public, « Motifs du licenciement pour motif personnel » (F2835), vérifié le 16/10/2026 <https://www.service-public.gouv.fr/particuliers/vosdroits/F2835>, relevée le 02/12/2026
@@ -3498,7 +3629,11 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Légifrance, Code du travail, article R1321-2 (abrogé le 23/12/2026) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018536915>, relevée le 23/12/2026
 - Légifrance, Code du travail, article R2314-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036481896>, relevée le 29/11/2026
 - Légifrance, Cour de cassation, civile, chambre 2, 16 octobre 2025, n° 23-13.910 <https://www.legifrance.gouv.fr/juri/id/JURITEXT000052403888>, relevée le 27/12/2026
+- Légifrance, code du travail, article L2314-1 (version en vigueur depuis le 01/01/2019) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037389707>, relevée le 28/12/2026
+- Légifrance, code du travail, article L2315-18 (version en vigueur depuis le 31/03/2022) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043894249>, relevée le 28/12/2026
+- Légifrance, code du travail, articles L2312-19 et L2315-28 (réunions du CSE, versions en vigueur depuis le 01/01/2018) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036262394>, relevée le 28/12/2026
 - Légifrance, décret n° 2022-1284 du 3 octobre 2022 relatif aux procédures de recueil et de traitement des signalements émis par les lanceurs d'alerte (seuil de cinquante salariés) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046357368>, relevée le 29/11/2026
+- Ministère du travail, « 100 questions-réponses, comité social et économique », question 55 (copie de la Dreets Grand Est) <https://grand-est.dreets.gouv.fr/sites/dreets-als-champ/files/files-spip/pdf/qr_cse.pdf>, relevée le 28/12/2026
 - Service-Public Entreprendre, « Effectifs de l'entreprise : obligations sociales selon les seuils » (F31415, vérifiée le 14/08/2026) <https://entreprendre.service-public.gouv.fr/vosdroits/F31415>, relevée le 22/12/2026
 - Service-Public Entreprendre, « Index de l'égalité professionnelle » (F35103, vérifiée le 10/07/2025) <https://entreprendre.service-public.gouv.fr/vosdroits/F35103>, relevée le 22/12/2026
 - Service-Public Entreprendre, « Le projet de loi sur la transparence salariale présenté en Conseil des ministres » (A19060, 10/09/2026) <https://entreprendre.service-public.gouv.fr/actualites/A19060>, relevée le 22/12/2026
@@ -3529,7 +3664,8 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Code du travail, art. L3231-2 (le salaire minimum de croissance assure aux salariés les plus faiblement rémunérés la garantie de leur pouvoir d'achat et une participation au développement économique de la nation) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006902832>, relevée le 22/12/2026
 - Code du travail, art. L3245-1 (prescription de trois ans de l'action en paiement du salaire ; les sommes dues des trois dernières années, ou des trois années précédant la rupture du contrat) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000027566295>, relevée le 22/12/2026
 - Compte rendu du Conseil des ministres du 17 décembre 2026 <https://www.elysee.fr/emmanuel-macron/2026/12/17/compte-rendu-du-conseil-des-ministres-du-17-decembre-2026>, relevée le 25/12/2026
-- Décret n° 2026-1037 du 6 novembre 2026 (réduction générale, branches dont le minimum est sous le SMIC) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055075486>, relevée le 26/12/2026
+- Cour de cassation, chambre sociale, 2 mars 1994, n° 89-45.881 <https://www.legifrance.gouv.fr/juri/id/JURITEXT000007032288>, relevée le 29/12/2026
+- Décret n° 2026-1037 du 6 novembre 2026 (réduction générale, branches dont le minimum est sous le SMIC) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055075486>, relevée le 28/12/2026
 - Décret n° 2026-1082 du 25 novembre 2026 portant relèvement du salaire minimum de croissance (12,51 € brut de l'heure et 1 897,35 € pour 35 heures par semaine à compter du 1er décembre 2026 ; minimum garanti de 4,39 €) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055143987>, relevée le 22/12/2026
 - GHR, durée du travail dans les HCR (avenant n° 2 du 5 février 2007) <https://www.ghr.fr/social/les-obligations-liees-a-l-execution-du-contrat-de-travail/l-encadrement-de-la-duree-du-travail/les-notions-generales>, relevée le 25/12/2026
 - GHR, extension de l'avenant n° 36 HCR <https://www.ghr.fr/social/actualites/salaires-minimas-dans-la-branche-hcr-extension-de-l-avenant-no-36>, relevée le 25/12/2026
@@ -3546,6 +3682,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - BOFiP BOI-BIC-DECLA-10-40-20, § 330 à 350 (taux effectif et versement libératoire) <https://bofip.impots.gouv.fr/bofip/4789-PGP.html/identifiant=BOI-BIC-DECLA-10-40-20-20180601>, relevée le 25/12/2026
 - BOFiP, BOI-BIC-DECLA-10-10-20, détermination des chiffres d'affaires annuels, § 30 (version du 19/08/2026) <https://bofip.impots.gouv.fr/bofip/1799-PGP.html/identifiant=BOI-BIC-DECLA-10-10-20-20260819>, relevée le 27/12/2026
 - BOFiP, BOI-BNC-DECLA-20-10, régime déclaratif spécial des bénéfices non commerciaux, § 132 (version du 19/08/2026) <https://bofip.impots.gouv.fr/bofip/4807-PGP.html/identifiant=BOI-BNC-DECLA-20-10-20260819>, relevée le 27/12/2026
+- CCI Paris Île-de-France, Le salarié peut-il être empêché d'entreprendre ? <https://www.entreprises.cci-paris-idf.fr/fiches-pratiques/le-salarie-peut-il-etre-empeche-dentreprendre>, relevée le 28/12/2026
 - Charges auto-entrepreneur 2026 : les vrais taux URSSAF (25,6 % en BNC) <https://salaireclair.fr/blog/charges-auto-entrepreneur-2026>, relevée le 29/11/2026
 - Choisir votre statut juridique (Urssaf) <https://www.urssaf.fr/accueil/choisir-forme-juridique/creer-societe.html>, relevée le 29/11/2026
 - Code de la sécurité sociale, art. L311-3, 11° (applicable au 01/01/2027) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053151645>, relevée le 04/12/2026
@@ -3554,6 +3691,9 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Code de la sécurité sociale, article L133-10 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029956107>, relevée le 27/12/2026
 - Code de la sécurité sociale, article L756-2 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037063476>, relevée le 27/12/2026
 - Code de la sécurité sociale, article R613-17 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038750258>, relevée le 27/12/2026
+- Code du travail, art. D1222-1 <https://code.travail.gouv.fr/code-du-travail/d1222-1>, relevée le 29/12/2026
+- Code du travail, art. L1222-5 (clause d'exclusivité et création d'entreprise) <https://code.travail.gouv.fr/code-du-travail/l1222-5>, relevée le 28/12/2026
+- Code du travail, art. L7313-6 (clause d'exclusivité du VRP) <https://code.travail.gouv.fr/code-du-travail/l7313-6>, relevée le 28/12/2026
 - Code général des impôts, article 278 (en vigueur jusqu'au 31/12/2026) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000026950057>, relevée le 23/12/2026
 - Contribution à la formation professionnelle (CFP) des entrepreneurs individuels (Service-Public Entreprendre F23459) <https://entreprendre.service-public.gouv.fr/vosdroits/F23459>, relevée le 25/12/2026
 - Cotisation foncière des entreprises (CFE) (Service-Public Entreprendre F23547) <https://entreprendre.service-public.gouv.fr/vosdroits/F23547>, relevée le 25/12/2026
@@ -3576,6 +3716,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Régime fiscal de la micro-entreprise (F23267), seuil de revenu fiscal de référence pour le versement libératoire <https://entreprendre.service-public.gouv.fr/vosdroits/F23267>, relevée le 23/12/2026
 - Service-Public Entreprendre F23890, cotisations de l'entrepreneur individuel <https://entreprendre.service-public.gouv.fr/vosdroits/F23890>, relevée le 25/12/2026
 - Service-Public Entreprendre F36613, création d'entreprise et allocation chômage <https://entreprendre.service-public.gouv.fr/vosdroits/F36613>, relevée le 25/12/2026
+- Service-Public, F1648 : cumul d’activités de l’agent public (vérifiée le 31/10/2026) <https://www.service-public.gouv.fr/particuliers/vosdroits/F1648>, relevée le 29/12/2026
 - Sénat, rapport général n° 156 (2026-2027), tome III, annexe 32, mission Travail, emploi et administration des ministères sociaux <https://www.senat.fr/rap/l26-156-332/l26-156-332_mono.html>, relevée le 25/12/2026
 - Taux de cotisations - Artisan, commerçant et profession libérale non réglementée (Urssaf) <https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/taux-cotisations-ac-plnr.html>, relevée le 29/11/2026
 - Un artiste peut-il être micro-entrepreneur ? (Service-Public Entreprendre F22428, vérifié le 01/06/2026) <https://entreprendre.service-public.gouv.fr/vosdroits/F22428>, relevée le 25/12/2026
@@ -3642,6 +3783,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Blair Enns, auteur de « Pricing Creativity: A Guide to Profit Beyond the Billable Hour » (2018), présentation de son webinaire (RGD, 22/05/2018) <https://rgd.ca/connecting-learning/events-training/videos/pricing-creativity>, relevée le 22/12/2026
 - Bpifrance Création, Comment fixer ses prix dans un projet de création d'entreprise ? <https://bpifrance-creation.fr/encyclopedie/letude-marche/determiner-sa-strategie/comment-fixer-ses-prix-projet-creation>, relevée le 11/12/2026
 - Bpifrance Création, « Indépendance juridique » (publié en juin 2026) <https://bpifrance-creation.fr/encyclopedie/micro-entreprise-regime-auto-entrepreneur/lessentiel-ce-regime/independance-juridique>, relevée le 25/12/2026
+- Code civil, art. 1193 (modification du contrat) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032041314>, relevée le 28/12/2026
 - Code de la sécurité sociale, art. D613-4, version applicable à compter du 01/01/2026 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000052218738>, relevée le 22/12/2026
 - Code de la sécurité sociale, art. D613-4, version du 01/01/2025 au 31/12/2025 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049624097>, relevée le 22/12/2026
 - Code de la sécurité sociale, art. D613-4, version du 01/07/2024 au 31/12/2024 (taux global de cotisations de la micro-entreprise) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049624068>, relevée le 22/12/2026
@@ -3890,12 +4032,20 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - BOFiP BOI-CF-INF-10-20-10, majorations pour défaut ou retard de déclaration <https://bofip.impots.gouv.fr/bofip/2174-PGP.html>, relevée le 25/12/2026
 - BOFiP BOI-CF-INF-10-30, majoration de 5 % pour retard de paiement <https://bofip.impots.gouv.fr/bofip/2428-PGP.html>, relevée le 25/12/2026
 - BOFiP BOI-CF-INF-20-20, amende de 5 % pour défaut d'autoliquidation <https://bofip.impots.gouv.fr/bofip/4370-PGP.html>, relevée le 25/12/2026
+- BOI-TVA-BASE-20-20, § 110, version du 07/11/2018 <https://bofip.impots.gouv.fr/bofip/283-PGP.html/identifiant=BOI-TVA-BASE-20-20-20181107>, relevée le 29/12/2026
+- BOI-TVA-BASE-20-50-10, version du 12/09/2012 <https://bofip.impots.gouv.fr/bofip/998-PGP.html/identifiant=BOI-TVA-BASE-20-50-10-20120912>, relevée le 29/12/2026
 - BOI-TVA-CHAMP-10-20-20, livraisons à soi-même (version du 26/08/2020) <https://bofip.impots.gouv.fr/bofip/134-PGP.html>, relevée le 25/12/2026
+- BOI-TVA-DECLA-20-20-30-20, version du 05/08/2015 <https://bofip.impots.gouv.fr/bofip/2421-PGP.html/identifiant=BOI-TVA-DECLA-20-20-30-20-20150805>, relevée le 29/12/2026
 - BOI-TVA-DED-30-10, § 1 et 10 <https://bofip.impots.gouv.fr/doctrine/BOI-TVA-DED-30-10>, relevée le 25/12/2026
+- BOI-TVA-DED-30-30-40, § 110 à 140, version du 24/02/2021 <https://bofip.impots.gouv.fr/bofip/1194-PGP.html/identifiant=BOI-TVA-DED-30-30-40-20210224>, relevée le 29/12/2026
 - BOI-TVA-DED-30-30-50, biens cédés sans rémunération (version du 26/03/2013) <https://bofip.impots.gouv.fr/bofip/1196-PGP.html>, relevée le 25/12/2026
 - BOI-TVA-DED-50-20-10, remboursement des crédits de TVA, régime général (version du 06/05/2015) <https://bofip.impots.gouv.fr/bofip/1435-PGP.html/identifiant=BOI-TVA-DED-50-20-10-20150506>, relevée le 25/12/2026
-- CGI, annexe IV, article 28-00 A <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043644622>, relevée le 04/12/2026
+- CGI, annexe II, article 206 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049904359>, relevée le 28/12/2026
+- CGI, annexe IV, article 28-00 A <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043644622>, relevée le 28/12/2026
 - CGI, art. 269, 2, c (exigibilité des prestations de services à l'encaissement, ou d'après les débits sur option ; version en vigueur depuis le 01/01/2023, abrogation au 01/01/2027 par l'ordonnance 2025-1247 avec maintien de l'alinéa jusqu'à sa reprise réglementaire) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042914678>, relevée le 02/12/2026
+- Code des impositions sur les biens et services, article L221-24 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054525228>, relevée le 28/12/2026
+- Code des impositions sur les biens et services, article L221-26 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054525222>, relevée le 28/12/2026
+- Code des impositions sur les biens et services, article L221-27 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054525220>, relevée le 28/12/2026
 - Code général des impôts, annexe II, article 242-0 C <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000030066036>, relevée le 22/12/2026
 - Code général des impôts, article 269 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044983827>, relevée le 22/12/2026
 - Code général des impôts, article 271 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053545646>, relevée le 22/12/2026
@@ -3914,6 +4064,8 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - LexisNexis, D.O Actualité du 15/10/2026, reprenant l'actualité DGFiP du 22/09/2026 <https://www.lexisnexis.com/blogs/fr-juridique/b/droit-fiscal/posts/tva-modalites-de-bascule-du-regime-simplifie-de-declaration-vers-le-regime-reel-normal-au-1er-janvier-2027>, relevée le 25/12/2026
 - Mentions obligatoires d'une facture (F23208, vérifiée le 07/08/2026) <https://entreprendre.service-public.gouv.fr/vosdroits/F23208>, relevée le 25/12/2026
 - Notice pour remplir la déclaration n° 3310-CA3 et ses annexes (3310-NOT-CA3-SD, CERFA 50449#29, millésime 2026) <https://www.impots.gouv.fr/sites/default/files/formulaires/3310-ca3-sd/2026/3310-ca3-sd_5426.pdf>, relevée le 22/12/2026
+- Service-Public Entreprendre, F33340 (TVA sur les achats de biens dans l'Union) <https://entreprendre.service-public.gouv.fr/vosdroits/F33340>, relevée le 29/12/2026
+- Service-Public Entreprendre, F37527 (TVA sur les services achetés à l'étranger) <https://entreprendre.service-public.gouv.fr/vosdroits/F37527>, relevée le 29/12/2026
 - impots.gouv - Comment déduire la TVA sur mes achats (modifié le 14/10/2026) <https://www.impots.gouv.fr/professionnel/questions/comment-deduire-la-tva-sur-mes-achats>, relevée le 19/11/2026
 - impots.gouv - Formulaire 3310-CA3-SD <https://www.impots.gouv.fr/sites/default/files/formulaires/3310-ca3-sd/2026/3310-ca3-sd_5377.pdf>, relevée le 11/12/2026
 - impots.gouv - Le régime simplifié d'imposition à la TVA est supprimé à compter du 1er janvier 2027 (actualité du 22/09/2026) <https://www.impots.gouv.fr/actualite/le-regime-simplifie-dimposition-la-tva-est-supprime-compter-du-1er-janvier-2027>, relevée le 22/12/2026
@@ -3946,8 +4098,14 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - BOFiP, BOI-BAREME-000036, version du 24/05/2023 (seuils de la franchise 2023-2025) <https://bofip.impots.gouv.fr/bofip/9368-PGP.html/identifiant=BOI-BAREME-000036-20230524>, relevée le 29/11/2026
 - BOFiP, BOI-RES-TVA-000198, version du 01/07/2026 (commentaires retirés) <https://bofip.impots.gouv.fr/bofip/14620-PGP.html/identifiant=BOI-RES-TVA-000198-20260701>, relevée le 29/11/2026
 - BOFiP, BOI-RES-TVA-000253, Dispositions transitoires liées à l'entrée en vigueur de l'ordonnance codifiant la TVA dans le CIBS (18/02/2026) <https://bofip.impots.gouv.fr/bofip/14901-PGP.html/identifiant=BOI-RES-TVA-000253-20260218>, relevée le 22/12/2026
+- BOFiP, BOI-TVA-CHAMP-10-10-40-20, § 380 à 410, version du 19/01/2022 <https://bofip.impots.gouv.fr/bofip/537-PGP.html/identifiant=BOI-TVA-CHAMP-10-10-40-20-20220119>, relevée le 29/12/2026
 - BOFiP, BOI-TVA-DECLA-40-10-10, Franchise en base de droit commun, champ d'application et limites à considérer (version du 01/07/2026) <https://bofip.impots.gouv.fr/bofip/849-PGP.html/identifiant=BOI-TVA-DECLA-40-10-10-20260701>, relevée le 04/12/2026
+- BOFiP, BOI-TVA-DECLA-40-10-10, § 160, 180 et 285 à 290, version du 01/07/2026 <https://bofip.impots.gouv.fr/bofip/849-PGP.html/identifiant=BOI-TVA-DECLA-40-10-10-20260701>, relevée le 29/12/2026
 - BOFiP, BOI-TVA-DECLA-40-10-20, Franchise en base de droit commun, conséquences de la franchise (version du 01/07/2026) <https://bofip.impots.gouv.fr/bofip/1079-PGP.html/identifiant=BOI-TVA-DECLA-40-10-20-20260701>, relevée le 29/11/2026
+- BOFiP, BOI-TVA-DECLA-40-10-20, § 30 et 35, version du 01/07/2026 <https://bofip.impots.gouv.fr/bofip/1079-PGP.html/identifiant=BOI-TVA-DECLA-40-10-20-20260701>, relevée le 29/12/2026
+- BOFiP, BOI-TVA-DED-60-20-10, version du 03/01/2018 <https://bofip.impots.gouv.fr/bofip/1654-PGP.html/identifiant=BOI-TVA-DED-60-20-10-20180103>, relevée le 29/12/2026
+- BOFiP, BOI-TVA-DED-60-20-40, § 1, version du 12/09/2012 <https://bofip.impots.gouv.fr/bofip/7649-PGP.html/identifiant=BOI-TVA-DED-60-20-40-20120912>, relevée le 29/12/2026
+- BOFiP, BOI-TVA-DED-60-40, § 70 et 80, version du 12/09/2012 <https://bofip.impots.gouv.fr/bofip/1417-PGP.html/identifiant=BOI-TVA-DED-60-40-20120912>, relevée le 29/12/2026
 - CGI, art. 269, 2, a et c : exigibilité de la TVA (livraison pour un bien, encaissement pour un service) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044983827>, relevée le 12/12/2026
 - CGI, articles 259 (1°), 259 A et 283 (2) : services achetés à un prestataire établi hors de France <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051214570>, relevée le 22/12/2026
 - CIBS, articles L162-4 et L162-5 : chiffre d'affaires comparé aux plafonds du régime simplifié <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051216656>, relevée le 22/12/2026
@@ -3967,8 +4125,11 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Légifrance, ordonnance n° 2026-671 du 27 juillet 2026 portant divers ajustements du code des impositions sur les biens et services <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054497160>, relevée le 11/12/2026
 - Mathez Compliance, TVA : la recodification dans le CIBS reportée au 1er janvier 2027 (10/06/2026, source secondaire) <https://www.mathez-compliance.com/cibs-tva-report-2027/>, relevée le 22/12/2026
 - Ordonnance n° 2025-1247 du 17 décembre 2025, article 46 (références au CGI admises) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053091516>, relevée le 22/12/2026
+- Service-Public Entreprendre, A18813 (plafonds 2026 de la micro-entreprise) <https://entreprendre.service-public.gouv.fr/actualites/A18813>, relevée le 29/12/2026
 - Service-Public Entreprendre, Déclarer et payer la TVA (F23566), vérifiée le 06/11/2026 <https://entreprendre.service-public.gouv.fr/vosdroits/F23566>, relevée le 26/12/2026
+- Service-Public Entreprendre, F23267 (régime micro-fiscal) <https://entreprendre.service-public.gouv.fr/vosdroits/F23267>, relevée le 28/12/2026
 - Service-Public Entreprendre, F34344, Affichage des prix : règles à respecter <https://entreprendre.service-public.gouv.fr/vosdroits/F34344>, relevée le 25/12/2026
+- Service-Public Entreprendre, F37527 (TVA sur les services achetés à l'étranger) <https://entreprendre.service-public.gouv.fr/vosdroits/F37527>, relevée le 29/12/2026
 - Service-Public Entreprendre, actualité A17995, Franchise en base de TVA : suppression du seuil unique d'exonération à 25 000 € <https://entreprendre.service-public.gouv.fr/actualites/A17995>, relevée le 22/12/2026
 - Service-Public Entreprendre, fiche F21746, Franchise en base de TVA <https://entreprendre.service-public.gouv.fr/vosdroits/F21746>, relevée le 22/12/2026
 - douane.gouv.fr, Les taux de TVA <https://www.douane.gouv.fr/fiche/les-taux-de-tva>, relevée le 22/12/2026
@@ -3994,6 +4155,12 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - CGI, articles 259, 259 A et 283 (lieu et redevable de la TVA des services, versions applicables jusqu'au 31/12/2026) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048835181>, relevée le 22/12/2026
 - Code de commerce, article L123-22 (conservation dix ans) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006219327>, relevée le 22/12/2026
 - Code de commerce, article L441-9 (mentions B2B de paiement) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038414397>, relevée le 22/12/2026
+- Code des impositions sur les biens et services, article L. 211-92 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054526698>, relevée le 27/12/2026
+- Code des impositions sur les biens et services, article L. 213-13 (avec L. 213-12, 1°) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054526453>, relevée le 27/12/2026
+- Code des impositions sur les biens et services, article L. 216-46 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054525360>, relevée le 27/12/2026
+- Code des impositions sur les biens et services, article L. 216-8 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054525471>, relevée le 27/12/2026
+- Code des impositions sur les biens et services, article L. 233-18 (avec L. 233-20) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054524542>, relevée le 27/12/2026
+- Douane, vendre des prestations de services dans d'autres États membres de l'Union <https://www.douane.gouv.fr/demarche/vendre-des-prestations-de-services-dans-dautres-etats-membres-de-lue>, relevée le 27/12/2026
 - Livre des procédures fiscales, article L102 B (conservation six ans, dix ans à compter du 2027-01-01) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046869194>, relevée le 11/12/2026
 - Notice 3310-NOT-CA3-SD, millésime 2026 (lignes du décompte, taux, cases) <https://www.impots.gouv.fr/sites/default/files/formulaires/3310-ca3-sd/2026/3310-ca3-sd_5426.pdf>, relevée le 22/12/2026
 - Your Europe (Commission européenne), Vérifier un numéro de TVA (système VIES) <https://europa.eu/youreurope/business/taxation/vat/check-vat-number-vies/index_fr.htm>, relevée le 22/12/2026
@@ -4003,6 +4170,8 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 
 - Article 1681 F du CGI, plan de règlement échelonné <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051217549>, relevée le 25/12/2026
 - BOFiP, BOI-ENR-DG-50-10-20 (enregistrement, paiement des droits, redevable de l'impôt), version du 27/02/2014, § 10 et 210 à 230 <https://bofip.impots.gouv.fr/bofip/2375-PGP.html/identifiant=BOI-ENR-DG-50-10-20-20140227>, relevée le 02/12/2026
+- BOFiP, BOI-ENR-DMTOM-40-10-10, § 110 et 120, définition de la société à prépondérance immobilière <https://bofip.impots.gouv.fr/doctrine/BOI-ENR-DMTOM-40-10-10>, relevée le 29/12/2026
+- BOFiP, BOI-ENR-DMTOM-40-10-20, § 50 et 130, taux de 5 % et abattement réservé aux autres sociétés <https://bofip.impots.gouv.fr/doctrine/BOI-ENR-DMTOM-40-10-20>, relevée le 29/12/2026
 - BOI-BIC-PVMV-40-20-50, exonération de l'article 238 quindecies <https://bofip.impots.gouv.fr/bofip/6156-PGP.html>, relevée le 25/12/2026
 - BOI-BIC-PVMV-40-20-50, exonération de l'article 238 quindecies <https://bofip.impots.gouv.fr/bofip/6156-PGP.html/identifiant=BOI-BIC-PVMV-40-20-50-20250723>, relevée le 25/12/2026
 - BOI-ENR-DG-50-20-50, version du 03/02/2016 <https://bofip.impots.gouv.fr/bofip/2147-PGP.html>, relevée le 25/12/2026
@@ -4011,6 +4180,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - BOI-IR-CHR, version du 11/07/2017 <https://bofip.impots.gouv.fr/bofip/7804-PGP.html>, relevée le 25/12/2026
 - BOI-RPPM-PVBMI-20-40-10-40, conditions tenant au cédant <https://bofip.impots.gouv.fr/bofip/11406-PGP.html>, relevée le 25/12/2026
 - Code civil, art. 1593 (frais d'actes à la charge de l'acheteur) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006441351>, relevée le 29/11/2026
+- Code civil, article 1865-1 (forme de l'acte de cession des titres d'une personne morale à prépondérance immobilière), en vigueur depuis le 27/06/2026 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054318785>, relevée le 29/12/2026
 - Code de commerce, art. D23-10-2 (modalités d'information), en vigueur depuis le 01/01/2016 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031794676>, relevée le 29/11/2026
 - Code de commerce, art. L. 23-10-1 (information des salariés au plus tard un mois avant la vente de plus de 50 % des titres, société sans obligation de comité social et économique de cinquante salariés ou plus ; version en vigueur depuis le 28/05/2026) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054140991>, relevée le 22/12/2026
 - Code de commerce, art. L141-23 (information des salariés, fonds de commerce), en vigueur depuis le 28/05/2026 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054140994>, relevée le 29/11/2026

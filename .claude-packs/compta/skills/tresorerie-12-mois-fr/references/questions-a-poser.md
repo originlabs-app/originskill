@@ -1,8 +1,6 @@
-# Questions à poser (une seule d'abord)
+# Questions à poser
 
-Règle : donner le plan avec l'hypothèse retenue, puis poser **en fin de réponse** la question dont la réponse change le premier mois négatif.
-Une seule d'abord (les autres suivent si la personne veut affiner). Ne jamais refuser un plan faute d'un fait. La question décisive de l'outil
-(`question_decisive`) est celle qui change le premier mois négatif ; à défaut, c'est le solde de départ.
+Un plan provisoire est possible avec des hypothèses explicites. La question décisive de l'outil (`question_decisive`) est celle qui change le premier mois négatif. À défaut, c'est le solde de départ.
 
 | Fait absent | Question | Hypothèse retenue en attendant | Ce que la réponse change |
 | --- | --- | --- | --- |

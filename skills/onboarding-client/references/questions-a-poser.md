@@ -1,6 +1,6 @@
 # Questions à poser
 
-Une question n'est posée que si la réponse change le résultat, jamais en tête de réponse, une seule d'abord, après avoir chiffré les cas.
+Le premier résultat observable définit ce que mesure le taux de réussite. Si plusieurs hypothèses changent le diagnostic, le calcul peut les comparer.
 
 | Fait manquant | Question | Ce que la réponse change |
 | --- | --- | --- |

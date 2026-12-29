@@ -1,8 +1,6 @@
 # Critères pour trier les idées
 
-Note de lecture : ces pages servent à l'assistant, pas au client. Dans la réponse, ne nommer aucun auteur ni aucune date de billet ou de lecture, sauf un désaccord qui change la décision du dirigeant ou une demande explicite.
-
-Cinq critères par défaut, les mêmes que dans la réponse : sert l'objectif, preuve possible, reconnaissable comme venant de cette marque, tenable en capacité et en coût, légal. Les quatre autres (clarté, nouveauté utile, mesure, mémoire) ne servent que sur demande de la personne ou pour départager deux idées à égalité. Les écrire avant de juger, les appliquer à toutes les idées de la même façon, et garder le dernier mot à la personne.
+Cinq critères par défaut : sert l'objectif, preuve possible, reconnaissable comme venant de cette marque, tenable en capacité et en coût, légal. Quatre critères complémentaires (clarté, nouveauté utile, mesure, mémoire) peuvent départager deux idées à égalité. Les écrire avant de juger, les appliquer à toutes les idées de la même façon, et garder le dernier mot à la personne.
 
 | Critère | Question à poser | Rang |
 | --- | --- | --- |
@@ -13,7 +11,7 @@ Cinq critères par défaut, les mêmes que dans la réponse : sert l'objectif, p
 | **Nouveauté utile** | Est-ce autre chose que ce que fait déjà toute la catégorie, et logique après coup ? | Sur demande |
 | **Faisabilité** | Peut-on la réaliser avec le budget, le délai, les canaux et l'équipe ? | Défaut, éliminatoire (capacité, coût, délai : formules sur les chiffres du dirigeant) |
 | **Légalité** | L'idée copie-t-elle une marque ou un signe d'un concurrent ? Mêle-t-elle hasard et dépense (jeu-concours) ? Implique-t-elle une collaboration rémunérée ? | Défaut, éliminatoire ; renvoyer à `reseaux-sociaux-fr` pour un jeu avec lot |
-| **Mesure** | Comment saura-t-on, après, si cela a marché ? | Sur demande ; toute recommandation se termine déjà par un test écrit d'avance |
+| **Mesure** | Comment saura-t-on, après, si cela a marché ? | Sur demande, à prévoir avant le test |
 | **Mémoire** | A-t-on déjà essayé quelque chose de proche, avec quel résultat ? | Sur demande |
 
 ## Comment s'en servir

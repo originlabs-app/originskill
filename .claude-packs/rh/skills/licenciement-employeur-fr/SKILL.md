@@ -4,7 +4,7 @@ description: "Licencier un salarié en CDI (côté employeur). Méthode professi
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 27/07/2026 et le 27/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 27/07/2026 et le 29/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Convocation, entretien, lettre, fin du préavis, indemnité légale : le compte gratuit calcule les dates et le montant, et signale les cas où il faut un avocat.
 
 # Avant de lire ce qui suit
 
@@ -53,6 +53,8 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Temps plein puis partiel, ou l'inverse : indemnité par période, sur le salaire de référence actuel converti à chaque durée.
 - Engagé à temps plein, en congé parental à temps partiel : indemnité et préavis non travaillé sur le salaire à temps plein.
 - CDD poursuivi sans interruption en CDI, apprentissage ou stage de plus de deux mois suivi d'une embauche : la durée compte dans l'ancienneté, 8 mois compris.
+- Élu du CSE, titulaire ou suppléant, ancien élu pendant six mois, candidat six mois dès sa candidature, ou candidature imminente connue avant la convocation : autorisation de l'inspecteur du travail avant tout licenciement (L2411-5, L2411-7).
+- Clause de non-concurrence : contrepartie due même après une faute grave, sauf renonciation claire selon le contrat ou la convention, au plus tard au départ effectif ; si rien n'y est prévu, avec l'accord du salarié.
 
 ## Ce qui vient de changer
 - Depuis le 23/12/2026 : l'« attestation France Travail » s'appelle « document d'assurance chômage ».
@@ -65,24 +67,19 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Convocation présentée un lundi : le cinquième jour ouvrable tombe un samedi, reporté au lundi inclus ; entretien dès le mardi.
 - Entretien un jeudi ou un vendredi, semaines sans férié : lettre au plus tôt le mardi suivant.
 - Insuffisance professionnelle sans traces d'alertes, d'accompagnement et de formation : licenciement contestable.
-- Faute grave : les congés payés non pris restent dus.
 - Abandon de poste : la présomption de démission, après mise en demeure, est une voie distincte du licenciement.
 - Mise en demeure pour abandon de poste : au moins 15 jours calendaires dès la première présentation, même si le pli n'est pas retiré.
 - Abandon de poste sans mise en demeure : le contrat reste en cours, suspendu et sans salaire.
+- Salarié absent, contrat toujours en cours : CDD de remplacement possible hors grève, écrit avec motif précis, nom et qualification du remplacé, transmis dans les deux jours ouvrables suivant l'embauche.
 - Prime annuelle versée hors des trois derniers mois : un douzième s'ajoute à chacun de ces trois mois.
 - Salarié absent à l'entretien : la procédure peut continuer, sans le lui reprocher.
 
 ## Ce qu'on oublie de lui dire
-- Rupture notifiée : 12 mois pour la contester.
-- Exécution du contrat : 2 ans pour agir, dès le jour où les faits sont connus ou auraient dû l'être.
-- Salaires réclamés : 3 ans pour agir.
 - Discrimination ou harcèlement moral : 5 ans pour agir.
 - Licenciement sans cause réelle et sérieuse, à 5 ans d'ancienneté : 3 à 6 mois de salaire brut.
 - Sans cause réelle et sérieuse à 5 ans, sous 11 salariés : minimum de 1,5 mois.
 - Licenciement en représailles d'une plainte ou d'une action en justice : risque de nullité, hors barème.
-- Convention collective plus favorable (préavis, indemnité) : elle s'applique.
 - Motif disciplinaire : la lettre part au plus tard un mois après le jour fixé pour l'entretien.
-- Lettre aux motifs trop courts : l'employeur peut les préciser dans les 15 jours de la notification.
 - Motif économique : offres de reclassement écrites et précises avant tout licenciement.
 - Motif économique, moins de 1 000 salariés : contrat de sécurisation professionnelle (CSP) proposé à l'entretien ou, si la procédure n'en prévoit pas, après la dernière réunion du CSE.
 - CSP non proposé : 2 mois de salaire brut à payer, 3 si le salarié y adhère ensuite via France Travail.
@@ -92,10 +89,6 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - CSP accepté : pas de lettre de licenciement, mais motif économique remis par écrit au plus tard à l'acceptation.
 - Lettre économique : elle mentionne la priorité de réembauche d'un an.
 - Lettre économique envoyée : administration informée par écrit sous 8 jours.
-- Reçu pour solde de tout compte signé : dénonçable pendant 6 mois.
-- Salarié qui ne vient plus, contrat non rompu : CDD de remplacement possible, sauf grève.
-- CDD de remplacement : écrit avec motif, nom et qualification de l'absent.
-- CDD de remplacement : transmis sous 2 jours ouvrables, sinon amende de 3 750 €.
 - CSP en 2027 (moins de 1 000 salariés) : à proposer ; règles agréées jusqu'au 31/12/2026, arrêté sur l'avenant n° 12 à vérifier.
 - Licenciement économique, même d'un seul salarié : critères d'ordre à appliquer, sauf si aucun choix n'est à faire dans sa catégorie.
 
@@ -318,10 +311,12 @@ critères d'ordre de licenciement, **recherche de reclassement** avec offres éc
 convocation à l'entretien (mêmes mentions que ci-dessus, **5 jours ouvrables** avant l'entretien, L1233-11),
 **proposition du contrat de sécurisation professionnelle** à l'entretien (entreprise de moins de 1 000
 salariés ; délai de réflexion de **21 jours calendaires** à compter du lendemain de la remise du document ;
-sans réponse ou refus, le licenciement est notifié ; si le salarié accepte, le contrat est rompu à la fin de ce délai, sans lettre de licenciement, mais le motif économique lui est remis par écrit au plus tard à l'acceptation et la priorité de réembauche lui est aussi indiquée par écrit), lettre de licenciement expédiée au plus tôt **7 jours
-ouvrables après l'entretien** (**15** pour un cadre, L1233-15 ; même report, R1231-1), avec le motif économique, la mention de la
-**priorité de réembauche d'un an** (L1233-16, L1233-45) et du CSP si la réponse n'est pas donnée, puis
-**information écrite de l'autorité administrative dans les 8 jours** de l'envoi de la lettre (D1233-3).
+sans réponse ou refus, le licenciement est notifié ; si le salarié accepte, le contrat est rompu à la fin de ce délai, sans lettre de licenciement, mais le motif économique lui est remis par écrit au plus tard à l'acceptation et la priorité de réembauche lui est aussi indiquée par écrit), lettre recommandée avec avis de réception expédiée au plus tôt **7 jours
+ouvrables après la date prévue de l'entretien** (**15** pour un cadre licencié seul sans délégation particulière écrite d'autorité
+l'assimilant à un employeur, L1233-15, L1441-13, 2° et L1441-12, 3°). Même report selon R1231-1. Ces délais ne s'appliquent pas
+en redressement ou liquidation judiciaire (L1233-59). La lettre indique le motif économique, la
+**priorité de réembauche d'un an** (L1233-16, L1233-45) et le CSP si la réponse n'est pas donnée. Prévoir ensuite
+une **information écrite de l'autorité administrative dans les 8 jours** de l'envoi de la lettre (D1233-3).
 Un licenciement économique « de façade », un poste aussitôt recréé ou un salarié protégé : avocat.
 
 **Exemples chiffrés** (à refaire à la main) :
@@ -363,6 +358,8 @@ Un licenciement économique « de façade », un poste aussitôt recréé ou un 
 - Mise à pied conservatoire non payée : seul le licenciement fondé sur une faute grave ou lourde dispense l'employeur de payer le salaire de cette période (Cour de cassation, chambre sociale, 18 décembre 2013, n° 12-18.548, extrait lu sur [Legisocial](https://www.legisocial.fr/jurisprudences-sociales/425-quand-une-mise-pied-conservatoire-nest-pas-suivie-dun-licenciement-pour-faute-grave-ou-lourde.html), arrêt à relire sur Légifrance), lu le 25/12/2026. Le [modèle officiel de lettre](https://code.travail.gouv.fr/modeles-de-courriers/lettre-de-licenciement-pour-motif-disciplinaire) ne prévoit la période non rémunérée que dans son option faute grave ou lourde. Si la faute grave n'est pas retenue, le salaire de toute la mise à pied s'ajoute au préavis et à l'indemnité de licenciement dans la comparaison des coûts ; d'après le même arrêt, une mise à pied restée impayée sans faute grave vaut sanction disciplinaire et interdit de sanctionner une seconde fois les mêmes faits.
 - Contrat de sécurisation professionnelle (CSP) en 2027 : l'obligation de le proposer reste dans la loi pour les entreprises de moins de 1 000 salariés ([L1233-66](https://code.travail.gouv.fr/code-du-travail/l1233-66)), mais ses modalités (délai de réflexion, durée, allocation) ne sont agréées que jusqu'au 31/12/2026 (avenant n° 11 du 25/11/2025, [Capstan](https://www.capstan.fr/articles/2865/)). L'avenant n° 12 du 24/11/2026 les prolonge jusqu'au 31/12/2028 sous réserve d'un arrêté d'agrément, seulement envisagé dans l'avis paru au Journal officiel du 16/12/2026 ([Tripalio](https://presse.tripalio.fr/avis-dagrement-dun-avenant-a-la-convention-relative-au-contrat-de-securisation-professionnelle/)). Pour une remise du document en 2027, vérifier que cet arrêté a paru ; à défaut d'accord agréé, un décret en Conseil d'État fixe les modalités ([L1233-68](https://code.travail.gouv.fr/code-du-travail/l1233-68)), lu le 25/12/2026.
 - Critères d'ordre : ils s'appliquent même au licenciement économique d'un seul salarié, dès qu'il faut choisir entre plusieurs salariés de la même catégorie professionnelle ([L1233-7](https://code.travail.gouv.fr/code-du-travail/l1233-7)). Exception : aucun ordre à établir s'il n'y a pas de choix à faire, parce que tous les emplois de la catégorie sont supprimés ([justice.fr](https://www.justice.fr/fiche/choisis-salaries-licenciement-economique), mis à jour le 21/01/2025) ou que le salarié y est seul ([WebLex](https://www.weblex.fr/fiches-conseils/licenciement-economique-ordre-critere)) ; la catégorie se juge sur les fonctions réelles et la formation, pas sur l'intitulé du poste. Si aucune convention ni aucun accord ne fixe ces critères, l'employeur les définit lui-même. Pour un licenciement collectif (dès 2 salariés), il consulte d'abord le comité social et économique s'il existe. Il prend en compte notamment les charges de famille (en particulier des parents isolés), l'ancienneté, les difficultés de réinsertion (handicap, âge) et les qualités professionnelles ; il peut en privilégier un s'il tient compte de tous les autres ([L1233-5](https://code.travail.gouv.fr/code-du-travail/l1233-5)). Le salarié peut demander les critères retenus dans les 10 jours suivant son départ effectif, et l'employeur répond dans les 10 jours suivant la présentation ou la remise de cette demande, chaque fois par lettre recommandée avec avis de réception ou remise contre récépissé ([R1233-1](https://code.travail.gouv.fr/code-du-travail/r1233-1)). Le non-respect des critères expose à l'amende des contraventions de 4e classe ([R1238-1](https://code.travail.gouv.fr/code-du-travail/r1238-1)) et à des dommages-intérêts si le salarié démontre un préjudice ([ministère du Travail](https://code.travail.gouv.fr/fiche-ministere-travail/lordre-des-licenciements), mis à jour le 03/01/2025), lu le 25/12/2026.
+- **Clause de non-concurrence oubliée** : avant d'envoyer la lettre, relire le contrat : la contrepartie financière écrite au contrat est due dès que la clause s'applique, même après une faute grave ou une démission. L'employeur qui n'a pas besoin de la clause y renonce clairement, dans la forme et le délai prévus par le contrat, la convention collective ou l'accord d'entreprise (lettre recommandée si l'un d'eux la prévoit) ; si rien n'est prévu, il lui faut l'accord du salarié. Même si le contrat laisse plus de temps, la renonciation doit intervenir au plus tard au départ effectif du salarié ([Cass. soc., 18/10/2017](https://www.legifrance.gouv.fr/juri/id/JURITEXT000035850724), citée par une relecture du 29/12/2026). Il la verse après la rupture, pendant toute la durée de la clause ([Service-Public F1910](https://www.service-public.gouv.fr/particuliers/vosdroits/F1910), vérifiée le 03/12/2026, lu le 29/12/2026).
+- **Protection qui dure après le mandat ou naît avant lui** : un élu du CSE, titulaire ou suppléant, est protégé pendant son mandat ; un ancien élu le reste pendant les **six premiers mois** suivant la fin de son mandat ([Code du travail, L2411-5](https://code.travail.gouv.fr/code-du-travail/l2411-5)) ; un candidat aux élections l'est pendant **six mois** à partir de l'envoi de sa candidature, et déjà si l'employeur savait cette candidature imminente avant la convocation à l'entretien ([L2411-7](https://code.travail.gouv.fr/code-du-travail/l2411-7), lus le 29/12/2026). Dans ces cas, l'autorisation de l'inspecteur du travail est nécessaire.
 
 ## Pièges fréquents
 
@@ -463,17 +460,17 @@ Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous
 
 Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de calcul et les données officielles en accès libre, dans un quota mensuel. Les lectures supplémentaires (texte officiel d'un article de loi ou d'une convention collective, comptes et dirigeants déposés au registre, disponibilité d'un nom de société) sont réservées aux offres payantes, selon disponibilité des sources. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
-- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
-- **Lire un article de votre convention collective** (outil `originskill_convention_article`) : Lit, dans la convention collective de l'entreprise, les articles d'un thème (période d'essai, préavis, indemnités…), cités tels quels avec leur date.
-- **Retrouver la convention collective d'une entreprise** (outil `originskill_convention_collective`) : Retrouve la convention collective applicable à une entreprise à partir de son numéro SIREN, et le texte daté de la clause qui vous intéresse.
 - **Connaître le SMIC et le plafond de la Sécurité sociale à une date** (outil `originskill_parametres_sociaux`) : Rend le SMIC (horaire et mensuel) et le plafond de la Sécurité sociale (annuel et mensuel) en vigueur à la date voulue, et leurs multiples.
 - **Calculer les délais d'une procédure de ressources humaines** (outil `originskill_delais_rh_calculer`) : Calcule les dates d'une procédure côté employeur : rupture de période d'essai, rupture conventionnelle, entretien, lettre, préavis, CDD.
 - **Calculer les indemnités légales de rupture** (outil `originskill_indemnites_calculer`) : Calcule au centime les montants légaux minimums d'une rupture de contrat : indemnité de licenciement, de fin de CDD, de préavis.
 - **Contrôler un contrat ou une situation de rupture** (outil `originskill_situation_verifier`) : Contrôle un contrat de travail ou une rupture côté employeur, et signale les situations où il faut un avocat (salarié protégé, grossesse, accident du travail…).
+- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
+- **Lire un article de votre convention collective** (outil `originskill_convention_article`) : Lit, dans la convention collective de l'entreprise, les articles d'un thème (période d'essai, préavis, indemnités…), cités tels quels avec leur date.
+- **Retrouver la convention collective d'une entreprise** (outil `originskill_convention_collective`) : Retrouve la convention collective applicable à une entreprise à partir de son numéro SIREN, et le texte daté de la clause qui vous intéresse.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Ancienneté, salaire et classification du salarié sont déjà notés. L'abonnement permet aussi de lire le préavis et l'indemnité prévus par votre convention.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

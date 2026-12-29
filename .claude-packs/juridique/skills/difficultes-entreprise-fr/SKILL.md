@@ -4,7 +4,7 @@ description: "Mon entreprise est en difficulté : que faire et dans quel ordre. 
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/11/2026 et le 27/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/11/2026 et le 28/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Avant de lire ce qui suit
 
@@ -25,73 +25,65 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 
 ## Le fait qui décide
 - Cessation des paiements : 45 jours au plus pour demander redressement, liquidation ou conciliation.
-- Conciliation demandée dans ces 45 jours : aucun dépôt dû tant qu'elle dure, 5 mois au plus.
+- Conciliation demandée dans les 45 jours de la cessation : pas de dépôt de bilan dû tant qu'elle dure, 5 mois en principe.
 - Cessation de plus de 45 jours : conciliation fermée, restent redressement ou liquidation.
 - Liquidation ou rétablissement professionnel : seulement si le redressement est manifestement impossible, vouloir arrêter ne suffit pas.
 - Cessation, même récente : sauvegarde ordinaire fermée.
 - Délai écrit d'un créancier : sa dette sort du passif exigible, la cessation peut disparaître.
-- Pas de cessation : tout est volontaire, du mandat ad hoc à la sauvegarde.
-- Dirigeant caution, sauvegarde ou redressement : poursuites suspendues jusqu'au plan ou à la liquidation, puis plan opposable à la banque.
-- Dirigeant caution, liquidation : poursuites possibles tout de suite pour l'échu, échéances à venir dues à leur date d'origine.
+- Dirigeant caution, sauvegarde ou redressement : poursuites suspendues jusqu'au plan, qui s'impose ensuite à la banque.
+- Dirigeant caution, liquidation : poursuites possibles tout de suite pour les échéances passées, les autres restent dues à leur date.
 - Caution non informée par la banque avant le 31 mars : la caution ne doit pas les intérêts et pénalités de la période.
-- Dirigeant de société : patrimoine séparé, mais une faute de gestion, pas une simple négligence, peut l'obliger à combler le manque en liquidation.
-- Part salariale des cotisations impayée : délais Urssaf et commission des chefs de services financiers fermés.
-- Entrepreneur individuel, dettes pro et perso distinctes : seul le patrimoine professionnel est liquidé.
-- Entrepreneur individuel, dettes mêlées : liquidation sur les deux patrimoines.
-- Entrepreneur individuel en cessation, redressement impossible, sans salarié depuis 6 mois, actif sous 15 000 euros, activité en cours ou arrêtée depuis un an au plus : le rétablissement professionnel efface des dettes en 4 mois.
-- Instance prud'homale en cours : rétablissement professionnel fermé.
-- Société sans immeuble, 5 salariés et 750 000 euros de chiffre d'affaires au plus : liquidation simplifiée d'office.
-
+- Dirigeant de société : une faute de gestion, pas une simple négligence, peut l'obliger à combler le manque en liquidation.
+- Part salariale des cotisations impayée : ni délais de l'Urssaf, ni commission des chefs de services financiers.
+- Entrepreneur individuel sans surendettement privé : la liquidation ne prend que son patrimoine professionnel.
+- Entrepreneur individuel en cessation, redressement impossible, sans salarié depuis 6 mois, activité en cours ou arrêtée depuis un an au plus, actif total sous 15 000 euros hors biens insaisissables de droit comme la résidence principale : le rétablissement professionnel peut effacer des dettes en 4 mois.
+- Rétablissement professionnel : il n'efface que les dettes signalées, jamais les salaires ni les pensions alimentaires.
+- Rétablissement professionnel fermé : instance prud'homale en cours ou, depuis moins de 5 ans, liquidation clôturée pour insuffisance d'actif ou rétablissement déjà clôturé (L645-1, L645-2).
+- Société sans immeuble, 5 salariés au plus sur les 6 derniers mois et 750 000 euros de chiffre d'affaires hors taxes au plus au dernier exercice : liquidation simplifiée d'office.
 ## Ce qui vient de changer
-- Loyer impayé, délais demandés au juge depuis le 28/05/2026 : il faut avoir repris tout le loyer courant avant la première audience et pouvoir régler l'arriéré dans ces délais.
-- Conciliation finie, cessation toujours là : dépôt dû sans délai, sans 45 nouveaux jours (arrêt du 20/11/2024).
-- Siège à Avignon, Auxerre, Le Havre, Le Mans, Limoges, Lyon, Marseille, Nancy, Nanterre, Paris, Saint-Brieuc ou Versailles : depuis le 01/01/2025, tribunal des activités économiques, même libéral ou agriculteur, sauf profession réglementée du droit.
+- Loyer impayé, délais demandés au juge depuis le 28/05/2026 : avoir repris tout le loyer courant avant la première audience et pouvoir régler l'arriéré.
+- Conciliation finie, cessation toujours là et 45 jours passés : dépôt de bilan dû tout de suite, sans nouveau délai (Cass., 20/11/2024).
 - Caution d'un compte bancaire débiteur : la liquidation ne rend plus à elle seule le solde exigible (arrêt du 11/09/2024).
 - Entrepreneur individuel : depuis le 15/05/2022, plus de caution possible pour sa propre entreprise.
-
 ## Les pièges
-- Commandement de payer le loyer visant la clause résolutoire : 1 mois pour tout payer, sinon bail résilié, sauf accord écrit du bailleur ou délais du juge.
-- Échéancier sans réponse ou accepté à l'oral : il n'arrête pas ce mois.
-- Accord écrit du bailleur : il doit fixer montants et dates et renoncer au commandement tant qu'il est respecté.
-- Pas d'accord signé avant la fin du mois : saisir le juge sans attendre, 2 ans de délais au plus.
-- Loyers d'avant une sauvegarde ou un redressement : le jugement bloque la résiliation par le bailleur.
-- Bail résilié par décision de justice définitive avant l'ouverture : perdu.
+- Commandement de payer le loyer visant la clause résolutoire : 1 mois pour tout payer, sinon bail résilié, sauf renonciation du bailleur, à obtenir par écrit, ou délais accordés par le juge, 2 ans au plus, et respectés (L145-41).
+- Échéancier proposé au bailleur : ni son silence ni un accord oral ne protègent sûrement le bail.
+- Accord du bailleur sur les loyers en retard : l'écrire avec montants, dates et renonciation au commandement.
+- Loyers d'avant une sauvegarde ou un redressement : le jugement bloque la résiliation, sauf bail déjà perdu par décision définitive.
 - Loyers et charges d'après l'ouverture, impayés 3 mois après le jugement : le bailleur peut faire constater la résiliation par le juge-commissaire, sans délai de paiement possible.
-- Dette d'avant une sauvegarde ou un redressement : paiement interdit après le jugement et annulable pendant 3 ans, sauf exception légale ou accord du juge-commissaire.
-- Dépôt plus de 45 jours après la date de cessation fixée par jugement, sans conciliation demandée à temps : interdiction de gérer possible, 15 ans au plus, si l'omission est faite sciemment.
-- Date de cessation annoncée : le tribunal peut la reculer jusqu'à 18 mois avant le jugement.
+- Dette d'avant une sauvegarde ou un redressement : paiement interdit après le jugement, sauf exception légale ou accord du juge-commissaire.
+- Dépôt plus de 45 jours après la date de cessation fixée par jugement, sans conciliation demandée à temps : interdiction de gérer possible, 15 ans au plus, si c'est fait sciemment.
+- Date de cessation annoncée par le dirigeant : le tribunal peut la reculer jusqu'à 18 mois avant le jugement, mais pas avant l'homologation définitive d'un accord de conciliation, sauf fraude (L631-8).
 - Proche remboursé ou créancier favorisé en connaissant la cessation : faillite personnelle possible, 15 ans au plus.
-- Dette non échue payée après la cessation : paiement annulable.
-- Dette échue payée après la cessation : paiement annulable si le créancier la connaissait.
+- Dette non échue payée après la cessation : le paiement est nul (L632-1).
+- Dette échue payée après la cessation : paiement nul s'il est fait par un moyen inhabituel, comme la remise d'un bien ; sinon annulable si le créancier connaissait la cessation (L632-1, L632-2).
 - TVA déclarée mais impayée mois après mois : le dirigeant peut devoir les impôts de la société.
-- Liquidation clôturée : la société n'est plus poursuivie, la caution peut l'être.
+- Liquidation clôturée faute d'actif : la société n'est plus poursuivie, la caution peut l'être.
 - Avance d'associé ni bloquée ni réclamée : comptée dans l'actif disponible, sauf si artificielle, pour masquer la cessation.
 - Découvert autorisé non utilisé : compté dans l'actif disponible.
-- Stock et factures clients impayées : jamais dans l'actif disponible.
-- Conciliation : poursuites maintenues, mais jusqu'à 2 ans de délais de grâce sur demande.
-- Entrepreneur individuel : impôt sur le revenu et cotisations sociales dus sur tout son patrimoine.
-- Sauvegarde : l'AGS ne paie que les indemnités des licenciements économiques faits pendant l'observation ou le mois suivant le plan, pas les salaires.
-- Liquidation, salaires dus après le jugement d'ouverture : AGS limitée à un mois et demi de salaire.
-
+- Stock et factures clients impayées : hors de l'actif disponible, seul compte l'argent mobilisable tout de suite.
+- Conciliation en cours : les créanciers peuvent encore poursuivre, mais le juge peut accorder jusqu'à 2 ans de délais sur demande.
+- Entrepreneur individuel : l'impôt sur le revenu et la CSG se recouvrent en principe sur tout son patrimoine.
+- Sauvegarde : l'AGS couvre les licenciements économiques de l'observation ou du mois suivant le plan, pas les salaires en retard.
 ## Ce qu'on oublie de lui dire
 - Salaires impayés en redressement ou liquidation : aucune démarche des salariés auprès de l'AGS.
-- Derniers salaires, congés payés : relevé du mandataire sous 10 jours, versement AGS sous 5 jours.
-- Autres créances salariales : relevé sous 3 mois, versement sous 8 jours.
-- Redressement ou liquidation : remettre dès le jugement au mandataire contrats, bulletins de paie et soldes de congés.
+- Derniers salaires et congés payés dus à l'ouverture : relevé du mandataire sous 10 jours, versement de l'AGS sous 5 jours.
 - Premier doute : entretien gratuit, anonyme et confidentiel avec le président du tribunal, annoncé sous 24 heures.
-- Dette Urssaf : échéancier de 12 mois au plus, première réponse en ligne sous 48 heures.
-- Dettes fiscales et sociales : un seul dossier confidentiel à la commission des chefs de services financiers (finances publiques).
-- Remise de dettes publiques : à demander dans les 2 mois de l'ouverture d'une conciliation, sauvegarde ou redressement.
-- Découvert dénoncé : saisir la médiation du crédit, gratuite, avant la fin du préavis de 60 jours.
-- Médiation du crédit en cours : concours bancaires maintenus.
-- Argent frais : remboursé en priorité seulement si l'accord de conciliation est homologué.
-- Pièces souvent oubliées : inventaire, trésorerie de moins d'un mois, attestation d'absence de mandat ad hoc ou conciliation dans les 18 mois.
+- Dette Urssaf d'un employeur : échéancier de 12 mois au plus, réponse sous 48 heures pour une demande en ligne.
+- Dettes fiscales et sociales : un seul dossier confidentiel à la commission des chefs de services financiers.
+- Remise de dettes fiscales ou sociales en conciliation : à demander dans les 5 mois de l'ouverture, avant la fin de la procédure.
+- Remise de dettes fiscales ou sociales en sauvegarde ou redressement : l'administrateur ou le mandataire la demande dans les 6 mois de l'ouverture et avant la fin de la procédure (D626-13).
+- Découvert dénoncé par la banque : saisir la médiation du crédit, gratuite, avant la fin du préavis, 60 jours au moins en principe.
+- Argent frais apporté en conciliation : remboursé en priorité seulement si l'accord est homologué.
+- Dépôt de bilan, pièces souvent oubliées : inventaire, trésorerie de moins d'un mois, attestation sur les mandats ad hoc ou conciliations des 18 derniers mois.
 - Faute de gestion : action possible pendant 3 ans après le jugement de liquidation.
 - Entreprise sans argent : liquidation possible, un fonds dédié paie le liquidateur.
-- Créance du proche prêteur : à déclarer au mandataire ou liquidateur dans les 2 mois du Bodacc. Si le retard n'est pas de son fait : relevé de forclusion à demander au juge-commissaire dans les 6 mois du Bodacc.
+- Proche qui a prêté de l'argent à l'entreprise : déclarer sa créance au mandataire ou liquidateur dans les 2 mois du Bodacc.
 - Dirigeant à bout : aide gratuite de l'APESA locale, dont 5 séances de psychologue.
-- Danger immédiat : 3114, 15 ou 18, l'APESA n'est pas un service d'urgence.
-- Entrepreneur individuel : résidence principale insaisissable pour dettes pro, sauf pièce pro, renonciation notariée, fraude fiscale ou manquements graves et répétés aux obligations fiscales.
+- Danger immédiat : appeler le 3114, le 15 ou le 18.
+- Entrepreneur individuel : résidence principale insaisissable pour les dettes pro, sauf la partie utilisée pour l'activité, une renonciation devant notaire ou, pour le fisc seulement, une fraude ou des manquements graves et répétés (L526-1).
+- Baisse d'activité prévisible : chômage partiel à demander avant de réduire les heures.
+- Arrêt pour sinistre, intempéries ou circonstance exceptionnelle : chômage partiel à demander sous 30 jours, 15 jours de silence valent accord.
 
 ---
 
@@ -142,7 +134,7 @@ que ses réserves de crédit ou les moratoires de ses créanciers lui permettent
 
 - **Actif disponible** : l'argent en banque et en caisse, plus les réserves de crédit : concours accordés par la banque et non utilisés (un découvert autorisé, par exemple), liquidités apportées par
   un dirigeant ou un associé, avances en compte courant ni bloquées ni réclamées, chèque de banque reçu. Les biens de l'entreprise (immeubles, stock, matériel) n'y sont pas (Service-Public F22352,
-  vérifiée le 01/01/2025), pas plus qu'une facture client tant qu'elle n'est pas payée.
+  vérifiée le 01/01/2025), pas plus que la valeur nominale d'une facture impayée. Vérifier les crédits immédiatement mobilisables.
 - **Passif exigible** : les dettes échues, certaines (non contestées), d'un montant déterminé, sur lesquelles le créancier n'a accordé aucun délai : factures fournisseurs échues, salaires, cotisations
   sociales et impôts échus, loyer, échéances de prêt arrivées à terme (même source).
 - **Calcul** : actif disponible moins passif exigible. Négatif : cessation des paiements. Exemple complet et variante avec délais accordés : [Calcul de la cessation des paiements : méthode et exemple chiffré](references/calcul-cessation-des-paiements.md)
@@ -151,8 +143,7 @@ que ses réserves de crédit ou les moratoires de ses créanciers lui permettent
   paiements ; le juge doit rechercher ce caractère artificiel, le seul fait que l'associé n'en demande pas le remboursement ne suffit pas (Cass. com., 04/03/2026, n° 24-22.234, non publié au
   Bulletin, lu sur courdecassation.fr). Dans cette affaire, le liquidateur s'en servait pour faire reculer la date de cessation.
 - **Qui fixe la date** : le tribunal, après avoir entendu le dirigeant. Sans date fixée, c'est celle du jugement d'ouverture ; elle peut être reportée, jamais plus de 18 mois avant le jugement, sur
-  demande faite dans l'année qui suit le jugement (L631-8). Les actes faits depuis cette date (période suspecte) peuvent être annulés : paiement d'une dette non échue, donation (aussi celle faite
-  dans les 6 mois d'avant), paiement d'une dette échue à un créancier qui connaissait la cessation (L632-1, L632-2). Ne favoriser aucun créancier une fois la cessation constatée.
+  demande faite dans l'année qui suit le jugement. Sauf fraude, le report ne peut précéder la décision définitive homologuant l'accord amiable (L631-8). Les actes faits depuis cette date (période suspecte) sont nuls pour le paiement d'une dette non échue, un mode de paiement non admis ou une donation. Annulation possible pour une donation dans les 6 mois d'avant ou le paiement normal d'une dette échue à un créancier qui connaissait la cessation (L632-1, L632-2). Ne favoriser aucun créancier une fois la cessation constatée.
 
 ### Étape 2 : le délai de 45 jours et ce que coûte un retard
 
@@ -170,7 +161,7 @@ que ses réserves de crédit ou les moratoires de ses créanciers lui permettent
 - **Conciliation en cours** : si les 45 jours expirent pendant une conciliation, le dirigeant n'a pas à déposer pendant la conciliation ; à la fin de la conciliation, s'il est toujours en cessation des
   paiements, il doit déposer **sans délai**, il ne dispose pas de 45 nouveaux jours (Cass. com., 20/11/2024, n° 23-12.297, publié, lu sur courdecassation.fr).
 - **Trop tôt ou trop tard** : aucun texte ne sanctionne une demande faite trop tôt, mais la procédure est publique ; le risque est le retard. Si la cessation est douteuse, la conciliation, confidentielle,
-  reste ouverte tant que la cessation a 45 jours au plus (L611-4). Faire chiffrer la situation par l'expert-comptable sans attendre.
+  reste ouverte si la cessation a 45 jours au plus, hors régime agricole et sous réserve du délai de 3 mois entre conciliations (L611-4 à L611-6). Faire chiffrer la situation par l'expert-comptable sans attendre.
 
 ### Étape 3 : les solutions avant la cessation des paiements
 
@@ -179,18 +170,18 @@ Détail de chacune, durées, coûts : [Procédures comparées et arbre de choix]
 1. **Parler avant que ça casse** : entretien gratuit, anonyme et confidentiel avec le président du tribunal de commerce (ou du tribunal des activités économiques, ou judiciaire pour les libéraux) ; chaque
    tribunal de commerce a un juge délégué à la prévention et une cellule de détection et de prévention, rendez-vous annoncé en moins de 24 heures (Service-Public F38108, vérifiée le 17/06/2026).
    Le président peut aussi convoquer lui-même le dirigeant (signaux : fonds propres négatifs, privilèges Urssaf et Trésor inscrits, comptes non déposés, injonctions de payer répétées).
-2. **Délais auprès des créanciers publics** : Urssaf, échéancier de 12 mois au plus (DSN transmise, toutes les cotisations salariales payées, première réponse sous 48 heures en ligne ; urssaf.fr,
+2. **Délais auprès des créanciers publics** : Urssaf, pour un employeur, échéancier de 12 mois au plus (DSN transmise, toutes les cotisations salariales payées, première réponse sous 48 heures en ligne ; urssaf.fr,
    mise à jour du 23/03/2026) ; impôts, plan de règlement pour des difficultés passagères, exceptionnelles et imprévisibles, en étant à jour de ses obligations, avec des garanties en principe, les
    intérêts de retard continuent (impots.gouv.fr, modifiée le 09/10/2026) ; **commission des chefs de services financiers** : un seul dossier, confidentiel, pour les dettes fiscales et les
    cotisations sociales patronales, à condition d'être à jour des déclarations et d'avoir payé la part salariale (même page). Codefi pour les entreprises de moins de 400 salariés non manifestement
-   compromises (urssaf.fr).
+   compromises (urssaf.fr). Pour demander une remise de dettes publiques à la commission, déposer le dossier avant la fin de la procédure et, dès l'ouverture, sous 5 mois en conciliation (débiteur ou conciliateur, D626-12), sous 6 mois en sauvegarde ou redressement (administrateur ou mandataire judiciaire, D626-13).
 3. **Médiation du crédit** (Banque de France) : gratuite, confidentielle, pour un problème avec une banque ou un assureur-crédit ; les concours bancaires existants sont maintenus pendant la médiation.
-   Découvert dénoncé par la banque : saisir la médiation avant la fin du préavis de 60 jours (mediateur-credit.banque-france.fr).
+   Découvert dénoncé par la banque : saisir la médiation avant la fin du préavis. Pour un concours non occasionnel à durée indéterminée, au moins 60 jours, sauf comportement gravement répréhensible ou situation irrémédiablement compromise (Code monétaire et financier, L313-12).
 4. **Mandat ad hoc** : un mandataire désigné par le président du tribunal négocie avec les créanciers ; confidentiel, sans durée maximale, entreprise pas en cessation des paiements, les poursuites des
    créanciers continuent (L611-3, L611-15 ; Service-Public F22290, vérifiée le 06/10/2026).
-5. **Conciliation** : conciliateur désigné par le président, 4 mois plus 1 mois au plus, entreprise pas en cessation des paiements depuis plus de 45 jours (L611-4, L611-6) ; accord constaté (confidentiel)
+5. **Conciliation** : conciliateur désigné par le président, 4 mois plus 1 mois au plus, prolongation jusqu'à décision si constatation ou homologation demandée à temps, entreprise pas en cessation des paiements depuis plus de 45 jours (hors activité agricole relevant du règlement amiable, L611-4 à L611-6) ; accord constaté (confidentiel)
    ou homologué (jugement publié, le comité social et économique est informé) ; pendant l'exécution de l'accord, les créanciers signataires ne poursuivent plus (L611-10-1) ; apports de trésorerie
-   nouveaux payés en priorité si une procédure s'ouvre ensuite, à condition que l'accord soit homologué (L611-11).
+   nouveaux pour poursuivre l'activité, hors augmentation de capital, payés en priorité si une procédure s'ouvre ensuite, à condition que l'accord soit homologué (L611-11).
 6. **Sauvegarde** : le dirigeant seul la demande, sans cessation des paiements, quand il a des difficultés qu'il ne peut pas surmonter (L620-1) ; public, gel des dettes antérieures, période d'observation
    12 mois au plus (L621-3), plan de 10 ans au plus (L626-12). **Sauvegarde accélérée** : après une conciliation, pour faire adopter un plan déjà préparé, comptes certifiés ou établis par un
    expert-comptable, cessation tolérée si elle date de 45 jours au plus avant la demande de conciliation (L628-1).
@@ -210,7 +201,7 @@ Détail de chacune, durées, coûts : [Procédures comparées et arbre de choix]
 - **Rétablissement professionnel** (entrepreneur individuel seulement, pas les sociétés) : cessation des paiements, redressement manifestement impossible, aucun salarié depuis 6 mois, activité encore exercée ou arrêtée
   depuis un an au plus, actif de moins de 15 000 euros tous patrimoines confondus, biens insaisissables de droit non comptés, pas d'instance prud'homale en cours, pas de liquidation pour insuffisance
   d'actif ni de rétablissement clôturé depuis moins de 5 ans (L645-1, L645-2, R645-1). Procédure de 4 mois sans prorogation, l'entrepreneur garde la gestion (L645-4, Service-Public F32095). À la
-  clôture, effacement des dettes antérieures signalées au juge, sauf dettes envers les salariés, pensions alimentaires et quelques autres (L645-11).
+  clôture, effacement des dettes antérieures signalées au juge, sauf notamment salaires, pensions alimentaires et dettes d'un patrimoine dont la situation n'est pas irrémédiablement compromise. Aucun effacement en cas de passif disproportionné au regard de l'actif hors biens insaisissables de droit (L645-11).
 
 ### Étape 5 : ce que chaque procédure change pour le dirigeant
 
@@ -218,8 +209,8 @@ Détail de chacune, durées, coûts : [Procédures comparées et arbre de choix]
 | --- | --- | --- | --- | --- | --- |
 | Délais Urssaf, impôts, commission des chefs de services financiers | oui | non, échéancier | non touchés | non touchée | 12 mois au plus (Urssaf), plan à négocier ailleurs |
 | Mandat ad hoc | oui | non, poursuites maintenues | CSE non informé (L611-3) | non touchée | pas de maximum |
-| Conciliation | oui sauf accord homologué | non, mais délais de grâce jusqu'à 2 ans sur demande | CSE non informé, sauf demande d'homologation | peut invoquer les délais obtenus et l'accord (L611-10-2) | 5 mois au plus |
-| Sauvegarde | non (publicité Bodacc) | oui | l'AGS ne paie pas les salaires, seulement certaines indemnités de licenciement | poursuites suspendues jusqu'au plan, puis peut invoquer le plan | 12 mois d'observation, plan 10 ans |
+| Conciliation | oui sauf accord homologué | non, délais possibles sur demande après mise en demeure, poursuites ou refus dans le délai du conciliateur (2 ans au plus pour l'échu, durée de la mission pour le non-échu en cas de refus, L611-7) | CSE non informé, sauf demande d'homologation | peut invoquer les délais obtenus et l'accord (L611-10-2) | 5 mois sauf décision sur l'accord en attente |
+| Sauvegarde | non (publicité Bodacc) | oui | AGS pour certaines ruptures, dont le délai de réponse au contrat de sécurisation professionnelle | poursuites suspendues jusqu'au plan, puis peut invoquer le plan | 12 mois d'observation, plan 10 ans |
 | Redressement | non | oui | contrats continuent, garantie AGS | poursuites suspendues jusqu'au plan, puis peut invoquer le plan | 18 mois d'observation au plus, plan 10 ans |
 | Liquidation | non | oui, activité arrêtée | licenciés sous 15 jours (21 avec plan de sauvegarde de l'emploi), garantie AGS | non protégée, poursuivable tout de suite pour les sommes échues | variable (simplifiée : 6 mois ou 1 an, plus 3) |
 | Rétablissement professionnel | non relevé | pas d'arrêt automatique, le juge peut reporter les paiements 4 mois au plus | aucun salarié (condition) | sans objet pour un entrepreneur individuel | 4 mois |
@@ -235,9 +226,8 @@ Détail de chacune, durées, coûts : [Procédures comparées et arbre de choix]
   (Service-Public F37436). La clôture pour insuffisance d'actif ne libère pas la caution ; si elle paie, elle peut poursuivre le débiteur (L643-11 II). La liquidation ne clôture pas à elle seule le
   compte courant bancaire : son solde n'en devient pas exigible et la caution n'a pas à le payer de ce seul fait (Cass. com., 11/09/2024, n° 23-12.695, publié, lu sur courdecassation.fr). Un
   entrepreneur individuel ne peut plus se porter caution de sa propre entreprise (Service-Public F36354).
-- **Entrepreneur individuel** : patrimoines professionnel et personnel séparés pour les dettes nées depuis le 15/05/2022 ; un créancier professionnel plus ancien peut encore saisir les biens personnels, sauf la résidence principale insaisissable. Dettes professionnelles et personnelles bien distinctes : la liquidation ne traite que le
-  patrimoine professionnel, le passif personnel va à la commission de surendettement avec l'accord de l'entrepreneur ; dettes mêlées : la liquidation porte sur les deux patrimoines. Impôt sur le
-  revenu, taxe foncière des biens professionnels et cotisations sociales restent recouvrables sur tout le patrimoine (Service-Public F36354, vérifiée le 20/01/2026).
+- **Entrepreneur individuel** : patrimoines professionnel et personnel séparés pour les dettes nées depuis le 15/05/2022 ; un créancier professionnel plus ancien peut encore saisir les biens personnels, sauf la résidence principale insaisissable. Sans surendettement personnel, la liquidation vise le patrimoine professionnel. En cas de surendettement personnel aussi, traitement commun dans les limites des droits de chaque créancier. Si les patrimoines ont été strictement séparés et les créanciers professionnels sans droit sur le patrimoine personnel, la commission de surendettement traite le volet personnel avec l'accord du débiteur (L681-2).
+  Le fisc peut poursuivre sur les deux patrimoines la taxe foncière des immeubles professionnels et, sauf option pour l'impôt sur les sociétés, l'impôt sur le revenu et les prélèvements sociaux. Pour l'Urssaf, distinguer la CSG et la CRDS des cotisations ordinaires. Pour ces dernières, vérifier fraude ou manquements graves et répétés ayant empêché le recouvrement (L526-24, LPF L273 B, CSS L133-4-7).
 
 ### Étape 6 : la responsabilité personnelle du dirigeant
 
@@ -281,15 +271,20 @@ frais de greffe et de publicité avancés par le Trésor public quand les fonds 
 ## À connaître aussi (lu à la source le 25/12/2026)
 
 - Loyer commercial impayé : si le bail contient une clause résolutoire, il est résilié de plein droit 1 mois après un commandement de payer délivré par commissaire de justice, mentionnant ce délai à peine de nullité, et resté sans effet, sauf si le locataire obtient du juge des délais de paiement, 2 ans au plus, et les respecte. Pour les demandes introduites depuis le 28/05/2026, ces délais sont subordonnés à deux conditions : que le locataire puisse régler l'arriéré dans les délais demandés et qu'il ait repris le paiement intégral du loyer courant avant la première audience (Code de commerce L145-41, modifié par la loi 2026-403 du 26/05/2026 ; [Service-Public F31707](https://entreprendre.service-public.gouv.fr/vosdroits/F31707), vérifiée le 28/05/2026, lu le 25/12/2026).
-- Un créancier antérieur autre qu'un salarié, y compris un proche qui a prêté à la société, déclare sa créance au mandataire judiciaire (au liquidateur en liquidation) dans les 2 mois de la publication du jugement d'ouverture au Bodacc ; hors délai, elle ne pourra pas être réglée, sauf si l'entreprise l'a elle-même portée à la connaissance du mandataire (déclaration alors présumée faite pour le créancier). Le délai part de l'avis recommandé du mandataire pour le titulaire d'une sûreté ou d'un contrat publiés, et passe à 4 mois pour un créancier situé hors de France métropolitaine quand le tribunal y siège, ou, quand le tribunal siège outre-mer, pour un créancier situé hors du département ou de la collectivité de ce tribunal. Le retard ne se rattrape que par un relevé de forclusion, demandé au juge-commissaire dans les 6 mois de la publication (de la réception de l'avis pour le titulaire d'une sûreté ou d'un contrat publiés ; du jour où le créancier ne pouvait plus ignorer sa créance s'il prouve qu'il lui était impossible de la connaître avant la fin des 6 mois) et accordé seulement si le retard n'est pas dû au créancier (hospitalisation, omission sur la liste remise par l'entreprise), avec ensuite 1 mois pour déclarer ([Service-Public F22359](https://entreprendre.service-public.gouv.fr/vosdroits/F22359), vérifiée le 08/10/2026 ; délai de 2 mois confirmé par [Service-Public F37434](https://entreprendre.service-public.gouv.fr/vosdroits/F37434), vérifiée le 01/01/2025 ; lu le 25/12/2026, articles L622-24, L622-26 et R622-24).
+- Un créancier antérieur autre qu'un salarié, y compris un proche qui a prêté à la société, déclare sa créance au mandataire judiciaire (au liquidateur en liquidation) dans les 2 mois de la publication du jugement d'ouverture au Bodacc ; hors délai, elle ne pourra pas être réglée, sauf si l'entreprise l'a elle-même portée à la connaissance du mandataire (déclaration alors présumée faite pour le créancier). Le délai part de l'avis recommandé du mandataire pour le titulaire d'une sûreté ou d'un contrat publiés, et passe à 4 mois pour un créancier situé hors de France métropolitaine quand le tribunal y siège, ou, quand le tribunal siège outre-mer, pour un créancier situé hors du département ou de la collectivité de ce tribunal. Le retard ne se rattrape que par un relevé de forclusion, demandé au juge-commissaire dans les 6 mois de la publication (de la réception de l'avis pour le titulaire d'une sûreté ou d'un contrat publiés ; du jour où le créancier ne pouvait plus ignorer sa créance s'il prouve qu'il lui était impossible de la connaître avant la fin des 6 mois) et accordé si le retard n'est pas dû au créancier (hospitalisation, par exemple) ou résulte de l'omission sur la liste remise par l'entreprise, avec ensuite 1 mois pour déclarer ([Service-Public F22359](https://entreprendre.service-public.gouv.fr/vosdroits/F22359), vérifiée le 08/10/2026 ; délai de 2 mois confirmé par [Service-Public F37434](https://entreprendre.service-public.gouv.fr/vosdroits/F37434), vérifiée le 01/01/2025 ; lu le 25/12/2026, articles L622-24, L622-26 et R622-24).
 - En sauvegarde et en redressement, le jugement d'ouverture interdit de plein droit à l'entreprise de payer toute créance née avant lui, quel que soit le créancier. Exceptions : la compensation de créances connexes, les créances alimentaires, les derniers salaires superprivilégiés, à payer dans les 10 jours du jugement sur ordonnance du juge-commissaire si les fonds le permettent (L625-8), et le paiement autorisé par le juge-commissaire, soit pour retirer un gage ou une chose légitimement retenue ou récupérer un bien transféré en garantie dans une fiducie, quand la poursuite de l'activité le justifie, soit pour lever l'option d'achat d'un crédit-bail, si le montant à payer est inférieur à la valeur marchande du bien, soit pour payer un transporteur qui exerce l'action directe de l'article L132-8. Un paiement interdit est annulé à la demande de tout intéressé ou du ministère public, dans les 3 ans du paiement (L622-7, cité par [BOFiP BOI-REC-EVTS-10-20-10-10](https://bofip.impots.gouv.fr/bofip/654-PGP.html/identifiant=BOI-REC-EVTS-10-20-10-10-20211215), version en vigueur depuis le 15/12/2021 ; interdiction confirmée en redressement par [Service-Public F37434](https://entreprendre.service-public.gouv.fr/vosdroits/F37434), vérifiée le 01/01/2025 ; lu le 25/12/2026).
 - Dirigeant en détresse : l'APESA propose une aide psychologique gratuite, dont 5 séances avec un psychologue. Ce n'est pas un service d'urgence : en cas de danger immédiat, le 3114 (prévention du suicide, 24h/24 et 7j/7), le 15 ou le 18 répondent tout de suite. Il écrit directement à l'APESA locale (liste sur [apesa-france.com](https://www.apesa-france.com/)), ou un juge, un greffier, un expert-comptable, un avocat ou un mandataire judiciaire donne l'alerte avec son accord ([Service-Public F38501](https://entreprendre.service-public.gouv.fr/vosdroits/F38501), vérifiée le 21/07/2026, lu le 25/12/2026).
-- Salaires impayés à l'ouverture d'un redressement ou d'une liquidation : les salariés n'ont aucune démarche à faire auprès de l'AGS. En sauvegarde, l'AGS ne garantit pas les salaires, seulement les indemnités de rupture des licenciements économiques faits pendant la période d'observation ou dans le mois qui suit le jugement arrêtant le plan. Le mandataire ou le liquidateur établit le relevé dans les 10 jours du jugement pour les créances superprivilégiées (derniers salaires, congés payés) et dans les 3 mois pour les autres, l'AGS lui verse les fonds dans les 5 jours de la réception du relevé (8 jours pour les relevés à 3 mois) et il les reverse aussitôt ; le dirigeant lui remet donc dès le jugement contrats, bulletins de paie et soldes de congés. La limite d'un mois et demi de salaire vise les salaires dus après le jugement quand la liquidation est prononcée (période d'observation, 15 ou 21 jours suivant la liquidation, maintien provisoire de l'activité : L3253-8, 5°), alors que les arriérés dus au jour du jugement d'ouverture relèvent du 1°, dans la limite du plafond général ; Service-Public l'énonce plus largement pour la liquidation directe, à faire confirmer par le liquidateur ([Code du travail L3253-8](https://code.travail.gouv.fr/code-du-travail/l3253-8), [L3253-19](https://code.travail.gouv.fr/code-du-travail/l3253-19) et [L3253-21](https://code.travail.gouv.fr/code-du-travail/l3253-21) ; [Service-Public F31409](https://entreprendre.service-public.gouv.fr/vosdroits/F31409), vérifiée le 01/01/2026 ; lu le 25/12/2026).
+- Salaires impayés à l'ouverture d'un redressement ou d'une liquidation : les salariés n'ont aucune démarche à faire auprès de l'AGS. En sauvegarde, l'AGS couvre les créances de rupture pendant l'observation ou dans le mois suivant le plan, y compris les salaires du délai de réponse au contrat de sécurisation professionnelle proposé dans ces périodes (L3253-8, 2° et 3°). Le mandataire ou le liquidateur établit le relevé dans les 10 jours du jugement pour les créances superprivilégiées (derniers salaires, congés payés) et dans les 3 mois pour les autres, l'AGS lui verse les fonds dans les 5 jours de la réception du relevé (8 jours pour les relevés à 3 mois) et il les reverse aussitôt ; le dirigeant lui remet donc dès le jugement contrats, bulletins de paie et soldes de congés. La limite d'un mois et demi de salaire vise les salaires dus après le jugement quand la liquidation est prononcée (période d'observation, 15 ou 21 jours suivant la liquidation, maintien provisoire de l'activité : L3253-8, 5°), alors que les arriérés dus au jour du jugement d'ouverture relèvent du 1°, dans la limite du plafond général ; Service-Public l'énonce plus largement pour la liquidation directe, à faire confirmer par le liquidateur ([Code du travail L3253-8](https://code.travail.gouv.fr/code-du-travail/l3253-8), [L3253-19](https://code.travail.gouv.fr/code-du-travail/l3253-19) et [L3253-21](https://code.travail.gouv.fr/code-du-travail/l3253-21) ; [Service-Public F31409](https://entreprendre.service-public.gouv.fr/vosdroits/F31409), vérifiée le 01/01/2026 ; lu le 25/12/2026).
 - En liquidation, c'est le liquidateur, et non le dirigeant dessaisi, qui met en œuvre la procédure de licenciement économique, consulte le comité social et économique s'il existe et saisit l'AGS. Les 15 jours (21 avec un plan de sauvegarde de l'emploi) courent du jugement ou, si l'activité est maintenue provisoirement, de la fin de ce maintien ; le dirigeant n'a donc pas à licencier lui-même dans l'urgence avant le jugement ([Service-Public F37436](https://entreprendre.service-public.gouv.fr/vosdroits/F37436), vérifiée le 01/01/2025 ; [justice.fr](https://www.justice.fr/fiche/liquidation-judiciaire-societe), mise à jour le 01/01/2025 ; lu le 25/12/2026).
 - Ce que la banque peut réclamer au dirigeant caution est borné par l'acte : au plus le montant maximal qui y est écrit en lettres et en chiffres, principal et accessoires (intérêts, pénalités) compris, et pour la durée prévue. La caution solidaire, de règle pour un cautionnement commercial, peut être poursuivie pour le tout sans que la banque ait d'abord épuisé ses recours contre la société. Exception : en sauvegarde et en redressement, les poursuites contre le dirigeant caution sont suspendues jusqu'au jugement qui arrête le plan ou prononce la liquidation. Une fois le plan arrêté, il peut opposer ce plan à la banque qui le poursuit. En liquidation, les poursuites sont possibles tout de suite, mais pour les seules sommes échues : la caution ne doit les échéances à venir du prêt qu'à leur date d'origine. Autre limite : si la banque n'a pas informé la caution, avant le 31 mars de chaque année, de ce qui reste dû, la caution ne doit pas les intérêts et pénalités de la période. Relire l'acte (montant, durée, solidarité) et retrouver ces lettres annuelles avant toute discussion avec la banque ([justice.fr](https://www.justice.fr/fiche/garantir-dette-cautionnement), mise à jour le 13/02/2023 ; suspension en sauvegarde et en redressement lue sur [BOFiP BOI-REC-GAR-20-40-40-10](https://bofip.impots.gouv.fr/bofip/6941-PGP.html), en vigueur depuis le 15/12/2021 ; poursuite en liquidation sans attendre l'admission de la créance confirmée par [justice.fr](https://www.justice.fr/fiche/liquidation-judiciaire-societe), mise à jour le 01/01/2025 ; lu le 25/12/2026, articles du Code civil non relus sur Légifrance).
-- Après un commandement de payer visant la clause résolutoire, le mois court quoi qu'il arrive : une proposition d'échéancier restée sans réponse, ou acceptée seulement à l'oral, n'empêche pas la résiliation automatique. Seuls l'arrêtent le paiement complet dans le mois, un accord écrit du bailleur qui accepte l'échéancier (montants et dates) et renonce à se prévaloir du commandement tant qu'il est respecté, ou des délais accordés par le juge, 2 ans au plus. Depuis le 28/05/2026, le juge tient compte de la reprise du paiement du loyer courant avant la première audience et de la capacité du locataire à régler l'arriéré dans les délais demandés. Faute d'accord signé avant la fin du mois, saisir le juge sans attendre et reprendre le paiement du loyer courant ([Service-Public F31707](https://entreprendre.service-public.gouv.fr/vosdroits/F31707), vérifiée le 28/05/2026 ; [justice.fr](http://www.justice.fr/fiche/resiliation-fin-bail-commercial), mise à jour le 06/06/2025 ; lu le 25/12/2026).
+- Après un commandement de payer visant la clause résolutoire, ne pas compter sur le silence ou un simple accord oral sur un échéancier. Le bailleur peut renoncer même tacitement au bénéfice de la clause par des actes sans équivoque ([Cass. 3e civ., 21/01/2021, n° 19-24.466, § 8](https://www.legifrance.gouv.fr/juri/id/JURITEXT000043087453)). Pour le prouver, obtenir un écrit précisant les montants, les dates et la renonciation tant que l'échéancier est respecté. À défaut, payer intégralement dans le mois ou demander au juge la suspension et des délais, 2 ans au plus. Depuis le 28/05/2026, la suspension pour loyers impayés exige la reprise du paiement intégral du loyer courant avant la première audience et la capacité du locataire à régler l'arriéré dans les délais demandés. Faute d'accord signé avant la fin du mois, saisir le juge sans attendre et reprendre le paiement du loyer courant ([Service-Public F31707](https://entreprendre.service-public.gouv.fr/vosdroits/F31707), vérifiée le 28/05/2026 ; [justice.fr](http://www.justice.fr/fiche/resiliation-fin-bail-commercial), mise à jour le 06/06/2025 ; lu le 25/12/2026).
 - Bail commercial menacé pour loyers impayés : le jugement d'ouverture d'une sauvegarde ou d'un redressement interrompt ou interdit l'action du bailleur en résiliation pour des loyers antérieurs, qu'il doit déclarer au mandataire (L622-21). Le bail est en revanche perdu s'il a déjà été résilié par une décision de justice définitive avant l'ouverture. Les loyers et charges postérieurs se paient à l'échéance : s'ils restent impayés 3 mois après le jugement, le bailleur peut demander au juge-commissaire de constater la résiliation, et ce juge ne peut pas accorder de délai de paiement. Payer avant la fin des 3 mois empêche la résiliation ([Service-Public F36624](https://entreprendre.service-public.gouv.fr/vosdroits/F36624), vérifiée le 17/07/2026 ; [BOFiP BOI-REC-EVTS-10-20-10-10](https://bofip.impots.gouv.fr/bofip/654-PGP.html/identifiant=BOI-REC-EVTS-10-20-10-10-20211215), en vigueur depuis le 15/12/2021 ; lu le 25/12/2026, articles L622-14 et L622-21, arrêt Cass. 3e civ., 04/07/2019, n° 18-16.453 non lu sur courdecassation.fr).
 - Entrepreneur individuel immatriculé (micro-entrepreneur compris) : sa résidence principale est insaisissable par les créanciers professionnels, sans formalité, y compris en liquidation judiciaire ; si elle est vendue, le prix le reste s'il sert à racheter une résidence principale dans l'année. Exceptions : la partie du logement utilisée pour l'activité (bureau, atelier, stockage), mais y domicilier l'entreprise ne retire pas la protection ; les créanciers personnels, comme la banque du prêt immobilier ; la renonciation par acte notarié ; le fisc en cas de manœuvres frauduleuses ou de manquements graves et répétés aux obligations fiscales. Les autres biens immobiliers personnels (résidence secondaire, terrain) n'ont pas cette insaisissabilité automatique : la séparation des patrimoines les met en principe à l'abri des créanciers professionnels pour les dettes nées depuis le 15/05/2022, mais pas si l'entrepreneur y a renoncé pour un créancier, ni pour l'impôt sur le revenu, ni après la cessation d'activité, qui réunit les deux patrimoines. Une déclaration d'insaisissabilité, notariée et publiée, renforce leur protection, seulement contre les dettes professionnelles nées après sa publication (Code de commerce L526-1 et L526-3 ; [Service-Public F31204](https://entreprendre.service-public.gouv.fr/vosdroits/F31204), vérifiée le 20/01/2026 ; [Service-Public F36354](https://entreprendre.service-public.gouv.fr/vosdroits/F36354), vérifiée le 20/01/2026 ; lu le 25/12/2026).
+
+## À connaître aussi (lu à la source le 28/12/2026)
+
+- Activité partielle, pour une baisse d'activité passagère : motif économique, difficultés d'approvisionnement, sinistre, restructuration ou circonstance exceptionnelle ([R5122-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000027629135)). La demande au préfet est préalable, avec l'avis du CSE à partir de 50 salariés. Exception, activité suspendue par un sinistre ou des intempéries exceptionnelles (une simple baisse d'horaire ne suffit pas), ou autre circonstance exceptionnelle : la demande part dans les 30 jours qui suivent le placement des salariés ([R5122-3](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041757522)), et l'avis du CSE peut suivre dans les 2 mois de la demande ([R5122-2](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042487814)). L'absence de réponse sous 15 jours vaut acceptation ([R5122-4](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046824699)). Autorisation de 3 mois au plus, renouvelable jusqu'à 6 mois sur 12 mois consécutifs ; sinistre ou intempéries exceptionnelles : jusqu'à 6 mois dès la première autorisation, renouvelable ([R5122-9](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042487803)). Indemnité du salarié : 60 % du brut horaire ([R5122-18](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046824694)) ; allocation à l'employeur : 36 % ([D5122-13](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053419237)), toutes deux calculées sur 4,5 Smic au plus. Minimum par heure chômée au 28/12/2026 : 9,90 € pour l'indemnité et 8,57 € pour l'allocation, avec des exceptions (apprentis payés sous le Smic, par exemple) ; montants à relire en 2027 ([Service-Public F23503](https://entreprendre.service-public.gouv.fr/vosdroits/F23503), vérifiée le 01/12/2026).
+- Superprivilège des salaires : à l'ouverture d'une sauvegarde, d'un redressement ou d'une liquidation, les rémunérations des 60 derniers jours de travail passent avant toute autre créance privilégiée, dans la limite de deux fois le plafond mensuel de la Sécurité sociale : 8 010 € par mois en 2026, 8 150 € en 2027 ([L3253-2](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006902896), [D3253-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018533647) ; plafond 2027 : [arrêté du 18/11/2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159295)).
 
 ## Les règles qui ont changé
 
@@ -299,13 +294,13 @@ frais de greffe et de publicité avancés par le Trésor public quand les fonds 
 | Entrepreneur individuel | Un seul patrimoine, la caution de son activité possible | Patrimoine professionnel séparé pour les dettes nées depuis le 15/05/2022, rétablissement professionnel et liquidation simplifiée aménagés | 15/05/2022 (loi 2022-172) | L631-1, L641-2, L645-1, Service-Public F36354 |
 | Délai de 45 jours qui expire pendant une conciliation | Question non tranchée par la Cour de cassation | Pas d'obligation de déposer pendant la conciliation ; dépôt sans délai à sa fin | Cass. com., 20/11/2024, n° 23-12.297, publié | courdecassation.fr |
 | Compte courant d'une société en liquidation | Clôturé par la liquidation, solde exigible de la caution (Cass. com., 13/12/2016) | Pas clôturé de ce seul fait : solde non exigible, la caution n'est pas tenue de le payer | Cass. com., 11/09/2024, n° 23-12.695, publié | courdecassation.fr (Service-Public A17875 le dit à tort d'assemblée plénière) |
-| Paiements de cotisations salariales, de TVA et de prélèvement à la source faits après la cessation | Annulables si le créancier connaissait la cessation | Plus annulables sur ce fondement | procédures ouvertes à partir du 01/01/2027 (loi 2025-1403 du 30/12/2025, financement de la sécurité sociale pour 2026) | L632-2 |
+| Paiements de cotisations salariales, de TVA et de prélèvement à la source faits après la cessation | Annulables si le créancier connaissait la cessation | Plus annulables sur ce fondement | procédures ouvertes ou liquidations prononcées à partir du 01/01/2027 (loi 2025-1403 du 30/12/2025, financement de la sécurité sociale pour 2026) | L632-2 |
 
 ## Pièges fréquents
 
 - **Attendre « que ça passe » et payer les amis d'abord.** Après la cessation, payer un créancier au détriment des autres en connaissant la cessation est un grief de faillite personnelle (L653-5), et le
   paiement peut être annulé si le créancier la connaissait aussi (L632-2). Traiter tous les créanciers de même rang de la même façon.
-- **Compter le stock ou les factures clients dans l'actif disponible.** Ils n'y sont pas : un dirigeant qui a 100 000 euros de stock peut quand même être en cessation. À l'inverse, un découvert autorisé
+- **Compter le stock ou les factures clients à leur valeur nominale.** Retenir seulement les liquidités et crédits immédiatement mobilisables : un dirigeant qui a 100 000 euros de stock peut quand même être en cessation. À l'inverse, un découvert autorisé
   non utilisé compte.
 - **Croire qu'un délai oral protège.** Seul un moratoire que le créancier a accordé (de préférence écrit) retire la dette du passif exigible.
 - **Demander une conciliation alors que la cessation a plus de 45 jours.** Elle est fermée (L611-4) : il reste le redressement ou la liquidation, et la sauvegarde suppose de ne pas être en cessation.
@@ -351,7 +346,7 @@ L'assistant du client a internet. Pages officielles à ouvrir, dans cet ordre, p
 1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** ; une règle ou un chiffre qui n'a pas été relu en ligne n'est pas vérifié : il porte la date de son relevé (« relevée le 18/11/2026, texte officiel pas encore relu ; à reconfirmer avant d'agir ») et n'est jamais donné pour vérifié.
 2. **Ne jamais inventer** de fait, de chiffre ni de tarif. Le choix entre sauvegarde et redressement dépend de la cessation des paiements : une fois constatée, elle ferme la sauvegarde.
 3. **Prévenir** quand une règle vient de changer : tribunaux des activités économiques depuis le 01/01/2025, arrêts de 2024 sur la conciliation et le compte courant, nouvelle règle de L632-2 pour
-   les procédures ouvertes à partir du 01/01/2027.
+   les procédures ouvertes ou liquidations prononcées à partir du 01/01/2027.
 
 
 ## Pas d'outil de calcul
@@ -410,7 +405,7 @@ Cette fiche n'a pas de calcul à part : la méthode ci-dessus est son contenu.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). La page de chaque fournisseur ou créancier garde ce qui est dû et le délai obtenu, pour présenter une situation claire à un conseil ou au tribunal.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

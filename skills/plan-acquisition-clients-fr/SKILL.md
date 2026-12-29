@@ -4,7 +4,7 @@ description: "Trouver des clients. Méthode professionnelle, avec ses pièges et
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 03/10/2026 et le 25/12/2026, sauf 2 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : sources datées entre le 03/10/2026 et le 25/12/2026, sauf 2 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Pour chaque canal, le compte gratuit calcule ce que vous coûte un client et en combien de mois il se rembourse, puis le nombre de rendez-vous qu'exige votre objectif.
 
 # Avant de lire ce qui suit
 
@@ -292,14 +292,14 @@ Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous
 
 Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de calcul et les données officielles en accès libre, dans un quota mensuel. Les lectures supplémentaires (texte officiel d'un article de loi ou d'une convention collective, comptes et dirigeants déposés au registre, disponibilité d'un nom de société) sont réservées aux offres payantes, selon disponibilité des sources. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
+- **Chiffrer ce que coûte un client et ce qu'il faut pour en gagner d'autres** (outil `originskill_acquisition_plan_calculer`) : À partir de ce que chaque canal a coûté et rapporté, donne le coût d'un client par canal, ce qu'un client rapporte, le délai pour récupérer ce coût, puis le budget et le nombre de contacts nécessaires pour atteindre un objectif de clients.
 - **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
 - **Retrouver la fiche d'une entreprise avec son numéro SIREN** (outil `originskill_entreprise_profil`) : Rend ce que les registres publics disent d'une entreprise : nom, forme juridique, activité, effectif, adresse du siège, dirigeants publiés, entreprise en activité ou fermée.
 - **Lire les annonces légales d'une entreprise** (outil `originskill_bodacc_annonces`) : Lit les annonces publiées au Bulletin officiel des annonces civiles et commerciales sur une entreprise : procédures collectives, ventes, comptes déposés, modifications.
-- **Chiffrer ce que coûte un client et ce qu'il faut pour en gagner d'autres** (outil `originskill_acquisition_plan_calculer`) : À partir de ce que chaque canal a coûté et rapporté, donne le coût d'un client par canal, ce qu'un client rapporte, le délai pour récupérer ce coût, puis le budget et le nombre de contacts nécessaires pour atteindre un objectif de clients.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Panier moyen, taux de marge et valeur de votre heure sont enregistrés : le trimestre suivant, vous n'ajoutez que les dépenses et les résultats.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

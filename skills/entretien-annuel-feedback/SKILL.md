@@ -251,7 +251,7 @@ Taux = k incidents sur n occasions comparables. Intervalle de Wilson à 95 % :
 
 ## Chercher en ligne
 
-La recherche en ligne ne sert qu'à trouver : (a) un salaire public pour **ce métier précis, dans cette zone**, tiré d'une statistique officielle datée (institut de statistique, organisation professionnelle), avec médiane, échantillon, année et périmètre ; (b) quelques offres d'emploi comparables, datées, comme prix demandé ; (c) le barème ou l'accord de branche que le dirigeant cite, ouvert lui-même. Ne prouvent rien : fourchettes de blogs ou de sites de recrutement sans méthode ni date, extrait de résultat de recherche sans ouvrir la page. Une donnée trouvée se donne avec source, date et ce qu'elle vaut (une indication, pas la valeur de cette personne). Si rien de daté n'est trouvé, le dire.
+Pour situer une rémunération, les sources utiles comprennent : (a) un salaire public pour **ce métier précis, dans cette zone**, tiré d'une statistique officielle datée (institut de statistique, organisation professionnelle), avec médiane, échantillon, année et périmètre ; (b) quelques offres d'emploi comparables, datées, comme prix demandé ; (c) le barème ou l'accord de branche que le dirigeant cite, ouvert lui-même. Ne prouvent rien : fourchettes de blogs ou de sites de recrutement sans méthode ni date, extrait de résultat de recherche sans ouvrir la page. Une donnée trouvée se donne avec source, date et ce qu'elle vaut (une indication, pas la valeur de cette personne). Si rien de daté n'est trouvé, le dire.
 
 ## Le point d'étape (test écrit d'avance)
 
@@ -347,7 +347,7 @@ Cette fiche n'a pas de calcul à part : la méthode ci-dessus est son contenu.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Avant l'entretien, vous retrouvez l'ancienneté, le salaire et la classification du salarié, et les objectifs décidés l'an dernier s'ils ont été notés.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

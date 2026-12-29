@@ -2,15 +2,15 @@
 
 Un contrôle rouge n'autorise pas une sortie vide.
 
-## 1. Réponse complète d'abord
+## 1. Préparation des contacts
 
-- Sur une demande ouverte : la réponse complète d'un bon praticien du métier nommé (trame, messages rédigés en entier, script d'appel, mention d'opposition, règles d'arrêt), puis le fait décisif et le calcul.
+- Selon les canaux retenus, la préparation couvre la trame, les messages, le script d'appel, la mention d'opposition et les règles d'arrêt.
 - Les messages sont des brouillons à relire, avec champs entre crochets ; aucune preuve ni promesse inventée.
 
 ## 2. Faits
 
 - Faits de la conversation courante d'abord. Pas de redemande.
-- Une seule question décisive, en fin de réponse : besoin existant, cycle de décision, capacité en heures. Rien de tranché avant.
+- Le besoin existant, le cycle de décision et la capacité en heures permettent d'ajuster la cadence.
 
 ## 3. Chiffres
 
@@ -20,7 +20,7 @@ Un contrôle rouge n'autorise pas une sortie vide.
 
 ## 4. Auteurs
 
-- Aucun nom d'auteur ni date de billet dans la réponse, sauf désaccord qui change la décision ou demande de la personne. Alors : auteur, surface, éditeur exacts, une phrase, un auteur.
+- Chaque recommandation citée est attribuée à son auteur, à sa publication et à son éditeur exacts.
 
 ## 5. Canaux
 

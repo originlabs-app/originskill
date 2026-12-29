@@ -4,7 +4,7 @@ description: "Quelles aides pour créer mon entreprise ?. Méthode professionnel
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Droit à l'Acre et date limite pour la demander, capital ou allocations chômage chaque mois : le compte gratuit chiffre votre cas et donne les dates à ne pas manquer.
 
 # Avant de lire ce qui suit
 
@@ -129,7 +129,7 @@ inventé. Depuis le 1er janvier 2026, l'Acre a changé de nature : c'est le piè
 Quand **ne pas** l'utiliser : choisir le statut juridique (micro, société) ou la franchise de TVA (fiche
 `tva-franchise-ou-reel-fr`) ; fixer sa rémunération de dirigeant (fiche `remuneration-dirigeant-fr`) ; le premier
 salarié (fiche `premiere-embauche-fr`) ; le plan de trésorerie (fiche `tresorerie-12-mois-fr`) ; une activité
-agricole (mutualité sociale agricole, règles propres) ; une profession libérale réglementée (caisse propre) ; le
+agricole (mutualité sociale agricole, règles propres) ; le calcul des cotisations propres aux professions libérales réglementées ; le
 conseil individuel d'un conseiller France Travail ou d'un expert-comptable, qui reste le dernier mot sur un dossier.
 
 ## Les faits qui décident
@@ -142,6 +142,13 @@ Chacun de ces faits peut changer la réponse.
   gérant minoritaire ou égalitaire de SARL).
 - **La situation à la date de début d'activité** : indemnisé par France Travail, inscrit sans indemnisation, RSA ou ASS,
   moins de 30 ans, zone de revitalisation rurale… Depuis 2026, elle ouvre ou ferme l'Acre.
+- **Activités médicales**. Pour une profession libérale réglementée, lorsque l’exclusion change la conclusion,
+  vérifier si la personne est étudiante en médecine autorisée à remplacer, ou médecin dont l’activité libérale se limite aux
+  remplacements, à la régulation des soins (service d’accès aux soins ou permanence des soins) ou à la vaccination en campagne.
+  Le texte vise également les médecins en cumul intégral emploi-retraite à l’âge du taux plein automatique.
+  Ces personnes sont exclues de l’Acre ([L131-6-4](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053282569)
+  et [L642-4-2](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051290062), lus le 28/12/2026).
+  Si la profession est déjà connue, renseigner directement le fait. Pour les autres professions réglementées, le calcul propre à la caisse reste hors périmètre.
 - **Les droits à l'ARE** : allocation journalière brute et jours restants à la date de début d'activité, et la date de
   fin du contrat de travail qui les a ouverts (elle décide du taux de l'ARCE et du plafond du cumul).
 - **La rémunération ou le chiffre d'affaires prévu** les premiers mois, et la nature du revenu (rémunération,
@@ -180,10 +187,11 @@ Ces valeurs sont lues à la source (voir « Références officielles lues ») ; 
    Avant cette date en micro, conseiller de déposer sans attendre et ne pas annoncer de date butoir sur cette base.
 4. **Taux** : lire la ligne de l'activité dans le tableau ci-dessous.
 5. **Économie** : chiffre d'affaires de la période d'Acre (du début à la fin de l'étape 2, jamais 12 mois par défaut)
-   multiplié par l'écart entre le taux habituel et le taux Acre. Avec plusieurs activités, une ligne par activité.
+   multiplié par l'écart entre le taux habituel et le taux Acre, dans la limite de chaque année civile. Avec plusieurs activités, une ligne par activité.
+   Donner le chiffre d’affaires jusqu’au 31 décembre s’il est connu. Ne demander la répartition que si elle change le montant. Ne jamais supposer des recettes régulières.
 6. **Sans Acre contre avec Acre** : donner les deux totaux et la différence.
 
-**Taux de cotisations d'un micro-entrepreneur en 2026** (code de la sécurité sociale, D613-4, en vigueur au 01/01/2026 ; avec l'Acre :
+**Taux de cotisations d'un micro-entrepreneur en 2026 et 2027** (code de la sécurité sociale, D613-4, en vigueur au 01/01/2026 ; avec l'Acre :
 75 % du taux, arrondi au dixième de point supérieur, D131-6-3, en vigueur depuis le 01/07/2026) :
 
 | Activité | Taux habituel | Taux avec l'Acre |
@@ -219,8 +227,8 @@ Exemple : 3 000 € par mois de vente pendant 11 mois, soit 33 000 € : 33 000 
    continuer à percevoir l'ARE donne des périodes assimilées, comptées pour les trimestres (F15252). Les trimestres que
    l'activité elle-même peut valider ne sont pas chiffrés ici.
 
-**Début d'activité en 2027.** Au 27/12/2026, les textes publiés sont en vigueur au 1er janvier 2027 sans date de fin : taux habituels ([article D613-4](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000052218738)),
-exonération de 25 % au plus et 12 mois ([article L131-6-4](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053282569)), micro-entrepreneur à 75 % des taux habituels ([article D131-6-3](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053451326)). L'outil calcule un début en 2027 avec ces textes et le plafond de 48 900 €.
+**Début d'activité en 2027.** Au 28/12/2026, les textes publiés sont en vigueur au 1er janvier 2027 sans date de fin : taux habituels ([article D613-4](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000052218738)),
+exonération de 25 % au plus et 12 mois ([article L131-6-4](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053282569)), micro-entrepreneur à 75 % des taux habituels ([article D131-6-3](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053451326)). L'outil calcule un début en 2027 avec ces textes et le [plafond de 48 900 €](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159295) fixé par l’arrêté du 18 novembre 2026.
 Une baisse est envisagée sans décret paru : le dire avec le montant, et vérifier la page Urssaf de l'Acre avant d'agir. Pour un début en 2028 ou après, rien n'est chiffré.
 
 **Plafonds du régime micro, de 2026 à 2028** (service-public.gouv.fr, page à jour au 13/05/2026) : 203 100 € de chiffre d'affaires pour la
@@ -252,7 +260,7 @@ D131-6-3, L5141-1, R5141-2) et sur service-public.gouv.fr (page de l'Acre à jou
 | Qui | Créateurs et repreneurs dans une situation de l'article L5141-1 du code du travail : 1° demandeur d'emploi indemnisé ; 2° non indemnisé inscrit six mois sur dix-huit ; 3° RSA ou ASS ; 4° personne de 18 ans à moins de 26 ans, sans autre condition ; 5° moins de 30 ans handicapée ou qui n'a pas assez travaillé pour ouvrir des droits au chômage (le handicap ouvre le droit jusqu'à 29 ans, pas au-delà) ; 6° salarié ou licencié d'une entreprise en sauvegarde, redressement ou liquidation judiciaire qui la reprend ; 7° contrat d'appui au projet d'entreprise (CAPE), si l'une des conditions 1° à 6° était remplie à sa signature ; 8° création ou reprise dans un quartier prioritaire de la politique de la ville (QPV) ; PreParE ; création ou reprise d'une entreprise implantée dans une commune en zone France ruralités revitalisation (ZFRR ou ZFRR+). Le CDI ne suffit pas ; la zone suffit, même pour un salarié. Avant : tous les créateurs | 01/01/2026 |
 | Demande | À l'Urssaf, au plus tard le soixantième jour qui suit la date d'ouverture de l'activité du justificatif de création (article D131-6-1, IV). En micro, délai applicable aux créations ou reprises depuis le 01/07/2026 seulement (D131-6-3, III). Micro : formulaire de demande transmis par la messagerie du compte Urssaf avec le justificatif de création et la pièce de la situation (RSA ou ASS : attestation de la CAF ou de France Travail ; indemnisé : notification d'ouverture de droits ; 26 à moins de 30 ans non indemnisé : attestation sur l'honneur ; ZFRR ou QPV : justificatif d'adresse de l'établissement). Autres : urssaf.fr, motif « Aide à la création d'activité ». Plus automatique : jusqu'au 31/12/2025, aucune formalité pour les créateurs hors micro. L'Urssaf répond dans un délai de 30 jours ; sans réponse, l'Acre est considérée comme accordée (Service-Public, F11677). Le Code du travail compte plus d'un mois depuis le récépissé ([article R5141-12 du Code du travail](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000034728034)) : garder ce récépissé et ne compter sur l'accord qu'à la date la plus tardive. Le texte fixe le délai ; la conséquence exacte d'une demande tardive n'est pas dite par la source lue : ne pas écrire « l'Acre est perdue » comme un fait, conseiller de déposer sans attendre et de demander à l'Urssaf. Un refus d'Acre prive aussi de l'ARCE (pas d'attestation) | 01/01/2026 |
 | Conditions | Ne pas avoir eu l'Acre dans les trois années précédentes ; pour une société, en exercer effectivement le contrôle (conditions de capital et de qualité de dirigeant de l'article R5141-2 du code du travail) et le conserver pendant deux ans, sinon l'Urssaf retire l'Acre et réclame les cotisations exonérées (article R5141-4). Un gérant seul associé d'une SARL remplit le contrôle (plus de la moitié du capital, dont 35 % en propre) ; il reste à vérifier sa situation de la liste | 01/01/2026 (trois ans : date non relevée) |
-| Indépendant hors micro, dirigeant du régime général (SARL, SAS, EURL, SASU : même taux, article L131-6-4 et D131-6-1) | Exonération de 25 % au plus des cotisations de maladie-maternité, allocations familiales, retraite de base et invalidité-décès, pendant 12 mois : 25 % si le revenu est au plus égal à 75 % du plafond de la Sécurité sociale (36 045 € en 2026, 36 675 € en 2027), puis dégressif jusqu'à zéro au plafond (48 060 € en 2026, 48 900 € en 2027). Si l'activité débute en cours d'année, ces deux seuils sont réduits au prorata de la durée d'affiliation : pour un début le 1er juillet 2026, environ 18 000 € et 24 000 €. Entre les deux seuils, l'exonération ne se calcule pas sur les cotisations du revenu réel : elle vaut les cotisations dues pour un revenu de 75 % du plafond × (plafond − revenu) ÷ plafond (D131-6-1, II). Un début en cours d'année se calcule séparément pour chaque année civile, avec son revenu et ses cotisations : ne pas annoncer de montant sur le total de 12 mois, le faire chiffrer par l'Urssaf. Avant : totale sous 75 % du plafond | 01/01/2026 |
+| Indépendant hors micro, dirigeant du régime général (SARL, SAS, EURL, SASU : même taux, article L131-6-4 et D131-6-1) | Exonération de 25 % au plus des cotisations de maladie-maternité, allocations familiales, retraite de base et invalidité-décès, pendant 12 mois : 25 % si le revenu est au plus égal à 75 % du plafond de la Sécurité sociale (36 045 € en 2026, 36 675 € en 2027), puis dégressif jusqu'à zéro au plafond (48 060 € en 2026, 48 900 € en 2027). Si l'activité débute en cours d'année, ces deux seuils sont réduits au prorata de la durée d'affiliation : pour un début le 1er juillet 2026, environ 18 000 € et 24 000 €. Entre les deux seuils, l'exonération ne se calcule pas sur les cotisations du revenu réel : elle vaut les cotisations dues pour un revenu de 75 % du plafond × (plafond − revenu) ÷ plafond (D131-6-1, II). Un début en cours d'année se calcule séparément pour chaque année civile. Donner le montant de chaque période chiffrable, puis le total uniquement si les deux sont connues. Avant : totale sous 75 % du plafond | 01/01/2026 |
 | Micro-entrepreneur | Cotisations à 50 % des taux habituels pour un début d'activité avant le 01/07/2026, à 75 % (exonération de 25 %), arrondi au dixième de point supérieur, à compter du 01/07/2026 (D131-6-3) ; jusqu'à la fin du troisième trimestre civil qui suit celui du début d'activité (service-public.gouv.fr). L'Acre s'arrête au chiffre d'affaires qui donne, après abattement, un revenu égal au plafond de la Sécurité sociale (D131-6-3, II) : en 2027, 168 620 € en vente, 97 800 € en services, 74 090 € en libéral, réduits au prorata l'année du début ; au-delà, taux habituel | 01/07/2026 pour le 75 % |
 
 Ce que cela change concrètement : un salarié en CDI qui se lance sans être dans une des situations de la liste n'a
@@ -407,11 +415,20 @@ L'exécution exacte est servie par le connecteur, avec le service de calcul des 
 | `aides_creation_calculer` (nom servi : `originskill_aides_creation_calculer`) | Volet `acre` : situation, trois ans, contrôle effectif, taux et durée selon le statut, bande d'exonération selon le revenu prévu, date limite de demande si applicable avec le dernier jour ouvré avant un week-end ou un férié, économie estimée. Volet `are` : ARCE (capital, deux versements, net estimé, différé de reprise des droits) contre maintien (allocation mensuelle, revenu qui l'annule, mois du plafond de 60 %, rattrapage de l'ARCE), à un horizon en mois, avec les dates | Dès qu'une date, un taux ou un montant est demandé |
 
 Entrées : `acre` (`statut`, `date_debut_activite`, `situation`, `acre_dans_les_3_ans`, `controle_effectif`,
+`activite_medicale_exclue`, `situation_eligible_signature_appui`, `classement_zone_verifie_le`,
 `revenu_annuel_prevu`, `cotisations_annuelles_concernees`, `cotisations_a_75_pct_du_plafond`, `chiffre_affaires_periode_acre`, `chiffre_affaires_premiere_annee`,
 `taux_cotisations_habituel_pct`, `demande_deposee_le`) et `are` (`allocation_journaliere_brute`, `jours_restants`,
 `fin_contrat_travail`, `licenciement_engage_avant_avril_2025`, `date_debut_activite`, `activite`, `revenu_mensuel_prevu`, `horizon_mois`,
 `date_premier_versement_arce`, `acre_obtenue`) ; facultativement `zone` et `date_reference`. L'un des deux volets
 suffit. Une entrée non comprise est dite dans `manquant`, jamais ignorée en silence.
+
+**Début après le 1er janvier, hors micro.** Remplacer les montants sur douze mois par les revenus et cotisations de chaque année civile.
+Pour la première, du début au 31 décembre, utiliser `revenu_premiere_annee` puis, selon la tranche, `cotisations_premiere_annee` ou `cotisations_a_75_pct_premiere_annee`.
+Pour la deuxième, en cas d’affiliation toute l’année, utiliser `revenu_deuxieme_annee` sur l’année civile entière,
+puis `cotisations_deuxieme_annee` ou `cotisations_a_75_pct_deuxieme_annee`. Pour un indépendant, donner les cotisations annuelles,
+le calcul applique le [prorata des jours d’Acre restants](https://mon-entreprise.urssaf.fr/documentation/modele-ti/ind%C3%A9pendant/cotisations-et-contributions/cotisations/exon%C3%A9rations/Acre/prorata-sur-l%27ann%C3%A9e).
+Pour un dirigeant assimilé salarié, retenir les seules cotisations des paies couvertes. En cas de cessation en cours de deuxième année, ne pas utiliser ces champs.
+Les montants partiels se lisent dans `acre.exoneration.par_annee`. Pour un début le 4 janvier 2027, isoler les trois jours de 2028 dont le plafond reste à vérifier.
 
 Lire la réponse : `resultat.reponse` porte la synthèse ; `acre.conclusion` dit si les conditions sont réunies, à
 confirmer, non remplies ou hors de la liste relevée ; `acre.exoneration` donne le taux, la période et la bande ;
@@ -452,7 +469,7 @@ officiels (Urssaf, France Travail) avec les pièces de la personne ; un message 
 
 La conséquence exacte d'une demande d'Acre hors délai (le texte fixe seulement le délai : demander à l'Urssaf) ; le délai limite de demande de l'ARCE ;
 la baisse envisagée de l'Acre (ni taux, ni durée, ni date publiés) et les règles de 2028 ; les taxes de chambre de commerce ou de métiers ; la liste des communes en ZFRR (se lit par commune sur la liste officielle) ;
-le calcul de l'Acre d'avant 2026 ; l'Acre d'une profession libérale réglementée et d'un médecin remplaçant ; le
+le calcul de l'Acre d'avant 2026 ; le calcul propre à la caisse d’une profession libérale réglementée ; le
 traitement fiscal et social de l'ARCE ; la formule de déduction du cumul avant le 1er avril 2025 (seule l'absence de plafond de 60 % est relevée) ; le
 plafond « allocation + salaire au plus égal à la moyenne des salaires de référence » ; l'abattement minimum de 305 € des
 BNC (mensuel ou annuel) ; le montant maximal d'un microcrédit (les pages divergent) ; l'avis de praticiens sur le choix ARCE ou maintien. Chacun
@@ -481,7 +498,7 @@ Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de ca
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Date de début, activité et forme juridique, données une fois pour les aides, resservent ensuite pour la TVA, la CFE et vos premières déclarations.
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

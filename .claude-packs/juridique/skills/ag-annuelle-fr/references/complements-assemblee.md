@@ -32,7 +32,8 @@ approuvent et décident de l'affectation du résultat. Trois questions structure
   avec une prolongation possible par décision de justice (aucun texte ne fixe le moment de la
   demande ; la présenter avant la fin du délai est la voie sûre). L'associé unique d'une
   SASU approuve aussi dans les six mois de la clôture. En SAS pluripersonnelle et en SCI,
-  les statuts fixent le délai : il faut les lire.
+  lire les statuts. Pour la SCI relevant de L612-1, retenir le plus court des deux délais,
+  celui des statuts et les six mois de R612-2.
 - **Comment ?** Convocation dans le délai et selon le mode prévus, documents mis à
   disposition des associés avant l'assemblée, quorum et majorité : la loi pour la SARL et
   la SA, les statuts pour la SAS et la SCI.
@@ -99,9 +100,9 @@ quantième, ramené au dernier jour du mois quand ce jour n'existe pas) :
   majorité), demander la date de clôture, le régime fiscal et la clause de consultation écrite
   au lieu de les supposer, et donner le résultat conditionnel (« avec cette clause : … ; à
   défaut : unanimité »).
-- **Prendre les seuils de L612-1 pour une règle de dépôt ou de réunion.** Ils décident si une
-  SCI à activité économique doit établir des comptes annuels et nommer un commissaire aux
-  comptes ; la SCI de location qui n'en relève pas n'a ni commissaire aux comptes ni dépôt.
+- **Confondre approbation et dépôt en SCI.** Le régime de L612-1 impose les comptes annuels,
+  un commissaire aux comptes et une approbation dans les six mois au plus (R612-2).
+  Il n’impose aucun dépôt au greffe.
 - **Oublier de lire les décisions voisines à l'ordre du jour d'une SCI.** Révocation du
   gérant : majorité des parts (C. civ. 1851), sauf clause contraire ; vente de l'immeuble :
   à l'unanimité si les statuts ne donnent pas ce pouvoir au gérant ni une autre majorité
@@ -229,7 +230,9 @@ elle part de la date qu'on ne peut pas dépasser et remonte.
 1. **Fixer l'échéance.** `ag_regles` avec la forme et la date de clôture. En SASU, le délai
    légal est de six mois, comme en SARL et en SA (C. com. L227-9, L223-26, L225-100, relevés
    le 07/10/2026). En SAS pluripersonnelle et en SCI, lire d'abord la clause des
-   statuts ; sans elle, l'échéance reste à confirmer.
+   statuts. Pour la SCI relevant de L612-1, appliquer le plafond de six mois même si les
+   statuts ne fixent aucun délai (R612-2). Transmettre les comptes au commissaire aux comptes
+   au moins 45 jours avant la réunion.
 2. **Choisir la date de l'assemblée** avant l'échéance, avec une marge pour une seconde
    convocation si le quorum peut manquer (SA, SARL sur première consultation).
 3. **Remonter vers la convocation.** Date d'envoi au plus tard : 15 jours avant
