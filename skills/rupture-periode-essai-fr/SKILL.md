@@ -4,7 +4,7 @@ description: "Mettre fin à une période d'essai. Méthode professionnelle fran�
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 03/08/2026 et le 27/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Le compte gratuit vérifie que l'essai court encore, calcule le délai à respecter et donne le dernier jour du contrat.
+> **Version gratuite : règles datées entre le 03/08/2026 et le 30/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Le compte gratuit vérifie que l'essai court encore, calcule le délai à respecter et donne le dernier jour du contrat.
 
 # Avant de lire ce qui suit
 
@@ -25,6 +25,13 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 
 ## Le fait qui décide
 
+- Avant toute lettre de l'employeur : demander si le salarié a déjà travaillé dans l'entreprise (CDD, intérim, stage, apprentissage, indépendant) et à quelles dates, l'essai est peut-être fini.
+- Essai fini une fois ces périodes déduites : ne pas remettre la lettre, même déjà prête.
+- CDI qui poursuit des CDD : tous se déduisent de l'essai, même avec de brèves coupures (L1243-11), sauf si le contrat dit l'avoir déjà fait.
+- Intérim avant l'embauche : les missions des trois derniers mois dans l'entreprise se déduisent (L1251-38).
+- Même emploi déjà tenu, même comme indépendant : l'essai peut être sans valeur (Cass. soc. 29/04/2025).
+- Apprentissage, puis contrat dans la même entreprise : pas d'essai, sauf convention contraire (L6222-16).
+- Stage de fin d'études, embauche dans les 3 mois : il se déduit jusqu'à la moitié de l'essai, en totalité si l'emploi correspond au stage (L1221-24).
 - CDI, fin d'essai notifiée par l'employeur après son terme : c'est un licenciement sans cause réelle et sérieuse, quels que soient les motifs écrits (Cass. soc. 03/07/2024).
 - CDI, essai fini et rien encore notifié : il faut une convocation à un entretien préalable, en recommandé ou en main propre contre décharge (L1232-2).
 - CDI, licenciement après l'essai : un préavis s'applique, sauf notamment faute grave ou lourde, inaptitude ou contrat de sécurisation professionnelle accepté.
@@ -32,34 +39,28 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - CDD, essai fini : à garder jusqu'au terme, sauf accord du salarié, faute grave, force majeure ou inaptitude constatée par le médecin du travail ; un CDD à objet défini peut aussi être rompu pour motif réel et sérieux à 18 mois, puis à chaque anniversaire de sa conclusion (L1243-1).
 - Salarié déclaré inapte : pas de rupture sans reclassement impossible, offre adaptée refusée ou dispense écrite dans l'avis du médecin du travail.
 - CDD rompu par l'employeur après l'essai hors cas de L1243-1 : il doit au moins les salaires bruts jusqu'au terme (L1243-4).
-- CDD rompu par l'employeur après l'essai hors cas de L1243-1 : la prime de fin de contrat s'ajoute si elle est due, 10 % du brut, ou 6 % si un accord de branche étendu, d'entreprise ou d'établissement le prévoit avec des contreparties, comme un accès à la formation (L1243-9).
+- Même cas : la prime de fin de contrat s'ajoute si elle est due, 10 % du brut, ou 6 % si un accord de branche étendu ou d'entreprise le prévoit avec des contreparties (L1243-9).
 - Aucune clause d'essai au contrat ou à la lettre d'engagement : pas d'essai ; la rupture par l'employeur est un licenciement en CDI, une rupture anticipée en CDD (L1221-23).
 - Grossesse, harcèlement dénoncé ou alerte : la rupture risque la nullité, avocat ou juriste à consulter avant de notifier.
 - Salarié protégé (élu, délégué syndical) : autorisation de l'inspecteur du travail avant de rompre, même pendant l'essai.
 - Arrêt de cause inconnue : vérifier s'il vient du travail avant toute rupture, la protection en dépend.
 - Arrêt pour accident du travail ou maladie professionnelle : rupture interdite, sauf faute grave, force majeure en CDD, ou en CDI maintien impossible pour un motif sans lien avec l'arrêt.
 - Arrêt pour maladie ordinaire : la rupture reste possible si la santé n'en est pas le motif.
-- CDI, essai en mois : il finit à minuit la veille du même numéro de jour dans le mois d'échéance ; 2 mois depuis le 15/07 finissent le 14/09 ; mois courts à vérifier.
+- CDI, essai en mois : il finit à minuit la veille du même numéro de jour dans le mois d'échéance, 2 mois depuis le 15/07 finissent le 14/09 ; mois courts à vérifier.
 - Absence pendant l'essai (maladie, congés) : la fin recule d'autant de jours calendaires, sauf clause contraire (Cass. soc. 11/09/2019).
-- Employeur qui rompt, après trois mois de présence : un mois de prévenance (L1221-25).
-- Employeur qui rompt, après un mois et jusqu'à trois mois de présence : 2 semaines de prévenance.
-- Employeur qui rompt, de 8 jours à un mois de présence : 48 heures de prévenance.
-- Employeur qui rompt, moins de 8 jours de présence : 24 heures, si l'essai est d'au moins une semaine.
+- Employeur qui rompt un essai d'une semaine au moins : prévenance de 24 heures sous 8 jours de présence, 48 heures jusqu'à un mois, 2 semaines jusqu'à trois mois, un mois au-delà (L1221-25). Y compter, par prudence, CDD et intérim d'avant.
 - Salarié qui rompt : 24 heures sous 8 jours de présence, 48 heures ensuite, jamais plus (L1221-26).
-- CDI, durée maximale de l'essai initial : 2 mois pour ouvriers et employés, 3 pour agents de maîtrise et techniciens, 4 pour cadres (L1221-19).
-- CDI, durée maximale renouvellement compris : 4 mois (ouvriers, employés), 6 (agents de maîtrise, techniciens), 8 (cadres).
+- CDI, essai initial maximal : 2 mois pour ouvriers et employés, 3 pour agents de maîtrise et techniciens, 4 pour cadres (L1221-19) ; 4, 6 et 8 mois renouvellement compris.
 - CDI, essai renouvelé : valable une fois, avec accord de branche étendu, clause au contrat ou à la lettre d'engagement et accord du salarié écrit ou par mail pendant l'essai initial (L1221-21).
-- CDI, renouvellement non valable : la rupture par l'employeur après l'essai initial est un licenciement.
+- CDI, renouvellement non valable : passé l'essai initial, la rupture par l'employeur est un licenciement.
 - CDD, durée maximale de l'essai : un jour par semaine de la durée prévue (la durée minimale sans terme précis), plafonné à 2 semaines si elle est de 6 mois au plus, à un mois au-delà, sauf usage ou convention plus courts (L1242-10).
-- Même relation de travail poursuivie en CDI après des CDD : tous ces CDD se déduisent de l'essai, même avec de brèves coupures (L1243-11).
-- Stage de fin d'études, embauche dans les 3 mois : il se déduit jusqu'à la moitié de l'essai, en totalité si l'emploi correspond au stage (L1221-24).
 
 ## Ce qui vient de changer
 
 - Attestation France Travail : depuis le 23/12/2026, elle s'appelle « document d'assurance chômage » (décret n° 2026-1214).
-- Document d'assurance chômage avant le 01/07/2027 : l'employeur le remet lui-même au salarié.
-- Document d'assurance chômage dès le 01/07/2027 : France Travail le mettra en ligne, l'employeur dira au salarié comment l'obtenir.
-- Dès le 01/07/2027, déclaration de fin de contrat non exigée, ou données incomplètes ou inexactes qui empêchent la mise en ligne : l'employeur remettra lui-même ce document, sans délai.
+- Avant le 01/07/2027 : l'employeur le remet lui-même au salarié.
+- Dès le 01/07/2027 : France Travail le mettra en ligne, l'employeur dira au salarié comment l'obtenir.
+- Mise en ligne impossible : l'employeur le remettra lui-même, sans délai.
 
 ## Les pièges
 
@@ -80,11 +81,11 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Essai qui finit bientôt : sauf faute ou protection particulière, ni forme ni motif imposés par la loi, mais la remise en main propre contre signature fixe la date.
 - Congés payés acquis et non pris : l'employeur les paie au départ.
 - Caisse de congés obligatoire (bâtiment notamment) : elle paie ces congés, si l'employeur prouve avoir rempli ses obligations.
-- Salarié qui part de lui-même : salaire dû jusqu'au départ, sans indemnité de rupture ni de prévenance.
-- Contrat de quelques jours : certificat de travail, document d'assurance chômage et solde de tout compte sont dus.
-- Informations d'assurance chômage : l'employeur les transmet sans délai, par voie électronique dès 11 salariés (R1234-9).
+- Salarié qui part de lui-même : salaire dû jusqu'au départ, sans indemnité.
+- Contrat de quelques jours : certificat de travail, document d'assurance chômage et solde de tout compte dus.
+- Données d'assurance chômage : à transmettre sans délai, par voie électronique dès 11 salariés (R1234-9).
 - Reçu pour solde de tout compte signé : il se dénonce pendant 6 mois, puis libère l'employeur pour les seules sommes mentionnées (L1234-20).
-- Licenciement avant 6 mois d'ancienneté : le préavis et sa durée viennent de la loi (Alsace-Moselle notamment), de la convention ou de l'accord collectif ou, à défaut, des usages (L1234-1).
+- Licenciement avant 6 mois d'ancienneté : le préavis vient de la loi (Alsace-Moselle notamment), de la convention, de l'accord ou, à défaut, des usages (L1234-1).
 - Essai rompu après un arrêt maladie : face à des indices de discrimination, l'employeur doit prouver un motif objectif.
 
 ---
@@ -141,7 +142,7 @@ conditions :
   dépassé quand l'employeur rompt, ce n'est plus une rupture d'essai mais un licenciement. CDD : **1 jour par semaine**, **2 semaines** au plus si le CDD dure 6 mois au plus, **un mois**
   au-delà (L1242-10). Retenir la durée initiale du CDD, ou sa durée minimale sans terme précis, et vérifier les usages et durées conventionnelles plus courtes. Un stage de la dernière année d'études suivi d'une embauche dans les **3 mois** se déduit : **en totalité** si l'emploi correspond au stage,
   sinon dans la limite de **la moitié** de l'essai, sauf accord collectif plus favorable (L1221-24) ; un CDD
-  poursuivi en CDI se déduit entièrement (L1243-11). Compter tous les CDD de la même relation de travail, même avec de brèves coupures (Cass. soc., 19/06/2024) ;
+  poursuivi en CDI se déduit entièrement (L1243-11). Compter tous les CDD de la même relation de travail, même avec de brèves coupures (Cass. soc., 19/06/2024). Des missions d'**intérim** dans l'entreprise pendant les trois mois avant l'embauche se déduisent aussi (L1251-38). Après un **apprentissage** dans la même entreprise, pas d'essai, sauf convention contraire (L6222-16). Un salarié déjà jugé sur le **même emploi**, même comme indépendant : l'essai peut être réduit d'autant ou sans valeur (Cass. soc. 13/06/2012, n° 10-28.286 ; 21/01/2015, n° 13-21.875 ; 29/04/2025, n° 23-22.389). **Avant toute lettre de l'employeur, demander donc si le salarié avait déjà travaillé dans l'entreprise, sous quelle forme et à quelles dates**, et donner à l'outil la durée réelle (`travail_anterieur`, `jours_travail_anterieur`), puis dire si la date de fin écrite en tient déjà compte (`travail_anterieur_deja_deduit`) : elle ne se déduit pas deux fois, mais compte toujours pour la prévenance ; si l'essai est déjà fini, ne pas remettre la lettre ;
 - **il est en cours** : il se compte de quantième à quantième depuis la prise de poste (2 mois depuis le
   15/07 : fin le 14/09 à minuit ; 2 mois depuis le 09/03 : fin le 08/05, pas le 08/04). Contrôle : le mois de fin est le mois d'arrivée plus la durée en mois, et le jour est
   la veille du jour d'arrivée si ce quantième existe. Sinon, vérifier le dernier jour du mois avant notification. Une absence (maladie, congés)
@@ -166,6 +167,8 @@ L1152-3). Un motif discriminatoire reste interdit dans tous les cas. Si une faut
 | De 8 jours à un mois | 48 heures | 48 heures |
 | Après un mois | 2 semaines | 48 heures |
 | Après trois mois | 1 mois | 48 heures |
+
+**Présence qui commence avant ce contrat** : compter aussi le CDD poursuivi en CDI (L1243-11), l'intérim des trois derniers mois (L1251-38) et le stage de plus de deux mois (L1221-24), que la loi reprend dans l'ancienneté. L1221-25 vise la « présence », L1221-26 la « présence du salarié dans l'entreprise » : c'est la lecture la plus prudente, sans décision de la Cour de cassation trouvée le 30/12/2026. Exemple : CDD du 22/10 au 30/11/2026, CDI le 01/12 avec deux mois d'essai, rupture par l'employeur le 22/12, dernier jour de l'essai : 62 jours de présence, deux semaines, donc 14 jours à indemniser et non 2.
 
 Le délai court de la notification ; le contrat prend fin **au plus tôt** au terme de la prévenance (ou au terme de l'essai s'il arrive avant). Ce délai **ne prolonge pas l'essai**, renouvellement inclus : si la fin de l'essai arrive avant, le contrat
 s'arrête au terme de l'essai et l'employeur verse, sauf faute grave, une indemnité égale aux salaires et

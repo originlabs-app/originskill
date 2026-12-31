@@ -214,7 +214,7 @@ L'exécution exacte est servie par le connecteur, avec le service de calcul de l
 | `parametres_sociaux` (nom servi : `originskill_parametres_sociaux`) | Lire le SMIC et le plafond de la Sécurité sociale à une date, avec leur source | Une date autre que celle du versement |
 
 Entrées de `ppv_interessement_calculer` : `effectif`, `date_versement`, `montant_ppv`, `ppv_deja_versee_annee_civile`, `nombre_ppv_deja_versees_annee`, `remuneration_12_mois`, `duree_hebdo_contrat`, `dispositif_interessement`,
-`dispositif_participation_volontaire`, `cinquante_salaries_depuis_cinq_ans`, `montant_interessement_individuel`, `masse_salariale_brute_annuelle`, `montant_interessement_collectif`, `date_cloture_exercice_interessement`, `affecte_a_un_plan_epargne`, `substitution_a_un_element_de_remuneration`, `date_reference`.
+`dispositif_participation_volontaire`, `cinquante_salaries_depuis_cinq_ans`, `montant_interessement_individuel`, `masse_salariale_brute_annuelle`, `montant_interessement_collectif`, `date_cloture_exercice_interessement`, `affecte_a_un_plan_epargne`, `substitution_a_un_element_de_remuneration`, `accord_interessement_dans_les_delais`, `date_reference`.
 Les montants s'écrivent comme la personne les donne. Une entrée non comprise est dite dans `manquant`, jamais ignorée en silence.
 
 Lire la réponse : `resultat.reponse` porte la synthèse ; `prime_de_partage_de_la_valeur` donne le plafond, les parts exonérée et soumise, le régime et le coût ; `interessement` les plafonds et les prélèvements pour un salarié ;

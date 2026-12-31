@@ -2,7 +2,9 @@
 
 | Terme | Définition courte |
 | --- | --- |
-| Entretien annuel | Rencontre périodique de bilan entre un responsable et un salarié ; son caractère obligatoire dépend du pays et du contrat, à vérifier |
+| Entretien annuel | Rencontre périodique de bilan entre un responsable et un salarié ; en France la loi ne l'impose pas, une convention collective peut l'imposer |
+| Entretien de parcours professionnel | En France, autre rendez-vous, obligatoire, sur la carrière et la formation ; il ne juge pas le travail (ancien « entretien professionnel ») |
+| Harcèlement moral | En France, agissements répétés qui visent ou entraînent une dégradation des conditions de travail, susceptible de porter atteinte aux droits, à la dignité, à la santé ou à l'avenir professionnel de la personne ; l'intention de nuire n'est pas nécessaire |
 | Retour (feedback) | Information donnée à quelqu'un sur ce qu'il a fait, pour qu'il le poursuive ou le corrige |
 | Fait observé | Ce qui s'est passé, daté et vérifiable, sans jugement sur la personne |
 | Point d'étape | Rencontre à date fixe où l'on compare la mesure à l'attente écrite |

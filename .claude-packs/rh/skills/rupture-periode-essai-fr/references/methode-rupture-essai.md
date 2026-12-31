@@ -4,7 +4,7 @@ Proposée, jamais imposée. Reprend l'ordre de la fiche Service-Public F1643 et 
 précautions des praticiens RH : on vérifie avant de calculer, on calcule avant de notifier.
 
 1. **L'essai est-il valable et en cours ?** Écrit dans le contrat, durée dans les
-   maximums, renouvellement prévu et autorisé, CDD ou stage précédent déduit, absences
+   maximums, renouvellement prévu et autorisé, CDD, intérim ou stage précédent déduit, absences
    qui décalent la fin. CDI : 2, 3 ou 4 mois au plus selon la catégorie (L1221-19), 4, 6 ou
    8 mois renouvellement compris si un accord de branche étendu le prévoit (L1221-21).
 2. **Y a-t-il un signal de risque ?** Grossesse, arrêt pour accident du travail ou

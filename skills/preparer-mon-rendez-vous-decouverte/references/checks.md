@@ -1,10 +1,11 @@
-# QUALITY / CHECKS
+# Vérifications avant le rendez-vous
 
-Checklist d'auto-vérification **avant** de rendre la réponse. Ce n'est pas un calcul. Un item rouge n'autorise pas une sortie vide : rendre la trame utile et la question.
+## 0. Préparation commerciale
 
-## 0. Réponse complète
-
-- Les fondamentaux sont là : objectif, recherche, qui décide, questions ouvertes, budget et échéance, pas de chiffrage, reformulation, étape datée, compte rendu écrit.
+- Avant : ce qu'on sait du prospect et ce qu'il reste à vérifier sur place.
+- Pendant : besoin reformulé, exemple comparable, prochaine étape concrète.
+- Après : le compte rendu distingue les propositions des engagements acceptés.
+- Chiffres fournis : même période pour le coût et le gain, frais uniques comptés une fois, gain espéré distinct d'une économie constatée.
 - Aucun chiffre d'hypothèse posé à la place du dirigeant.
 - Le critère de poursuite ou d'arrêt se définit avant le rendez-vous.
 
@@ -12,13 +13,12 @@ Checklist d'auto-vérification **avant** de rendre la réponse. Ce n'est pas un 
 
 - Les faits de la conversation courante priment. Un fait déjà dit n'est pas redemandé. La mémoire consentie ne sert que si le dossier est silencieux, jamais contre lui.
 - Les rôles des participants, le temps réel et le déclencheur du contact changent la préparation. Le SIREN n'est pas nécessaire pour préparer l'échange.
-- Pas de menu d'écoles à cocher. Pas de liste fermée récitée au client.
+- L'inconnue utile change la préparation, le calcul ou le prochain geste.
 - Aucun nom de personne n'est proposé à la mémoire.
 
 ## 2. Écoles
 
-- Au moins les voix utiles au dossier sont nommées, avec l'auteur et sa surface.
-- Un désaccord réel est montré, pas lissé.
+- Les références servent à comparer les approches si la personne le demande ou si la divergence change le geste.
 - Gong reste une mise en garde.
 - MEDDIC n'est pas collé en script de premier rendez-vous.
 
@@ -27,13 +27,13 @@ Checklist d'auto-vérification **avant** de rendre la réponse. Ce n'est pas un 
 - Un rendez-vous, une offre, des rôles, des buts d'apprentissage, ou question qui les débloque.
 - Thèmes adaptés au temps, pas une liste générique.
 - Avant le rendez-vous : pas de « continuer » inventé.
-- Après : continuer / pauser / arrêter borné, réversible, ou question manquante.
+- Après : une pièce reçue ou une visite acceptée pèse plus qu'un compliment.
 - Aucune promesse de résultat attachée à une méthode.
 
 ## 4. Preuve
 
 - Compliment ≠ acte. Intention ≠ suite convenue.
-- Prochaine expérience proposée si c'est le trou, sans résultat inventé.
+- Pour éprouver une idée, un geste à observer reste distinct d'un résultat acquis.
 - OriginSkill n'a pas « mené l'entretien ».
 
 ## 5. Droits
@@ -43,6 +43,6 @@ Checklist d'auto-vérification **avant** de rendre la réponse. Ce n'est pas un 
 
 ## 6. Sortie
 
-- Aucun script d'interview, aucune proposition, aucun tarif.
+- Un prix fourni permet un calcul, sans inventer de tarif.
 - Pas de coulisses techniques exposées au client.
-- Hors périmètre (prix, closing, copie) : aiguillage + question, pas une trame fictive.
+- Hors périmètre (fixation d'un tarif, conclusion de la vente, copie) : aiguillage + question, pas une trame fictive.

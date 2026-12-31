@@ -13,4 +13,7 @@ Un premier retour sur un fait et le rappel d'un point déjà discuté se prépar
 | Chiffre de départ d'un objectif | « Que faisait le salarié ces six derniers mois sur cette mesure ? » | Valeur de l'objectif et seuils des trois issues |
 | Segments d'une moyenne | « Cette moyenne mélange-t-elle plusieurs types de clients ou de dossiers ? » | Un chiffre par segment |
 | Cause de l'écart | « Qu'est-ce qui, dans ses moyens ou ses consignes, a pu changer ? » | Recadrage de la personne ou correction du système |
+| Comportement blessant | « Est-ce arrivé une fois ou plusieurs, à quelles dates, devant qui, et depuis quand vous ou son responsable le savez-vous précisément ? » | Recadrage, ou réaction immédiate et vérification des faits ; date limite pour engager les poursuites disciplinaires |
+| Sens d'une objection | « Quand il dit “flicage”, que vous a-t-il expliqué de ce qui le gêne ? » | Mesure à redéfinir, usage à écrire, ou accès à limiter |
+| Entretien obligatoire | « Pour chaque salarié, quelles sont la date d'embauche et la date du dernier entretien sur son parcours, distinct du bilan annuel ? » | Entretien de parcours professionnel à jour, dû bientôt ou probablement en retard |
 | Cadence de travail | « Au bout de combien de temps une dérive vous coûte-t-elle cher ? » | Intervalle entre deux points |

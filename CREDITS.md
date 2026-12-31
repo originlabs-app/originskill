@@ -1141,12 +1141,16 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Arrêté du 17 décembre 2026 (JO du 30/12/2026), modèle du bulletin de paie <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055379396>, relevée le 31/12/2026
 - Arrêté du 25 février 2016 fixant les libellés, l'ordre et le regroupement des informations du bulletin de paie, art. 1er (version du 30/06/2024) <https://www.legifrance.gouv.fr/loda/id/LEGITEXT000036902113>, relevée le 25/12/2026
 - Arrêté du 25 février 2025 relatif à l'évaluation des avantages en nature, articles 3, 6 et 8 <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000051254024>, relevée le 27/12/2026
+- Boss, Allègements généraux, § 140 (contrat de travail exigé) <https://boss.gouv.fr/portail/accueil/exonerations/allegements-generaux.html>, relevée le 30/12/2026
 - Bulletin officiel de la sécurité sociale (Boss), Allègements généraux, Réduction générale dégressive unique (version en vigueur au 01/08/2026, §§ 10, 160, 210 et 670) et actualité du Boss du 01/12/2026 (revalorisation du SMIC) <https://boss.gouv.fr/portail/accueil/allegements-et-exonerations/allegements-generaux.html>, relevée le 04/12/2026
 - Bulletin officiel de la sécurité sociale (Boss), Avantages en nature, chapitre 4 : mise à disposition d'un véhicule <https://boss.gouv.fr/portail/accueil/autres-elements-de-remuneration/avantages-en-nature.html>, relevée le 27/12/2026
 - Code de la sécurité sociale, art. L130-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051287151>, relevée le 29/12/2026
 - Code de la sécurité sociale, art. L242-1 (assiette des cotisations : rémunérations versées au salarié) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053282401>, relevée le 22/12/2026
+- Code de la sécurité sociale, art. L311-3, 23° (président de SAS) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053151645>, relevée le 30/12/2026
 - Code du travail, L1226-1 et D1226-3 ; Service-Public F3053 <https://code.travail.gouv.fr/code-du-travail/l1226-1>, relevée le 25/12/2026
 - Code du travail, L8221-5, L8223-1 et R3243-1 <https://code.travail.gouv.fr/code-du-travail/l8221-5>, relevée le 25/12/2026
+- Code du travail, art. L3141-1 (congés payés) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020838>, relevée le 30/12/2026
+- Code du travail, art. L3231-1 (SMIC, champ d'application) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006902830>, relevée le 30/12/2026
 - Code du travail, art. L3231-2 (salaire minimum de croissance) et Service-Public, Salaire minimum de croissance (Smic) <https://www.service-public.gouv.fr/particuliers/vosdroits/F2300>, relevée le 22/12/2026
 - Code du travail, art. R3243-1 (mentions obligatoires du bulletin de paie) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048841718>, relevée le 23/12/2026
 - Code du travail, art. R3243-4 (mentions interdites) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018533800>, relevée le 04/12/2026
@@ -1166,14 +1170,17 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Mes aides publiques (Infogreffe), déduction forfaitaire patronale <https://mesaidespubliques.infogreffe.fr/ec/aides/deduction-forfaitaire-cotisations-patronales-au-titre-remunerations-relatives-heures-supplementaires>, relevée le 25/12/2026
 - Net-entreprises, Montant net social : évolution de son mode de calcul au 1er janvier 2027 <https://www.net-entreprises.fr/montant-net-social-evolution-de-son-mode-de-calcul-au-1er-janvier-2027/>, relevée le 27/12/2026
 - Service-Public Entreprendre, Bulletins de paie : changements à anticiper au 1er janvier 2027 (A19192) <https://entreprendre.service-public.gouv.fr/actualites/A19192>, relevée le 27/12/2026
+- Service-Public Entreprendre, Cotisations sociales d'une SAS (dirigeant assimilé salarié) <https://entreprendre.service-public.gouv.fr/vosdroits/F36007>, relevée le 30/12/2026
 - Service-Public Entreprendre, Prélèvement à la source de l'impôt sur le revenu : obligations de l'employeur (F34732) <https://entreprendre.service-public.gouv.fr/vosdroits/F34732?profil=societe>, relevée le 23/12/2026
 - Service-Public Entreprendre, Quelle revalorisation pour le Smic à compter du 1er décembre ? <https://entreprendre.service-public.gouv.fr/actualites/A17008?lang=fr>, relevée le 25/12/2026
 - Service-Public Entreprendre, Réduction générale dégressive unique (RGDU) de cotisations patronales (F24542) <https://entreprendre.service-public.gouv.fr/vosdroits/F24542>, relevée le 23/12/2026
 - Service-Public F2391 et F2617, heures supplémentaires <https://www.service-public.gouv.fr/particuliers/vosdroits/F2391>, relevée le 25/12/2026
 - Service-Public F3053 et A18779 ; Code du travail, D1226-1 et D1226-5 <https://www.service-public.gouv.fr/particuliers/vosdroits/F3053>, relevée le 25/12/2026
 - Service-Public, bulletin de paie (F559) <https://www.service-public.gouv.fr/particuliers/vosdroits/F559>, relevée le 04/12/2026
-- Urssaf, Assurance chômage et AGS <https://www.urssaf.fr/accueil/employeur/cotisations/liste-cotisations/assurance-chomage-ags.html>, relevée le 23/12/2026
+- Unédic, Affiliation au régime d'assurance chômage (président de SAS) <https://www.unedic.org/la-reglementation/fiches-thematiques/affiliation-au-regime-dassurance-chomage>, relevée le 30/12/2026
+- Urssaf, Assurance chômage et AGS <https://www.urssaf.fr/accueil/employeur/cotisations/liste-cotisations/assurance-chomage-ags.html>, relevée le 30/12/2026
 - Urssaf, Avantages en nature : taux et barèmes 2026 <https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/avantages-en-nature.html>, relevée le 27/12/2026
+- Urssaf, Contributions à la formation professionnelle (mandataires sociaux) <https://www.urssaf.fr/accueil/employeur/cotisations/liste-cotisations/formation-professionnelle.html>, relevée le 30/12/2026
 - Urssaf, La réduction générale dégressive unique (conditions : rémunération inférieure à 3 Smic applicable au 1er janvier 2026, soit 2,9293 Smic applicable au 1er juin 2026) <https://www.urssaf.fr/accueil/employeur/beneficier-exonerations/reduction-generale-cotisation.html>, relevée le 04/12/2026
 - Urssaf, Taux de cotisations du secteur privé 2026 <https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/taux-cotisations-secteur-prive.html>, relevée le 22/12/2026
 
@@ -1728,18 +1735,41 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 
 - Cappelli et Tavis (2016), The Performance Management Revolution, Harvard Business Review <https://hbr.org/2016/10/the-performance-management-revolution>, relevée le 29/11/2026
 - Cass. soc., 2 février 2022, n° 20-13.833 (Legisocial) <https://www.legisocial.fr/actualites-sociales/5141-entretien-annuel-reproches-constituent-avertissement.html>, relevée le 25/12/2026
-- Code du travail, article L6315-1 (entretien de parcours professionnel) <https://code.travail.gouv.fr/code-du-travail/l6315-1>, relevée le 25/12/2026
+- Code du travail, article L1121-2 (mesures interdites contre un salarié protégé) <https://code.travail.gouv.fr/code-du-travail/l1121-2>, relevée le 28/12/2026
+- Code du travail, article L1152-1 (harcèlement moral) <https://code.travail.gouv.fr/code-du-travail/l1152-1>, relevée le 28/12/2026
+- Code du travail, article L1152-2 (protection de la personne visée et des témoins) <https://code.travail.gouv.fr/code-du-travail/l1152-2>, relevée le 28/12/2026
+- Code du travail, article L1152-3 (nullité) <https://code.travail.gouv.fr/code-du-travail/l1152-3>, relevée le 28/12/2026
+- Code du travail, article L1152-4 (prévention par l'employeur) <https://code.travail.gouv.fr/code-du-travail/l1152-4>, relevée le 28/12/2026
+- Code du travail, article L1152-5 (sanction de l'auteur salarié) <https://code.travail.gouv.fr/code-du-travail/l1152-5>, relevée le 28/12/2026
+- Code du travail, article L1153-1 (harcèlement sexuel) <https://code.travail.gouv.fr/code-du-travail/l1153-1>, relevée le 28/12/2026
+- Code du travail, article L1222-3 (méthodes et résultats d'évaluation) <https://code.travail.gouv.fr/code-du-travail/l1222-3>, relevée le 28/12/2026
+- Code du travail, article L1222-4 (collecte annoncée au salarié) <https://code.travail.gouv.fr/code-du-travail/l1222-4>, relevée le 28/12/2026
+- Code du travail, article L1332-4 (délai de 2 mois) <https://code.travail.gouv.fr/code-du-travail/l1332-4>, relevée le 28/12/2026
+- Code du travail, article L2312-38 (consultation du CSE sur les moyens de contrôle) <https://code.travail.gouv.fr/code-du-travail/l2312-38>, relevée le 28/12/2026
+- Code du travail, article L4121-1 (santé et sécurité) <https://code.travail.gouv.fr/code-du-travail/l4121-1>, relevée le 28/12/2026
+- Code du travail, article L4624-2-2 (visite médicale de mi-carrière) <https://code.travail.gouv.fr/code-du-travail/l4624-2-2>, relevée le 28/12/2026
+- Code du travail, article L6315-1 (entretien de parcours professionnel) <https://code.travail.gouv.fr/code-du-travail/l6315-1>, relevée le 28/12/2026
+- Code du travail, article L6323-13 (abondement du compte de formation) <https://code.travail.gouv.fr/code-du-travail/l6323-13>, relevée le 28/12/2026
+- Code du travail, article R6323-3 (montant de l'abondement) <https://code.travail.gouv.fr/code-du-travail/r6323-3>, relevée le 28/12/2026
+- Cour de cassation, chambre sociale, 12 juin 2024, n° 22-20.946 <https://www.courdecassation.fr/decision/66693ad8532c0d0008221c07>, relevée le 30/12/2026
+- Cour de cassation, chambre sociale, 15 octobre 2025, n° 23-18.178 <https://www.courdecassation.fr/decision/68ef377410fb86995ec6e9c8>, relevée le 30/12/2026
+- Cour de cassation, chambre sociale, 23 juin 2021, n° 20-13.762, publié <https://www.dalloz-actualite.fr/document/soc-23-juin-2021-fs-pb-n-20-13762>, relevée le 28/12/2026
+- Cour de cassation, chambre sociale, 29 mai 2024, n° 22-18.887 <https://www.courdecassation.fr/decision/6656c56667f9f200081224fa>, relevée le 30/12/2026
 - Décret n° 2026-1196 du 17 décembre 2026 portant relèvement du salaire minimum de croissance à Mayotte <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055279332>, relevée le 25/12/2026
+- Défenseur des droits, décision-cadre n° 2025-019 du 5 février 2025, signalement et enquête interne <https://defenseurdesdroits.fr/sites/default/files/2025-02/DDD_decision-cadre_enquete-interne_2025-019_0.pdf>, relevée le 28/12/2026
 - Kluger et DeNisi (1996), The Effects of Feedback Interventions on Performance, Psychological Bulletin 119(2) <https://doi.org/10.1037/0033-2909.119.2.254>, relevée le 18/11/2026
 - Locke et Latham (2002), Building a practically useful theory of goal setting and task motivation, American Psychologist <https://doi.org/10.1037/0003-066X.57.9.705>, relevée le 22/12/2026
 - Locke et Latham (2009), Has Goal Setting Gone Wild, or Have Its Attackers Abandoned Good Scholarship?, Academy of Management Perspectives 23(1) <https://doi.org/10.5465/amp.2009.37008000>, relevée le 22/12/2026
 - Loi n° 2026-1331 du 30 décembre 2026 de financement de la sécurité sociale pour 2027, art. 9 <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055399939>, relevée le 31/12/2026
+- Ministère du Travail, L'entretien de parcours professionnel : transition (Code du travail numérique) <https://code.travail.gouv.fr/fiche-ministere-travail/entretien-professionnel>, relevée le 28/12/2026
+- Ministère du Travail, Le harcèlement moral (Code du travail numérique) <https://code.travail.gouv.fr/fiche-ministere-travail/le-harcelement-moral>, relevée le 28/12/2026
 - Ordóñez, Schweitzer, Galinsky et Bazerman (2009), Goals Gone Wild, Academy of Management Perspectives 23(1) <https://doi.org/10.2139/ssrn.1332071>, relevée le 22/12/2026
 - Ordóñez, Schweitzer, Galinsky et Bazerman (2009), On Good Scholarship, Goal Setting, and Scholars Gone Wild, Academy of Management Perspectives 23(3) <https://doi.org/10.5465/amp.2009.43479265>, relevée le 22/12/2026
 - Prime de partage de la valeur (Service-Public, F35235) <https://www.service-public.gouv.fr/particuliers/vosdroits/F35235>, relevée le 25/12/2026
 - Pulakos, Mueller-Hanson, Arad et Moye (2015), Performance Management Can Be Fixed, Industrial and Organizational Psychology 8(1) <https://doi.org/10.1017/iop.2014.2>, relevée le 22/12/2026
 - Réduction générale dégressive unique des cotisations patronales (Service-Public Entreprendre, F24542) <https://entreprendre.service-public.gouv.fr/vosdroits/F24542>, relevée le 25/12/2026
 - Service-Public F2234, sanction disciplinaire dans le secteur privé <https://www.service-public.gouv.fr/particuliers/vosdroits/F2234>, relevée le 25/12/2026
+- Service-Public F2354, harcèlement moral <https://www.service-public.gouv.fr/particuliers/vosdroits/F2354>, relevée le 28/12/2026
 - Service-Public F31854, entretien d'évaluation du salarié <https://www.service-public.gouv.fr/particuliers/vosdroits/F31854>, relevée le 25/12/2026
 - Service-Public, F2339, modification de la rémunération <https://www.service-public.gouv.fr/particuliers/vosdroits/F2339>, relevée le 25/12/2026
 - Smic, salaire minimum de croissance (Service-Public, F2300) <https://www.service-public.gouv.fr/particuliers/vosdroits/F2300>, relevée le 25/12/2026
@@ -3500,12 +3530,17 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 ## Mettre fin à une période d'essai (`rupture-periode-essai-fr`)
 
 - Cass. soc. 03/07/2024, n° 22-17.452 (Tissot) ; L1232-2 <https://www.editions-tissot.fr/actualite/droit-du-travail/periode-dessai-une-rupture-apres-son-terme-est-un-licenciement-sans-cause-reelle-et-serieuse>, relevée le 25/12/2026
+- Cass. soc., 13 juin 2012, n° 10-28.286 <https://www.legifrance.gouv.fr/juri/id/JURITEXT000026033750>, relevée le 30/12/2026
+- Cass. soc., 21 janvier 2015, n° 13-21.875 <https://www.legifrance.gouv.fr/juri/id/JURITEXT000030146085>, relevée le 30/12/2026
+- Cass. soc., 29 avril 2025, n° 23-22.389 <https://www.legifrance.gouv.fr/juri/id/JURITEXT000051554125>, relevée le 30/12/2026
 - Code du travail numérique - Modèle de rupture de période d'essai par l'employeur <https://code.travail.gouv.fr/modeles-de-courriers/rupture-de-periode-dessai-par-lemployeur>, relevée le 11/12/2026
 - Code du travail, L1243-11 et L1235-3 <https://code.travail.gouv.fr/code-du-travail/l1243-11>, relevée le 25/12/2026
 - Code du travail, L1243-4 (et L1243-1) <https://code.travail.gouv.fr/code-du-travail/l1243-4>, relevée le 25/12/2026
 - Code du travail, article L1134-1 (preuve de la discrimination) <https://code.travail.gouv.fr/code-du-travail/l1134-1>, relevée le 25/12/2026
+- Code du travail, article L1251-38 (intérim avant l'embauche) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901292>, relevée le 30/12/2026
 - Code du travail, article L3141-30 <https://code.travail.gouv.fr/code-du-travail/l3141-30>, relevée le 25/12/2026
 - Code du travail, article L3341-7 <https://code.travail.gouv.fr/code-du-travail/l3341-7>, relevée le 25/12/2026
+- Code du travail, article L6222-16 (apprentissage suivi d'un contrat) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000024422125>, relevée le 30/12/2026
 - Cour de cassation - chambre sociale, 11 septembre 2019, pourvoi 17-21.976 <https://www.legifrance.gouv.fr/juri/id/JURITEXT000039122832>, relevée le 27/12/2026
 - Cour de cassation - chambre sociale, 26 janvier 2011, pourvoi 09-42.492 <https://www.courdecassation.fr/decision/export/613727aecd5801467742d339/1>, relevée le 27/12/2026
 - EUR-Lex - CJUE, arrêt C-19/03 <https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A62003CJ0019>, relevée le 27/12/2026

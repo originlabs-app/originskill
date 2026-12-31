@@ -25,6 +25,9 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 
 ## Le fait qui décide
 
+- D'abord, demander le bulletin et qui est payé : un salarié, ou un président de SAS (SASU) sans contrat de travail.
+- Président de SAS sans contrat : ni chômage, ni AGS, ni réduction générale de cotisations, ni SMIC, ni congés payés ; maladie, retraite et formation professionnelle restent dues.
+- Ligne « chômage » sur son bulletin : lire l'intitulé (assurance privée possible) et demander s'il a aussi un contrat de travail avant de la dire à supprimer.
 - Période payée à tort (mois de trop, date d'entrée fausse) : la retenue est limitée à la fraction saisissable, parfois moins de 10 % du net.
 - Avance en espèces sur un travail futur : la retenue est limitée au dixième du salaire exigible.
 - Trop-versé contesté par le salarié : aucune retenue sans accord ou décision du conseil de prud'hommes.
@@ -35,56 +38,53 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Date d'entrée fausse : ce n'est pas la preuve d'une dette du salarié.
 - Arrêt maladie : l'employeur doit un complément légal au salarié qui a un an d'ancienneté, justifie l'arrêt sous 48 heures, est pris en charge par la Sécurité sociale et se soigne en France ou dans l'Espace économique européen. Les salariés à domicile, saisonniers, intermittents ou temporaires n'y ont pas droit.
 - Maladie courte en Moselle, Bas-Rhin ou Haut-Rhin : le salaire est maintenu dès le premier jour, sans condition d'ancienneté.
-- Entrée ou sortie en cours de mois, ou journée entière d'absence non payée : le plafond de la Sécurité sociale est réduit selon les jours calendaires. Les cotisations plafonnées restent calculées sur le brut, dans la limite de ce plafond. Une demi-journée d'absence ou moins ne le réduit pas.
+- Entrée ou sortie en cours de mois, ou journée entière d'absence non payée : le plafond de la Sécurité sociale baisse selon les jours calendaires, les cotisations plafonnées portent sur le brut dans cette limite. Une demi-journée d'absence ou moins ne le réduit pas.
 - Aide au logement (FNAL) : le taux est de 0,10 % du salaire plafonné sous 50 salariés, de 0,50 % du salaire entier à partir de 50.
 - Formation professionnelle : le taux est de 0,55 % sous 11 salariés, de 1 % à partir de 11.
-- Aide au logement et formation après une hausse d'effectif : l'ancien taux reste dû pendant les cinq premières années civiles de suite au nouveau niveau. L'effectif est la moyenne annuelle retenue par l'Urssaf, pas le nombre de salariés du jour.
-- Ligne Apec pour un non-cadre : c'est une erreur, elle n'est due que pour un cadre.
+- Aide au logement et formation après une hausse d'effectif : l'ancien taux reste dû les cinq premières années civiles de suite au nouveau niveau, selon l'effectif annuel moyen de l'Urssaf.
+- Ligne Apec pour un non-cadre : c'est une erreur.
 - Salarié en Alsace-Moselle : 1,30 % de maladie en plus, à sa charge.
 - Apprenti ou contrat de professionnalisation avant 26 ans, stagiaire : le SMIC plein ne sert pas de référence.
 - Mineur hors alternance : le SMIC plein est dû dès six mois de pratique dans la branche, un SMIC réduit avant.
 
 ## Ce qui vient de changer
 
+- À dire après lecture du bulletin, et seulement si son mois ou sa date de paiement est concerné.
 - Paie de décembre 2026, mois complet à temps plein, hors Mayotte : une base restée à 1 867 €, sans prime ni avantage qui compte, est 30,35 € trop basse.
 - SMIC depuis le 1er décembre 2026, hors Mayotte : 12,51 € brut de l'heure, soit 1 897,35 € par mois à 35 heures.
 - SMIC à Mayotte, brut par mois à 35 heures : 1 472,68 € en décembre 2026, 1 521,22 € dès le 1er janvier 2027.
 - SMIC horaire brut avant décembre 2026, hors Mayotte : 12,02 € de janvier à mai, 12,31 € de juin à novembre.
-- Retenue depuis le 1er avril 2026 : il doit rester au moins 651,69 € au salarié, contre 646,52 € avant.
+- Retenue depuis le 1er avril 2026 : il doit rester au moins 651,69 € au salarié.
 - Paie dès janvier 2027 : le plafond mensuel de la Sécurité sociale passe à 4 075 €, contre 4 005 € en 2026.
 - Modèle provisoire du bulletin : admis jusqu'au 1er janvier 2028, et non plus 2027 ; le nouveau modèle peut déjà servir.
 - Paie versée dès le 1er janvier 2027, même celle de décembre : le net social comprend ce que paie l'employeur pour la complémentaire santé collective obligatoire, options comprises, le versement santé, la prévoyance et la retraite supplémentaire collectives.
 - Arrêt maladie, indemnité brute par jour au plus : 42,97 € s'il est prescrit du 1er juillet au 31 décembre 2026, 43,67 € dès janvier 2027.
 - Titres-restaurant : 25 € par jour au plus, pour tout aliment jusqu'à fin 2027, même à cuisiner.
-- Titres-restaurant de 2026 : ils expirent fin février 2027, puis s'échangent gratuitement s'ils sont rendus à l'employeur dans les quinze jours qui suivent.
 
 ## Les pièges
 
 - Trop-versé : la somme à réclamer est le net en trop, lu sur le bulletin refait après prélèvement à la source, pas l'écart de brut.
 - Salarié d'accord pour rembourser : cet accord n'autorise pas à lui seul une retenue au-delà du plafond.
-- Bulletin qui indique volontairement moins d'heures que celles réellement faites : c'est du travail dissimulé, même si une prime les paie. Seul échappe à la règle l'écart qui résulte d'un accord collectif d'aménagement du temps de travail.
-- Rupture du contrat après ce travail dissimulé : le salarié a droit à une indemnité forfaitaire de six mois de salaire.
+- Bulletin qui indique volontairement moins d'heures que celles réellement faites : c'est du travail dissimulé, même si une prime les paie, sauf accord collectif d'aménagement du temps de travail.
+- Rupture du contrat après ce travail dissimulé : indemnité forfaitaire de six mois de salaire.
 - Heures supplémentaires payées en prime : le salarié perd leur exonération d'impôt (7 500 € nets imposables par an au plus) et la réduction de cotisations vieillesse (11,31 % de leur rémunération au plus).
 - Entrée en cours de mois : le salaire se compte en heures réelles, soit 1 000 € brut pour 2 200 € et 70 heures dues sur 154.
-- Comparaison au SMIC : majorations pour heures supplémentaires, remboursements de frais, primes d'ancienneté et d'assiduité ne comptent pas.
-- Heures supplémentaires et SMIC : leur paiement au taux normal compte, rapporté à toutes les heures payées.
+- Comparaison au SMIC : majorations pour heures supplémentaires, remboursements de frais, primes d'ancienneté et d'assiduité ne comptent pas ; le taux normal des heures supplémentaires compte, rapporté à toutes les heures payées.
 - Prime versée en contrepartie du travail, même de fin d'année : elle compte pour le SMIC du seul mois où elle est versée. Sans lien avec le travail, elle ne compte pas.
 
 ## Ce qu'on oublie de lui dire
 
-- Trop-versé : l'employeur a trois ans pour agir, à compter du jour où il a connu ou aurait dû connaître les faits.
-- Trop-versé et contrat rompu : la demande peut couvrir les trois années précédant la rupture.
-- Période payée à tort, décembre 2026, 1 500 € nets sans personne à charge, 900 € à récupérer : 234,76 € par mois au plus, soit quatre mois à plafond constant.
+- Trop-versé : l'employeur a trois ans pour agir, dès qu'il a connu ou aurait dû connaître les faits ; contrat rompu, sa demande peut couvrir les trois années d'avant.
+- Période payée à tort, décembre 2026, 1 500 € nets sans personne à charge, 900 € à récupérer : 234,76 € par mois au plus, soit quatre mois.
 - Plafond sur une période payée à tort : il suit la moyenne des nets corrigés des douze derniers mois, ou des seuls mois de présence si l'entrée est récente.
 - Retenue étalée : le plafond se recalcule à chaque paie, notamment en janvier.
 - Virements et régularisations déjà faits : ils se déduisent, sinon la même somme est reprise deux fois.
 - Arrêt maladie, accident de trajet compris, hors accident du travail et maladie professionnelle : le complément légal part du 8e jour de chaque arrêt, sauf convention plus favorable.
 - Maladie non professionnelle : la Sécurité sociale paie dès le 4e jour. Pas de nouvelle carence pour une prolongation après 48 heures de reprise au plus, ni pendant trois ans pour la même affection de longue durée.
-- Montant du complément légal : le salarié touche au total 90 % de son brut pendant 30 jours, puis deux tiers pendant 30 jours. On en déduit les indemnités de la Sécurité sociale et la prévoyance financée par l'employeur.
+- Montant du complément légal : le salarié touche au total 90 % de son brut pendant 30 jours, puis deux tiers pendant 30 jours, indemnités de la Sécurité sociale et prévoyance financée par l'employeur comprises.
 - Durée du complément légal : chacune des deux périodes gagne 10 jours par cinq ans entiers après la première année, jusqu'à 90 jours, soit 40 + 40 jours de 6 à 10 ans d'ancienneté. Les jours déjà indemnisés dans les douze mois précédents se déduisent.
 - Indemnité journalière : 50 % des trois derniers bruts divisés par 91,25, bruts retenus jusqu'à 1,4 SMIC du mois précédant l'arrêt. Activité saisonnière : calcul sur les douze derniers mois.
-- Retenue sur salaire : nature et montant figurent au bulletin.
-- Erreur de l'employeur sur la base ou le taux du prélèvement à la source, DSN déjà envoyée : elle se corrige dans une DSN suivante. Pour une paie de 2026, la dernière possible est celle de janvier 2027, transmise en février.
+- Erreur de l'employeur sur la base ou le taux du prélèvement à la source, DSN déjà envoyée : elle se corrige dans une DSN suivante, au plus tard celle de janvier 2027 pour une paie de 2026.
 
 ---
 
@@ -108,6 +108,19 @@ Quand **ne pas** l'utiliser : calculer le coût complet d'une embauche et les d�
 (fiche `remuneration-dirigeant-fr`, sauf sa voiture de fonction, traitée ici) ; une rupture de contrat et ses indemnités ; la déclaration sociale nominative (DSN) ; le calcul des cotisations propres aux apprentis, mineurs, intermittents et régimes spéciaux.
 
 Pour rédiger le contrat, préférer `contrat-travail-fr`.
+
+## Président de SAS sans contrat de travail
+
+Demander d'abord qui est payé : un salarié, ou un président de SAS ou de SASU, et s'il a **aussi un contrat de travail** pour un emploi distinct. Sans contrat, il relève du régime général de la Sécurité sociale ([L311-3 du Code de la sécurité sociale, 23°](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053151645), texte inchangé sur ce point au 1er janvier 2027) sans être salarié. Sur son bulletin :
+
+- **Ni chômage, ni AGS** : l'Urssaf exclut les mandataires sociaux, même affiliés au régime général ([Urssaf, assurance chômage et AGS](https://www.urssaf.fr/accueil/employeur/cotisations/liste-cotisations/assurance-chomage-ags.html), page du 20/03/2026, lue le 30/12/2026).
+- **Pas de réduction générale de cotisations patronales**, réservée aux titulaires d'un contrat de travail ([Boss, Allègements généraux, § 140](https://boss.gouv.fr/portail/accueil/exonerations/allegements-generaux.html), page du 27/07/2026, lue le 30/12/2026).
+- **Formation professionnelle due** sur toute sa rémunération, depuis la période de mai 2024 ([Urssaf, formation professionnelle](https://www.urssaf.fr/accueil/employeur/cotisations/liste-cotisations/formation-professionnelle.html), lue le 30/12/2026).
+- **Ni SMIC, ni congés payés** : la loi les prévoit pour les salariés ([L3231-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006902830) et [L3141-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020838) du Code du travail).
+
+Une ligne « chômage » présente n'est pas encore une erreur : lire son intitulé (il peut s'agir d'une assurance privée de perte d'emploi) et demander si un contrat de travail existe et si France Travail a accepté l'affiliation (fiche `chomage-dirigeant-fr`). Si rien ne la justifie, la faire retirer et demander la régularisation. **Dans l'outil de contrôle, le dire** : `contrat_special: mandat_sans_contrat` retire le chômage, l'AGS, le SMIC, le minimum conventionnel et les mentions liées au contrat de travail. Les autres cotisations sont celles d'un salarié cadre ([Service-Public, cotisations d'une SAS](https://entreprendre.service-public.gouv.fr/vosdroits/F36007), lu le 30/12/2026) : donner `statut: cadre` s'il cotise à ce titre.
+
+Lire le bulletin avant de parler des nouveautés de 2027 : ne donner que celles qui touchent son mois ou sa date de paiement.
 
 ## Date d’entrée fausse et salaire versé en trop
 

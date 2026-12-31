@@ -27,6 +27,8 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 
 - Faits reprochés jamais dits au salarié : première conversation, avec écoute et sans menace.
 - Faits reprochés déjà dits : rappel formel écrit, avec un point d'étape daté.
+- Humiliations, insultes ou brimades répétées, même venant de l'employeur : harcèlement moral possible, ni recadrage ni sujet d'entretien.
+- « C'est du flicage », « c'est injuste » : seul le salarié sait ce qui le gêne, la mesure, son usage ou qui la voit ; la réponse en dépend.
 - Attente jamais écrite : elle se fixe d'abord, sans reproche rétroactif.
 - Règle appliquée différemment selon les salariés : cela se corrige avant tout reproche.
 - Augmentation demandée avec offre écrite ou départ annoncé : le coût du remplacement entre dans le calcul.
@@ -34,61 +36,65 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Augmentation demandée, collègues au même poste : le coût pour tous, comparé au budget restant, mène à oui, plus tard, ou non avec date de réexamen.
 - Objectif à fixer : la base est ce que le salarié fait aujourd'hui, sur six mois au moins et par type de tâche.
 - Base très inférieure à la cible : l'objectif monte par paliers.
-- Base déjà supérieure à la cible : il faut relever la cible ou changer de mesure.
-- Augmentations au mérite, ou décision à justifier un jour : il faut garder un bilan annuel écrit et daté, avec ou sans note.
-- Ni mérite ni décision à justifier : des points courts réguliers et un écrit des faits suffisent.
+- Base déjà supérieure à la cible : elle reste ; une révision se propose, pour la période suivante si une prime est engagée.
+- Augmentations au mérite, ou décision à justifier un jour : un bilan annuel écrit et daté, avec ou sans note.
+- Ni mérite ni décision à justifier : des points courts et un écrit des faits suffisent.
 - Rythme des points : l'intervalle maximal est le délai au bout duquel une dérive coûte cher.
-- Moyenne qui mélange plusieurs types de clients ou de dossiers : il faut un chiffre par segment.
+- Moyenne qui mélange plusieurs types de dossiers : un chiffre par type.
 
 ## Ce qui vient de changer
 
-- Prime de partage de la valeur en France, moins de 50 salariés, salarié sous 3 SMIC : versée au plus tard le 31/12/2026, elle est exonérée d'impôt dans les mêmes limites que pour les cotisations (3 000 € ou 6 000 €).
+- Prime de partage de la valeur en France, moins de 50 salariés, salarié sous 3 SMIC : versée au plus tard le 31/12/2026, exonérée d'impôt dans les mêmes limites que pour les cotisations (3 000 € ou 6 000 €).
 - Même prime versée en 2027 : exonération d'impôt prolongée sous 3 SMIC, jusqu'au 31/12/2027 sous 50 salariés, au 30/06/2027 à partir de 50 ; plafond à fixer par décret, 3 260 € au plus, non trouvé au 31/12/2026.
-- Même prime en 2027, moins de 50 salariés, salarié sous 3 SMIC : exonération d'impôt prévue jusqu'au 31/12/2027, si loi et décret paraissent.
-- Même prime en 2027, 50 salariés ou plus, salarié sous 3 SMIC : exonération d'impôt prévue du 01/01 au 30/06/2027, si loi et décret paraissent.
 - Salaire proche du SMIC en France : le minimum est de 1 897,35 € brut par mois à 35 heures depuis le 01/12/2026.
-- Augmentation demandée par un salarié payé sous le SMIC ou sous le minimum de sa convention : une partie de la hausse lui est déjà due.
+- Augmentation demandée par un salarié payé sous le SMIC ou le minimum de sa convention : une partie de la hausse est déjà due.
 
 ## Les pièges
 
-- Faute d'un salarié en France : l'employeur a 2 mois, dès qu'il en a connaissance, pour engager des poursuites disciplinaires, sauf poursuites pénales engagées dans ce délai.
-- Entretien annuel prévu après ces 2 mois : l'attendre fait perdre le droit de sanctionner un fait isolé.
-- Faute connue depuis plus de 2 mois : elle reste invocable seulement si le même comportement fautif s'est poursuivi (retards répétés).
+- Faute d'un salarié en France : 2 mois pour engager les poursuites disciplinaires, dès que l'employeur ou le supérieur connaît exactement tous les faits, sauf poursuites pénales dans ce délai.
+- Enquête sur des faits déjà certains : elle ne repousse pas ces 2 mois.
+- Entretien annuel après ces 2 mois : l'attendre fait perdre la sanction d'un fait isolé.
+- Faute de septembre découverte en décembre : encore sanctionnable.
+- Faute connue depuis plus de 2 mois : sanctionnable seulement si elle s'est poursuivie.
 - Compte rendu d'entretien annuel, en France, avec griefs précis et ordre de changer sans délai : il peut être requalifié en avertissement.
-- Compte rendu requalifié en avertissement : les mêmes faits ne peuvent plus fonder un licenciement ; seule une nouvelle faute permet une nouvelle sanction.
-- Comportement fautif à traiter : il faut un écrit disciplinaire distinct du compte rendu annuel.
-- Avertissement dans une entreprise qui a un règlement intérieur : il n'est applicable que si ce règlement le prévoit.
-- Hausse sous 3 SMIC en France : la réduction de cotisations perdue la rend bien plus chère que selon la fiche de paie.
-- Coût réel d'une hausse sous 3 SMIC en France : écart entre deux coûts annuels simulés en paie, avant et après, primes comprises.
-- Prime de partage de la valeur à la place d'une augmentation : c'est interdit.
-- Prime de partage de la valeur modulée : seuls critères admis, rémunération, classification, ancienneté, présence effective sur l'année écoulée, durée de travail au contrat.
-- Prime de partage de la valeur modulée selon la présence : les congés de maternité, de paternité, de naissance, d'adoption et d'éducation ne peuvent pas la réduire.
-- Autre prime annuelle, salarié arrivé en cours d'année en France : le prorata dépend de la nature de la prime et de ce que prévoient le contrat, l'accord collectif, l'usage ou l'engagement de l'employeur.
-- Un seul salarié à récompenser pour son mérite : par le salaire ou une prime ordinaire, soumise à cotisations et à l'impôt.
+- Avertissement déjà donné, même par un compte rendu de bilan : aucune seconde sanction, licenciement compris, pour les mêmes faits ; il faut une nouvelle faute.
+- Comportement fautif à traiter : un écrit disciplinaire distinct du compte rendu annuel.
+- Entreprise avec règlement intérieur : l'avertissement doit y être prévu.
+- Harcèlement moral possible, même sans intention de nuire : des actes répétés qui visent ou causent une dégradation des conditions de travail menaçant droits, dignité, santé ou avenir professionnel.
+- Harcèlement possible connu de l'employeur : protéger la personne, vérifier et faire cesser tout de suite, sans attendre l'entretien.
+- Dirigeant lui-même mis en cause : la vérification revient à une personne impartiale, extérieure si nécessaire.
+- Salarié qui a subi ou signalé de bonne foi un harcèlement : son évaluation et sa prime ne peuvent pas baisser pour ce motif.
+- Outil de suivi jamais annoncé au salarié : il ne peut pas collecter d'informations sur lui.
+- Chiffre d'un concurrent dont on ignore le calcul : ce n'est pas une cible.
+- Hausse sous 3 SMIC en France : bien plus chère que selon la fiche de paie ; son coût réel est l'écart entre deux coûts annuels simulés en paie, primes comprises.
+- Prime de partage de la valeur à la place d'une augmentation : interdit.
+- Prime de partage de la valeur modulée : seuls critères admis, rémunération, classification, ancienneté, présence sur l'année, durée de travail au contrat.
+- Même prime modulée selon la présence : les congés de maternité, paternité, naissance, adoption et éducation ne la réduisent pas.
+- Autre prime annuelle, salarié arrivé en cours d'année : le prorata dépend de sa nature et du contrat, de l'accord, de l'usage ou de l'engagement de l'employeur.
+- Un seul salarié à récompenser pour son mérite : par le salaire ou une prime ordinaire, soumise à cotisations et impôt.
 - Prime sur un chiffre : il lui faut une mesure de contrôle qu'on ne peut pas améliorer en trichant sur la première.
-- Prime liée à des réclamations rares : un nombre maximal de réclamations fondées sur douze mois glissants, ou une part collective, tient mieux.
-- Chiffre d'un concurrent : ce n'est pas une cible, car on ignore quels actes il compte.
+- Prime liée à des réclamations rares : un maximum de réclamations fondées sur douze mois glissants, ou une part collective, tient mieux.
 
 ## Ce qu'on oublie de lui dire
 
-- Avertissement en France : la loi n'impose pas d'entretien préalable, mais la convention collective ou le règlement intérieur peut en imposer un.
-- Forme de l'avertissement : écrit motivé par les faits datés, remis en main propre contre décharge ou envoyé en recommandé avec accusé de réception.
-- Avertissement déjà donné : ces mêmes faits ne peuvent plus être sanctionnés.
+- Avertissement en France : la loi n'impose pas d'entretien préalable, mais la convention collective ou le règlement intérieur peut l'imposer.
+- Forme de l'avertissement : écrit motivé par les faits datés, remis contre décharge ou envoyé en recommandé avec avis de réception.
 - Nouvelle faute : l'employeur peut invoquer une sanction de moins de 3 ans.
-- Remarques seulement orales : ce ne sont pas des sanctions, un avertissement reste possible.
-- Entretien de parcours professionnel en France : obligatoire dans l'année qui suit l'embauche, puis tous les 4 ans.
-- Salarié de 45 ans ou proche de 60 ans : entretien de parcours professionnel dans les 2 mois après la visite médicale de mi-carrière, et dans les 2 ans avant ses 60 ans.
-- Retour de maternité, de congé parental ou d'arrêt longue maladie notamment : l'entretien de parcours professionnel est à proposer si aucun n'a eu lieu dans les 12 mois précédant la reprise.
-- Entretien annuel déjà tenu : il ne remplace pas l'entretien de parcours professionnel, qui a son propre compte rendu.
+- Remarques seulement orales : pas des sanctions, un avertissement reste possible.
+- Entretien de parcours professionnel en France : obligatoire dans l'année qui suit l'embauche, puis au plus tard tous les 4 ans.
+- Aucun de ces entretiens en plus de 4 ans : retard probable, à confirmer avec l'accord applicable, les longues absences et les convocations.
+- Visite médicale de mi-carrière passée : entretien de parcours dans les 2 mois ; un autre dans les 2 ans avant les 60 ans.
+- Retour de maternité, de congé parental ou d'arrêt longue maladie notamment : l'entretien de parcours est à proposer si aucun n'a eu lieu dans les 12 mois avant la reprise.
+- Entretien annuel déjà tenu : il ne remplace pas l'entretien de parcours, qui a son propre compte rendu.
 - Prime de partage de la valeur en France : exonérée de cotisations jusqu'à 3 000 € par an et par salarié, 6 000 € avec un accord d'intéressement, ou de participation si l'entreprise n'y est pas obligée.
 - Coût annuel d'une hausse, sauf en France sous 3 SMIC : hausse mensuelle brute × (coût employeur / brut, lu sur la fiche de paie) × nombre de salaires par an.
 - Départ réel à éviter : coût annuel de la hausse / coût du remplacement donne la baisse du risque de départ à obtenir chaque année.
-- Coût du remplacement : recrutement, poste vide (marge perdue moins salaire économisé), montée en charge et encadrement.
-- Augmentation refusée : il faut une date de réexamen et les chiffres qui la déclencheraient.
-- Budget trop court : formation, titre, horaires, télétravail ou prime ponctuelle restent négociables.
+- Coût du remplacement : recrutement, poste vide, montée en charge et encadrement.
+- Bilan annuel : 5 à 8 faits datés de toute l'année, bons et mauvais, avec la consigne d'alors.
 - Salaire demandé pendant le bilan : la demande se note, la réponse vient à une date annoncée.
-- Bilan annuel : il faut 5 à 8 faits datés par salarié, bons et mauvais, de toute l'année, avec la consigne de l'époque.
-- Commande exceptionnelle non récurrente : l'ôter de la base de l'objectif et écrire avant la période si et comment une autre comptera.
+- Augmentation refusée : une date de réexamen et les chiffres qui la déclencheraient.
+- Budget trop court : formation, titre, horaires, télétravail ou prime ponctuelle se négocient.
+- Commande exceptionnelle non récurrente : l'ôter de la base de l'objectif et écrire d'avance si une autre comptera, et comment.
 
 ---
 
@@ -96,9 +102,9 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 
 # Entretien annuel, objectifs et retours à un salarié
 
-Préparer un entretien sur des faits datés, écrire des objectifs qu'on peut mesurer, juger un résultat chiffré, dire à quelqu'un que ça ne va pas, répondre à une demande d'augmentation. Fiche relue le 18/11/2026.
+Préparer un entretien sur des faits datés, écrire des objectifs qu'on peut mesurer, juger un résultat chiffré, dire à quelqu'un que ça ne va pas, répondre à une demande d'augmentation. Fiche relue le 18/11/2026, complétée le 28/12/2026.
 
-Quand **ne pas** l'utiliser : toute question de droit du travail (entretien obligatoire ou non, procédure, sanction, rupture) dépend du pays, de la convention et du contrat. Phrase modèle pour renvoyer le dirigeant à cette vérification : « dans beaucoup de pays une obligation d'entretien ou de procédure existe : vérifiez-la avant, auprès de l'administration du travail ou d'un conseil »), sans en citer le contenu. Licenciement en France : fiche `licenciement-employeur-fr`.
+La fiche part de la France. Deux rendez-vous s'y confondent souvent : l'entretien annuel, que la loi n'impose pas (une convention collective peut l'imposer), et l'**entretien de parcours professionnel**, obligatoire dans toutes les entreprises et consacré à la carrière et à la formation. Son rythme, sa transition et ses sanctions sont dans la fiche `obligations-rh-periodiques-fr`. Procédure de sanction : fiche `sanction-demission-abandon-fr`. Licenciement : fiche `licenciement-employeur-fr`. Hors de France, l'obligation d'entretien et la procédure dépendent du pays, de la convention et du contrat.
 
 ## Comment répondre
 
@@ -120,14 +126,15 @@ Quand **ne pas** l'utiliser : toute question de droit du travail (entretien obli
 9. Compte rendu d'une demi-page, remis sous 10 jours, relu et visé par les deux ; c'est un projet à relire, pas un document prêt à signer.
 10. Un engagement du dirigeant visible (un moyen, une formation, un changement d'organisation) : sans lui, l'entretien est vécu comme une corvée.
 11. Premier pas daté : envoi de la grille cette semaine, plages d'entretien posées dans l'agenda.
+12. En France, l'entretien de parcours professionnel est à vérifier au même moment : pour chaque salarié, date d'embauche, date du dernier entretien de ce type, retour récent d'un long congé ou arrêt. Il peut se tenir le même jour, avec un document distinct qui ne juge pas le travail.
 Outils : texte du message d'invitation, grille d'une page, trame de compte rendu, phrase d'ouverture.
 
 **B. Fixer un objectif chiffré à un ou plusieurs salariés.**
 1. Dire quel résultat l'objectif sert (client, marge, qualité), puis la mesure : définition exacte de ce qu'on compte, qui la relève, où.
 2. Le chiffre de départ : ce que chaque salarié fait aujourd'hui (au moins six mois, par type de tâche ; trajets et temps non productifs compris).
-3. Contrôle de réalité : l'objectif comparé à la cadence passée et à la capacité du poste (7 heures utiles divisées par le nombre d'actes visés donnent le temps par acte).
+3. Contrôle de réalité : l'objectif comparé à la cadence passée et à la capacité du poste (heures réellement disponibles divisées par le nombre d'actes visés : temps par acte).
 4. Un chiffre venu d'un concurrent, d'un article ou d'une rumeur n'est pas une cible : savoir ce qu'il compte (acte court ou long, à distance ou sur place) ou le laisser de côté.
-5. Un objectif par cas selon la base : base très inférieure (montée par paliers, sans pente supposée), base proche (tenir et sécuriser la qualité), base déjà supérieure (la cible n'est pas un progrès : la relever ou changer de mesure).
+5. Un objectif par cas selon la base : base très inférieure (montée par paliers, sans pente supposée), base proche (tenir et sécuriser la qualité), base déjà supérieure (garder la cible donnée et dire qu'elle est dépassée ; une révision se propose, pour la période suivante si une prime est engagée : l'objectif fixé par l'employeur doit être réalisable et connu du salarié en début d'exercice, [Cass. soc., 12 juin 2024, n° 22-20.946, point 8](https://www.courdecassation.fr/decision/66693ad8532c0d0008221c07)).
 6. Définir les mots de l'objectif (« intervention », « dossier », « livraison à l'heure ») avant de l'annoncer.
 7. Une mesure de qualité en face de chaque mesure de volume, pour qu'on ne la gagne pas en bâclant (reprises, retours, réclamations).
 8. Test avant annonce : une période d'essai de quatre à six semaines avec une partie de l'équipe, puis révision.
@@ -149,6 +156,7 @@ Outils : phrase d'annonce, fiche d'objectif d'une page (résultat, mesure et sou
 Outils : tableau trois chiffres, phrase de restitution, objectif suivant avec seuils.
 
 **D. Recadrer un salarié (retards, qualité, comportement).**
+Cette trame ne convient pas à des humiliations, insultes, brimades ou mises à l'écart répétées : voir G.
 1. Premier fait décisif : a-t-on déjà parlé de ce sujet, quand, et qu'a répondu le salarié ? Deux voies : première conversation (écoute, pas de menace) ou rappel formel (écrit, point daté, conséquence à venir selon le droit local).
 2. Lister les faits datés (dates réelles du dirigeant, jamais celles de l'exemple), leur conséquence concrète (client, équipe, marge).
 3. Commencer par ce qui a changé et ce qui était bon avant, sans flatterie.
@@ -185,6 +193,25 @@ Outils : phrase d'annonce, tableau de coût, ordre des calculs plus bas.
 7. Premier pas : poser les dates des trois prochains points.
 Outils : trame de point, modèle de trace.
 
+**G. Un comportement qui peut relever du harcèlement (humiliations en public, insultes, brimades, mise à l'écart, menaces répétées).**
+1. Ce n'est plus un sujet d'entretien annuel ni un simple recadrage : en France, l'employeur averti doit réagir tout de suite, même si personne ne se plaint par écrit.
+2. Faits décisifs : quels mots ou gestes, à quelles dates, devant qui, avec quel effet sur la personne ; et depuis quand l'employeur ou le responsable de l'auteur connaît exactement ces faits, car ce jour fait courir les 2 mois pour engager les poursuites disciplinaires.
+3. Faire cesser et protéger d'abord : les deux personnes ne travaillent plus en face à face le temps de vérifier, sans que la mesure pénalise celle qui subit.
+4. Vérifier : entendre séparément la personne visée, les témoins, puis l'auteur présumé ; garder un écrit daté de chaque échange. Celui qui vérifie n'est ni mis en cause, ni proche des personnes concernées. Cette vérification ne repousse pas les 2 mois quand les faits étaient déjà connus avec certitude.
+5. Le mot « harcèlement » ne s'écrit pas comme un fait établi avant cette vérification ; les faits datés, eux, s'écrivent.
+6. Faits établis et auteur salarié : procédure disciplinaire engagée dans les 2 mois, par un écrit distinct de l'entretien annuel, selon la fiche `sanction-demission-abandon-fr`.
+7. Dirigeant lui-même mis en cause : il cesse tout de suite et ne mène pas la vérification ni les auditions ; elle se confie à une personne impartiale, extérieure à l'entreprise si personne en interne n'est indépendant de lui. S'il n'est pas salarié, il n'y a pas de sanction disciplinaire : la suite appartient aux associés ou à l'organe qui l'a nommé, et la victime peut saisir l'inspection du travail, les prud'hommes ou la justice pénale.
+8. Évaluation, prime et augmentation de la personne visée ou d'un témoin de bonne foi : elles ne peuvent pas baisser pour ce motif.
+Outils : relevé des faits datés, phrase pour recevoir la personne visée, trame de compte rendu d'audition.
+
+**H. Une objection du salarié (« c'est du flicage », « c'est injuste », « je n'ai pas le temps »).**
+1. Le mot ne dit pas ce qui gêne : ce qu'on mesure, ce qu'on fera du chiffre, qui le voit, ou un épisode passé. Lui seul le sait.
+2. Question ouverte à poser : « qu'est-ce qui vous gêne dans ce suivi ? », sans lui souffler la réponse.
+3. La mesure gêne : définition à revoir avec lui. L'usage gêne : écrire à quoi le chiffre servira et à quoi il ne servira pas. Le regard des autres gêne : résultats individuels vus par lui et son responsable seulement.
+4. Sortir six ou douze mois de chiffres sur la personne avant de connaître sa réponse peut confirmer sa crainte, sans répondre à ce qu'elle conteste.
+5. En France, un outil de suivi dont le salarié n'a pas été informé avant ne peut pas servir à collecter des informations sur lui. À partir de 50 salariés, le CSE est aussi consulté avant.
+Outils : question d'ouverture, phrase d'annonce de la mesure et de son usage.
+
 ## Défauts de l'assistant seul que la fiche corrige
 
 1. **Aucun chiffre inventé.** Ni coût, ni taux de charges, ni palier de progression (« +10 % au premier semestre »), ni salaire de marché, ni répartition « par hypothèse ». Un fait manquant donne la formule, le chiffre à sortir et au plus le sens de variation.
@@ -197,7 +224,7 @@ Outils : trame de point, modèle de trace.
 8. **Pas de formules obscures.** Dire « ce qui n'est pas mesuré ne sera pas jugé » seulement avec l'exemple de la chose non mesurée.
 9. **Pas de dates d'exemple présentées comme des faits.** Mettre « vos dates » ou les marquer clairement comme à remplacer.
 10. **Auteurs.** Leur désaccord change la décision dans deux cas (garder ou supprimer l'entretien annuel, lier une prime à un objectif chiffré) ; ailleurs, c'est la conséquence pratique qui sert.
-11. **Pas de règle de droit du travail** : il dépend du pays, de la convention et du contrat, et le dirigeant le fait vérifier auprès de l'administration du travail ou d'un conseil ; les repères de pratique (durée, délai de compte rendu) sont présentés comme tels, pas comme des règles de droit.
+11. **Droit du travail** : les règles françaises de la section « À connaître aussi » ont été lues à la source ; un repère de pratique (durée, délai de compte rendu) n'est pas une règle de droit.
 
 ## Les faits à demander
 
@@ -206,6 +233,8 @@ Outils : trame de point, modèle de trace.
 | Recadrer | A-t-on déjà dit les faits, quand, réponse du salarié ? | Première conversation ou rappel formel |
 | Objectif | Ce que fait la personne aujourd'hui, par type de tâche | Cible, montée, test |
 | Résultat chiffré | Quand l'objectif a-t-il été fixé, par écrit ? Les chiffres les plus récents sont-ils définitifs ? | Ce qu'on peut reprocher, et la date du bilan |
+| Comportement blessant | Répété ou unique, quels mots, quelles dates, devant qui, et depuis quand l'employeur le sait ? | Recadrage, ou réaction immédiate et vérification (G) ; date limite pour sanctionner |
+| Objection | Ce qui gêne : la mesure, son usage ou qui la voit ? | Définition à revoir, usage à écrire, ou accès à limiter (H) |
 | Augmentation | Offre écrite ou départ annoncé ? Marge et enveloppe restantes ? | Montant et date, ou refus motivé |
 | Petits nombres | Nature des dossiers ou des occasions (mix), origine des incidents | Comparabilité |
 | Fréquence | Au bout de combien de temps une dérive coûte-t-elle cher ? | Intervalle |
@@ -275,11 +304,13 @@ Détail des lectures : [Recherche lue et désaccords](references/recherche-et-de
 ## À connaître aussi (lu à la source le 25/12/2026)
 
 - En France, pour un salaire inférieur à 3 SMIC, la réduction générale de cotisations patronales diminue quand le salaire monte : le coût réel d'une hausse est la hausse brute, plus les cotisations patronales sur cette hausse, plus la réduction perdue, et le rapport coût employeur / brut lu sur le bulletin le sous-estime. Cette réduction se calcule sur la rémunération brute de l'année, primes comprises : faire simuler par le gestionnaire de paie le coût total annuel avant et après la hausse, puis prendre l'écart. Ordre de grandeur avec la formule 2026 (moins de 50 salariés, 35 heures, 12 salaires, brut de 1 900 €) : environ 42 € de réduction perdue par mois pour 80 € de hausse et 77 € pour 150 €, avant les autres cotisations ; les paramètres 2027 n'ont pas pu être confirmés et sont à vérifier auprès de l'Urssaf ([Service-Public Entreprendre, F24542](https://entreprendre.service-public.gouv.fr/vosdroits/F24542), fiche vérifiée le 15/06/2026, lu le 25/12/2026).
-- En France, l'entretien de parcours professionnel est distinct de l'entretien annuel d'évaluation : il a lieu dans l'année qui suit l'embauche, puis tous les 4 ans (un accord d'entreprise ou de branche peut fixer une autre périodicité, sans dépasser 4 ans), et il doit aussi être proposé au salarié qui reprend son activité après certains congés ou absences (maternité, adoption, congé parental, proche aidant, congé sabbatique, arrêt longue maladie, fin de mandat syndical notamment) s'il n'en a eu aucun dans les 12 mois précédant la reprise ; il se déroule pendant le temps de travail, avec un document écrit dont le salarié reçoit copie et un état des lieux tous les 8 ans. Deux échéances s'ajoutent : un entretien dans les 2 mois qui suivent la visite médicale de mi-carrière (45 ans), un autre dans les 2 ans qui précèdent les 60 ans du salarié. Il ne porte pas sur l'évaluation du travail : prévoir un échange et un compte rendu distincts. Sous 50 salariés, l'employeur défaillant s'expose à des dommages et intérêts en cas de litige ; à partir de 50, il doit verser 3 000 € sur le compte personnel de formation du salarié qui, en 8 ans, n'a eu ni les entretiens prévus ni au moins une formation non obligatoire ([Code du travail, art. L6315-1](https://code.travail.gouv.fr/code-du-travail/l6315-1) ; [Service-Public, F32040](https://www.service-public.gouv.fr/particuliers/vosdroits/F32040), fiche vérifiée le 01/10/2026 ; lus le 25/12/2026).
+- En France, l'entretien de parcours professionnel est distinct de l'entretien annuel d'évaluation : il a lieu dans l'année qui suit l'embauche, puis tous les 4 ans (un accord d'entreprise ou de branche peut fixer une autre périodicité, sans dépasser 4 ans), et il doit aussi être proposé au salarié qui reprend son activité après certains congés ou absences (maternité, adoption, congé parental, proche aidant, congé sabbatique, arrêt longue maladie, fin de mandat syndical notamment) s'il n'en a eu aucun dans les 12 mois précédant la reprise ; il se déroule pendant le temps de travail, avec un document écrit dont le salarié reçoit copie et un état des lieux tous les 8 ans. Deux échéances s'ajoutent : un entretien dans les 2 mois qui suivent la visite médicale de mi-carrière (l'année des 45 ans, sauf autre échéance fixée par accord de branche), un autre dans les 2 ans qui précèdent les 60 ans du salarié. Il ne porte pas sur l'évaluation du travail : prévoir un échange et un compte rendu distincts, le même jour si besoin. Dernier entretien tenu sous l'ancien rythme de 2 ans : si ce délai n'était pas expiré au 26/10/2025, il passe à 4 ans à compter de cet entretien (par exemple, entretien de décembre 2023 : le suivant est dû en décembre 2027 au plus tard). Un salarié embauché depuis plus de 4 ans qui n'en a jamais eu signale un retard probable, à confirmer avant de conclure : l'accord d'entreprise ou de branche applicable, les longues suspensions du contrat qui ne comptent pas dans l'ancienneté (congé sabbatique ou sans solde, par exemple) et les convocations auxquelles il n'est pas venu, dont le juge apprécie les effets au cas par cas. Selon le ministère, un accord qui prévoit plus de 4 ans risque d'être caduc depuis le 01/10/2026. Sous 50 salariés, l'employeur défaillant s'expose à des dommages et intérêts en cas de litige. À partir de 50, il doit verser 3 000 € pour le compte personnel de formation du salarié si deux conditions sont réunies sur 8 ans : les entretiens prévus n'ont pas tous eu lieu, et le salarié n'a suivi aucune formation autre qu'obligatoire. Une entreprise qui franchit le seuil n'est concernée qu'après 5 années civiles consécutives à 50 salariés ou plus ; une seule année en dessous remet le compte à zéro ([L6323-13](https://code.travail.gouv.fr/code-du-travail/l6323-13), version du 26/10/2025 ; [R6323-3](https://code.travail.gouv.fr/code-du-travail/r6323-3), version du 01/02/2026 ; article L130-1 du Code de la sécurité sociale) ([Code du travail, art. L6315-1](https://code.travail.gouv.fr/code-du-travail/l6315-1), version du 31/12/2025 ; [Service-Public, F32040](https://www.service-public.gouv.fr/particuliers/vosdroits/F32040), fiche vérifiée le 01/10/2026 ; transition : [ministère du Travail](https://code.travail.gouv.fr/fiche-ministere-travail/entretien-professionnel) ; relus le 28/12/2026). Détail : fiche `obligations-rh-periodiques-fr`.
 - En France, avant de répondre à une demande d'augmentation, comparer le salaire au SMIC, relevé au 01/12/2026 à 12,51 € brut de l'heure, soit 1 897,35 € brut par mois à 35 heures (décret n° 2026-1082 du 25/11/2026 ; 9,71 € de l'heure à Mayotte, puis 10,03 € à compter du 01/01/2027, [décret n° 2026-1196](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055279332)), et au minimum de la convention collective, qui s'applique s'il est plus élevé ; la prime d'ancienneté ne compte pas pour atteindre le SMIC. Payer moins que le SMIC expose à une amende de 1 500 €, appliquée autant de fois qu'il y a de salariés concernés, et à des dommages et intérêts. Hors Mayotte, le montant ne change pas au 01/01/2027 ; il est à revérifier à chaque revalorisation ([Service-Public, F2300](https://www.service-public.gouv.fr/particuliers/vosdroits/F2300), fiche vérifiée le 01/12/2026 ; [Code du travail, art. R3233-1](https://code.travail.gouv.fr/code-du-travail/r3233-1) ; lus le 25/12/2026).
 - En France, la prime ponctuelle peut être une prime de partage de la valeur, fixée par accord ou décision unilatérale : exonérée de cotisations sociales jusqu'à 3 000 € par an et par salarié (6 000 € avec un accord d'intéressement ; un accord de participation ne suffit que si l'entreprise n'est pas obligée d'en avoir un), deux primes par an au plus, sans pouvoir remplacer une augmentation ni une prime déjà due. Elle n'est exonérée d'impôt sur le revenu, dans les mêmes limites, que si elle est versée au plus tard le 31/12/2026, dans une entreprise de moins de 50 salariés, à un salarié gagnant moins de 3 SMIC, ou sinon si elle est placée sur un plan d'épargne salariale ou retraite ([Service-Public, F35235](https://www.service-public.gouv.fr/particuliers/vosdroits/F35235), fiche vérifiée le 01/12/2026, lu le 25/12/2026). Pour 2027, la loi de financement de la Sécurité sociale ([loi n° 2026-1331 du 30 décembre 2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055399939), art. 9, lue le 31/12/2026) prolonge l'exonération d'impôt, de CSG et de CRDS pour les salariés gagnant moins de 3 SMIC : primes versées jusqu'au 31/12/2027 dans les entreprises de moins de 50 salariés, du 01/01 au 30/06/2027 à partir de 50 salariés. Le plafond exonéré n'est plus de 3 000 € : un décret le fixe, à un quinzième du plafond annuel de la Sécurité sociale au plus (3 260 €), doublé aux mêmes conditions d'intéressement ou de participation. Ce décret n'a pas été trouvé au 31/12/2026 : ne promettre aucun montant exonéré avant de l'avoir lu.
 - En France, un compte rendu d'entretien annuel qui énonce des griefs précis et somme le salarié de changer sans délai peut être requalifié en avertissement ; comme l'employeur ne peut pas sanctionner deux fois les mêmes faits, ces faits ne peuvent alors plus fonder un licenciement. Seule une nouvelle faute permet une nouvelle sanction. Le compte rendu d'évaluation reste donc un bilan avec des objectifs, et un comportement fautif se traite par un écrit disciplinaire distinct ([Cass. soc., 2 février 2022, n° 20-13.833, arrêt non publié au bulletin, point 5 reproduit par Legisocial](https://www.legisocial.fr/actualites-sociales/5141-entretien-annuel-reproches-constituent-avertissement.html) ; [Service-Public, F2234](https://www.service-public.gouv.fr/particuliers/vosdroits/F2234), fiche vérifiée le 20/11/2026 ; lus le 25/12/2026).
-- En France, l'employeur a 2 mois, à compter du jour où il a connaissance d'un fait fautif, pour engager des poursuites disciplinaires (sauf poursuites pénales engagées dans ce délai) : calculer la date limite de chaque fait, la comparer à la date de l'entretien prévu, et ne pas attendre cet entretien si elle tombe avant. Un fait de plus de 2 mois reste invocable seulement si le même comportement fautif s'est poursuivi (retards répétés, par exemple) ; un fait isolé d'une autre nature est perdu ([Service-Public, F2234](https://www.service-public.gouv.fr/particuliers/vosdroits/F2234), fiche vérifiée le 20/11/2026 ; [Code du travail, art. L1332-4](https://code.travail.gouv.fr/code-du-travail/l1332-4) ; lus le 25/12/2026).
+- En France, l'employeur a 2 mois pour engager des poursuites disciplinaires, c'est-à-dire convoquer le salarié ou notifier l'avertissement (sauf poursuites pénales engagées dans ce délai). Le délai court du jour où l'employeur, ou le supérieur hiérarchique même sans pouvoir de sanctionner ([Cass. soc., 23 juin 2021, n° 20-13.762, points 10 et 11](https://www.dalloz-actualite.fr/document/soc-23-juin-2021-fs-pb-n-20-13762)), a une connaissance exacte et complète des faits : leur réalité, leur nature, leur ampleur. La date de la faute ne compte pas : commise en septembre et découverte en décembre, elle peut encore être sanctionnée. Une enquête nécessaire retarde donc le départ du délai ([Cass. soc., 15 octobre 2025, n° 23-18.178, points 7 et 8](https://www.courdecassation.fr/decision/68ef377410fb86995ec6e9c8)), mais pas une enquête menée sur des faits déjà connus avec certitude ([Cass. soc., 29 mai 2024, n° 22-18.887, point 6](https://www.courdecassation.fr/decision/6656c56667f9f200081224fa)). En pratique : noter le jour de la découverte, calculer la date limite et ne pas attendre l'entretien si elle tombe avant. Un fait connu depuis plus de 2 mois reste invocable seulement si le même comportement fautif s'est poursuivi (retards répétés, par exemple) ; un fait isolé d'une autre nature est perdu ([Service-Public, F2234](https://www.service-public.gouv.fr/particuliers/vosdroits/F2234), fiche vérifiée le 20/11/2026, lue le 25/12/2026 ; [Code du travail, art. L1332-4](https://code.travail.gouv.fr/code-du-travail/l1332-4) ; article et arrêts de 2024 et 2025 lus le 30/12/2026).
+- En France, des humiliations, insultes ou brimades répétées peuvent relever du harcèlement moral : des agissements répétés qui ont pour objet ou pour effet une dégradation des conditions de travail pouvant porter atteinte aux droits et à la dignité de la personne, à sa santé ou à son avenir professionnel ([L1152-1](https://code.travail.gouv.fr/code-du-travail/l1152-1), version du 01/05/2008). L'intention de nuire n'est pas nécessaire, mais la gêne ressentie ne suffit pas à elle seule : il faut des actes répétés et une dégradation des conditions de travail, voulue ou constatée, susceptible d'avoir l'une de ces conséquences. L'auteur peut être un collègue, un responsable, un subordonné ou l'employeur. Une scène unique n'entre pas dans cette définition, mais elle peut être une faute. Quel que soit l'effectif, l'employeur prend toutes dispositions pour prévenir ces agissements ([L1152-4](https://code.travail.gouv.fr/code-du-travail/l1152-4), version du 28/06/2014) et protège la santé physique et mentale des salariés ([L4121-1](https://code.travail.gouv.fr/code-du-travail/l4121-1), version du 01/10/2017). Averti de tels faits, il réagit immédiatement, en principe par une enquête : il n'échappe à sa responsabilité que s'il avait mené des actions de prévention, a pris les mesures immédiates propres à faire cesser les faits et les a fait cesser effectivement. Si la direction est elle-même mise en cause, le Défenseur des droits recommande de confier l'enquête à un prestataire extérieur, par souci d'impartialité ([décision-cadre n° 2025-019 du 5 février 2025, recommandation 24](https://defenseurdesdroits.fr/sites/default/files/2025-02/DDD_decision-cadre_enquete-interne_2025-019_0.pdf), écrite pour les discriminations, harcèlement sexuel et discriminatoire compris). Le salarié auteur est passible d'une sanction ([L1152-5](https://code.travail.gouv.fr/code-du-travail/l1152-5)), les poursuites étant à engager dans les 2 mois qui suivent la connaissance des faits ([L1332-4](https://code.travail.gouv.fr/code-du-travail/l1332-4)). La personne qui a subi ou refusé de subir ces faits, ou qui les a relatés de bonne foi, ne peut être ni sanctionnée, ni licenciée, ni défavorisée pour cela, y compris dans son évaluation, sa rémunération ou sa formation ([L1152-2](https://code.travail.gouv.fr/code-du-travail/l1152-2) et [L1121-2](https://code.travail.gouv.fr/code-du-travail/l1121-2), versions du 01/09/2022) ; une rupture prononcée malgré cette protection est nulle ([L1152-3](https://code.travail.gouv.fr/code-du-travail/l1152-3)). La victime peut saisir les prud'hommes pendant 5 ans après les derniers faits et obtenir des dommages et intérêts de l'employeur même s'il n'est pas l'auteur. Pour des propos ou gestes à connotation sexuelle ou sexiste, les règles du harcèlement sexuel s'appliquent, et une seule pression grave pour obtenir un acte sexuel y est assimilée ([L1153-1](https://code.travail.gouv.fr/code-du-travail/l1153-1), version du 31/03/2022) ([Service-Public, F2354](https://www.service-public.gouv.fr/particuliers/vosdroits/F2354), fiche vérifiée le 31/10/2025 ; [ministère du Travail](https://code.travail.gouv.fr/fiche-ministere-travail/le-harcelement-moral), mis à jour le 03/07/2025 ; textes lus le 28/12/2026).
+- En France, aucune information concernant personnellement un salarié ne peut être collectée par un dispositif qui n'a pas été porté avant à sa connaissance ([L1222-4](https://code.travail.gouv.fr/code-du-travail/l1222-4), version du 01/05/2008) : un logiciel de suivi, une géolocalisation ou un relevé automatique s'annonce au salarié avant de servir à son évaluation. À partir de 50 salariés, le CSE est informé et consulté avant la décision de mettre en place un moyen de contrôler l'activité ([L2312-38](https://code.travail.gouv.fr/code-du-travail/l2312-38), version du 01/01/2018). Les résultats de son évaluation sont confidentiels ([L1222-3](https://code.travail.gouv.fr/code-du-travail/l1222-3), version du 01/05/2008 ; lus le 28/12/2026).
 - En France, l'avertissement est une sanction mineure que la loi ne soumet pas à un entretien préalable (vérifier que la convention collective ou le règlement intérieur n'en imposent pas un). Si l'entreprise a un règlement intérieur, seules les sanctions qu'il prévoit sont applicables : vérifier que l'avertissement y figure. L'avertissement se donne par un écrit distinct de l'entretien annuel, motivé par les faits datés, remis en main propre contre décharge ou envoyé en recommandé avec accusé de réception. Les observations verbales ne sont pas des sanctions et ne l'empêchent pas. Il épuise le droit de sanctionner ces mêmes faits, mais en cas de nouvelle faute l'employeur peut invoquer une sanction de moins de 3 ans : c'est cet écrit, et non le compte rendu d'évaluation, qui constitue le dossier ([Service-Public, F2234](https://www.service-public.gouv.fr/particuliers/vosdroits/F2234), fiche vérifiée le 20/11/2026 ; Code du travail, art. [L1331-1](https://code.travail.gouv.fr/code-du-travail/l1331-1), [L1332-2](https://code.travail.gouv.fr/code-du-travail/l1332-2) et [L1332-5](https://code.travail.gouv.fr/code-du-travail/l1332-5) ; lus le 25/12/2026).
 - En France, l'entretien d'évaluation n'est pas imposé par la loi (une convention collective peut l'imposer), mais s'il existe, le salarié doit être informé des méthodes et techniques d'évaluation avant leur mise en place, et les critères doivent être précis, objectifs et vérifiables ; à partir de 50 salariés, le CSE est informé et consulté avant. Le salarié ne peut pas refuser l'entretien, mais il peut en contester le résultat devant le conseil de prud'hommes ([Service-Public, F31854](https://www.service-public.gouv.fr/particuliers/vosdroits/F31854), fiche vérifiée le 11/12/2026 ; [Code du travail, art. L1222-3](https://code.travail.gouv.fr/code-du-travail/l1222-3) ; lus le 25/12/2026).
 - En France, le montant de la prime de partage de la valeur est identique pour tous ou varie selon les seuls critères que la fiche officielle énumère : rémunération, niveau de classification, ancienneté, durée de présence effective sur l'année écoulée, durée de travail prévue au contrat. Les congés de maternité, de paternité et d'accueil de l'enfant, supplémentaire de naissance, d'adoption et d'éducation comptent comme du travail effectif : ils ne peuvent pas réduire la prime. Le mérite ou la qualité du travail d'une personne n'y figure pas : récompenser un seul salarié parce qu'il travaille mieux passe par le salaire ou par une prime ordinaire, soumise à cotisations et à l'impôt ([Service-Public, F35235](https://www.service-public.gouv.fr/particuliers/vosdroits/F35235), fiche vérifiée le 01/12/2026, lu le 25/12/2026 ; critères à reconfirmer au Bulletin officiel de la Sécurité sociale, non accessible ce jour).
@@ -294,6 +325,9 @@ Détail des lectures : [Recherche lue et désaccords](references/recherche-et-de
 - **Accorder pour éviter le conflit** : refaire le coût de la hausse et la marge réelle.
 - **Objectif sans mesure, sans départ, sans moyens, ou au-dessus de la capacité.**
 - **Classer deux salariés sur un écart de hasard.**
+- **Traiter en simple sujet d'entretien des humiliations ou brimades répétées** : l'employeur qui le sait et attend engage sa responsabilité.
+- **Présumer le sens d'une objection** : demander ce qui gêne avant de répondre ou de sortir des chiffres.
+- **Croire que l'entretien annuel vaut entretien de parcours professionnel.**
 
 ## Contrat de réponse
 
@@ -311,7 +345,7 @@ Détail des lectures : [Recherche lue et désaccords](references/recherche-et-de
 - Un salarié demande une augmentation, ou un dirigeant veut en proposer une.
 - On se demande tous les combien faire un point.
 
-Quand **ne pas** l'utiliser : toute question de droit du travail (entretien obligatoire ou non, procédure, sanction, rupture du contrat) dépend du pays, de la convention et du contrat : le droit local est à faire vérifier par le dirigeant, auprès de l'administration du travail ou d'un conseil. Pour un licenciement en France : fiche `licenciement-employeur-fr`, qui n'est pas répétée ici. Un salaire à fixer pour une embauche, une facture, une paie : autres fiches.
+Quand **ne pas** l'utiliser : le calendrier complet des entretiens obligatoires (fiche `obligations-rh-periodiques-fr`), la procédure d'une sanction (fiche `sanction-demission-abandon-fr`), un licenciement en France (fiche `licenciement-employeur-fr`). Hors de France, le droit du travail local n'est pas relevé ici. Un salaire à fixer pour une embauche, une facture, une paie : autres fiches.
 
 ## Quatre usages
 
@@ -324,7 +358,7 @@ Quand **ne pas** l'utiliser : toute question de droit du travail (entretien obli
 
 ## Ce qui n'est pas relevé
 
-- Aucune règle de droit du travail. Aucun salaire de marché, aucun taux de charges sociales : seulement la méthode pour les obtenir.
+- Droit du travail : seulement les règles françaises de « À connaître aussi » ; ni celui d'un autre pays, ni ce que prévoit votre convention collective. Aucun salaire de marché, aucun taux de charges sociales : seulement la méthode pour les obtenir.
 - Seul Kluger et DeNisi (1996) a été lu en texte intégral ; les autres lectures sont des résumés (détail dans l'annexe). Leurs positions détaillées ne sont pas affirmées.
 - La fréquence idéale des points : aucune étude lue ne la donne. Les durées d'entretien et délais de compte rendu sont des repères de pratique.
 

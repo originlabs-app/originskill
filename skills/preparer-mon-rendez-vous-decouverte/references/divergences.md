@@ -5,18 +5,16 @@ Pas un consensus. Des désaccords **réels**, avec l'auteur qui parle sur **sa**
 ## 1. Demander ou enseigner
 
 - **Rackham / SPIN** (S2, S3, S8) : développer un besoin par l'exploration du contexte, du problème, des conséquences, de la valeur du changement.
-- **Dixon et Adamson / Challenger** (page challengerinc.com du 16 janvier 2024, lue 2026-09-02, pas encore de Sx) : enseigner un point de vue ; une rafale de questions interroge et met la charge sur le client.
+- **Dixon et Adamson / Challenger** (page challengerinc.com du 16 janvier 2024, lue 2026-09-02) : enseigner un point de vue ; une rafale de questions interroge et met la charge sur le client.
 - **Fitzpatrick / Mom Test** (S4, S5) : les questions visent des **faits**, pas à faire aimer l'offre.
 
-Aucune de ces portes n'est « la bonne ». Le script actuel n'injecte que Sinek contre Mom Test : l'assistant ajoute Challenger et SPIN quand le dossier les concerne.
+Pour un logiciel, explorer la conséquence d'une double saisie peut faire apparaître son coût. Pour éprouver une idée, le dernier incident vécu en apprend plus qu'une réaction à une démonstration.
 
 ## 2. Parler de soi ou non
 
 - **Sinek** (S10, S11) : une cause sous le travail change l'appel ; ouvrir par le purpose, pas par les références.
 - **Fitzpatrick** : parler de soi biaise ; préférer le passé de l'autre.
 - **Challenger** : apporter un insight sur **leur** métier, ce n'est pas raconter **votre** why.
-
-Désaccord déjà nommé dans le calcul d'OriginSkill. Le montrer, ne pas fusionner.
 
 ## 3. Relation d'abord ou relation comme piège
 
@@ -28,7 +26,7 @@ Ne pas dire que « Sandler a tort » ni que « Challenger interdit d'être humai
 ## 4. Diagnostiquer, qualifier, ou inspecter un deal
 
 - **Keenan / Gap Selling** (salesgrowth.com, 2026-09-02) : problème d'abord, écart état actuel / état visé, coût de l'inaction. MEDDIC y est une checklist d'hygiène de deal, pas un diagnostic.
-- **Dixon et Adamson / Challenger** (page challengerinc.com du 16 janvier 2024, lue 2026-09-02, pas encore de Sx) : MEDDIC est utile pour avancer un deal, insuffisant pour créer une expérience d'achat. Autre job que Keenan.
+- **Dixon et Adamson / Challenger** (page challengerinc.com du 16 janvier 2024, lue 2026-09-02) : MEDDIC est utile pour avancer un deal, insuffisant pour créer une expérience d'achat. Autre job que Keenan.
 - **Christensen et al.** (S6) : circonstances et **progrès**, pas le coût business comme entrée.
 - **MEDDIC** : formalisé chez PTC dans les années 1990 (Dunkel, Napoli, McMahon). Sales MEDDIC Group forme aujourd'hui, ce n'est pas l'auteur historique. Lettres de qualification, pas un script de premier rendez-vous.
 - **SPIN** : conséquences du problème, sans se nommer « gap ».
@@ -45,7 +43,7 @@ Au débrief, vérifier séparément les mesures, le problème, les critères et 
 
 ## 6. Préparer vs expérimenter
 
-Une trame n'est pas un rendez-vous tenu. La boucle hypothèse → geste → mesure → durée → garder / assouplir / jeter se sert après le rendez-vous, **sans** exécution ici.
+Pour un créateur qui teste une idée, le geste convenu permet de vérifier son hypothèse. Pour un chantier, le relevé sert directement au devis.
 
 ## Ce qu'on ne fabrique pas
 

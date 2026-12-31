@@ -34,14 +34,14 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Nettoyage, CDD remplaçant un salarié absent qui remplit les conditions de reprise : il est repris aussi.
 - Nettoyage, salarié en préavis, déclaré définitivement inapte au poste ou absent depuis 4 mois ou plus (sauf congé maternité) : il n'est pas repris.
 - Nettoyage, entreprise déjà en place : aucun prix, même indicatif, avant de connaître le nombre de salariés et leurs heures.
-- Décideur présent au rendez-vous : l'étape suivante peut être datée sur place.
-- Décideur absent : le premier objectif est d'obtenir une rencontre avec lui.
+- Abonnement mensuel fixe sans autres frais : la première année complète coûte l'installation et 12 mensualités.
+- Engagement ferme : le coût total inclut l'installation une seule fois et toutes les mensualités dues.
+- Gains différés : le seuil mensuel moyen est le coût total divisé par le nombre de mois où un gain est possible.
+- Temps libéré : sans dépense évitée ni activité rentable en plus, le gain reste en heures.
 - Travaux ou maintenance, occupant et propriétaire différents : le signataire n'est pas forcément l'interlocuteur.
-- Après le rendez-vous, étape datée, décideur identifié et coût dit par le prospect : on continue.
-- Un seul de ces éléments manque : un second tour ne change qu'une variable (voir l'autre décideur, les lieux ou le document).
-- Aucun coût exprimé, ou date refusée après les relances habituelles : on arrête.
-- Déroulé du rendez-vous : la découverte prend la plus grande part, la présentation la plus courte.
-- Incident récent à l'origine du contact : c'est le cas réel à faire raconter.
+- Fabrication : un relevé accepté fait avancer le projet même sans perte chiffrée.
+- Décideur absent : la visite peut servir à convenir d'une rencontre avec lui.
+- Incident récent : le dernier cas réel éclaire le besoin.
 - Aucun déclencheur connu : la question centrale devient « Pourquoi y penser maintenant ? »
 - Prospect qui connaît mal son problème : un constat sur son secteur aide, après les premières questions.
 - Étape visée plus rapide que le délai habituel du dirigeant entre premier contact et décision : le plan est trop optimiste.
@@ -67,13 +67,12 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Hors établissement, chantier démarré avant la fin de la rétractation : il faut la demande expresse du client, sur papier ou autre support durable, jamais par une case précochée.
 - Client qui se rétracte sans demande expresse de démarrage anticipé, ou non informé des frais dus : il ne doit rien pour le travail déjà fait.
 - Client informé des frais dus, qui se rétracte après une demande expresse de démarrage anticipé : il paie la part réalisée, en proportion du prix convenu.
-- « Envoyez-moi un prix », « envoyez la brochure » : ces demandes annoncent surtout qu'on va sauter le diagnostic.
-- Prestation sur site, lieux pas encore vus : même un ordre de grandeur est prématuré.
-- Avant la visite des lieux : ce qui s'échange, c'est un plan, des photos ou un relevé.
-- Prix de sa propre offre : il attend que le besoin soit compris.
+- Mobilier sur mesure avant visite : une fourchette suppose des réalisations comparables et des hypothèses explicites.
+- Sur mesure sans base de prix : un plan, des photos ou un relevé de cotes peuvent débloquer le chiffrage.
+- Étude payante proposée : son prix reste à convenir avant de la lancer.
 - Prospect qui dit « super » : seuls comptent une date fixée, un document transmis ou un décideur présenté.
 - Ouverture par ses réalisations : le temps des questions fond.
-- Portfolio : trois réalisations proches du besoin, choisies après l'écoute, valent mieux qu'un book complet.
+- Après reformulation : une réalisation comparable illustre la réponse au besoin précis.
 - Budget et échéance du prospect : ils se demandent dès ce rendez-vous, de vive voix.
 - Ordre du jour envoyé avant : aucune question sur le budget ou le décideur n'y figure.
 - Activité réglementée : le besoin dit par le client se consigne par écrit avant toute offre.
@@ -89,12 +88,12 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Circuit de décision inconnu : « Qui d'autre sera concerné par cette décision, et comment la prenez-vous d'habitude ? »
 - Solutions déjà essayées, payées ou refusées : elles en apprennent plus que les souhaits.
 - Avant de présenter : reformuler à voix haute et finir par « Qu'ai-je oublié ? »
-- Clôture : « Je propose [étape] le [date] : qui d'autre devrait y être ? »
-- Compte rendu : il part le jour même ou le lendemain.
+- Fin de visite : « Qui peut valider les cotes, et quand ? »
+- Compte rendu : une date d'envoi proposée reste à confirmer.
 - Contenu du compte rendu : ce qui a été compris, la suite, et qui fait quoi pour quand.
 - Plusieurs décideurs : le compte rendu circule auprès des absents.
 - Pièce à obtenir : fichier actuel anonymisé pour un logiciel, cahier des charges pour une fabrication.
-- Critères pour continuer ou arrêter : ils s'écrivent avant le rendez-vous.
+- Avant la visite : le site du prospect peut révéler une contrainte à vérifier sur place.
 - Message de confirmation : jour et date, durée, lieu, objectif, présents, téléphone pour reporter.
 - Prestataire en place : entre sociétés, avec clause de reconduction tacite, un préavis manqué reconduit en général le contrat.
 
@@ -132,10 +131,8 @@ phrase ; l'organisation rencontrée ; qui sera là et qui décide ; le temps ré
 disponible ; ce que l'on sait déjà, séparé de ce que l'on suppose. Le rendez-vous se
 construit en **thèmes** (situation actuelle, problème et coût s'il dure, ce qui a
 déjà été essayé, résultat recherché, qui décide et comment, budget et échéance),
-pas en phrases à réciter. Budget et échéance sont des faits de leur côté, à demander ;
-seul le chiffrage de votre propre offre est hors de cette fiche (le système Sandler
-place douleur, budget et décision dans la conversation : sandler.com, page non datée,
-lue le 02/09/2026).
+pas en phrases à réciter. Le budget et l'échéance se vérifient avec le prospect.
+Comparer un prix déjà donné au gain attendu ne fixe aucun nouveau tarif.
 
 Pendant le rendez-vous, l'écoute vaut plus que le nombre de questions : ce qui compte,
 ce sont les **faits** (ce qui s'est passé, a été essayé, payé ou refusé). Un compliment
@@ -155,36 +152,54 @@ Ce qu'un bon praticien fait pour tout premier rendez-vous :
 5. Des questions ouvertes qui font raconter un cas réel et un coût, pas des questions
    fermées en rafale.
 6. Demander budget, échéance et ce qui a déjà été essayé ou comparé.
-7. Ne pas chiffrer ni envoyer de devis avant d'avoir compris le besoin.
+7. Distinguer une première estimation sous conditions d'un devis fondé sur un besoin vérifié.
 8. Reformuler à voix haute avant de conclure, puis, seulement alors, présenter en peu
    de temps ce qui répond à ce qu'ils ont dit, avec des références du même type.
 9. Fixer une prochaine étape datée, pas « on se tient au courant ».
-10. Envoyer un compte rendu écrit le jour même ou le lendemain.
+10. Convenir du compte rendu écrit : qui fait quoi, à quelle date, et ce qui reste à confirmer.
 
 ### Ce que cette fiche ajoute
 
-2. **Coller au métier, pas au cadre.** Utiliser les mots de l'activité (relevé, cahier
-   des charges, fichier actuel, jauge) et jamais le vocabulaire d'une validation de
-   start-up (signaux d'arrêt, petit test) pour préparer le rendez-vous ;
-   ce cadre ne sert qu'à la dernière étape, l'issue du rendez-vous.
+1. **« Combien doivent-ils gagner pour couvrir le coût ? »** Le prix déjà donné permet de
+   préparer le calcul avec le prospect. Pour un abonnement mensuel fixe sans autres frais,
+   la première année complète coûte l'installation unique plus 12 mensualités.
+   Sur la durée ferme, compter
+   l'installation une seule fois et les échéances dues, avec les autres frais connus.
+   Une durée inconnue laisse le total de l'engagement ouvert.
+   Sur une même période et une même base de prix, le gain net est le gain attendu moins
+   le coût total. Le retour sur investissement est ce solde divisé par le coût total
+   quand ce coût est positif, le résultat étant exprimé en pourcentage. Si des gains sont
+   possibles sur la période, le seuil mensuel moyen est le coût total divisé par le nombre
+   de mois où ils sont possibles. Un démarrage tardif réduit ce nombre. Le seuil indique
+   le gain nécessaire, sans prouver qu'il sera atteint. Si le gain mensuel attendu est
+   constant dès le départ et dépasse la mensualité, le délai de récupération en mois
+   est le prix de l'installation divisé par cet excédent, hors autres frais.
+   Le temps libéré reste en heures tant qu'on ignore quelle dépense disparaît ou quelle
+   marge supplémentaire devient possible. Les calculs se vérifient avec la calculatrice
+   de l'assistant quand elle est disponible. Les montants viennent du dirigeant.
+2. **Sur mesure, prix demandé avant la visite.** Avec des réalisations comparables
+   chiffrées, une fourchette indicative précise ses hypothèses (dimensions, matériaux,
+   pose comprise ou non). Sinon, les plans, les photos avec accord et le relevé de cotes
+   permettent de préciser le besoin. Si le travail justifie une étude payante
+   distincte, son contenu et son prix sont à convenir avant de la lancer.
 3. **Aucun chiffre inventé.** Ne poser ni budget, ni taux, ni nombre de participants,
    ni durée « par hypothèse » : si le dirigeant ne l'a pas donné, dire le chiffre à sortir
    de ses propres affaires. Les minutes d'un déroulé se
-   calculent sur la durée donnée : la découverte prend la plus grande part, la
-   présentation ciblée la plus courte et seulement après reformulation, les dernières
-   minutes sont gardées pour la reformulation et la date de la suite.
+   calculent sur la durée donnée ; sans elle, écrire `[durée à confirmer]` et donner
+   l'ordre sans minutes. La découverte prend la plus grande part, la présentation ciblée
+   la plus courte et seulement après reformulation, la fin sert à fixer la suite.
 4. **Contrôle de réalité.** Confronter l'étape visée à ses ventes passées : combien de
    rendez-vous et quel délai entre un premier contact et une décision chez lui ? Une
    étape proposée plus vite que son déroulé habituel se signale.
-6. **Le fait décisif.** Celui qui change le plus la
-   préparation : qui sera dans la pièce (et qui décide), sinon le temps réel, sinon ce
-   qui a déclenché le contact.
-7. **Recherche en ligne : ce qui sert au rendez-vous** : le site et l'offre
+5. **Le fait décisif.** Pour organiser la rencontre, ce peut être la présence du
+   signataire ou le temps disponible. Pour calculer le gain, c'est parfois la date
+   de mise en service ou la dépense réellement évitée.
+6. **Recherche en ligne : ce qui sert au rendez-vous** : le site et l'offre
    du prospect, ses avis et offres d'emploi publics (ils disent ce qui lui pèse),
    l'interlocuteur sur sa page professionnelle publique. Dater ce qui est lu, ne pas
    conclure sur un extrait ou une source secondaire. Un chiffre de marché, un texte
    réglementaire ou une convention collective se lit à la source officielle.
-9. **Un document envoyé au prospect reste neutre** : pas de qualification (budget,
+7. **Un document envoyé au prospect reste neutre** : pas de qualification (budget,
    décideur) dans un ordre du jour ou un mail de confirmation.
 
 ### Selon l'activité, ce qui change
@@ -193,8 +208,8 @@ Une ligne par nature d'activité : ce qu'on apprend d'abord, le piège, son sign
 avant-coureur, la donnée à sortir.
 
 - **Pose, travaux, maintenance sur site** : l'état de l'existant, qui occupe et qui est
-  propriétaire des murs, les contraintes d'accès. Piège : chiffrer sans avoir vu les
-  lieux. Signal : « envoyez-moi un prix ». Donnée : plan, photos ou relevé, et le nom
+  propriétaire des murs, les contraintes d'accès. Piège : garantir un prix sans avoir vu
+  les lieux. Signal : « envoyez-moi un prix ». Donnée : plan, photos ou relevé, et le nom
   du signataire.
 - **Logiciel, abonnement** : comment ils font aujourd'hui, avec quel outil, qui s'en sert
   et qui paie. Piège : montrer l'outil avant le diagnostic. Signal : « montrez-moi
@@ -235,15 +250,15 @@ Les formulations sont des exemples à adapter au métier, pas un script figé.
 Objectif en une phrase ; faits de recherche (avis, offre, offres d'emploi) ;
 qui sera là et qui décide ; déroulé minuté sur la durée donnée ; questions ouvertes
 classées par priorité, le reste en réserve ; ce qui a déjà été essayé ou payé et ce que
-cela coûte en leurs mots ; budget, échéance et déclencheur ; ne pas chiffrer ; reformulation ;
+cela coûte en leurs mots ; budget, échéance et déclencheur ; calcul sur les chiffres fournis ; reformulation ;
 présentation courte ciblée ; matériel à emporter selon le métier ; étape datée.
 Outils : ouverture « Merci de ce temps. Je commence par vous poser des questions sur votre
 situation pour que ce que je vous montre ensuite serve vraiment ; je garde un moment à la fin
 pour vous dire ce que j'ai compris et fixer la suite ensemble. Cela vous convient ? » ;
 reformulation « Si je résume : aujourd'hui [situation], le plus gênant est [problème], cela
 vous coûte [coût dit par eux], et vous voulez [résultat]. Est-ce exact ? Qu'ai-je oublié ? » ;
-clôture « Je vous envoie un compte rendu demain. Je propose [étape] le [date] : qui d'autre
-devrait y être ? » ; grille de notes en trois colonnes (fait dit, interprétation, étape).
+clôture pour une fabrication « Pourrions-nous valider les cotes ensemble le [date] ?
+Qui devrait être là ? » ; grille de notes en trois colonnes (fait dit, interprétation, étape).
 
 **2. Plan centré sur une présentation de soi.**
 Commencer par se présenter n'est pas le bon ordre (le prospect est influencé par ce qu'il vient
@@ -264,10 +279,10 @@ rencontrer les autres décideurs ; compte rendu écrit à faire circuler. Outils
 tableau rôle, ce qu'il cherche, comment le rejoindre.
 
 **4. Message de confirmation et ordre du jour à envoyer avant.**
-Date avec son jour de semaine calculé et vérifié ; durée posée en hypothèse entre crochets ;
-lieu ou lien ; objectif en une phrase côté prospect ; ordre du jour minuté qui additionne
-exactement la durée ; une ou deux questions à y penser ; ce que vous apportez ; qui sera
-présent ; aucune promesse de résultat ; aucune qualification (budget, décideur) ; report
+Date avec son jour de semaine calculé et vérifié ; durée donnée, sinon `[durée à confirmer]` ;
+lieu ou lien ; objectif en une phrase côté prospect ; ordre du jour, minuté seulement si la
+durée est donnée, au total exact ; une ou deux questions à y penser ; ce que vous apportez ; qui sera
+présent ; aucun engagement non convenu (délai, envoi, résultat) ; aucune qualification (budget, décideur) ; report
 possible avec un téléphone ; liberté de ne pas donner suite ; rappel la veille proposé.
 Outil : le mail, court, champs entre crochets, avec l'ordre du jour.
 
@@ -289,18 +304,17 @@ contradictions gardées visibles ; décision réversible ; compte rendu au prosp
 Outils : compte rendu au prospect (ce que nous avons compris, la suite
 convenue, ce que chacun fait et pour quand) ; grille de notes.
 
-### Un premier rendez-vous se juge par une issue écrite d'avance
+### Ce qui fait avancer l'affaire
 
-Hypothèse : ce prospect a un problème qui lui coûte, et un décideur accessible. Geste
-observable : une étape datée (visite, démonstration sur ses cas, rendez-vous avec le
-décideur, document réel transmis par lui), pas une intention. Délai : un délai habituel
-chez vous entre deux étapes, à sortir de vos affaires passées. Trois issues : **continuer**
-si l'étape est datée, le décideur identifié et le coût dit par eux ; **second tour** en ne
-changeant qu'une variable (rencontrer l'autre décideur, voir les lieux, obtenir le
-document) ; **arrêter** si aucun coût n'est exprimé ou si la date est refusée après le
-nombre de relances que vous faites d'habitude avant d'abandonner. Ne jamais annoncer
-un taux d'après quelques rendez-vous : donner le décompte brut et dire qu'il ne permet
-pas de conclure.
+Pour un fabricant, un plan reçu et une date de validation des cotes permettent d'avancer
+même si le prospect n'a pas chiffré son problème. Pour un logiciel, l'étape peut être de
+refaire ensemble une opération sur un fichier anonymisé et de comparer le temps passé.
+Un refus explicite se respecte. Une date proposée reste distincte d'une date acceptée.
+
+Pour un créateur qui teste une idée, une hypothèse se vérifie par un geste observable
+dans un délai choisi d'avance. Sans ce geste, il peut changer une variable (interlocuteur,
+document ou lieu) ou arrêter le test. Quelques rendez-vous donnent un décompte,
+pas un taux généralisable.
 
 ## Pièges fréquents
 
@@ -371,7 +385,7 @@ Méthode d'usage des deux outils de données du jour (fiche entreprise du prospe
 | Usage | Attitude |
 | --- | --- |
 | Question simple (« ils m'ont dit "super", c'est bon signe ? ») | Un compliment n'est pas une preuve : ce qui compte, c'est ce qu'on peut observer |
-| Objectif précis (« prépare mon rendez-vous de demain ») | La situation concernée, ses outils et l'issue écrite d'avance |
+| Objectif précis (« prépare mon rendez-vous de demain ») | Le besoin à vérifier, les pièces à apporter et l'étape à convenir |
 | Suivre une méthode | Dérouler SPIN, le Mom Test ou une autre école au rythme de la personne, en montrant ce que disent les autres |
 | Comprendre / explorer (« Challenger ou Sandler ? ») | Conversation libre : présenter les auteurs côte à côte, sans désigner de vainqueur |
 
@@ -389,7 +403,7 @@ Après le rendez-vous, utiliser [Tester après un rendez-vous](references/tester
 
 À ouvrir seulement si la question le demande (exemples, vocabulaire, méthodes, questions) :
 
-- [QUALITY / CHECKS](references/checks.md)
+- [Vérifications avant le rendez-vous](references/checks.md)
 - [Carte des divergences](references/divergences.md)
 - [Guide de décision](references/guide-decision.md)
 - [Tester après un rendez-vous](references/tester-apres-le-rendez-vous.md)
