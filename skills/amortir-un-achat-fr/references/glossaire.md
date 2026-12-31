@@ -18,7 +18,7 @@
 | Coefficient dégressif | 1,25 (3 à 4 ans), 1,75 (5 à 6 ans), 2,25 (plus de 6 ans). |
 | Passage au linéaire | Faculté de changer de mode dans un plan dégressif, dès que le linéaire sur la durée restante dépasse le dégressif ; le calcul la retient. |
 | Exercice | Période comptable, en général 12 mois, close à la date de clôture. |
-| Véhicule de tourisme | Véhicule conçu pour transporter des personnes ; son amortissement est plafonné. |
+| Véhicule de tourisme | Véhicule conçu pour transporter des personnes ; son amortissement est plafonné, sauf pour un taxi, un VTC, une ambulance, une auto-école ou un loueur. |
 | Plafond d'amortissement | Prix maximal amortissable fiscalement, selon le taux de CO2 (30 000, 20 300, 18 300 ou 9 900 €). |
 | Amortissement non déductible | Part de l'annuité au-dessus du plafond, réintégrée au résultat fiscal. |
 | Réintégration | Ajout au résultat fiscal d'une charge comptabilisée mais non déductible. |

@@ -17,7 +17,7 @@
 | Frais réels sur justificatifs | Remboursement du montant réellement dépensé, avec le ticket ou la facture. |
 | Requalification | Part d'un remboursement qui dépasse les limites sans dépense réelle prouvée et devient une rémunération soumise à cotisations. |
 | Réintégration dans l'assiette | Ajout de la part requalifiée au salaire brut déclaré en paie, soumis à cotisations et CSG-CRDS. |
-| Grand déplacement | Déplacement qui empêche de rentrer chaque jour : au moins 50 km et plus de 1 h 30 de transport en commun. Ouvre des forfaits de repas et de nuit dégressifs. |
+| Grand déplacement | Déplacement qui empêche de rentrer chaque jour : présumé à au moins 50 km et 1 h 30 de transport en commun, à prouver en dessous. Ouvre des forfaits de repas et de nuit dégressifs. |
 | Petit déplacement | Déplacement avec retour le soir : seul le repas ou les frais réels sont exonérés, dans les limites du repas. |
 | Petite couronne | Paris, Hauts-de-Seine, Seine-Saint-Denis et Val-de-Marne : plafond de nuit plus élevé. |
 | Dirigeant assimilé salarié | Président de SAS ou de SASU : affilié comme un salarié ; le barème kilométrique s'applique, pas les forfaits de repas et de nuit (dépense réelle sur justificatif). Exception étroite : contrat de travail, rémunération distincte de celle du mandat et assurance chômage réunis, pour les frais de ce travail salarié. |

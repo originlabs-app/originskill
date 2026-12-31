@@ -21,7 +21,7 @@ l'effet de chaque répartition sur le net, l'impôt sur les sociétés et les pr
    (aucun droit pour un président ou un gérant majoritaire), aides de début d'activité, cotisations propres à l'entreprise,
    décote et plafonnement du quotient familial de l'impôt sur le revenu.
 7. **Conclure avec les hypothèses et le statut de la source.** Dire que les taux de 2026 sont appliqués, que le barème de
-   l'impôt sur le revenu est celui des revenus de 2025. Reprendre l’état de la réponse indiqué par l’outil
+   l'impôt sur le revenu est celui des revenus de 2026. Reprendre l’état de la réponse indiqué par l’outil
    (`en_clair.fraicheur`).
 
 ## Cas du gérant majoritaire

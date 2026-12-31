@@ -18,7 +18,7 @@ L'essentiel par situation est en tête de la fiche ; ce fichier garde les préci
 | Cas | Source | Acte doit le prévoir ? | Pièce |
 | --- | --- | --- | --- |
 | Complémentaire santé solidaire | D911-2 1° | non | demande écrite, attestation |
-| Contrat individuel en cours | D911-2 2° (jusqu'à l'échéance) | non | demande, échéance du contrat |
+| Contrat individuel en cours à l'embauche ou à la mise en place du régime | D911-2 2° (jusqu'à l'échéance) | non | demande, échéance du contrat |
 | Couvert par un autre emploi, y compris comme ayant droit (régime collectif obligatoire, fonction publique, Madelin, régime local, IEG) | D911-2 3° | non | demande, justificatif |
 | CDD ou mission, couverture collective de moins de 3 mois | L911-7 III ; D911-6 | non | demande, justificatif d'une couverture responsable ; versement santé |
 | Temps partiel jusqu'à 15 h | L911-7-1 III ; D911-7 | oui (accord de branche, d'entreprise ou décision) | justificatif d'une couverture responsable ; versement santé |
@@ -52,5 +52,5 @@ Sources : [D911-2, version du 01/11/2019](https://www.legifrance.gouv.fr/codes/i
 ## 7. Contrôle, départ, changement
 
 - Redressement : [L133-4-8, en vigueur depuis le 01/01/2016](https://www.legifrance.gouv.fr/codes/id/LEGIARTI000031667404/2026-11-29).
-- Portabilité : [L911-8, en vigueur depuis le 17/06/2013](https://www.legifrance.gouv.fr/codes/id/LEGIARTI000027549338/2026-11-29) ; prestations limitées aux allocations chômage de la même période ; ayants droit couverts à la date de la rupture inclus.
+- Portabilité : [L911-8, en vigueur depuis le 17/06/2013](https://www.legifrance.gouv.fr/codes/id/LEGIARTI000027549338/2026-11-29) ; durée du dernier contrat, ou des derniers s'ils sont consécutifs chez le même employeur, 12 mois au plus ; prestations limitées aux allocations chômage de la même période ; ayants droit couverts à la date de la rupture inclus.
 - Résiliation d'une adhésion santé chez une institution de prévoyance (branches fixées par décret, non relu) : après un an depuis la première souscription, effet un mois après réception de la notification, sans frais ni pénalités, solde de cotisation remboursé sous 30 jours, droit rappelé sur chaque avis d'échéance ([L932-12-1, version du 01/12/2020](https://www.legifrance.gouv.fr/codes/id/LEGIARTI000046194184/2026-11-29)).

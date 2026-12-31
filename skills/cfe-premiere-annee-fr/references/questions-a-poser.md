@@ -8,8 +8,8 @@ La date de création permet déjà de repérer les échéances. La question déc
 | Chiffre d'affaires | « Quel chiffre d'affaires hors taxes prévoyez-vous, ou avez-vous réalisé, depuis la création ? » | Aucune : tranche et exonération non calculées | L'exonération jusqu'à 5 000 € et la tranche |
 | Base minimum et taux de la commune | « Quels sont la base minimum et le taux de CFE de votre commune (sur l'avis de CFE) ? » | Aucun taux ni aucune base supposés : pas de montant | Le montant en euros |
 | Local | « Avez-vous un local ou des biens imposables (boutique, atelier, entrepôt) ? » | Aucun local supposé : cotisation minimum | Avec un local, la CFE se calcule sur la valeur locative |
-| Avis de l'année précédente | « Quel est le montant de votre avis de CFE de l'année dernière ? » | Acompte inconnu, dit | L'acompte du 15 juin (dû à partir de 3 000 €) |
-| Dépôt de la 1447-C | « Avez-vous déposé la déclaration initiale (1447-C) avant le 31 décembre de l'année de création ? » | Non supposé | Ce qu'il faut faire (la déposer, interroger le service) |
+| Avis de l'année précédente | « Quel est le montant de votre avis de CFE de l'année dernière ? » | Acompte inconnu, dit | L'acompte du 15 juin (dû à partir de 3 000 € pour un même établissement, sans additionner les avis) |
+| Dépôt de la 1447-C | « Avez-vous déposé la déclaration initiale (1447-C) au plus tard le 31 décembre de l'année de création ? » | Non supposé | Ce qu'il faut faire (la déposer, interroger le service) |
 | Zone | « Êtes-vous en Alsace-Moselle ou outre-mer ? » | Métropole | Les jours fériés signalés |
 
 ## Questions qui ouvrent un débat et restent à la personne

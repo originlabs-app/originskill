@@ -4,7 +4,7 @@ description: "Licencier un salarié en CDI (côté employeur). Méthode professi
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 27/07/2026 et le 29/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Convocation, entretien, lettre, fin du préavis, indemnité légale : le compte gratuit calcule les dates et le montant, et signale les cas où il faut un avocat.
+> **Version gratuite : règles datées entre le 27/07/2026 et le 31/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Convocation, entretien, lettre, fin du préavis, indemnité légale : le compte gratuit calcule les dates et le montant, et signale les cas où il faut un avocat.
 
 # Avant de lire ce qui suit
 
@@ -24,73 +24,64 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 # Le carnet
 
 ## Le fait qui décide
-- Faits fautifs connus depuis plus de deux mois : plus de sanction pour ces seuls faits, sauf poursuites pénales engagées dans ce délai.
-- Salarié protégé : aucun licenciement sans accord de l'inspection du travail.
+- Faute : convoquer dans les deux mois où les faits sont connus, la sanction peut suivre ; sans convocation à temps, plus de sanction pour ces seuls faits, sauf poursuites pénales engagées dans ce délai.
+- Salarié protégé, dont élu du CSE, titulaire ou suppléant, ancien élu pendant six mois, candidat six mois dès sa candidature, ou candidature imminente connue avant la convocation : aucun licenciement sans autorisation de l'inspecteur du travail.
 - Arrêt pour accident du travail ou maladie professionnelle : rupture nulle, sauf faute grave ou motif étranger rendant le maintien impossible.
 - Moins de 8 mois d'ancienneté à l'envoi de la lettre : aucune indemnité légale, même si le préavis fait franchir le seuil.
 - Dès 8 mois, hors faute grave : indemnité légale de 1/4 de mois de salaire par année jusqu'à 10 ans, 1/3 au-delà.
 - Montant de l'indemnité : l'ancienneté court jusqu'au dernier jour du préavis, même dispensé.
-- Préavis travaillé : payé par le salaire habituel, sans indemnité de préavis en plus.
-- Salarié inapte ni reclassé ni licencié un mois après l'examen médical : salaire de l'ancien emploi dû, même sans travail, jusqu'au reclassement ou à la notification du licenciement.
-- Inapte, premier mois après l'examen : aucun salaire dû, sauf convention contraire.
+- Inapte : aucun salaire dû le premier mois après l'examen médical, sauf convention contraire ; ensuite, salaire de l'ancien emploi dû jusqu'au reclassement ou à la notification du licenciement.
 - Inapte, fin du premier mois proche : les 5 jours ouvrables avant l'entretien et les 2 avant l'envoi de la lettre restent dus.
 - Inaptitude non professionnelle : licenciement possible seulement sans emploi adapté à proposer, après refus d'un emploi conforme à l'avis médical et soumis au CSE s'il existe, ou avec dispense dans l'avis médical.
 - Inaptitude non professionnelle : seules dispensent de reclassement les mentions « tout maintien du salarié dans un emploi serait gravement préjudiciable à sa santé » ou « son état de santé fait obstacle à tout reclassement dans un emploi », ou une formule équivalente.
-- Avis avec dispense de reclassement : la lettre énonce l'inaptitude et cette mention.
-- Avis sans dispense de reclassement : l'employeur écrit au salarié les motifs qui empêchent son reclassement.
-- Inaptitude professionnelle : indemnité légale doublée, sans condition d'ancienneté, plus une indemnité égale au préavis.
+- Avis avec dispense de reclassement : la lettre énonce l'inaptitude et cette mention ; sans dispense, l'employeur écrit au salarié les motifs qui empêchent son reclassement.
+- Inaptitude professionnelle : indemnité légale doublée, sans condition d'ancienneté, plus une indemnité égale au préavis, qui n'allonge pas l'ancienneté.
+- Inaptitude professionnelle, reclassement refusé : les deux indemnités restent dues, sauf refus abusif prouvé par l'employeur ; reste alors l'indemnité légale, dès 8 mois d'ancienneté.
 - Inaptitude non professionnelle : préavis non payé, mais compté dans l'ancienneté.
-- Mise à pied conservatoire sans faute grave ou lourde retenue : son salaire est dû, en plus du préavis et de l'indemnité.
-- Mise à pied impayée sans faute grave ou lourde : elle interdit une autre sanction pour ces faits.
+- Mise à pied conservatoire sans faute grave ou lourde retenue : son salaire est dû, en plus du préavis et de l'indemnité ; impayée, elle interdit une autre sanction pour ces faits.
 - Avertissement déjà donné : les mêmes faits ne peuvent plus être sanctionnés.
-- Insuffisance professionnelle : les délais disciplinaires (deux mois, un mois) ne s'appliquent pas.
-- Maladie ordinaire : licenciement possible pour une autre cause réelle et sérieuse, jamais pour la maladie.
+- Maladie ordinaire : licenciement possible pour une autre cause réelle et sérieuse, jamais pour elle.
 - Absences maladie longues ou répétées : licenciement si elles désorganisent l'entreprise et imposent un remplacement définitif en CDI.
 - Arrêt maladie non professionnelle : sa durée ne compte ni pour les 8 mois ni pour le montant, sauf convention plus favorable.
 - Arrêt maladie ou temps partiel thérapeutique : le salaire de référence se calcule sur les 12 ou 3 mois d'avant.
 - Aucun représentant du personnel : la convocation mentionne le conseiller du salarié et les adresses de la mairie et de l'inspection du travail.
-- Motif économique : baisse d'activité significative dès un trimestre sous 11 salariés, deux consécutifs de 11 à 49, trois de 50 à 299, quatre dès 300.
+- Motif économique, commandes ou chiffre d'affaires en baisse significative : comparer aux mêmes trimestres un an avant ; un trimestre suffit sous 11 salariés, deux consécutifs de 11 à 49, trois de 50 à 299, quatre dès 300.
 - Temps plein puis partiel, ou l'inverse : indemnité par période, sur le salaire de référence actuel converti à chaque durée.
 - Engagé à temps plein, en congé parental à temps partiel : indemnité et préavis non travaillé sur le salaire à temps plein.
-- CDD poursuivi sans interruption en CDI, apprentissage ou stage de plus de deux mois suivi d'une embauche : la durée compte dans l'ancienneté, 8 mois compris.
-- Élu du CSE, titulaire ou suppléant, ancien élu pendant six mois, candidat six mois dès sa candidature, ou candidature imminente connue avant la convocation : autorisation de l'inspecteur du travail avant tout licenciement (L2411-5, L2411-7).
+- CDD poursuivi sans interruption en CDI, apprentissage ou stage de plus de deux mois suivi d'une embauche : la durée compte dans l'ancienneté.
 - Clause de non-concurrence : contrepartie due même après une faute grave, sauf renonciation claire selon le contrat ou la convention, au plus tard au départ effectif ; si rien n'y est prévu, avec l'accord du salarié.
 
 ## Ce qui vient de changer
-- Depuis le 23/12/2026 : l'« attestation France Travail » s'appelle « document d'assurance chômage ».
-- Dès le 01/07/2027 : l'employeur devra dire au salarié comment obtenir ce document.
-- Indemnité versée jusqu'au 31/12/2026 : sa part non imposable est exonérée de cotisations jusqu'à 96 120 € ; en 2027, 97 800 €.
-- Rupture en 2027 : 48 900 € si la loi votée paraît (non parue au 27/12/2026).
+- Depuis le 23/12/2026 : l'« attestation France Travail » s'appelle « document d'assurance chômage » ; dès le 01/07/2027, l'employeur devra dire au salarié comment l'obtenir.
+- Cotisations sur l'indemnité : exonérée jusqu'à 2 plafonds pour une rupture jusqu'au 31/12/2026, 48 900 € pour une rupture en 2027. Impôt : exonérée jusqu'à 1 plafond de l'année du versement, dès 2026.
 
 ## Les pièges
-- Entretien préalable : il a lieu après cinq jours ouvrables pleins suivant la présentation de la convocation.
-- Convocation présentée un lundi : le cinquième jour ouvrable tombe un samedi, reporté au lundi inclus ; entretien dès le mardi.
+- Entretien préalable : après cinq jours ouvrables pleins suivant la présentation de la convocation.
+- Convocation présentée un lundi : cinquième jour ouvrable le samedi, reporté au lundi ; entretien dès le mardi.
 - Entretien un jeudi ou un vendredi, semaines sans férié : lettre au plus tôt le mardi suivant.
-- Insuffisance professionnelle sans traces d'alertes, d'accompagnement et de formation : licenciement contestable.
-- Abandon de poste : la présomption de démission, après mise en demeure, est une voie distincte du licenciement.
-- Mise en demeure pour abandon de poste : au moins 15 jours calendaires dès la première présentation, même si le pli n'est pas retiré.
-- Abandon de poste sans mise en demeure : le contrat reste en cours, suspendu et sans salaire.
-- Salarié absent, contrat toujours en cours : CDD de remplacement possible hors grève, écrit avec motif précis, nom et qualification du remplacé, transmis dans les deux jours ouvrables suivant l'embauche.
-- Prime annuelle versée hors des trois derniers mois : un douzième s'ajoute à chacun de ces trois mois.
-- Salarié absent à l'entretien : la procédure peut continuer, sans le lui reprocher.
+- Insuffisance professionnelle : pas de délais disciplinaires (deux mois, un mois), mais contestable sans traces d'alertes et de formation.
+- Abandon de poste sans mise en demeure : pas de démission présumée ; contrat toujours en cours, sans salaire.
+- Mise en demeure pour abandon de poste : au moins 15 jours calendaires dès la première présentation, même non retirée.
+- Prime annuelle versée hors des trois derniers mois : Service-Public en ajoute un douzième à chacun, le Code ne le prévoit pas ; le calculateur suit Service-Public.
+- Lettre envoyée entre 8 et 11 mois d'ancienneté : la prime annuelle se divise par ces mois, pas par 12.
+- Salarié absent à l'entretien : la procédure continue, sans le lui reprocher.
 
 ## Ce qu'on oublie de lui dire
 - Discrimination ou harcèlement moral : 5 ans pour agir.
-- Licenciement sans cause réelle et sérieuse, à 5 ans d'ancienneté : 3 à 6 mois de salaire brut.
-- Sans cause réelle et sérieuse à 5 ans, sous 11 salariés : minimum de 1,5 mois.
-- Licenciement en représailles d'une plainte ou d'une action en justice : risque de nullité, hors barème.
+- Licenciement sans cause réelle et sérieuse, à 5 ans d'ancienneté : 3 à 6 mois de salaire brut ; minimum de 1,5 mois sous 11 salariés.
+- Licenciement en représailles d'une plainte ou d'un procès : risque de nullité, hors barème.
 - Motif disciplinaire : la lettre part au plus tard un mois après le jour fixé pour l'entretien.
 - Motif économique : offres de reclassement écrites et précises avant tout licenciement.
 - Motif économique, moins de 1 000 salariés : contrat de sécurisation professionnelle (CSP) proposé à l'entretien ou, si la procédure n'en prévoit pas, après la dernière réunion du CSE.
 - CSP non proposé : 2 mois de salaire brut à payer, 3 si le salarié y adhère ensuite via France Travail.
-- CSP proposé : 21 jours calendaires pour répondre.
+- CSP proposé : 21 jours calendaires pour répondre ; accepté, il remplace la lettre, mais le motif est remis par écrit au plus tard à l'acceptation.
 - CSP accepté dès un an d'ancienneté : préavis versé à France Travail, 3 mois de salaire au plus, cotisations en plus.
-- Lettre économique : envoi au plus tôt 7 jours ouvrables après l'entretien, 15 pour un cadre.
-- CSP accepté : pas de lettre de licenciement, mais motif économique remis par écrit au plus tard à l'acceptation.
+- Lettre économique, moins de dix licenciements sur 30 jours, hors redressement ou liquidation judiciaire : envoi au plus tôt 7 jours ouvrables après l'entretien, 15 pour un cadre licencié seul ; administration informée sous 8 jours.
+- Dix licenciements économiques ou plus sur 30 jours, hors redressement ou liquidation judiciaire : projet notifié d'abord à l'administration, lettres 30 jours après au plus tôt ; dès 50 salariés, son accord sur le plan aussi.
+- Licenciement économique en redressement ou liquidation judiciaire : administration informée avant l'envoi des lettres.
 - Lettre économique : elle mentionne la priorité de réembauche d'un an.
-- Lettre économique envoyée : administration informée par écrit sous 8 jours.
-- CSP en 2027 (moins de 1 000 salariés) : à proposer ; règles agréées jusqu'au 31/12/2026, arrêté sur l'avenant n° 12 à vérifier.
-- Licenciement économique, même d'un seul salarié : critères d'ordre à appliquer, sauf si aucun choix n'est à faire dans sa catégorie.
+- CSP en 2027 : à proposer ; règles agréées jusqu'au 31/12/2026, arrêté sur l'avenant n° 12 à vérifier.
+- Licenciement économique, même d'un seul salarié : critères d'ordre à appliquer, sauf sans choix à faire dans sa catégorie.
 
 ---
 
@@ -222,7 +213,9 @@ sans elle, il la demande dès que l'ancienneté de fin de préavis est proche du
   complets d'une année incomplète comptent au prorata (R1234-1) ;
 - **salaire de référence** : le plus favorable entre la moyenne des 12 derniers mois (ou de tous les mois
   si moins de 12) et le tiers des 3 derniers mois (R1234-4). **Prime annuelle ou exceptionnelle** : dans la
-  moyenne des 12 mois elle compte pour son montant total ; dans la formule des 3 derniers mois elle compte
+  moyenne des 12 mois elle compte pour son montant total, et avec moins de 12 mois d'ancienneté elle se
+  divise par le nombre de mois travaillés **avant la lettre de licenciement**, pas par 12 (neuf mois à 2 400 € avant la
+  lettre et une prime de 1 200 € : 2 533,33 €, même si le préavis porte l'ancienneté à dix mois) ; dans la formule des 3 derniers mois elle compte
   au prorata, soit **1/12 de son montant ajouté à chacun des 3 mois**, qu'elle ait été versée pendant ces
   3 mois ou avant (Service-Public F987 : « si une prime annuelle a été perçue, il faut
   ajouter 1/12 de son montant à chacun des 3 derniers mois »). Le texte de R1234-4 ne vise littéralement que
@@ -242,19 +235,28 @@ sans elle, il la demande dès que l'ancienneté de fin de préavis est proche du
   n° 19-21.508). L'outil ne fait pas ce calcul par période : il se fait à la main ;
 - **inaptitude d'origine professionnelle** : indemnité spéciale égale au **double** de l'indemnité légale,
   versée **sans condition d'ancienneté** (le seuil de 8 mois ne joue pas), plus une indemnité égale au
-  préavis (L1226-14) ; inaptitude non professionnelle : préavis ni exécuté ni
+  préavis (L1226-14). L'ancienneté s'arrête à la **notification du licenciement** : ce préavis payé sans être
+  exécuté ne l'allonge pas ([Cass. soc. 22 octobre 2025, n° 24-17.826](https://www.legifrance.gouv.fr/juri/id/JURITEXT000052484065),
+  lu le 29/12/2026). Exemple : entrée le 01/01/2022, lettre le 31/12/2026, 3 000 € par mois : 5 ans, donc 7 500 €. Exception : ces deux indemnités ne sont pas dues si l'**employeur prouve** que le
+  salarié a refusé **de façon abusive** le reclassement proposé ; l'indemnité légale simple reste due à partir
+  de 8 mois d'ancienneté ([L1226-14](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006900981) et
+  [Service-Public F133](https://www.service-public.gouv.fr/particuliers/vosdroits/F133), lus le 29/12/2026).
+  Un simple refus ne suffit pas : ne jamais retirer l'indemnité spéciale sans cette preuve ;
+  inaptitude non professionnelle : préavis ni exécuté ni
   payé, mais compté dans l'ancienneté (L1226-4).
 
-**Cotisations sur l'indemnité** : exonération de la seule part non imposable à l'impôt sur le revenu
-(Code général des impôts, art. 80 duodecies), dans la limite de **2 PASS**, indemnité supérieure à
-**10 PASS** entièrement soumise (Code de la sécurité sociale, L242-1). PASS 2026 : **48 060 €** (arrêté du
-22/12/2025), soit 96 120 € et 480 600 € en 2026, 97 800 € et 489 000 € en 2027, selon l'année du premier versement ; ensuite, la
-nouvelle valeur est dans le service ou sur la source officielle. La part exonérée exacte se fait valider
-par la paie. La loi de financement de la sécurité sociale pour 2027, votée le 18/12/2026, n'était pas parue au Journal
-officiel du 27/12/2026 : vérifier sa parution avant de conclure. Le texte voté ramène la limite de 2 PASS à **1 PASS**
-(48 900 € en 2027) pour les ruptures prenant effet à partir du 01/01/2027, sauf celles de 2027 dans un plan de sauvegarde
-de l'emploi validé ou homologué avant le 31/12/2026 ([texte adopté n° 412](https://www.assemblee-nationale.fr/dyn/17/textes/l17t0412_texte-adopte-provisoire),
-art. 8, lu le 27/12/2026).
+**Cotisations sur l'indemnité** : la limite d'exonération suit la **date de la rupture**. Rupture prenant effet jusqu'au
+31/12/2026 : part non imposable exonérée dans la limite de **2 PASS**. Rupture prenant effet à partir du 01/01/2027 :
+limite de **1 PASS**, soit 48 900 € en 2027 ([loi n° 2026-1331 du 30 décembre 2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055399939), art. 8, lue le 31/12/2026). Exception : rupture de 2027 dans un plan de
+sauvegarde de l'emploi validé ou homologué avant le 31/12/2026, qui garde 2 PASS. Une indemnité supérieure à **10 PASS**
+est entièrement soumise. PASS : **48 060 €** en 2026 (arrêté du 22/12/2025), **48 900 €** en 2027, selon l'année du
+premier versement. La part exonérée exacte se fait valider par la paie.
+
+**Impôt sur l'indemnité** : la limite suit la **date du versement**. L'ensemble des indemnités de rupture, y compris celles
+d'un plan de sauvegarde de l'emploi ou accordées par le juge, n'est exonéré que jusqu'à **1 PASS** de l'année du versement,
+même si le minimum légal ou conventionnel est plus élevé (Code général des impôts, art. 80 duodecies ; [loi n° 2026-1330 du 30 décembre 2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055398620),
+art. 2, lue le 31/12/2026 ; indemnités versées dès 2026). Exception : ancien calcul maintenu pour un salarié qui perd
+un métier soumis à une limite d'âge et à des conditions d'aptitude, sans reclassement proposé ou après son refus.
 
 **Après la rupture** : solde de tout compte, dont le reçu peut être dénoncé dans les **6 mois** de sa
 signature (L1234-20) ; certificat de travail (dates d'entrée et de sortie, emplois occupés, D1234-6) ;
@@ -269,7 +271,12 @@ licenciement (si le seuil est franchi), préavis payé ou indemnité compensatri
 rupture, faute grave comprise** (L3141-28), prorata des primes et du 13e mois selon le contrat, puis les
 documents remis (certificat de travail, document d'assurance chômage, reçu pour solde de tout compte). Si le licenciement est jugé sans cause réelle et sérieuse, le juge fixe une
 indemnité entre un minimum et un maximum en mois de salaire brut selon les années complètes d'ancienneté
-(L1235-3, barème dans la méthode de chiffrage), sauf nullité. Licenciement économique : plan de sauvegarde
+(L1235-3, barème dans la méthode de chiffrage), sauf nullité. Licenciement économique individuel ou de moins de
+dix salariés sur 30 jours : lettre au plus tôt 7 jours ouvrables après l'entretien, 15 pour un cadre licencié seul
+(L1233-15). À partir de dix sur 30 jours, ces délais ne valent plus : le projet est d'abord notifié à l'administration
+([L1233-46](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035652915)) et les lettres partent au plus tôt 30 jours après ; dès
+50 salariés, après la validation ou l'homologation du plan, ou le silence qui en tient lieu
+([L1233-39](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000027566048), lus le 29/12/2026). Plan de sauvegarde
 de l'emploi dès **50 salariés** et **10 licenciements** sur **30 jours** (L1233-61) ; contrat de
 sécurisation professionnelle : à partir d'un an d'ancienneté, l'employeur verse le préavis, **3 mois**
 de salaire au plus, cotisations en plus, à France Travail (L1233-69) ; à moins d'un an, l'indemnité de
@@ -314,9 +321,11 @@ salariés ; délai de réflexion de **21 jours calendaires** à compter du lende
 sans réponse ou refus, le licenciement est notifié ; si le salarié accepte, le contrat est rompu à la fin de ce délai, sans lettre de licenciement, mais le motif économique lui est remis par écrit au plus tard à l'acceptation et la priorité de réembauche lui est aussi indiquée par écrit), lettre recommandée avec avis de réception expédiée au plus tôt **7 jours
 ouvrables après la date prévue de l'entretien** (**15** pour un cadre licencié seul sans délégation particulière écrite d'autorité
 l'assimilant à un employeur, L1233-15, L1441-13, 2° et L1441-12, 3°). Même report selon R1231-1. Ces délais ne s'appliquent pas
-en redressement ou liquidation judiciaire (L1233-59). La lettre indique le motif économique, la
+en redressement ou liquidation judiciaire (L1233-59) : l'autorité administrative est alors informée avant les licenciements
+(L1233-60), et la garantie des salaires (AGS) suppose en principe, en liquidation, une rupture dans les 15 jours du jugement
+(21 avec un plan de sauvegarde de l'emploi, L3253-8). La lettre indique le motif économique, la
 **priorité de réembauche d'un an** (L1233-16, L1233-45) et le CSP si la réponse n'est pas donnée. Prévoir ensuite
-une **information écrite de l'autorité administrative dans les 8 jours** de l'envoi de la lettre (D1233-3).
+une **information écrite de l'autorité administrative dans les 8 jours** de l'envoi de la lettre (D1233-3), hors redressement ou liquidation judiciaire.
 Un licenciement économique « de façade », un poste aussitôt recréé ou un salarié protégé : avocat.
 
 **Exemples chiffrés** (à refaire à la main) :

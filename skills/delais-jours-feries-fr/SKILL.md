@@ -4,7 +4,7 @@ description: "Calculer une date limite et connaître les jours fériés. Méthod
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 04/12/2026 et le 26/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Le compte gratuit donne le jour exact où votre délai expire, jours fériés de votre zone compris, et dit ce que change une fin un samedi ou un dimanche.
+> **Version gratuite : règles datées entre le 04/12/2026 et le 29/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Le compte gratuit donne le jour exact où votre délai expire, jours fériés de votre zone compris, et dit ce que change une fin un samedi ou un dimanche.
 
 # Avant de lire ce qui suit
 
@@ -24,25 +24,25 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 # Le carnet
 
 ## Le fait qui décide
-- Contrat signé chez un client consommateur : aucun paiement ni contrepartie (acompte, chèque, autorisation de prélèvement) avant la fin d'un délai de 7 jours à compter de la conclusion.
+- Contrat signé chez un client consommateur : aucun paiement ni contrepartie (acompte, chèque, autorisation de prélèvement) pendant 7 jours à compter de la conclusion.
 - Paiement reçu avant la fin de ces 7 jours : le contrat n'est pas valable.
-- Professionnel qui exige ou reçoit un paiement ou une contrepartie avant la fin de ces 7 jours : il risque 2 ans de prison et 150 000 € d'amende, 750 000 € pour une société.
-- Exceptions à cette interdiction de paiement : entretien ou réparation urgents demandés par le client à son domicile (seulement les travaux et pièces qui répondent à l'urgence), services à la personne par un organisme agréé, réunion de vente organisée à domicile, abonnement à un journal d'information politique et générale.
+- Professionnel qui exige ou reçoit paiement ou contrepartie pendant ces 7 jours : il risque 2 ans de prison et 150 000 € d'amende, 750 000 € pour une société.
+- Exceptions à cette interdiction de paiement : entretien ou réparation urgents demandés par le client à son domicile (travaux et pièces répondant à l'urgence seulement), services à la personne par un organisme agréé, réunion de vente à domicile, abonnement à un journal d'information politique et générale.
 - Contrat signé chez le client : la prestation peut commencer pendant ces 7 jours si le client le demande par écrit, mais sans paiement, sauf exceptions.
 - Consommateur, contrat à distance ou hors établissement (devis signé chez lui) : il a 14 jours calendaires pour se rétracter, sauf notamment pour un bien sur mesure ou des travaux urgents demandés à son domicile, dans la limite du nécessaire.
 - Prestation de services : ces 14 jours partent du lendemain de la conclusion du contrat.
-- Vente d'un bien, même avec pose : ces 14 jours partent du lendemain de la réception.
-- Fin de ces 14 jours un samedi, un dimanche ou un férié : le client a jusqu'au premier jour ouvrable suivant.
-- Accident du travail : l'employeur le déclare à la CPAM ou à la MSA dans les 48 heures à partir du moment où il en a connaissance.
-- Décompte de ces 48 heures : les dimanches et les fériés ne comptent pas, le samedi compte.
-- Rupture conventionnelle signée : employeur et salarié ont 15 jours calendaires pour se rétracter, dès le lendemain de la signature (L1237-13).
+- Vente de biens, même avec pose : ces 14 jours partent du lendemain de la réception, du dernier bien, lot ou élément si la livraison est échelonnée.
+- Livraisons régulières prévues au contrat (abonnement) : ces 14 jours partent du lendemain de la réception du premier bien.
+- Fin de ces 14 jours un samedi, un dimanche, un férié ou un jour chômé : le client a jusqu'au premier jour ouvrable suivant.
+- Accident du travail : l'employeur le déclare à la CPAM ou à la MSA dans les 48 heures après en avoir eu connaissance.
+- Décompte de ces 48 heures : dimanches et fériés ne comptent pas, le samedi compte.
+- Rupture conventionnelle signée : chacun a 15 jours calendaires pour se rétracter, dès le lendemain de la signature (L1237-13).
 - Délai de rupture du CDI ou de procédure judiciaire qui finit un samedi, un dimanche ou un férié : il passe au premier jour ouvrable suivant (R1231-1 ; Code de procédure civile, 642).
 - Demande d'homologation : elle part au plus tôt le lendemain de la fin du délai de rétractation, report compris.
 - Salarié non protégé : sans réponse de l'administration en 15 jours ouvrables, la rupture conventionnelle est homologuée (L1237-14).
-- Décompte de ces 15 jours ouvrables : il part du lendemain de la réception de la demande.
-- Rupture conventionnelle d'un salarié protégé, par exemple un représentant du personnel : il faut l'autorisation de l'inspecteur du travail.
-- Demande d'autorisation pour ce salarié protégé : sans réponse en 2 mois, elle est rejetée.
-- Délai fixé par un contrat ou une convention : aucun report n'est acquis d'avance, tout dépend du texte applicable.
+- Décompte de ces 15 jours ouvrables : dès le lendemain de la réception de la demande.
+- Rupture conventionnelle d'un salarié protégé (représentant du personnel, par exemple) : autorisation de l'inspecteur du travail ; 2 mois sans réponse valent rejet.
+- Délai fixé par un contrat ou une convention : report non acquis, tout dépend du texte applicable.
 - Lieu de travail en Alsace-Moselle (Bas-Rhin, Haut-Rhin, Moselle) : le 26 décembre s'ajoute aux onze fériés légaux (L3134-13).
 - Alsace-Moselle, Vendredi saint : il n'est férié que dans une commune avec temple protestant ou église mixte (L3134-13).
 - Lieu de travail outre-mer : un férié de plus, le 27 avril à Mayotte, le 22 mai en Martinique, le 27 mai en Guadeloupe, le 10 juin en Guyane, le 20 décembre à La Réunion.
@@ -52,36 +52,38 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 
 ## Les pièges
 - Faute d'un salarié : les poursuites s'engagent dans les deux mois du jour où l'employeur a connu les faits ; ensuite, ces faits ne peuvent plus être sanctionnés à eux seuls (L1332-4).
-- Exception à ces deux mois : des poursuites pénales exercées dans ce même délai.
-- Fin de ces deux mois un samedi, un dimanche, un férié ou un jour chômé : la limite passe au premier jour ouvrable suivant (Service-Public F2234).
+- Exception à ces deux mois : poursuites pénales exercées dans ce délai.
+- Fin de ces deux mois un samedi, un dimanche, un férié ou un jour chômé : la limite passe au premier jour ouvrable suivant.
 - Doute sur l'origine professionnelle d'un accident : la déclaration reste due dans les 48 heures.
-- Entretien préalable au licenciement : il se tient au plus tôt le lendemain du cinquième jour ouvrable qui suit la présentation de la lettre, report compris (Service-Public F2839).
+- Entretien préalable au licenciement : il se tient au plus tôt le lendemain du cinquième jour ouvrable qui suit la présentation de la lettre, report compris.
 - Rétractation d'une rupture conventionnelle postée le dernier jour : elle est valable même reçue après l'envoi de la demande d'homologation (Cass. soc., 14 février 2018, n° 17-10.035).
 - Sanction disciplinaire : elle se prononce au moins 2 jours ouvrables et au plus un mois après l'entretien (L1332-2).
 - Fin de ce mois un samedi, un dimanche, un férié ou un jour chômé : la limite passe au premier jour ouvrable suivant (R1332-3).
 - Délai en mois : il finit au même quantième ; 2 mois depuis le 15 juillet finissent le 15 septembre au soir (Code de procédure civile, 641).
 - Délai en jours calendaires : les fériés comptent ; seule une échéance qui tombe un férié peut être reportée.
-- Pont accordé par l'entreprise : il ne suspend aucun délai légal, sauf accord ou convention qui le prévoit.
-- Lundi de Pentecôte travaillé (journée de solidarité) : il reste férié, exclu des jours ouvrables et ouvrés.
-- Salarié absent le jour de la journée de solidarité (congé payé, maladie, maternité) : il n'a pas à la faire un autre jour.
-- 1er mai : c'est le seul férié que la loi rend chômé pour tous (L3133-4).
+- Pont accordé par l'entreprise : il ne suspend aucun délai légal, sauf accord ou convention.
+- Lundi de Pentecôte travaillé (solidarité) : il reste férié, exclu des jours ouvrables et ouvrés.
+- Salarié absent le jour de solidarité (congé payé, maladie, maternité) : il n'a pas à le faire un autre jour.
+- 1er mai : seul férié chômé pour tous selon la loi, sauf activité qui ne peut pas s'interrompre (L3133-4).
+- 1er mai travaillé dans une telle activité : salaire doublé (L3133-6).
 - Autres fériés : les jours chômés sont fixés par accord d'entreprise ou, à défaut, de branche (L3133-3-1).
 - Fériés en Alsace-Moselle : ils sont tous chômés, sauf métiers exclus comme les professions libérales, l'agriculture ou l'assurance (L3134-1).
 
 ## Ce qu'on oublie de lui dire
-- Client non informé de son droit de rétractation : le délai est prolongé de 12 mois à partir de la fin du délai initial.
-- Information donnée pendant cette prolongation : le délai expire 14 jours après sa réception par le client.
-- Litige sur cette information : c'est au professionnel de prouver qu'il l'a donnée, d'où l'intérêt d'une preuve datée.
-- Contrat ouvrant droit à rétractation : le formulaire type de rétractation se remet avec le contrat.
-- Prestation à commencer avant la fin des 14 jours, report compris : il faut la demande expresse du client sur papier ou par courriel qu'il peut conserver.
-- Client qui se rétracte après cette demande : il paie la part déjà fournie, s'il a été informé avant de cette obligation de payer.
-- Client qui se rétracte sans cette demande ou sans cette information : il ne doit rien, même si la prestation a commencé.
-- Accident du travail non déclaré ou déclaré en retard : amende d'au plus 750 € pour une personne physique, 3 750 € pour une personne morale.
-- Déclaration d'accident du travail : elle se fait en ligne sur net-entreprises ou par lettre recommandée avec accusé de réception.
-- Employeur qui conteste l'origine de l'accident : ses réserves motivées vont dans la déclaration, ou par lettre recommandée avec accusé de réception dans les 10 jours qui la suivent.
-- Rupture conventionnelle : le contrat prend fin au plus tôt le lendemain de l'homologation, ou de l'autorisation pour un salarié protégé (Service-Public F19030).
-- Se rétracter d'une rupture conventionnelle : par lettre recommandée avec accusé de réception ou remise en main propre contre décharge, sans attendre le dernier jour.
-- Demande d'homologation : elle se fait en ligne sur TéléRC (D1237-3-1).
+- Client non informé de son droit de rétractation : délai prolongé de 12 mois à partir de la fin du délai initial.
+- Information donnée pendant cette prolongation : le délai expire 14 jours après sa réception.
+- Litige sur cette information : au professionnel de la prouver ; garder une preuve datée.
+- Contrat avec droit de rétractation : formulaire type à remettre avec.
+- Prestation à commencer avant la fin des 14 jours, report compris : demande expresse du client obligatoire, par tout moyen à distance, sur papier ou courriel conservable hors établissement.
+- Avec cette demande, le client reconnaît qu'il perdra son droit de rétractation une fois la prestation entièrement exécutée (L221-25).
+- Prestation commencée mais pas finie : le client peut encore se rétracter ; il paie la part fournie s'il a fait cette demande, informé avant de ce paiement, sinon rien.
+- Prestation entièrement exécutée avant la fin des 14 jours, avec demande et reconnaissance du client : plus de rétractation (L221-28).
+- Accident du travail non déclaré ou déclaré en retard : amende d'au plus 750 €, 3 750 € pour une personne morale.
+- Déclaration d'accident du travail : en ligne sur net-entreprises ou par recommandé avec accusé de réception.
+- Employeur qui conteste l'origine de l'accident : réserves motivées dans la déclaration, ou par recommandé avec accusé de réception dans les 10 jours suivants.
+- Rupture conventionnelle : le contrat prend fin au plus tôt le lendemain de l'homologation, ou de l'autorisation pour un salarié protégé.
+- Se rétracter d'une rupture conventionnelle : recommandé avec accusé de réception ou remise contre décharge, sans attendre le dernier jour.
+- Demande d'homologation : en ligne sur TéléRC (D1237-3-1).
 - Abandon de poste (CDI) : démission présumée à la fin du délai de mise en demeure (15 jours calendaires au moins) si la lettre annonce cette conséquence et si le salarié n'a pas repris le travail, sauf motif légitime, par exemple médical ; le préavis éventuel court ensuite, sauf accord.
 
 ---
@@ -135,7 +137,8 @@ un délai qui expire un dimanche est en principe reporté au lundi pour une proc
   dépendent de Pâques et changent chaque année : ils se déduisent de la date de Pâques (lundi de
   Pâques le lendemain, Ascension 39 jours après, lundi de Pentecôte 50 jours après) : une date
   certaine. « Le 1er mai est jour férié et chômé » (Code du
-  travail, article L3133-4, lu le 10/10/2026) : c'est le seul que la loi rend chômé pour tous ; pour
+  travail, article L3133-4, lu le 10/10/2026) : c'est le seul que la loi rend chômé pour tous, sauf dans les
+  établissements qui ne peuvent interrompre le travail (L3133-6) ; pour
   les autres fériés, un accord d'entreprise ou, à défaut, de branche définit les jours chômés
   (L3133-3-1, lu le 10/10/2026).
 - **Alsace-Moselle** (Moselle, Bas-Rhin, Haut-Rhin, L3134-1). Le Vendredi saint et le 26 décembre
@@ -194,10 +197,10 @@ jamais le 3.
 - La demande d'homologation d'une rupture conventionnelle se fait en ligne, par le téléservice TéléRC ([D1237-3-1](https://code.travail.gouv.fr/code-du-travail/d1237-3-1), version du 01/04/2022, lu le 25/12/2026). Exception : la partie qui indique à l'administration ne pas pouvoir utiliser le téléservice peut déposer le formulaire cerfa n° 14598 ([Service-Public F19030](https://www.service-public.gouv.fr/particuliers/vosdroits/F19030), vérifiée le 07/12/2026, lue le 25/12/2026). TéléRC ne sert pas pour un salarié protégé : la demande d'autorisation est adressée à l'inspecteur du travail par un formulaire distinct.
 - Convocation à l'entretien préalable au licenciement : ni le jour de la première présentation de la lettre (ou de sa remise en main propre) ni le jour de l'entretien ne comptent ; l'entretien se tient au plus tôt le lendemain du cinquième jour ouvrable, après report si ce cinquième jour tombe un samedi, un dimanche ou un jour férié ou chômé ([L1232-2](https://code.travail.gouv.fr/code-du-travail/l1232-2), [R1231-1](https://code.travail.gouv.fr/code-du-travail/r1231-1) ; [Service-Public F2839](https://www.service-public.gouv.fr/particuliers/vosdroits/F2839), vérifiée le 11/05/2026, lue le 25/12/2026). Exemple, identique dans toutes les zones : lettre présentée le mardi 29/12/2026, jours comptés les 30 et 31 décembre puis les 2, 4 et 5 janvier (le 1er janvier est férié), entretien possible dès le mercredi 06/01/2027.
 - Avant toute procédure pour faute, vérifier la date à laquelle l'employeur a eu connaissance des faits : passé deux mois, un fait fautif ne peut plus à lui seul donner lieu à des poursuites disciplinaires, sauf si des poursuites pénales ont été exercées dans ce même délai ([L1332-4](https://code.travail.gouv.fr/code-du-travail/l1332-4), lu le 25/12/2026 ; [Service-Public F2234](https://www.service-public.gouv.fr/particuliers/vosdroits/F2234), lue le 25/12/2026). Ce délai se compte en mois de quantième à quantième. S'il finit un samedi, un dimanche ou un jour férié ou chômé, il est prolongé jusqu'au premier jour ouvrable suivant. Il est distinct du délai maximal d'un mois entre l'entretien et la sanction (L1332-2).
-- Exception au 1er mai chômé : dans les établissements et services qui, par la nature de leur activité, ne peuvent interrompre le travail, le salarié occupé ce jour-là reçoit, en plus de son salaire, une indemnité du même montant, à la charge de l'employeur ([L3133-6](https://code.travail.gouv.fr/code-du-travail/l3133-6), lu le 25/12/2026 ; [Service-Public F2405](https://www.service-public.gouv.fr/particuliers/vosdroits/F2405), lue le 25/12/2026). Pour les autres fériés travaillés, la majoration éventuelle dépend de la convention ou de l'accord applicable. Le projet de loi ouvrant le travail du 1er mai aux boulangers-pâtissiers et fleuristes artisanaux, adopté par le Sénat le 16/06/2026, n'est pas promulgué ([dossier du Sénat](https://www.senat.fr/dossier-legislatif/pjl25-588.html), lu le 25/12/2026) : la règle reste inchangée.
-- Rétractation du consommateur (contrat conclu à distance ou hors établissement, par exemple un devis signé au domicile du client) : 14 jours calendaires, comptés à partir du lendemain de la conclusion du contrat pour une prestation de services et du lendemain de la réception pour un bien. Certains contrats n'ouvrent pas ce droit, notamment les biens confectionnés sur mesure et les travaux urgents d'entretien ou de réparation demandés par le client à son domicile, dans la limite de ce qui est strictement nécessaire. Contrat mixte (vente d'un bien et pose) : il est traité comme une vente, le délai part du lendemain de la réception du bien. Si ce délai expire un samedi, un dimanche ou un jour férié, il est prolongé jusqu'au premier jour ouvrable suivant ([Service-Public F10485](https://www.service-public.gouv.fr/particuliers/vosdroits/F10485), vérifiée le 01/01/2026, lue le 25/12/2026 ; décompte à partir du lendemain confirmé par l'[INC](https://www.inc-conso.fr/content/la-vente-hors-etablissement-ou-demarchage-domicile), lu le 25/12/2026).
+- Exception au 1er mai chômé : dans les établissements et services qui, par la nature de leur activité, ne peuvent interrompre le travail, le salarié occupé ce jour-là reçoit, en plus de son salaire, une indemnité du même montant, à la charge de l'employeur ([L3133-6](https://code.travail.gouv.fr/code-du-travail/l3133-6), lu le 25/12/2026 ; [Service-Public F2405](https://www.service-public.gouv.fr/particuliers/vosdroits/F2405), lue le 25/12/2026). Pour les autres fériés travaillés, la majoration éventuelle dépend de la convention ou de l'accord applicable. Le projet de loi ouvrant le travail du 1er mai aux boulangers-pâtissiers et fleuristes artisanaux, adopté par le Sénat le 16/06/2026, n'est pas promulgué ([dossier du Sénat](https://www.senat.fr/dossier-legislatif/pjl25-588.html), lu le 25/12/2026 ; [dossier de l'Assemblée nationale](https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N54259), lu le 29/12/2026, en première lecture) : la règle reste inchangée.
+- Rétractation du consommateur (contrat conclu à distance ou hors établissement, par exemple un devis signé au domicile du client) : 14 jours calendaires, comptés à partir du lendemain de la conclusion du contrat pour une prestation de services et du lendemain de la réception pour un bien. Livraison échelonnée d'une commande de plusieurs biens, lots ou pièces : le délai part de la réception du dernier. Livraisons régulières prévues au contrat pendant une période définie : il part de la réception du premier bien ([L221-18](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032226842) et [L221-19](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032226840) du Code de la consommation, lus le 29/12/2026). Contrat hors établissement : le client peut se rétracter dès la conclusion. Certains contrats n'ouvrent pas ce droit, notamment les biens confectionnés sur mesure et les travaux urgents d'entretien ou de réparation demandés par le client à son domicile, dans la limite de ce qui est strictement nécessaire. Contrat mixte (vente d'un bien et pose) : il est traité comme une vente, le délai part du lendemain de la réception du bien. Si ce délai expire un samedi, un dimanche ou un jour férié ou chômé, il est prolongé jusqu'au premier jour ouvrable suivant (L221-19, 3° ; [Service-Public F10485](https://www.service-public.gouv.fr/particuliers/vosdroits/F10485), vérifiée le 01/01/2026, lue le 25/12/2026 ; décompte à partir du lendemain confirmé par l'[INC](https://www.inc-conso.fr/content/la-vente-hors-etablissement-ou-demarchage-domicile), lu le 25/12/2026).
 - Contrat conclu hors établissement (signé chez le client) : le professionnel ne peut recevoir aucun paiement ni contrepartie (acompte, chèque, autorisation de prélèvement) avant la fin d'un délai de 7 jours à compter de la conclusion du contrat. Il peut commencer la prestation pendant ces 7 jours si le client en fait la demande expresse sur papier ou autre support durable, mais l'interdiction de paiement demeure. Quatre exceptions à l'interdiction de paiement : abonnement à un journal d'information politique et générale, services à la personne par un organisme agréé, réunion de vente organisée à domicile, travaux urgents d'entretien ou de réparation demandés par le client à son domicile. Pour ces travaux, l'exception ne couvre que les travaux et pièces qui répondent directement à l'urgence. Un paiement perçu trop tôt rend le contrat non valable. Exiger ou recevoir un paiement ou une contrepartie avant la fin des 7 jours expose à 2 ans de prison et 150 000 € d'amende (750 000 € d'amende pour une société). Commencer la prestation n'est plus puni depuis la [loi du 21/02/2017](https://www.senat.fr/leg/tas16-080.html), même si la fiche Service-Public le dit encore interdit ([Service-Public F23224](https://entreprendre.service-public.gouv.fr/vosdroits/F23224), vérifiée le 11/08/2026, lue le 25/12/2026 ; [INC](https://www.inc-conso.fr/content/la-vente-hors-etablissement-ou-demarchage-domicile), lu le 25/12/2026).
-- Prestation de services soumise au délai de rétractation de 14 jours : pour commencer avant la fin du délai (report compris), le professionnel recueille la demande expresse du client sur un support durable (papier ou courriel que le client peut conserver). Contrat signé hors établissement : cette demande permet de commencer tout de suite, mais pas d'être payé pendant les 7 jours qui suivent la conclusion du contrat, sauf les exceptions ci-dessus. Le client qui se rétracte paie la part de la prestation déjà fournie à deux conditions : il a fait cette demande, et le professionnel l'a informé avant qu'il devrait payer cette part. Si l'une manque, il ne doit rien. Sans demande, le premier jour sans ce risque est donc le lendemain du dernier jour du délai ([Service-Public F23224](https://entreprendre.service-public.gouv.fr/vosdroits/F23224), vérifiée le 11/08/2026, lue le 25/12/2026 ; [INC](https://www.inc-conso.fr/content/la-vente-hors-etablissement-ou-demarchage-domicile), lu le 25/12/2026).
+- Prestation de services soumise au délai de rétractation de 14 jours : pour commencer avant la fin du délai (report compris), le professionnel recueille la demande expresse du client : par tout moyen pour un contrat à distance, sur papier ou autre support durable (courriel que le client peut conserver) pour un contrat hors établissement ([L221-25](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044563179) du Code de la consommation, lu le 29/12/2026). Il lui demande aussi de reconnaître qu'il ne disposera plus du droit de rétractation une fois le contrat entièrement exécuté (même article). Prestation seulement commencée : le client peut encore se rétracter. Prestation entièrement exécutée avant la fin du délai : il ne le peut plus, s'il avait donné son accord préalable et exprès et reconnu la perte de ce droit ([L221-28, 1°](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044563170), lu le 29/12/2026). À distance, garder tout de même une trace écrite. Contrat signé hors établissement : cette demande permet de commencer tout de suite, mais pas d'être payé pendant les 7 jours qui suivent la conclusion du contrat, sauf les exceptions ci-dessus. Le client qui se rétracte paie la part de la prestation déjà fournie à deux conditions : il a fait cette demande, et le professionnel l'a informé avant qu'il devrait payer cette part. Si l'une manque, il ne doit rien. Sans demande, le premier jour sans ce risque est donc le lendemain du dernier jour du délai ([Service-Public F23224](https://entreprendre.service-public.gouv.fr/vosdroits/F23224), vérifiée le 11/08/2026, lue le 25/12/2026 ; [INC](https://www.inc-conso.fr/content/la-vente-hors-etablissement-ou-demarchage-domicile), lu le 25/12/2026).
 - Si le professionnel n'a pas informé le client de son droit de rétractation, le délai est prolongé de 12 mois à partir de la fin du délai initial ; si l'information est donnée pendant cette prolongation, le délai expire 14 jours après sa réception. Le formulaire type de rétractation se remet avec le contrat et c'est au professionnel de prouver qu'il a donné l'information : il en garde la preuve datée ([Service-Public F23224](https://entreprendre.service-public.gouv.fr/vosdroits/F23224), vérifiée le 11/08/2026, et [F10485](https://www.service-public.gouv.fr/particuliers/vosdroits/F10485), lues le 25/12/2026 ; [INC](https://www.inc-conso.fr/content/la-vente-hors-etablissement-ou-demarchage-domicile), lu le 25/12/2026).
 - Accident du travail : l'employeur le déclare à la CPAM (ou à la MSA) dans les 48 heures à partir du moment où il en a connaissance, dimanches et jours fériés non comptés ; le samedi compte. La déclaration se fait en ligne sur net-entreprises.fr ou par lettre recommandée avec accusé de réception. Son absence ou son retard expose à une amende d'au plus 750 € pour une personne physique et 3 750 € pour une personne morale ([Service-Public F39640](https://entreprendre.service-public.gouv.fr/vosdroits/F39640), vérifiée le 16/04/2026, lue le 25/12/2026 ; [ameli](https://www.ameli.fr/entreprise/vos-salaries/accident-travail-trajet/demarches) et [justice.fr](https://www.justice.fr/fiche/accident-travail-demarches-effectuer), lus le 25/12/2026).
 - Un doute sur le caractère professionnel de l'accident ne dispense pas de déclarer dans les 48 heures. L'employeur émet des réserves motivées, soit dans la déclaration, soit par lettre recommandée avec accusé de réception dans un délai maximum de 10 jours après cette déclaration ([Service-Public F39640](https://entreprendre.service-public.gouv.fr/vosdroits/F39640), vérifiée le 16/04/2026, lue le 25/12/2026 ; [ameli](https://www.ameli.fr/entreprise/vos-salaries/accident-travail-trajet/demarches), lu le 25/12/2026).
@@ -226,7 +229,7 @@ jamais le 3.
   délai légal, sauf accord ou convention qui le prévoit ; dans un décompte en jours ouvrables ou
   ouvrés, seuls les fériés légaux sont retirés.
 - **Férié n'est pas toujours chômé.** Un jour férié légal peut être travaillé dans l'entreprise ;
-  hors le 1er mai, chômé de droit (L3133-4), les jours chômés sont fixés par accord d'entreprise ou,
+  hors le 1er mai, chômé de droit (L3133-4) sauf activité qui ne peut s'interrompre (L3133-6), les jours chômés sont fixés par accord d'entreprise ou,
   à défaut, de branche (L3133-3-1) ; en Alsace-Moselle, tous les fériés de la liste locale sont
   chômés (L3134-13). Pour un délai de procédure, le report vise le jour férié **ou chômé**.
 - **Journée de solidarité.** Le lundi de Pentecôte est souvent la journée de solidarité que

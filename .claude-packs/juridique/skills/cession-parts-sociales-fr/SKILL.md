@@ -4,7 +4,7 @@ description: "Céder ou racheter des parts entre associés. Méthode professionn
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 11/12/2026 et le 29/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 11/12/2026 et le 31/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Avant de lire ce qui suit
 
@@ -25,17 +25,16 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 
 ## Le fait qui décide
 
-- SARL ou SAS : en SARL, droits de 3 % après abattement et accord des associés pour vendre à un tiers ; en SAS, 0,1 % du prix et vente libre si les statuts sont muets.
-- Prix et année d'achat des titres : le gain imposé est le prix de vente moins le prix d'achat ; titres d'avant 2018, abattement de durée possible au barème seulement ; depuis 2018, aucun.
+- SARL : droits de 3 % après abattement et accord des associés pour vendre à un tiers ; SAS : 0,1 % du prix et vente libre si les statuts sont muets.
+- Prix et année d'achat des titres : le gain imposé est le prix de vente, moins les frais payés par le vendeur, moins le prix d'achat ; titres d'avant 2018, abattement de durée possible au barème seulement ; depuis 2018, aucun.
 - Société non cotée : additionner ses immeubles et droits immobiliers en France, locaux d'exploitation compris, et ses parts de sociétés elles-mêmes surtout immobilières ; plus de la moitié de l'actif brut en valeur réelle à la vente ou dans l'année d'avant, droits de 5 % sans l'abattement de 23 000 €.
 - Même société, vente depuis le 27/06/2026 : acte de notaire, contresigné par avocat ou, s'il y est habilité, d'expert-comptable, sinon vente nulle.
-- Société revenue à la moitié ou moins parce qu'elle a vendu, dans l'année d'avant, des immeubles, droits immobiliers ou participations de ce type : 5 % écartés ; forme de l'acte à confirmer.
-- Parts de SARL ou d'EURL vendues : les droits sont de 3 % après abattement, soit 3 324 € pour 400 parts sur 1 000 vendues 120 000 €.
-- Abattement sur les parts de SARL ou d'EURL : 23 000 € divisés par le total des parts, puis multipliés par les parts vendues.
+- Société repassée à la moitié ou moins par de telles ventes dans l'année d'avant : 5 % écartés ; forme de l'acte à confirmer.
+- Parts de SARL ou d'EURL : droits de 3 % après un abattement de 23 000 € × parts vendues ÷ total des parts, soit 3 324 € pour 400 parts sur 1 000 vendues 120 000 €.
 - Projet non notifié à la société et à chaque associé avant la vente à un tiers : cession annulable, même approuvée par tous.
-- Notifier par acte de commissaire de justice ou recommandée avec avis de réception.
+- Notifier par commissaire de justice ou recommandé avec avis de réception.
 - Parts vendues entre associés, statuts qui limitent la vente : même procédure que pour un tiers, sauf majorité ou délais réduits.
-- Tiers à agréer en SARL : il faut la majorité des associés en nombre et au moins la moitié des parts ; sur trois associés, celui à 70 % ne suffit pas seul.
+- Tiers à agréer en SARL : il faut la majorité des associés en nombre et au moins la moitié des parts, ou plus si les statuts l'exigent ; sur trois associés, celui à 70 % ne suffit pas seul.
 - Agrément demandé en SARL, sans réponse notifiée dans les trois mois suivant la dernière notification du projet (société et chaque associé) : il est réputé acquis.
 - Parts de SARL vendues à un associé, un conjoint, un ascendant ou un descendant : la vente est libre, sauf statuts contraires.
 - SAS avec une clause d'agrément ou de préemption dans ses statuts : la vente qui la viole est nulle.
@@ -43,18 +42,17 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Agrément refusé en SARL, parts détenues depuis deux ans ou plus : sans rachat dans les trois mois (délai que le juge peut prolonger), le cédant peut vendre à l'acheteur prévu.
 - Agrément refusé en SARL, parts détenues depuis moins de deux ans : le cédant ne peut ni exiger le rachat, ni vendre à l'acheteur prévu, mais la société peut racheter ses parts avec son accord.
 - Groupe du gérant de SARL : ses parts en pleine propriété ou en usufruit, plus celles de son conjoint (tout régime matrimonial), de son partenaire de Pacs, de ses enfants mineurs non émancipés et des autres cogérants.
-- Groupe du gérant à plus de la moitié du capital : il est majoritaire, donc travailleur non salarié.
-- Cession qui ramène le groupe du gérant à 50 % ou moins : il devient assimilé salarié.
+- Groupe du gérant à plus de la moitié du capital : majoritaire, donc travailleur non salarié ; à 50 % ou moins, assimilé salarié.
 - Gérant qui veut quitter le statut de majoritaire : les parts à faire sortir du groupe sont le total du groupe moins la moitié des parts de la société.
-- Gérant devenu égalitaire ou minoritaire : son mandat n'ouvre aucun droit au chômage.
-- SARL créée après la loi du 2 août 2005 : les statuts se modifient aux deux tiers des parts présentes ou représentées.
-- SARL créée avant la loi du 2 août 2005 : les statuts se modifient aux trois quarts de toutes les parts, sauf nouveau régime adopté à l'unanimité.
+- Gérant devenu égalitaire ou minoritaire : pas de droit au chômage.
+- SARL créée après la loi du 2 août 2005 : statuts modifiés aux deux tiers des parts présentes ou représentées ; créée avant : aux trois quarts de toutes les parts, sauf nouveau régime voté à l'unanimité.
 
 ## Ce qui vient de changer
 
 - Plus de 50 % vendus, moins de 50 salariés ou pas de comité social et économique : chaque salarié est informé un mois avant la vente depuis le 27/07/2026, et non plus deux.
-- Plus de 50 % vendus au conjoint, à un ascendant ou à un descendant : les salariés n'ont pas à être informés.
-- Salariés non informés : l'amende civile est de 0,5 % du prix au plus, et non plus 2 %.
+- Plus de 50 % vendus au conjoint, ascendant ou descendant : pas d'information des salariés.
+- Salariés non informés : amende civile de 0,5 % du prix au plus, et non plus 2 %.
+- Vente à un salarié, de 2027 à 2029 : abattement retraite de 1 000 000 €, droits de 0,1 %, s'il a cinq ans de contrat sur dix, puis dirige et garde ses titres cinq ans.
 - Plus-value d'un particulier : les prélèvements sociaux sont de 18,6 % dès les revenus 2025, soit 31,4 % avec les 12,8 % d'impôt.
 
 ## Les pièges
@@ -62,9 +60,9 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Vendeur qui a un compte courant d'associé : la vente des titres ne transfère pas cette créance, il faut un remboursement ou une cession de créance écrite, à peine de nullité.
 - Départ à la retraite avec l'abattement de 500 000 € : les prélèvements sociaux de 18,6 % restent dus sur le gain net de moins-values, avant abattement, soit 93 000 € pour 500 000 €.
 - Personne physique qui réunit toutes les parts d'une SARL à l'IS, sans opter pour l'IS : la société passe à l'impôt sur le revenu, avec les effets fiscaux d'une cessation d'entreprise.
-- Option pour garder l'IS après le rachat de toutes les parts : elle est possible jusqu'à la fin du troisième mois qui suit, avec effet à la date du rachat.
+- Option pour garder l'IS après ce rachat : possible jusqu'à la fin du troisième mois qui suit, avec effet à sa date.
 - Prix minoré : les droits se calculent sur la valeur réelle si elle dépasse le prix.
-- Vente à un salarié ou à un proche : un abattement de 500 000 € peut réduire la base des droits, sous conditions.
+- Vente à un proche, à un apprenti ou à un salarié en CDI à temps plein (deux ans depuis son premier contrat, même CDD) : un abattement de 500 000 € peut réduire la base des droits, sous conditions.
 - Abattement pour salarié ou proche : il ne couvre que la valeur du fonds ou de la clientèle, jamais la trésorerie ni l'immobilier.
 - Plus de 50 % vendus, 50 salariés ou plus avec un comité : le comité est consulté avant la vente, sans information individuelle.
 
@@ -74,14 +72,13 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Actions cédées sans acte, à déclarer dans le mois : « Déclarer un don ou une cession de droits sociaux », https://cfspart.impots.gouv.fr/enp/ ; déclarant société : espace professionnel, https://cfspro.impots.gouv.fr ; sur papier : formulaire 2759-SD au service de l'enregistrement.
 - Statuts de SARL à jour, ou bénéficiaires effectifs si 25 % franchis ou contrôle changé : Guichet des formalités des entreprises, https://formalites.entreprises.gouv.fr ; SAS : rien à y déposer pour la vente seule, sauf bénéficiaires effectifs.
 - Enregistrement en retard : les droits sont majorés de 10 %, ou de 40 % sans dépôt dans les trente jours d'une mise en demeure.
-- Dirigeant qui part à la retraite : il peut déduire 500 000 € de son gain imposable, avec cinq ans de direction, 25 % détenus, un départ dans les deux ans et une vente jusqu'au 31/12/2031.
+- Dirigeant qui part à la retraite : 500 000 € déduits de son gain s'il vend tous ses titres ou plus de 50 % des droits de vote, avec cinq ans de direction (ou, dès 2027, de profession en société d'exercice libéral), plus de la moitié de ses revenus professionnels, 25 % détenus cinq ans, un départ dans les deux ans, vente jusqu'en 2031.
 - Vente de parts de SARL : la société ne reconnaît l'acheteur qu'après signification, ou dépôt d'un original au siège contre récépissé.
-- Vente de parts de SARL, face aux tiers : elle ne compte qu'après dépôt des statuts mis à jour.
+- Parts de SARL, face aux tiers : effet après dépôt des statuts mis à jour.
 - Vente d'actions de SAS : elle compte pour la société une fois inscrite au registre des mouvements de titres, sur ordre signé du cédant.
-- Information des salariés : sa date de réception doit être certaine (registre signé, remise contre récépissé, recommandé avec avis de réception).
+- Information des salariés : date de réception certaine (registre signé, remise contre récépissé, recommandé avec avis de réception).
 - Petite cession : les droits sont d'au moins 25 €.
-- Vendeur en plus-value : il la déclare lui-même, formulaire 2074, case 3VG.
-- Vendeur qui préfère le barème : l'option se coche en case 2OP.
+- Vendeur en plus-value : formulaire 2074 et case 3VG, ou 3UA avec l'abattement retraite (3VA) ou renforcé (3SL) ; barème : case 2OP.
 - Vente à perte : la moins-value s'impute sur les plus-values de l'année, puis des dix années suivantes.
 - Rachat par une société à l'IS des titres d'un associé particulier : gain imposé en principe en plus-value, pas en dividende.
 
@@ -188,7 +185,7 @@ Chaque ligne : la règle et sa source. Les articles cités du Code de commerce, 
 
 - **Qui paie** : en principe l'acheteur (Code civil 1593 ; F36015, F36022), sauf accord contraire dans l'acte.
 - **Délai** : dans le **mois** de l'acte (CGI 635), au service de l'enregistrement du domicile d'une des parties ; sans acte, déclaration dans le mois (formulaire 2759-SD ou e-enregistrement, BOFiP).
-- **Abattement de 500 000 euros** (CGI 732 ter), **sur la seule part de la valeur des titres qui représente le fonds ou la clientèle**, jamais sur la trésorerie, les placements ou l'immobilier de la société : demander cette part avant de chiffrer. Exemple : titres vendus 600 000 euros, dont 300 000 euros de trésorerie et 300 000 euros de fonds ; l'abattement s'arrête à 300 000 euros et les droits restent dus sur les 300 000 euros de trésorerie. Conditions : vente en pleine propriété à un salarié (contrat à durée indéterminée à temps plein depuis deux ans, ou apprenti) ou à un proche (conjoint, partenaire de PACS, ascendant, descendant, frère ou sœur) ; titres achetés détenus depuis plus de deux ans ; société opérationnelle ; l'acheteur poursuit l'activité **cinq ans**, à titre d'activité professionnelle unique, et l'un d'eux dirige ; une seule fois entre les mêmes personnes ([732 ter](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048806597)).
+- **Abattement de 500 000 euros** (CGI 732 ter), **sur la seule part de la valeur des titres qui représente le fonds ou la clientèle**, jamais sur la trésorerie, les placements ou l'immobilier de la société : demander cette part avant de chiffrer. Exemple : titres vendus 600 000 euros, dont 300 000 euros de trésorerie et 300 000 euros de fonds ; l'abattement s'arrête à 300 000 euros et les droits restent dus sur les 300 000 euros de trésorerie. Conditions : vente en pleine propriété à un salarié (à temps plein, en contrat à durée indéterminée au jour de la vente, premier contrat dans l'entreprise, même à durée déterminée, signé depuis deux ans au moins), à un apprenti dont le contrat est en cours, ou à un proche (conjoint, partenaire de PACS, ascendant, descendant, frère ou sœur) ; titres achetés détenus depuis plus de deux ans ; société opérationnelle ; l'acheteur poursuit l'activité **cinq ans**, à titre d'activité professionnelle unique, effective et continue, et l'un d'eux dirige pendant ces cinq ans ; une seule fois entre les mêmes personnes ([732 ter](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048806597) ; [BOI-ENR-DMTOM-10-20-20, § 160 à 220](https://bofip.impots.gouv.fr/bofip/3313-PGP.html/identifiant=BOI-ENR-DMTOM-10-20-20-20240619), version du 19/06/2024, lu le 29/12/2026).
 - **Date des taux** : version BOFiP du 24/04/2024, fiches officielles vérifiées le 22/07/2026 ; une loi de finances postérieure peut les avoir changés.
 
 ### Formalités et opposabilité
@@ -206,12 +203,13 @@ Pas de régime légal : c'est une **clause libre** de l'acte (F36015, F36022). L
 
 ### Plus-value du cédant (personne physique)
 
-- **Formule** : prix de cession moins prix d'acquisition (CGI 150-0 D), moins les frais de cession supportés par le cédant. Pour des parts souscrites, le prix d'acquisition est le prix de souscription.
+- **Formule** : prix de cession moins prix d'acquisition (CGI 150-0 D), moins les frais et taxes de la vente payés par le cédant, par exemple la commission d'un intermédiaire ([BOI-RPPM-PVBMI-20-10-10-10, § 260 à 280](https://bofip.impots.gouv.fr/bofip/7088-PGP.html/identifiant=BOI-RPPM-PVBMI-20-10-10-10-20191220), version du 20/12/2019, lu le 29/12/2026) : 120 000 euros de prix, 10 000 euros de frais et 20 000 euros d'achat donnent 90 000 euros de gain. Pour des parts souscrites, le prix d'acquisition est le prix de souscription.
 - **Régime général** : prélèvement forfaitaire unique de **12,8 %** d'impôt sur le revenu plus prélèvements sociaux de **18,6 %** (revenus 2025, brochure impots.gouv 2026), soit 31,4 % ; option globale pour le barème progressif (case 2OP). Le taux de 18,6 % vient de la loi de financement de la sécurité sociale pour 2026 (page secondaire Socic) : vérifier le taux de l'année de cession.
 - **Abattements de durée de détention** (50 % de 2 à 8 ans, 65 % au-delà, 85 % régime renforcé PME) : seulement pour les titres acquis **avant 2018**, seulement sur l'impôt au barème, jamais sur les prélèvements sociaux (brochure 2026).
-- **Dirigeant qui part à la retraite** : abattement fixe de **500 000 euros**, cessions du 01/01/2018 au 31/12/2031, sous conditions de 5 ans de direction, 25 % de détention et départ en retraite dans les deux ans (CGI 150-0 D ter, brochure 2026). Cumul avec les abattements de durée interdit.
+- **Dirigeant qui part à la retraite** : abattement fixe de **500 000 euros**, cessions du 01/01/2018 au 31/12/2031, pour l'impôt sur le revenu seulement. Conditions principales, toutes nécessaires : vendre **tous ses titres, ou plus de 50 % des droits de vote** ; avoir dirigé la société cinq ans de suite, avec une **rémunération normale qui fait plus de la moitié de ses revenus professionnels** ; avoir détenu 25 % pendant ces cinq ans, famille proche comprise ; partir en retraite dans les deux ans ; ne pas détenir plus de 1 % de l'acheteur ([150-0 D ter](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053542877) ; [BOI-RPPM-PVBMI-20-40-10-30](https://bofip.impots.gouv.fr/bofip/11405-PGP.html/identifiant=BOI-RPPM-PVBMI-20-40-10-30-20220705), version du 05/07/2022, et [BOI-RPPM-PVBMI-20-40-10-40](https://bofip.impots.gouv.fr/bofip/11406-PGP.html/identifiant=BOI-RPPM-PVBMI-20-40-10-40-20241114), version du 14/11/2024, lus le 29/12/2026). **Société d'exercice libéral vendue depuis le 01/01/2027** : cinq ans d'exercice de sa profession dans la société valent cinq ans de direction, la rémunération s'apprécie sur cette profession ou ces fonctions, et le vendeur cesse aussi d'exercer sa profession ([loi n° 2026-1330 du 30 décembre 2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055398620), art. 13, lue le 31/12/2026). D'autres conditions portent sur la taille et l'activité de la société. Exemple : le gérant qui vend 30 % en gardant le reste n'y a pas droit. Cumul avec les abattements de durée interdit.
+- **Vente à un salarié entre le 01/01/2027 et le 31/12/2029** : cet abattement monte à **1 000 000 euros** si l'un au moins des salariés acheteurs a eu cinq ans de contrat dans la société sur les dix dernières années, y dirige et garde ses titres pendant cinq ans ; et les droits sur des **parts sociales** d'une petite ou moyenne entreprise tombent de 3 % à **0,1 %**, contre l'engagement de garder les parts et la direction cinq ans ([loi n° 2026-1330 du 30 décembre 2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055398620), art. 36 ; CGI, art. 150-0 D ter, II ter, et 726, lus le 31/12/2026). Engagement rompu : le complément de droits est dû. Demander si l'acheteur est salarié, et depuis quand.
 - **Moins-value** : imputable sur les plus-values de l'année puis des dix années suivantes (brochure 2026).
-- **Déclaration** : formulaire 2074, plus-value brute case 3VG ; le cédant la déclare, pas la société.
+- **Déclaration** : formulaire 2074, puis déclaration 2042 C, plus-value avant abattement case **3VG** dans le régime ordinaire. Avec l'abattement du départ à la retraite ou l'abattement renforcé, elle va case **3UA**, et l'abattement case **3VA** (retraite, avec le formulaire 2074-DIR) ou **3SL** (renforcé) ([formulaire 2042 C des revenus 2025](https://www.impots.gouv.fr/sites/default/files/formulaires/2042/2026/2042_5472.pdf), lu le 29/12/2026 ; les cases des revenus 2026 se relisent sur le formulaire de 2027). Le cédant la déclare, pas la société.
 - **Non relevé** : associé société à l'IS, EURL à l'IR, apport-cession, donation, démembrement.
 
 ## À connaître aussi (lu à la source le 25/12/2026)

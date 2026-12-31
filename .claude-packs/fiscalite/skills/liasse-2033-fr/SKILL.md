@@ -4,7 +4,7 @@ description: "Remplir et relire la déclaration de résultats 2033. Méthode pro
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 11/12/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Le compte gratuit dit quels tableaux joindre et avant quelle date, puis repère dans une liasse remplie les totaux et les reports qui ne concordent pas.
+> **Version gratuite : règles datées entre le 11/12/2026 et le 29/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Le compte gratuit dit quels tableaux joindre et avant quelle date, puis repère dans une liasse remplie les totaux et les reports qui ne concordent pas.
 
 # Avant de lire ce qui suit
 
@@ -25,28 +25,29 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 
 ## Le fait qui décide
 
-- CA HT de l'année précédente (N-1) sous le seuil : régime simplifié, même si l'exercice déclaré dépasse le seuil.
-- CA de N-1 au-dessus du seuil, N-2 en dessous : premier dépassement, simplifié maintenu, la 2033 reste due.
-- CA de N-1 et de N-2 tous deux au-dessus du seuil : réel normal, liasse 2050.
-- Entreprise à l'IR (toute clôture), ou société à l'IS qui clôture au 31/12 : la liasse se dépose au plus tard le deuxième jour ouvré qui suit le 1er mai de l'année suivante.
+- Hors micro-BIC, CA HT de l'année d'avant (N-1) sous le seuil du simplifié : simplifié, sauf option pour le réel normal, même si l'exercice déclaré le dépasse.
+- Hors micro-BIC, CA de N-1 au-dessus du seuil du simplifié, N-2 en dessous : simplifié maintenu et 2033 due, sauf changement d'activité ou option pour le réel normal.
+- CA de N-1 et CA de N-2 au-dessus du seuil du simplifié : réel normal, liasse 2050.
+- Entreprise à l'IR (toute clôture), ou société à l'IS qui clôture au 31/12 : liasse due au plus tard le deuxième jour ouvré après le 1er mai de l'année suivante.
 - Société à l'IS qui clôture à une autre date : la liasse se dépose dans les 3 mois de la clôture.
 - Liasse télétransmise : le délai de dépôt gagne 15 jours calendaires.
 - Société à l'IS qui clôture au 31/12 : le solde de l'impôt se paie au plus tard le 15 mai, avec le relevé 2572.
-- Société à l'IS qui clôture à une autre date : le solde se paie au plus tard le 15 du quatrième mois après la clôture (15/01/2027 pour le 30/09/2026).
-- Exercice déficitaire à l'IS : sur option, le déficit se reporte en arrière sur le seul bénéfice de l'exercice précédent, dans la limite de 1 000 000 €.
+- Société à l'IS qui clôture à une autre date : solde à payer au plus tard le 15 du quatrième mois après la clôture (15/01/2027 pour le 30/09/2026).
+- Exercice déficitaire à l'IS : sur option, il se reporte en arrière sur le seul bénéfice de l'exercice précédent, dans la limite de 1 000 000 €.
 - Déficits antérieurs à l'IS : l'imputation de l'année est plafonnée à 1 000 000 € plus 50 % du bénéfice au-delà, sans dépasser le bénéfice.
 - Entreprise individuelle à l'IR en déficit : le déficit suit la déclaration de revenus, pas le 2033-D.
-- Entreprise individuelle sous le seuil du micro-BIC : la 2033 n'est due que sur option pour le réel, ou si l'activité est exclue du micro-BIC (agent immobilier, marchand de biens).
+- Entreprise individuelle, ou EURL à l'IR dont l'associé unique est une personne physique qui la dirige (jamais une SASU), CA de N-1 ou de N-2 sous le seuil du micro-BIC : 2033 due seulement sur option pour le réel ou pour une activité exclue du micro (agent immobilier, marchand de biens).
 - Création ou cessation dans l'année : le CA comparé au seuil se ramène à 12 mois, au prorata des jours d'activité sur 365.
 - Activité mixte, ou bâtiment qui fournit les matériaux principaux : il faut un CA global sous le seuil de la vente et une part de services sous celui des services.
 - Bâtiment, main-d'œuvre seule ou simples accessoires : seul le seuil des services compte.
 
 ## Ce qui vient de changer
 
-- Vente (marchandises, restauration, logement), exercices 2026 à 2028 : le seuil du simplifié est de 945 000 € de CA HT, au lieu de 840 000 €.
-- Services, exercices 2026 à 2028 : le seuil du simplifié est de 286 000 € de CA HT, au lieu de 254 000 €.
-- Vente, micro-BIC de 2026 à 2028 : le seuil est de 203 100 €, au lieu de 188 700 €.
-- Services, micro-BIC de 2026 à 2028 : le seuil est de 83 600 €, au lieu de 77 700 €. Meublé de tourisme non classé : 15 000 €, inchangé.
+- Vente (marchandises, restauration, logement), exercices 2026 à 2028 : seuil du simplifié de 945 000 € de CA HT, au lieu de 840 000 €.
+- Services, exercices 2026 à 2028 : seuil du simplifié de 286 000 € de CA HT, au lieu de 254 000 €.
+- Vente, micro-BIC de 2026 à 2028 : seuil de 203 100 €, au lieu de 188 700 €.
+- Services et locations meublées, sauf meublé de tourisme non classé, micro-BIC de 2026 à 2028 : seuil de 83 600 €, au lieu de 77 700 €.
+- Meublé de tourisme non classé, micro-BIC : le seuil reste 15 000 € ; dépassé deux années de suite, il impose le réel l'année suivante.
 - Exercice 2025 : les anciens seuils du simplifié valent encore, 840 000 € (vente) et 254 000 € (services).
 - Après le 31/12/2028 : les seuils du simplifié et du micro-BIC changent (révision tous les trois ans).
 
@@ -61,16 +62,15 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Créance de report en arrière : le 2039-SD se joint au relevé de solde, ou à la déclaration si l'option vient après.
 - Report en arrière obtenu : pas de remboursement immédiat, mais une créance qui paie l'IS des exercices clos dans les cinq années suivantes.
 - Bénéfice précédent taxé à 15 % et bénéfices futurs à 25 % : le report en avant rapporte plus que le report en arrière.
-- Cessation totale, cession de tout l'actif, fusion, scission, apport partiel d'actif, jugement de redressement ou de liquidation judiciaire : le report en arrière est fermé pour cet exercice.
-- Société absorbante ou bénéficiaire de l'apport : le report en arrière lui reste ouvert.
+- Cessation totale, cession de tout l'actif, fusion, scission, apport partiel d'actif, jugement de redressement ou de liquidation : report en arrière fermé pour l'exercice de l'événement, sauf, sur son propre déficit, pour l'absorbante ou la bénéficiaire de l'apport.
 - Voiture particulière, cas courant : l'amortissement n'est déductible que sur 18 300 € du prix TTC, équipements compris.
 - Voiture parmi les plus émettrices de CO2 : le plafond amortissable tombe à 9 900 €.
 - Voiture à très faibles émissions : le plafond amortissable monte à 20 300 € ou 30 000 € selon le CO2.
-- Voiture au-dessus du plafond : chaque année d'amortissement, on réintègre dotation × (prix TTC − plafond) / prix TTC.
+- Voiture au-dessus du plafond : chaque année, on réintègre dotation × (prix TTC − plafond) / prix TTC.
 - Impôt sur les sociétés passé en charge : non déductible, il se réintègre au 2033-B.
-- Amende passée en charge : elle se réintègre au 2033-B et augmente le résultat imposé.
+- Amende passée en charge : elle se réintègre au 2033-B.
 - Bilan déséquilibré : souvent, le résultat fiscal a été porté au passif à la place du résultat comptable.
-- Écart d'arrondi au bilan ou entre tableaux : aucun n'est toléré, même petit.
+- Écart d'arrondi au bilan ou entre tableaux : aucun n'est toléré.
 - Total à reporter au 2033-D : il comprend aussi le stock de déficits antérieurs.
 - Entreprise individuelle : le 2033-F et le 2033-G ne la concernent pas.
 
@@ -79,20 +79,20 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Liasse en retard à l'IS avec un impôt dû : 10 % de majoration sur l'impôt total, acomptes non déduits, plus l'intérêt de retard.
 - Mise en demeure reçue à l'IS, impôt dû : sans dépôt dans les 30 jours, la majoration passe à 40 %.
 - Liasse en retard à l'IS sans impôt dû : amende de 150 € par document manquant ou tardif.
-- Première infraction sur l'année et les trois précédentes : pas d'amende de 150 € si l'oubli est réparé spontanément ou dans les 30 jours d'une demande de l'administration.
+- Première infraction sur l'année et les trois précédentes : pas d'amende de 150 € si l'oubli est réparé spontanément ou dans les 30 jours d'une demande du fisc.
 - Société à l'IS : la télétransmission est obligatoire, un dépôt papier coûte 0,2 % de l'impôt, 60 € au minimum.
 - Dépôt papier à l'IS sans impôt à payer : une amende par document remplace la majoration de 0,2 %.
 - Réel simplifié : l'EFI, dans l'espace professionnel, ou l'EDI, par un partenaire, au choix.
 - Réel normal : seul l'EDI est admis.
 - Créance de report en arrière non utilisée au bout des cinq ans : l'État rembourse le reste.
-- Société en conciliation, sauvegarde, redressement ou liquidation judiciaire : la créance est remboursable par avance, moins un intérêt au taux légal.
+- Société en conciliation, sauvegarde, redressement ou liquidation judiciaire : créance remboursable par avance, moins un intérêt au taux légal.
 - Montant de la créance : l'impôt réellement supporté sur la part du bénéfice précédent que le déficit efface.
 - Bénéfice précédent taxé à deux taux : le déficit efface d'abord la part au taux normal.
 - Bénéfice précédent retenu pour la créance : sans les distributions prélevées sur lui, la part exonérée ni, sur le reste non distribué, la part dont l'impôt a été payé par crédits ou réductions d'impôt.
 - Taux d'impôt égal avant et après : le report en arrière ne rapporte pas plus, il sécurise si les bénéfices futurs sont incertains.
 - Déficit bloqué par le plafond, ou non imputé en arrière : il reste reportable sur les bénéfices suivants.
 - Batterie d'un véhicule électrique ou hybride, équipement GPL ou GNV : hors plafond s'ils sont facturés à part ou distingués sur la facture.
-- Taxi, ambulance, auto-école, loueur : aucun plafond si le véhicule est nécessaire à l'activité.
+- Taxi, ambulance, auto-école, loueur de véhicules : aucun plafond d'amortissement si le véhicule est nécessaire à l'activité.
 - Seuils de CO2 d'une voiture : ils se lisent à l'article 39, 4 du CGI, selon l'année d'acquisition et le mode d'homologation.
 - CA au-delà de 152 500 € HT : la valeur ajoutée du 2033-E devient exigée.
 - Résultat comptable : le même montant doit figurer au 2033-A et au 2033-B.
@@ -126,7 +126,8 @@ concernent que les sociétés ; le cadre des déficits du 2033-D ne concerne que
 
 **Le régime se juge sur le passé, pas sur l'exercice déclaré.** Le régime d'une année dépend
 du chiffre d'affaires de l'année précédente (N-1), et en cas de dépassement de celle d'avant
-(N-2) : un premier dépassement laisse le régime simplifié en place pour l'année, deux
+(N-2) : un premier dépassement laisse le régime simplifié en place pour l'année, sauf changement
+d'activité ou option pour le réel normal, deux
 dépassements de suite font passer au réel normal. Les seuils changent tous les trois ans et
 ne sont pas les mêmes pour la vente (marchandises, restauration, logement) et pour les
 services (valeurs ci-dessous).
@@ -149,7 +150,7 @@ cette fiche, puis du comptable qui signe. Le calcul ne tranche jamais ces points
 | --- | --- | --- |
 | Seuils du régime simplifié (chiffre d'affaires HT de N-1, et de N-2 après un dépassement), exercices 2026 à 2028 | 945 000 € pour la vente, 286 000 € pour les services ; valable jusqu'au 31/12/2028 ; ensuite, la nouvelle valeur est dans le service ou sur la source officielle | BOFiP BOI-BAREME-000044 (version du 19/08/2026), relevé le 27/09/2026 ; en vigueur depuis le 01/01/2026 |
 | Mêmes seuils, exercice 2025 | 840 000 € (vente), 254 000 € (services) | BOFiP BOI-BAREME-000044, relevé le 27/09/2026 |
-| Seuils du micro-BIC, 2026 à 2028 (au-dessous, une entreprise individuelle n'est au simplifié que sur option, ou si son activité est exclue du micro-BIC, comme agent immobilier ou marchand de biens) | 203 100 € (vente), 83 600 € (services), 15 000 € (meublés de tourisme non classés, comme en 2025) ; valable jusqu'au 31/12/2028 ; ensuite, la nouvelle valeur est dans le service ou sur la source officielle. En 2025 : 188 700 € et 77 700 € | BOFiP BOI-BAREME-000044, relevé le 27/09/2026 |
+| Seuils du micro-BIC, 2026 à 2028 (si le chiffre d'affaires de N-1 ou de N-2 ne le dépasse pas, une entreprise individuelle, ou une EURL à l'IR dont l'associé unique est une personne physique qui la dirige, n'est au simplifié que sur option, ou si son activité est exclue du micro-BIC, comme agent immobilier ou marchand de biens) | 203 100 € (vente), 83 600 € (services et autres locations meublées), 15 000 € (meublés de tourisme non classés, comme en 2025) ; valable jusqu'au 31/12/2028 ; ensuite, la nouvelle valeur est dans le service ou sur la source officielle. En 2025 : 188 700 € et 77 700 € | BOFiP BOI-BAREME-000044, relevé le 27/09/2026 ; [CGI art. 50-0, 1 et 2, c et e](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054373853), lu le 29/12/2026 ; une SASU à l'IR n'est jamais au micro-BIC |
 | Activité mixte | chiffre d'affaires global sous le seuil de la vente ET part des services sous le seuil des services | BOFiP BOI-BIC-DECLA-10-10-20, § 70 et 90 (CGI art. 50-0) |
 | Année de création ou de cessation | chiffre d'affaires ramené à 12 mois au prorata des jours d'activité sur 365 | BOFiP BOI-BIC-DECLA-10-10-20, § 30 |
 | Dépôt, IR ou IS avec clôture au 31/12 | au plus tard le deuxième jour ouvré qui suit le 1er mai de l'année suivante | CGI art. 175 et 223 (relevés sur Légifrance le 07/10/2026) ; BOFiP BOI-BIC-DECLA-30-20-10, § 230 |
@@ -204,8 +205,10 @@ cette fiche, puis du comptable qui signe. Le calcul ne tranche jamais ces points
   ventes et la part des services au-dessus du sien.
 - **Remplir 2033-F et 2033-G pour une entreprise individuelle,** ou le cadre des déficits du
   2033-D : ses déficits suivent la déclaration de revenus.
-- **Entreprise individuelle sous le seuil du micro-BIC** : sans option pour un régime réel,
-  la 2033 n'est pas due, sauf si l'activité est exclue du micro-BIC (agent immobilier, marchand de biens).
+- **Entreprise individuelle, ou EURL à l'IR dont l'associé unique est une personne physique qui la
+  dirige, avec un chiffre d'affaires de N-1 ou de N-2 sous le seuil du micro-BIC** : sans option pour
+  un régime réel, la 2033 n'est pas due, sauf si l'activité est exclue du micro-BIC (agent immobilier, marchand de biens).
+  Une SASU à l'IR n'a pas cette sortie : sa liasse reste due.
 
 ## Méthodes proposées (jamais imposées)
 
@@ -237,7 +240,9 @@ L'exécution exacte est servie par le connecteur, avec le service de calcul des 
 
 On ne passe que ce qu'on sait, par blocs : `entreprise` (forme, impôt, activité, chiffre
 d'affaires HT de N-1 et N-2 ramené à douze mois, part des services si mixte, chiffre
-d'affaires de l'exercice, changement d'activité, option pour le réel), `exercice` (début,
+d'affaires de l'exercice, changement d'activité, option pour le réel, activité exclue du micro
+(agent immobilier, marchand de biens), et pour une société à l'IR si c'est une EURL dirigée par
+son associé unique, personne physique), `exercice` (début,
 clôture), `liasse` (les montants des tableaux 2033-A, B, C, D qu'on veut contrôler). Une
 question de date seule ne déclenche aucune question de régime. Montants en euros.
 

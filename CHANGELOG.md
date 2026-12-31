@@ -2,6 +2,10 @@
 
 Une entrée par date de relevé la plus récente.
 
+## 2026-12-31
+
+- 114 compétences publiées, règles datées entre le 26/06/2026 et le 31/12/2026.
+
 ## 2026-12-29
 
 - « Déclarer ma TVA » et « Savoir si je facture la TVA » : le régime simplifié disparaît au 01/01/2027. Le passage au mois ou au trimestre se décide sur les ventes et les achats taxables de l'année, et les questions ne sont posées que si la réponse change la date.

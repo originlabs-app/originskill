@@ -4,7 +4,7 @@ description: "Vérifier les mentions légales de mon site. Méthode professionne
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 19/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Collez le texte de votre page : le compte gratuit le croise avec le registre des entreprises et rend les lignes à ajouter, à remplacer ou à retirer.
+> **Version gratuite : règles datées entre le 19/11/2026 et le 29/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Collez le texte de votre page : le compte gratuit le croise avec le registre des entreprises et rend les lignes à ajouter, à remplacer ou à retirer.
 
 # Avant de lire ce qui suit
 
@@ -25,8 +25,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 
 ## Le fait qui décide
 - Site sans nom ou dénomination, adresse de domiciliation (entrepreneur individuel) ou siège (société), téléphone, registre, capital d'une société, directeur de la publication ou hébergeur : un an de prison et 75 000 € encourus par l'entrepreneur individuel ou le dirigeant (LCEN, art. 1-2).
-- Société, mention d'identification absente : 375 000 € encourus.
-- Société, mention d'identification absente : interdiction d'activité de cinq ans au plus, qui ne vise pas le dirigeant.
+- Société, mention d'identification absente : 375 000 € encourus, et interdiction d'activité de cinq ans au plus, qui ne vise pas le dirigeant.
 - Immatriculation, ville du greffe, forme ou capital absents du site, selon le cas : 750 € au plus pour une personne physique, 3 750 € pour une société.
 - Immatriculation absente : amende cumulable avec les peines LCEN.
 - Clients particuliers, médiateur non communiqué : 3 000 € pour une personne physique, 15 000 € pour une société.
@@ -35,7 +34,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Clients uniquement professionnels : aucun médiateur à afficher.
 - CGV demandées par un acheteur professionnel : facultatives, mais dues si elles existent.
 - CGV refusées à un acheteur professionnel : 15 000 € pour une personne physique, 75 000 € pour une société.
-- Assujetti à la TVA : numéro de TVA obligatoire sur le site, même vitrine.
+- Numéro de TVA attribué à l'entreprise, même en franchise en base : à afficher sur le site, même vitrine ; pas de numéro, rien à afficher.
 - Entrepreneur individuel, micro compris : « EI » ou « entrepreneur individuel » après ses nom et prénom.
 - Entrepreneur individuel artisan, libéral ou agricole : numéro RNE à afficher.
 - Entrepreneur individuel commerçant : numéro RCS et/ou RNE à afficher.
@@ -86,7 +85,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Siège gardant son ressort : un seul avis suffit.
 - Siège gardant son ressort : bénéficiaires effectifs à modifier seulement si leur situation change.
 - Siret affiché sur le site, les CGV ou les factures : à remplacer dès l'attribution du nouveau.
-- Adresse du siège ou Siren faux ou absent sur une facture : 15 € par erreur, 25 % de la facture au plus.
+- Adresse du siège ou Siren faux ou absent sur une facture : 15 € par erreur, 25 % de la facture au plus ; rien pour la première infraction de l'année civile et des trois précédentes, réparée spontanément ou dans les 30 jours suivant la première demande de l'administration.
 - Numéro de TVA faux : à corriger aussi sur les factures.
 - Bon numéro de TVA : il figure sur l'avis du service des impôts.
 - Simple formulaire de contact : politique de confidentialité distincte des CGV, accessible sur chaque page.
@@ -94,8 +93,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Bandeau cookies : « Refuser » au même niveau que « Accepter ».
 - Cookies acceptés : lien de retrait à prévoir.
 - Choix sur les cookies : la CNIL retient six mois avant de le redemander.
-- Mesure d'audience exemptée : traceur de 13 mois au plus.
-- Mesure d'audience exemptée : données gardées 25 mois au plus.
+- Mesure d'audience exemptée : traceur de 13 mois au plus, données gardées 25 mois au plus.
 - Date de livraison non annoncée : trente jours au plus après le contrat.
 - Entreprise soumise à la REP (emballages, équipements électriques, jouets) : identifiant IDU, un par filière, dans les CGV (à défaut, un autre document contractuel remis à l'acheteur) et sur le site.
 - IDU absent : amende jusqu'à 30 000 €.
@@ -128,7 +126,7 @@ juridique, le capital, l'adresse du siège, le numéro RCS et/ou d'inscription a
 entreprises (RNE) ; pour **une personne physique** (entrepreneur individuel, micro-entrepreneur), nom et
 prénom suivis de « entrepreneur individuel » ou « EI », adresse de domiciliation, numéro d'inscription
 au RNE (activité artisanale, libérale, agricole) ou au RCS et/ou RNE (activité commerciale) ; pour
-les deux, **adresse e-mail, numéro de téléphone** et, si l'entreprise est assujettie à la TVA, **numéro
+les deux, **adresse e-mail, numéro de téléphone** et, si un numéro individuel de TVA a été attribué à l'entreprise, même en franchise en base, ce **numéro
 de TVA** ; le **directeur de la publication** (pour une société, son représentant légal) ; l'**hébergeur**
 avec nom, adresse et téléphone. L'administration liste l'e-mail et le numéro de TVA pour tout site
 professionnel, vitrine comprise : ils ne se réservent pas à la boutique. L'ancien « répertoire des
@@ -167,7 +165,7 @@ qui ne propose ni achat ni réservation sort probablement du périmètre : à co
 la loi du 11 février 2005 (art. 47) est une autre obligation, qui s'applique sans préjudice de celle-ci.
 
 Ce qui est exigé dépend de faits sur la situation : forme d'exercice (entrepreneur individuel, micro-entreprise
-ou société), boutique ou vitrine, clientèle de particuliers ou de professionnels, assujettissement à la TVA,
+ou société), boutique ou vitrine, clientèle de particuliers ou de professionnels, numéro de TVA attribué ou non,
 cookies, activité réglementée ou non. **Quand la forme d'exercice n'est pas donnée, ne jamais la supposer** (un coach
 ou un artisan n'est pas forcément en micro-entreprise) : la liste d'une société et celle d'un entrepreneur individuel diffèrent. La clientèle ne se suppose pas davantage, car elle change ce qui est exigé (particuliers : informations précontractuelles et médiateur ;
 professionnels : CGV facultatives mais communicables). Un fait qui manque encore au dossier laisse « à confirmer » la mention qui en dépend ; un fait que la personne a donné se tient pour établi.
@@ -217,7 +215,7 @@ le dirigeant qui demande l'une oublie souvent sa voisine.
 | Directeur ou codirecteur de la publication | tout éditeur | nom obligatoire ; pour une personne morale, son représentant légal (loi n° 82-652, art. 93-2, non relu) | LCEN art. 1er-1, I, 3° (08/10/2026) |
 | Hébergeur : nom ou dénomination, adresse, téléphone | tout éditeur | obligatoire | LCEN art. 1er-1, I, 4° (08/10/2026) |
 | Adresse e-mail | tout site professionnel | obligatoire | LCEN art. 19 (lu le 18/11/2026) ; page « Mentions obligatoires sur le site internet d'une entreprise » (13/10/2026) |
-| Numéro de TVA intracommunautaire | assujetti à la TVA | obligatoire, vitrine comprise, lorsqu'il est applicable | LCEN art. 19, 4° (18/11/2026) ; même page (13/10/2026) |
+| Numéro de TVA intracommunautaire | assujetti identifié par un numéro individuel | obligatoire, vitrine comprise, dès que le numéro a été attribué. Une entreprise en franchise en base est assujettie, le plus souvent sans numéro : rien à afficher alors ; elle peut en avoir un (par exemple achats de biens dans l'Union au-delà de 10 000 € par an, ou importations) et l'affiche. Ne jamais proposer d'afficher un numéro calculé qui n'a pas été attribué | LCEN art. 19, 4° (18/11/2026) ; même page (13/10/2026) ; [BOFiP, BOI-TVA-DECLA-40-10-20, § 30 et 35](https://bofip.impots.gouv.fr/bofip/1079-PGP.html/identifiant=BOI-TVA-DECLA-40-10-20-20260701) (29/12/2026) |
 | Forme « EI » | entrepreneur individuel | nom et prénom suivis de « entrepreneur individuel » ou « EI » | page « Mentions obligatoires sur le site internet d'une entreprise » (13/10/2026) |
 | Cookies non strictement nécessaires | site qui en dépose | finalités annoncées avant tout dépôt ; refuser aussi simple qu'accepter (bouton de même niveau) ; retrait possible aussi simplement ; consentement redemandé périodiquement (CNIL : 6 mois) | loi Informatique et Libertés art. 82 (07/10/2026) ; CNIL délibérations 2020-091 (07/10/2026) et 2020-092 (03/10/2026) du 17/09/2020, mise en conformité attendue au plus tard le 31/03/2021 |
 | Rétractation (et fonctionnalité de rétractation en ligne), garanties légales, date ou délai de livraison, médiateur | vente à distance aux consommateurs | informations précontractuelles obligatoires | C. conso. L221-5, L221-21, L216-1 (lus le 18/11/2026) |
@@ -266,7 +264,7 @@ de consommation, etc.) ne se cite pas de mémoire : elle se lit sur Légifrance.
 - Le Siret change à chaque changement d'adresse de l'entreprise ou d'un établissement, alors que le Siren reste identique : le Guichet des formalités délivre le nouveau Siret, consultable dans l'espace personnel de l'entreprise. Un Siret affiché sur le site, les CGV ou les factures se remplace donc en même temps que l'adresse, dès que le nouveau est attribué ; l'ancien ne se donne jamais comme définitif. Sources : [Entreprendre Service-Public, F32135](https://entreprendre.service-public.gouv.fr/vosdroits/F32135?question=Siren), vérifiée le 30/01/2025, et [F36250](https://entreprendre.service-public.gouv.fr/vosdroits/F36250), vérifiée le 01/01/2024, lu le 25/12/2026.
 - Transfert du siège d'une société : l'annonce légale paraît dans le mois qui suit la décision, et la déclaration se dépose sur le Guichet des formalités dans le même délai d'un mois, avec l'attestation de parution, donc l'annonce se commande en premier. Si le siège change de ressort de tribunal, il faut deux avis (un au lieu de l'ancien siège, un au lieu du nouveau), la liste des sièges successifs signée par le représentant légal et une modification obligatoire de la déclaration des bénéficiaires effectifs. Dans le même ressort, un seul avis suffit, et la déclaration des bénéficiaires effectifs ne change que si leur situation change. Sources : [Entreprendre Service-Public, F31479](https://entreprendre.service-public.gouv.fr/vosdroits/F31479?language=fr), vérifiée le 05/09/2025, et [Bpifrance Création, « Transfert du siège social »](https://bpifrance-creation.fr/encyclopedie/gerer-lentreprise/obligations-juridiques-administratives/transfert-du-siege-social), lu le 25/12/2026.
 - Transfert de siège dans le ressort d'un autre tribunal : la société est immatriculée au RCS du nouveau greffe, que l'avis de transfert doit d'ailleurs mentionner. La ville qui suit « RCS » sur le site et les documents change donc, mais seulement une fois cette nouvelle immatriculation faite. Le Siren reste le même, et l'adresse du siège se remplace au même moment. Source : [Entreprendre Service-Public, F31479](https://entreprendre.service-public.gouv.fr/vosdroits/F31479?language=fr), vérifiée le 05/09/2025, lu le 25/12/2026.
-- Un changement d'adresse se corrige aussi sur les modèles de factures, où l'adresse du siège social du vendeur et son numéro Siren sont obligatoires. Chaque omission ou inexactitude y est sanctionnée d'une amende fiscale de 15 €, le total étant plafonné à 25 % du montant de la facture (CGI, art. 1737, II). Sources : [Entreprendre Service-Public, F37371](https://entreprendre.service-public.gouv.fr/vosdroits/F37371?lang=fr), vérifiée le 08/12/2025, et [BOFiP, BOI-CF-INF-10-40-40](https://bofip.impots.gouv.fr/bofip/724-PGP.html/identifiant%3DBOI-CF-INF-10-40-40-20120912), lu le 25/12/2026.
+- Un changement d'adresse se corrige aussi sur les modèles de factures, où l'adresse du siège social du vendeur et son numéro Siren sont obligatoires. Chaque omission ou inexactitude y est sanctionnée d'une amende fiscale de 15 €, le total étant plafonné à 25 % du montant de la facture (CGI, art. 1737, II). Pas d'amende pour une première infraction de l'année civile et des trois précédentes, réparée spontanément ou dans les 30 jours suivant la première demande de l'administration (même article). Sources : [Entreprendre Service-Public, F37371](https://entreprendre.service-public.gouv.fr/vosdroits/F37371?lang=fr), vérifiée le 08/12/2025, et [BOFiP, BOI-CF-INF-10-40-40](https://bofip.impots.gouv.fr/bofip/724-PGP.html/identifiant%3DBOI-CF-INF-10-40-40-20120912), lu le 25/12/2026.
 
 ## Pièges fréquents
 
@@ -323,7 +321,7 @@ L'exécution exacte est servie par le connecteur : calcul des mentions pour le p
 | `article_en_vigueur` (nom servi : `originskill_article_en_vigueur`) | Dire si un article cité (par exemple de la LCEN ou du Code de la consommation) est en vigueur à une date donnée, d'après le dernier relevé daté ; un article non suivi sort dans `manquant` | Un doute sur la version d'un article |
 
 Entrée de `mentions_site_verifier`, en mots simples : `texte` (obligatoire), `forme_juridique`,
-`boutique_en_ligne`, `cookies`, `assujetti_tva`, `clients_consommateurs`, `bandeau_refus_simple`
+`boutique_en_ligne`, `cookies`, `assujetti_tva`, `numero_tva_attribue` (il prime), `clients_consommateurs`, `bandeau_refus_simple`
 (vrai ou faux, seulement ce qui est su), `cgv` et `politique_cookies` (textes, s'ils sont sur
 d'autres pages), `registre` (voir ci-dessous). Le texte se colle tel qu'il s'affiche.
 

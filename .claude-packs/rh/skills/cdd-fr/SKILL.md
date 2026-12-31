@@ -31,6 +31,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - CDI refusé, offre vague ou moins payée : l'indemnité reste due.
 - CDD de remplacement : le contrat écrit porte le motif, le nom et la qualification de l'absent.
 - CDD saisonnier ou d'usage : pas d'indemnité légale, mais la convention collective la prévoit fréquemment.
+- CDD d'aide à l'emploi, de formation, de recherche ou de reconversion (L1242-3) : pas d'indemnité, sauf convention plus favorable.
 - Jeune employé pendant ses vacances scolaires ou universitaires : pas d'indemnité.
 - Rupture avant terme à l'initiative du salarié, ou pour faute grave ou force majeure : pas d'indemnité.
 - Accord collectif à taux réduit : 6 % seulement s'il donne des contreparties, notamment en formation ; sinon 10 % (L1243-9).
@@ -52,37 +53,34 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Salarié en grève : pas de CDD pour le remplacer (L1242-6).
 
 ## Ce qui vient de changer
-- Document remis pour l'assurance chômage : « document d'assurance chômage » depuis le 23/12/2026, et non plus « attestation France Travail » (R1234-9).
+- Document remis pour l'assurance chômage : « document d'assurance chômage » depuis le 23/12/2026, ex-« attestation France Travail » ; il est remis au salarié, ses informations transmises sans délai à France Travail, en ligne dès 11 salariés (R1234-9).
 - CDD qui finit avec un événement : l'employeur doit prouver cet événement et sa date (Cass. soc. 13/11/2025, n° 24-14.259).
 - Commerce de détail non alimentaire (IDCC 1517), deux CDD pour surcroît temporaire d'activité : aucune carence entre eux, dans toute la branche depuis le 13/04/2022.
 
 ## Les pièges
 - CDD successifs sur un poste permanent : signal typique d'une requalification en CDI par le juge.
-- CDD sans écrit : il est réputé à durée indéterminée.
-- Renouvellement non prévu au contrat : l'avenant doit être soumis au salarié avant le terme initial (L1243-13-1).
-- Renouvellement déjà prévu au contrat avec ses conditions : aucun avenant à soumettre.
+- CDD sans écrit : réputé à durée indéterminée.
+- Renouvellement : avenant à soumettre au salarié avant le terme initial, sauf conditions déjà au contrat (L1243-13-1, hors CDD de L1242-3).
 - Motif « renfort » ou « pic d'activité » : insuffisant seul, il faut une tâche précise et temporaire (L1242-2).
-- Remplacé parti définitivement, CDD sans date précise : le remplaçant gardé au-delà du terme est en CDI.
+- Remplacé parti définitivement, CDD sans date précise : le remplaçant gardé après le terme est en CDI.
 - Départ définitif du remplacé connu : le remplaçant est à prévenir aussitôt, par écrit daté à titre de preuve (aucune forme n'est imposée).
 - CDD remis en retard : ce seul retard ne crée pas un CDI, il expose à une indemnité d'un mois de salaire au plus (L1245-1).
 - Remise du CDD au salarié : deux jours ouvrables au plus après l'embauche, samedi compris, dimanches et jours fériés exclus (L1242-13).
-- Nouveau CDD sur le même poste après un contrat de 14 jours ou plus : carence d'un tiers de sa durée, renouvellements compris, à défaut d'accord de branche.
-- Nouveau CDD sur le même poste après un contrat de moins de 14 jours : carence de la moitié de sa durée, renouvellements compris, à défaut d'accord de branche.
+- Nouveau CDD sur le même poste, à défaut d'accord de branche : carence d'un tiers de la durée du contrat fini, renouvellements compris, ou de la moitié s'il a duré moins de 14 jours.
 - Décompte de la carence : en jours d'ouverture de l'entreprise, pas en jours calendaires (L1244-3-1).
-- Exceptions à la carence : par exemple refus du renouvellement ou rupture anticipée par le salarié, nouvelle absence du remplacé, travaux urgents de sécurité, emploi saisonnier ou d'usage.
+- Exceptions à la carence, à défaut d'accord de branche : par exemple rupture anticipée par le salarié, nouvelle absence du remplacé, travaux urgents de sécurité, emploi saisonnier ou d'usage.
+- Renouvellement refusé par le salarié : à défaut d'accord de branche, pas de carence pour la seule durée du contrat non renouvelé (L1244-4-1).
 - IDCC 1517, premier CDD pour un autre motif, comme un remplacement : dispense de carence non acquise, l'accord du 14/09/2021 est à lire avant.
 
 ## Ce qu'on oublie de lui dire
 - Congés non pris en fin de CDD : ils se paient en plus de la prime de précarité, au moins 1/10e du brut total, prime comprise (au prorata si une partie est déjà prise), sauf si le CDD se poursuit en CDI (L1242-16).
 - Entreprise affiliée à une caisse de congés payés (BTP, transport, spectacles) : c'est la caisse qui paie ces congés, l'employeur remet au salarié un certificat de ses droits.
-- CDI proposé en fin de CDD : à notifier avant le terme, par recommandé avec accusé de réception, remise contre décharge ou moyen donnant date certaine (R1243-2).
+- CDI proposé en fin de CDD : à notifier avant le terme, par recommandé avec accusé, remise contre décharge ou moyen donnant date certaine (R1243-2).
 - CDI proposé en fin de CDD : emploi identique ou similaire, salaire au moins équivalent, durée du travail équivalente, même classification, même lieu (L1243-11-1).
-- CDI proposé en fin de CDD : le salarié a un délai raisonnable pour répondre.
-- CDI proposé en fin de CDD : l'écrit précise que le silence du salarié vaut refus.
+- CDI proposé en fin de CDD : l'écrit laisse au salarié un délai raisonnable et précise que son silence vaut refus.
 - CDI équivalent (emploi, salaire, durée, classification, lieu) refusé, même par silence : l'employeur en informe France Travail en ligne dans le mois (R1243-2).
 - Refus déclaré à France Travail : joindre le descriptif de l'emploi, la preuve de l'équivalence, le délai laissé et la date du refus ou de fin du délai.
 - Offre de CDI écrite et précise, avec la réponse du salarié : cette preuve dispense de l'indemnité.
-- Document d'assurance chômage : il va au salarié et à France Travail.
 - Reçu pour solde de tout compte : à remettre en fin de CDD, en double exemplaire, somme par somme (L1234-20, D1234-7).
 - Reçu signé et non dénoncé dans les six mois : il libère l'employeur, pour les seules sommes inscrites.
 - Certificat de travail : il mentionne les dates d'entrée et de sortie et la nature de l'emploi (D1234-6).
@@ -145,7 +143,9 @@ l'accord.
 
 **Quand l'indemnité n'est pas due.** Emploi saisonnier ou d'usage (sauf disposition
 conventionnelle plus favorable, fréquente : lire la convention) ; jeune en vacances scolaires
-ou universitaires ; refus par le salarié d'un CDI pour le même emploi ou un emploi similaire à
+ou universitaires ; CDD conclus au titre de L1242-3 (aide à l'emploi, formation, recherche,
+reconversion), sauf disposition conventionnelle plus favorable ([L1243-10](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901221) et
+[L1242-3](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000052437237), lus le 29/12/2026) ; refus par le salarié d'un CDI pour le même emploi ou un emploi similaire à
 rémunération au moins équivalente ; rupture anticipée à l'initiative du salarié, faute grave
 ou force majeure ; relation qui se poursuit en CDI. Une proposition de CDI vague ne prouve pas
 le refus : garder la trace écrite d'une offre précise.
@@ -153,9 +153,10 @@ le refus : garder la trace écrite d'une offre précise.
 **Délai de carence avant un nouveau CDD.** On ne réembauche pas en CDD sur le même poste
 immédiatement après un CDD. À défaut d'accord de branche, le délai est d'un tiers de la
 durée du contrat expiré (renouvellements compris) s'il a duré 14 jours ou plus, de la moitié
-sinon, compté en jours d'ouverture de l'entreprise. Des exceptions existent (par exemple
+sinon, compté en jours d'ouverture de l'entreprise. À défaut d'accord de branche, la carence ne s'applique pas dans sept cas (par exemple
 nouvelle absence de la personne remplacée, travaux urgents de sécurité, emploi saisonnier ou
-d'usage, rupture anticipée par le salarié, refus du renouvellement) : le principe et la liste des exceptions ne sont pas relevés, donc la carence se calcule seulement quand le client a confirmé qu'un nouveau CDD est prévu sur le même poste et qu'aucune exception ne joue.
+d'usage, rupture anticipée par le salarié). Un refus du renouvellement par le salarié écarte aussi la
+carence, mais seulement pour la durée du contrat non renouvelé ([L1244-4-1, 7°](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035639433), lu le 29/12/2026). Le principe de la carence (L1244-3) n'est pas relevé ici : elle se calcule seulement quand le client a confirmé qu'un nouveau CDD est prévu sur le même poste et qu'aucune exception ne joue.
 
 **Transmission du contrat.** Le CDD est transmis au salarié au plus tard dans les deux jours
 ouvrables suivant l'embauche. Un CDD sans écrit est réputé conclu pour une durée indéterminée ;

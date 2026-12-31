@@ -47,3 +47,5 @@ deuxième exercice, l'exercice d'acquisition comptant pour une année entière, 
 
 Plafond 18 300 €. 6 400 € d'amortissement par an, dont 3 660 € déductibles et 2 740 € à réintégrer ; 13 700 € au total. À 50 g/km pile, le
 plafond est 18 300 € ; à 49,9 g/km, 20 300 € ; à 161 g/km, 9 900 €.
+
+La même voiture réservée à une activité de taxi soumise à la TVA (20 %) : base de 26 666,67 € HT, aucun plafond, rien à réintégrer.

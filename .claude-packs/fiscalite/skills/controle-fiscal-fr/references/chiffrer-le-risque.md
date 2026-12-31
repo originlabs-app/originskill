@@ -49,7 +49,7 @@ Une SARL de vente, 600 000 euros de chiffre d'affaires. Vérification de comptab
 | Réponse à la proposition | Délai franc : 16/10 + 31 jours | **lundi 16/11/2026** |
 | Avec prorogation de 30 jours (demandée au plus tard le 16/11) | 16/10 + 61 jours | **mercredi 16/12/2026** (par prudence, envoyer le 15/12) |
 | Réponse de l'administration (observations reçues le 18/11/2026) | + 60 jours | **17/01/2027** |
-| Réclamation | 31 décembre de la 2e année suivant la mise en recouvrement | 31/12/2029 pour une mise en recouvrement en 2027 |
+| Réclamation | 31 décembre de la 2e année suivant la mise en recouvrement ou, si c'est plus tard, de la 3e année suivant la proposition de rectification | 31/12/2029 pour une proposition en 2026, mise en recouvrement en 2026 ou en 2027 |
 
 Pour les 60 jours : le chiffre d'affaires (600 000) est inférieur à 1 526 000 (vente) : la garantie s'applique.
 

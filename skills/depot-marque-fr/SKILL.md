@@ -4,7 +4,7 @@ description: "Protéger mon nom et mon logo par une marque. Méthode professionn
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 11/10/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 11/10/2026 et le 29/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Avant de lire ce qui suit
 
@@ -28,7 +28,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Vente en France seule : la marque française coûte 270 EUR pour trois classes.
 - Vente dans plusieurs pays de l'UE : une marque de l'UE couvre 27 États, 1 050 EUR pour trois classes.
 - Vente hors UE : dépôts nationaux, ou marque internationale déposée par l'INPI sur la base de la marque française.
-- Marque internationale : 62 EUR à l'INPI, plus les frais de l'OMPI par pays.
+- Marque internationale : 62 EUR à l'INPI et, à l'OMPI, 653 CHF en noir et blanc ou 903 CHF en couleurs, plus des frais selon les pays et les classes.
 - Activité prévue sous cinq ans, oubliée au dépôt : il faudra un nouveau dépôt, daté après ceux des tiers.
 - Société qui exploite, marque au nom du dirigeant : licence, cession ou apport à la société, à inscrire au registre pour être opposable.
 - Logo sans cession écrite signée : l'auteur peut contester le dépôt, même s'il a été payé (L131-3).
@@ -72,8 +72,8 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Libellé plus large que l'activité : la partie inexploitée risque la déchéance.
 - Produits à ajouter ou logo modifié : le renouvellement ne le permet pas.
 - Usage repris dans les trois mois avant une demande de déchéance, en la sachant possible : il ne sauve pas la marque (L716-3).
-- Opposition à une marque française : deux mois après la publication au BOPI, sans prorogation.
-- Opposition française déjà formée : un mois de plus sert seulement à produire les pièces (R712-14).
+- Opposition à une marque française : deux mois après la publication au BOPI, sans prorogation ; un délai qui expire un jour non ouvrable va au premier jour ouvrable suivant (R718-2).
+- Opposition française formée à temps : un mois de plus pour l'exposé des moyens et les pièces, sans étendre l'opposition (R712-14).
 - Opposition à une marque de l'UE : trois mois après la publication.
 
 ## Ce qu'on oublie de lui dire
@@ -140,7 +140,7 @@ Ce qui change le plus la réponse est le **territoire** : où vend-on aujourd'hu
 | --- | --- | --- |
 | France seulement | Marque française, INPI | 190 + 2 x 40 = 270 EUR |
 | Plusieurs pays de l'UE | Marque de l'Union européenne, EUIPO | 850 + 50 + 150 = 1 050 EUR |
-| Hors UE (États-Unis, Royaume-Uni, Suisse...) | Marque internationale (système de Madrid) ou dépôts nationaux | 62 EUR à l'INPI plus frais de l'OMPI en francs suisses par pays : à lire sur le calculateur de l'OMPI |
+| Hors UE (États-Unis, Royaume-Uni, Suisse...) | Marque internationale (système de Madrid) ou dépôts nationaux | 62 EUR à l'INPI, 653 francs suisses en noir et blanc ou 903 en couleurs à l'OMPI pour dix ans (page de l'INPI lue le 29/12/2026), plus des frais selon les pays et les classes : à lire sur le calculateur de l'OMPI |
 
 **La question à poser :** « Dans quels pays vendez-vous, ou comptez-vous vendre dans les cinq ans, et dans quels domaines (produits et services) ? » Le chiffre France suppose « France seule, une activité, un déposant ». Autres faits qui changent le résultat :
 
@@ -173,7 +173,7 @@ Dépôt électronique sur le portail de l'INPI, paiement au dépôt (carte ou co
 ### 5. Publication, opposition, examen, enregistrement
 Calendrier INPI (S4, S7, S8), à ne pas confondre avec une garantie :
 1. Publication au BOPI environ **six semaines** après le dépôt.
-2. **Deux mois** d'opposition et d'observations à compter de la publication ; délai non prorogeable (S8) ; un mois de plus pour produire les pièces d'une opposition déjà formée (R712-14). Calcul : même quantième du mois d'échéance (publication le 28 juin, fin le 28 août), report au premier jour ouvrable si l'échéance tombe un samedi, dimanche ou férié (R718-2).
+2. **Deux mois** d'opposition et d'observations à compter de la publication ; délai non prorogeable (S8) ; un mois de plus après ce délai pour l'exposé des moyens et les pièces d'une opposition formée à temps, sans viser d'autres droits ni d'autres produits (R712-14). Calcul : même quantième du mois d'échéance (publication le 28 juin, fin le 28 août), report au premier jour ouvrable si l'échéance tombe un samedi, dimanche ou férié (R718-2).
 3. Examen de forme et de fond par l'INPI ; notification et délai de régularisation en cas d'objection (S4).
 4. Publication de l'enregistrement après **au moins cinq mois** ; puis certificat.
 Opposition reçue : l'adversaire paie 400 EUR pour un droit invoqué et 150 EUR par droit supplémentaire (S1, S7) ; procédure de 6 mois à 1 an ; décision de l'INPI dans les 4 mois après la fin de l'écrit, y compris pour les dossiers en cours au 2 juillet 2026 (décret n° 2026-576 du 30 juin 2026), recours devant la cour d'appel (S7). Si elle ne vise que certains produits, une **division** (150 EUR, S1) permet d'enregistrer le reste (S4). Une négociation de coexistence peut suspendre les délais (S7). Répondre seul à une opposition est possible ; l'enjeu (retrait d'une classe, coexistence) justifie souvent un conseil.
@@ -194,7 +194,7 @@ Un logo original est une œuvre : son auteur (le graphiste, l'agence, le salari�
 ## Marque française, européenne ou internationale
 
 - **Marque de l'UE** (S11, S14, S16) : un dépôt, un examen, 27 États. 850 EUR (1re classe), 50 EUR (2e), 150 EUR (3e et suivantes) ; taxe à payer dans le mois suivant la réception ; opposition de **trois mois** après publication, taxe d'opposition de 320 EUR ; taxes non remboursables sauf retrait avant la date de paiement. Piège : c'est une seule demande pour toute l'UE ; si elle échoue, elle peut être transformée en demandes nationales à condition qu'il n'y ait pas de conflit (S16).
-- **Marque internationale** (S11, S12) : dépôt obligatoirement par l'INPI sur la base de la marque française, qui ne peut être étendue (pas de changement de signe ni de produits) ; 62 EUR à l'INPI plus frais de l'OMPI selon pays et classes ; chaque pays examine selon son droit. Dépendance de cinq ans à la marque de base : point non relevé sur page ouverte, à vérifier.
+- **Marque internationale** (S11, S12) : dépôt obligatoirement par l'INPI sur la base de la marque française, qui ne peut être étendue (pas de changement de signe ni de produits) ; 62 EUR à l'INPI, 653 francs suisses en noir et blanc ou 903 en couleurs à l'OMPI pour dix ans, plus des frais selon pays et classes ; chaque pays examine selon son droit. Dépendance de cinq ans à la marque de base : point non relevé sur page ouverte, à vérifier.
 - **Priorité de six mois** (S11) : un dépôt à l'étranger dans les six mois du dépôt INPI peut garder la date française. Pour une marque de l'UE, cette priorité se revendique dès la demande.
 - Chiffrer l'exemple de trois classes : [Exemple chiffré : trois classes en France, puis en marque de l'Union européenne](references/exemple-chiffre.md).
 
@@ -254,12 +254,12 @@ La fiche ne produit aucun fichier et ne dépose rien : un libellé ou un plan é
 ## Contrat de réponse (3 règles fixes)
 
 1. Chaque règle ou chiffre a une **source** (page de l'INPI, de l'EUIPO, article) ; un tarif porte la date de sa grille et reste « à revérifier avant de payer » ; un texte qui n'a pas été relu est un « texte de loi non rouvert ».
-2. **Ne jamais inventer** : un fait manquant n'est jamais remplacé par une valeur implicite, l'hypothèse retenue est dite ; dépendance de cinq ans, frais OMPI : non relevés.
+2. **Ne jamais inventer** : un fait manquant n'est jamais remplacé par une valeur implicite, l'hypothèse retenue est dite ; dépendance de cinq ans, frais de l'OMPI par pays et par classe : non relevés.
 3. **Prévenir** quand une règle change souvent (tarifs) ou vient d'être modifiée.
 
 ## Ce qui n'est pas relevé
 
-Les frais de l'OMPI ; la dépendance de cinq ans de la marque internationale ; les délais moyens d'examen hors ceux de l'INPI ; le droit d'auteur du salarié ; la contrefaçon et la procédure judiciaire ; les marques notoires ou renommées au-delà de leur mention ; le contenu et la fraîcheur des bases de recherche. Ces points ne sont pas vérifiés par la méthode : ils ne s'affirment pas, et relèvent du professionnel adapté quand l'enjeu le justifie.
+Les frais de l'OMPI par pays et par classe ; la dépendance de cinq ans de la marque internationale ; les délais moyens d'examen hors ceux de l'INPI ; le droit d'auteur du salarié ; la contrefaçon et la procédure judiciaire ; les marques notoires ou renommées au-delà de leur mention ; le contenu et la fraîcheur des bases de recherche. Ces points ne sont pas vérifiés par la méthode : ils ne s'affirment pas, et relèvent du professionnel adapté quand l'enjeu le justifie.
 
 ## Annexes
 

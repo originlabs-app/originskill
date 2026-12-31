@@ -4,7 +4,7 @@ description: "Franchir 11 et 50 salariés. Méthode professionnelle française, 
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/11/2026 et le 28/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/11/2026 et le 29/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Avant de lire ce qui suit
 
@@ -29,7 +29,8 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Passage à 50 : règlement intérieur et consultations récurrentes du CSE sont dus après 12 mois consécutifs à 50, puis 12 autres, soit 24 mois au plus tôt.
 - Moins d'un an de mandat restant au CSE à l'échéance des 24 mois : le délai des consultations récurrentes court du renouvellement (L2312-2), pas celui du règlement intérieur.
 - Au moins 50 salariés et 10 licenciements économiques ou plus envisagés sur 30 jours : le plan de sauvegarde de l'emploi est dû sans délai.
-- Seuil de 11 : formation à 1 % et versement mobilité sont dus après cinq années civiles consécutives.
+- Seuil de 11 : formation à 1 % due après cinq années civiles consécutives.
+- Versement mobilité local : dû seulement dans les zones de transport où l'entreprise compte 11 salariés ou plus cinq années civiles de suite.
 - Seuil de 50 : FNAL à 0,50 %, effort de construction et participation sont dus après cinq années civiles consécutives.
 - Seuil atteint au 1er janvier 2026 (effectif moyen 2025) : effet au 1er janvier 2031 si le seuil est gardé.
 - Une seule année sous le seuil : le compteur de cinq ans repart de zéro.
@@ -42,7 +43,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Effectif proche de 11 : un seul mois sous 11 interrompt les 12 mois du CSE (hypothèse : méthode mois par mois non officielle).
 - Contrats courts près de 11 : projeter chaque mois avec et sans leur reprise, et garder le calcul.
 - Entreprise de 11 à 49 (sauf individuelle), bénéfice net fiscal d'au moins 1 % du chiffre d'affaires trois exercices de suite : le partage de la valeur est dû pour l'exercice suivant.
-- Local de restauration à 50 : le seuil se mesure par établissement (R4228-22).
+- Local de restauration à 50 : le seuil se mesure par établissement.
 
 ## Ce qui vient de changer
 
@@ -53,11 +54,9 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Au moins 11 salariés dans une région : le versement mobilité régional peut coûter jusqu'à 0,15 %, après cinq ans au seuil.
 - Paca : versement régional en place depuis le 01/07/2025, à 0,08 % depuis le 01/01/2026.
 - Bretagne : versement régional en place partout depuis le 01/01/2026, à 0,15 %, ou 0,08 % dans certaines communautés de communes.
-- Centre-Val de Loire, Bourgogne-Franche-Comté, partie de la Nouvelle-Aquitaine : versement régional en place depuis le 01/01/2026.
-- Occitanie : versement régional en place dans une partie de la région depuis le 01/11/2025.
-- Entretien de parcours professionnel : il est dû tous les quatre ans, sans seuil d'effectif.
+- Centre-Val de Loire, Bourgogne-Franche-Comté et Nouvelle-Aquitaine en partie : versement régional depuis le 01/01/2026 ; Occitanie en partie : depuis le 01/11/2025.
+- Parcours professionnel, sans seuil d'effectif : entretien dû tous les quatre ans, état des lieux tous les huit ans.
 - Retour de congé maternité, parental ou de longue maladie : entretien à proposer, sauf entretien dans les douze mois précédents.
-- État des lieux du parcours professionnel : il est dû tous les huit ans.
 - Taux accidents du travail : il suit l'effectif de la dernière année connue depuis le 01/01/2025.
 - Paie de 2027 : le plafond annuel de la sécurité sociale passe à 48 900 €, contre 48 060 € en 2026.
 
@@ -169,7 +168,7 @@ Accidents du travail : le taux se calcule sur l'effectif de la dernière année 
 | Réunion mensuelle avec la délégation du personnel | Dès que le CSE existe | L2315-21, F31415 |
 | Contribution à la formation professionnelle à 1 % (au lieu de 0,55 %) | Après 5 ans consécutifs | L6331-1, L6331-3, Urssaf (page formation) |
 | Taxe d'apprentissage sur les salaires des apprentis (exonérés sous 11) | Sans neutralisation | BOSS, rubrique effectif |
-| Versement mobilité (et versement mobilité régional et rural) | Après 5 ans consécutifs, effectif mesuré par zone où il est institué (par région pour le versement régional) ; le taux dépend de la commune | Urssaf, versement mobilité, 29/05/2026 |
+| Versement mobilité (et versement mobilité régional et rural) | Après 5 ans consécutifs, effectif mesuré par zone où il est institué (par région pour le versement régional) : rien n'est dû dans une zone où l'entreprise compte moins de 11 salariés ; le taux dépend de la commune | Urssaf, versement mobilité, 29/05/2026 ; [Service-Public F31031](https://entreprendre.service-public.gouv.fr/vosdroits/F31031) et Code général des collectivités territoriales, art. L2333-64, lus le 29/12/2026 |
 | Forfait social de 8 % sur les contributions patronales de prévoyance complémentaire | Après 5 ans consécutifs | Urssaf, forfait social, 13/07/2026 |
 | Document unique d'évaluation des risques à mettre à jour au moins chaque année | À partir de 11 | R4121-2, F31415 |
 | Partage de la valeur (expérimentation, entreprises d'au moins 11 non soumises à la participation, hors entreprises individuelles) | Exercices ouverts depuis le 01/01/2025, si bénéfice net fiscal d'au moins 1 % du chiffre d'affaires pendant 3 exercices consécutifs : au titre de l'exercice suivant, accord de participation ou d'intéressement, abondement à un plan d'épargne salariale ou prime de partage de la valeur | Urssaf, participation, 17/07/2026 |
@@ -226,7 +225,7 @@ Chaque ligne se calcule sur la masse salariale brute et sur les taux relevés ci
 
 - Passage à 50, effet complet : FNAL passe de 0,10 % (jusqu'au plafond de la sécurité sociale, 48 060 € par an en 2026 et 48 900 € en 2027, arrêté du 18/11/2026, Journal officiel du 28/11/2026) à 0,50 % de toute la masse ; PEEC 0,45 % ; budget de fonctionnement du CSE 0,20 % ; heures de délégation de 20 à 72 heures par mois à l'élection suivante ; participation éventuelle et forfait social de 20 %.
 - Exemple posé : 50 salariés à 36 000 € bruts, masse de 1 800 000 € : FNAL en plus 7 200 €, PEEC 8 100 €, budget du CSE 3 600 €, 624 heures de délégation de plus par an, soit 12 342,85 € au salaire brut moyen sans charges patronales : environ 31 243 € par an, 1,73 % de la masse. Détail et hypothèses : [Ordres de grandeur de coût (méthode et exemple)](references/couts-par-seuil.md).
-- Passage à 11 : formation 1 % au lieu de 0,55 % (1 485 € sur 330 000 €), versement mobilité au taux de la commune, 10 heures de délégation par mois, élection du CSE.
+- Passage à 11 : formation 1 % au lieu de 0,55 % (1 485 € sur 330 000 €), versement mobilité au taux de la commune dans chaque zone de transport qui compte 11 salariés ou plus, 10 heures de délégation par mois, élection du CSE.
 
 ### Où lire chaque valeur qui bouge
 

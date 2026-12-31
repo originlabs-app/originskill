@@ -4,7 +4,7 @@ description: "Remplir le bilan annuel d'un organisme de formation. Méthode prof
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 05/08/2026 et le 28/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Avant l'envoi, le compte gratuit vérifie que recettes, stagiaires et heures concordent d'une partie à l'autre du bilan, et donne la date limite de transmission.
+> **Version gratuite : règles datées entre le 05/08/2026 et le 29/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Avant l'envoi, le compte gratuit vérifie que recettes, stagiaires et heures concordent d'une partie à l'autre du bilan, et donne la date limite de transmission.
 
 # Avant de lire ce qui suit
 
@@ -37,7 +37,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Premier exercice pas encore clos à l'échéance : aucun BPF à transmettre cette année-là (C. trav. L6352-11).
 - Premier exercice clos à l'échéance : BPF dû, même sans formation réalisée.
 - Organisme de droit privé qui dépasse à la clôture au moins deux de ces trois seuils, 3 salariés, 153 000 € HT de chiffre d'affaires ou de ressources, 230 000 € de total de bilan : commissaire aux comptes obligatoire (C. trav. R6352-19).
-- Organisme de droit privé avec un seul seuil dépassé, ou aucun : pas de commissaire aux comptes obligatoire à ce titre.
+- Organisme de droit privé avec au plus un seuil dépassé : pas de commissaire aux comptes à ce titre, sauf s'il en avait dépassé deux avant ; l'obligation ne cesse alors qu'après deux exercices de suite ainsi (C. trav. R6352-20).
 - Donneur d'ordre, recettes : le cadre C reprend tout ce qu'il facture à ses clients, sans déduire ce qu'il paie au sous-traitant.
 - Sous-traitant, stagiaires et heures : ceux des actions faites pour un autre organisme vont au seul cadre G, sans ventilation ; ceux de ses propres clients vont aux cadres F.
 - Sous-traitant, produits : ceux des actions faites pour un autre organisme vont à la ligne 10 du cadre C.
@@ -138,7 +138,7 @@ pour facturer.
 | Formulaire | Cerfa n° 10443*17, notice n° 50199#17 ; montants HT arrondis à l'euro ; mêmes totaux de stagiaires et d'heures-stagiaires aux cadres F-1, F-3 et F-4 ; au F-4, les 5 spécialités principales au plus, le reste cumulé sur la ligne « Autres spécialités » ; comptes non joints | Cerfa et notice (version du 09/04/2024), relevés le 27/09/2026 |
 | Sous-traitance | le donneur d'ordre déclare au F-2 ce qu'il sous-traite et garde le détail pédagogique au cadre F ; le sous-traitant porte au seul cadre G les actions faites pour un autre organisme (stagiaires et heures, sans ventilation), leurs produits allant à la ligne 10 du cadre C ; les actions faites pour ses propres clients vont aux cadres F | notice n° 50199#17 (27/09/2026) |
 | Caducité | BPF sans activité ou non transmis : la déclaration d'activité devient caduque ; il faut en refaire une pour reprendre l'activité (moment exact non précisé par les textes lus) | C. trav. L6351-6, lu sur le Code du travail numérique le 27/09/2026 |
-| Commissaire aux comptes (organisme de droit privé) | au moins un titulaire et un suppléant si 2 des 3 seuils sont dépassés en fin d'année civile ou à la clôture de l'exercice : 3 salariés, 153 000 € HT de chiffre d'affaires ou de ressources, 230 000 € de total de bilan | C. trav. R6352-19, lu le 28/12/2026 dans la base LEGI de la DILA |
+| Commissaire aux comptes (organisme de droit privé) | au moins un titulaire et un suppléant si 2 des 3 seuils sont dépassés en fin d'année civile ou à la clôture de l'exercice : 3 salariés, 153 000 € HT de chiffre d'affaires ou de ressources, 230 000 € de total de bilan. Une fois née, l'obligation ne cesse qu'après deux exercices de suite avec au plus un seuil dépassé | C. trav. R6352-19, lu le 28/12/2026 dans la base LEGI de la DILA ; [R6352-20](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018522314), lu le 29/12/2026 |
 
 **Exemples chiffrés.**
 
@@ -151,6 +151,8 @@ pour facturer.
   ligne « Autres spécialités ».
 - Organisme de 2 salariés, 200 000 € HT de chiffre d'affaires, 250 000 € de bilan : deux
   seuils dépassés sur trois (153 000 € et 230 000 €), commissaire aux comptes et suppléant requis.
+  L'année suivante, 180 000 € de chiffre d'affaires et 180 000 € de bilan : un seul seuil dépassé, mais
+  l'obligation dure encore ; elle ne cesse qu'après un deuxième exercice de suite dans ce cas.
 
 ## À connaître aussi (lu à la source le 25/12/2026)
 
@@ -200,7 +202,7 @@ L'exécution exacte est servie par le connecteur, avec le service de calcul pour
 Entrées utiles : `cloture_exercice`, `premier_exercice`, `activite`, `transmis`,
 `sous_traitant`, `produits` (`total` et `lignes`, liste des montants du cadre C en euros HT),
 `stagiaires` et `heures` (heures-stagiaires ; totaux `F1`, `F3`, `F4`), `specialites_f4`, et pour les seuils du commissaire aux
-comptes `salaries`, `chiffre_affaires`, `total_bilan`. Formats : dates `AAAA-MM-JJ`, réponses oui/non en `true` ou `false`, montants en nombres. Réponse sous la forme unique
+comptes `salaries`, `chiffre_affaires`, `total_bilan`, `seuils_depasses_exercice_precedent` (au moins deux seuils dépassés à la clôture précédente). Formats : dates `AAAA-MM-JJ`, réponses oui/non en `true` ou `false`, montants en nombres. Réponse sous la forme unique
 `resultat` / `regles` / `manquant` / `prudence` / `garanti`.
 
 ## Quatre usages

@@ -24,7 +24,7 @@ le rythme et le ton restent au choix de la personne.
 
 - Entre professionnels, les pénalités courent sans relance : la relance sert à se faire payer, pas
   à ouvrir un droit.
-- Surveiller la date de prescription donnée par l'outil, qui compte depuis l'échéance et le rappelle dans sa réponse : pour des
+- Surveiller la date de prescription donnée par l'outil, qui compte depuis l'échéance (depuis la livraison pour un transport ou un déménagement) et le rappelle dans sa réponse : pour des
   travaux ou un service, le délai court en principe de leur achèvement, donc souvent plus tôt. Une
   relance ne l'interrompt pas, sauf réclamation écrite à une personne publique (loi n° 68-1250, art. 2).
 - Ne pas facturer de frais de recouvrement amiable à un particulier, sauf ceux d'un acte que la

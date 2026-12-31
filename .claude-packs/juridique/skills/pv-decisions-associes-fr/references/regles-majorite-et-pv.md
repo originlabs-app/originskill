@@ -21,7 +21,8 @@ Précisions :
 - **Base et seuil.** « Plus de la moitié » est strict ; « deux tiers », « trois quarts », « unanimité » se
   comptent « au moins ». L'outil calcule en entiers exacts, sur trois bases (voix exprimées, présentes,
   totales), jamais en flottant.
-- **SARL.** Majorité ordinaire pour nommer ou révoquer un gérant (L223-18, L223-25, L223-29) ; majorité de
+- **SARL.** Majorité ordinaire pour nommer ou révoquer un gérant (L223-18, L223-25, L223-29), sauf statuts
+  plus exigeants pour la révocation ; unanimité pour passer en SAS (L227-3) ; majorité de
   L223-30 pour les modifications des statuts, quorum d'abord, sans seconde consultation aux votes émis. Siège :
   plus de la moitié de toutes les parts ; déplacé par le gérant, il se ratifie à la majorité ordinaire, second vote compris.
 - **SAS.** Sans statuts, aucune majorité, aucun quorum, aucun mode de consultation ne se déterminent ;

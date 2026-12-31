@@ -11,8 +11,9 @@ Pour le complément employeur, l'ancienneté s'apprécie au premier jour de l'ar
 | Salaire | Quel est le salaire brut, idéalement les trois dernières paies ? | L'indemnité de la caisse et le complément. |
 | Arrêts récents | Le salarié a-t-il déjà reçu un complément sur les douze derniers mois, pour combien de jours ? | Les jours de palier restants. |
 | Arrêt précédent rapproché | Y a-t-il eu une reprise du travail entre les deux arrêts, de combien de temps, et le second est-il une prolongation ou un arrêt initial ? | La carence de la caisse (aucune pour une prolongation après 48 heures de reprise au plus) et les jours de palier déjà consommés. |
+| Carence déjà retenue, seulement si l'affection de longue durée est déjà connue | Pour cette même affection, la Sécurité sociale a-t-elle déjà retenu ses trois jours de carence lors d'un arrêt précédent, sans reprise du travail d'un an ou plus depuis ? | Trois jours d'indemnités de la caisse en plus. |
 | Jour de l'accident du travail | L'arrêt commence-t-il le jour même de l'accident ? | Ce jour-là est payé en entier par l'employeur : une indemnité de la caisse en moins. |
 | Circonstances de l'arrêt | L'arrêt vient-il d'un accident survenu au travail, sur le trajet, ou hors du travail ? | La carence de l'employeur, le calcul de la caisse et la déclaration à faire dans les 48 heures. |
 | Prévoyance | L'entreprise a-t-elle un contrat de prévoyance qui verse déjà des indemnités, et quelle part l'employeur en paie-t-il ? | Le complément de l'employeur est réduit de cette seule part. |
-| Heures travaillées | Combien d'heures sur les trois derniers mois ? | Le droit aux indemnités de la caisse. |
+| Heures travaillées | Combien d'heures sur les trois derniers mois civils, ou sur les 90 jours avant l'arrêt ? | Le droit aux indemnités de la caisse. |
 | Convention collective | Quelle convention s'applique, et que dit-elle du maintien de salaire ? | Un complément plus favorable que le minimum légal. |

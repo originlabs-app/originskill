@@ -4,7 +4,7 @@ description: "Se faire payer une facture en retard. Méthode professionnelle fra
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 10/10/2026 et le 29/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Le compte gratuit calcule ce que votre client vous doit au jour près : le taux de chaque semestre, les paiements partiels et les 40 € par facture entre professionnels.
+> **Version gratuite : règles datées entre le 10/10/2026 et le 31/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Le compte gratuit calcule ce que votre client vous doit au jour près : le taux de chaque semestre, les paiements partiels et les 40 € par facture entre professionnels.
 
 # Avant de lire ce qui suit
 
@@ -24,81 +24,68 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 # Le carnet
 
 ## Le fait qui décide
-- Client professionnel en retard : pénalités dues dès le lendemain de l'échéance, sans relance, en plus du principal TTC.
-- Client professionnel en retard : 40 € dus par facture, et non par client, sans justificatif.
+- Client professionnel en retard : pénalités dues dès le lendemain de l'échéance, sans relance, en plus du principal TTC, et 40 € par facture (non par client), sans justificatif.
 - Client professionnel, aucun taux convenu : pénalités au taux BCE + 10 points, soit 12,40 % au 2nd semestre 2026, 12,90 % au 1er semestre 2027.
 - Client professionnel, taux convenu : il s'applique s'il atteint trois fois le taux légal, soit 8,25 % au 2nd semestre 2026, 9,99 % au 1er semestre 2027.
-- Facture entre professionnels : action prescrite en principe par cinq ans, sauf prescription spéciale.
-- Transport intérieur de marchandises impayé : action prescrite un an après la remise ou la présentation au destinataire ou, en cas de perte totale, après la date prévue de livraison.
+- Facture entre professionnels : action prescrite en principe par cinq ans, sauf prescription spéciale (télécom : un an ; assurance : deux ans).
+- Transport intérieur de marchandises ou déménagement avec transport impayé : action prescrite un an après la remise ou la présentation au destinataire ou, en cas de perte totale, après la date prévue de livraison.
 - Transport international impayé : délai de la convention applicable, à vérifier.
 - Facture à un consommateur : l'action en paiement se prescrit par deux ans.
-- Travaux ou service : la prescription part en principe de l'achèvement, non de l'échéance.
+- Travaux ou service : elle part en principe de l'achèvement, non de l'échéance.
 - Client particulier en retard : ni pénalités commerciales ni 40 €.
 - Client particulier, sans clause acceptée : intérêts au taux légal dès réception de la mise en demeure.
 - Sauf accord, un versement couvre d'abord les intérêts. Le principal restant en produit encore.
 - Avoir non rattaché : quelle facture corrige-t-il ? Introuvable, ne réclamer que le solde net, avoir déduit, sans pénalités.
-- Client en redressement ou liquidation judiciaire : déclaration de créance à la place de la relance, avec des délais propres.
+- Client en sauvegarde, redressement ou liquidation judiciaire, créance née avant le jugement : pas de relance, la déclarer en principe sous 2 mois après la publication au BODACC.
+- Créance née régulièrement après ce jugement, pour la procédure ou un travail fourni au client pendant celle-ci : payable à l'échéance, relance possible (C. com. L622-17) ; les autres se déclarent.
 - Impayé de tout montant, commerçants ou non : injonction de payer ouverte si la créance est échue, chiffrée, non prescrite et sans contestation sérieuse.
 - Vendeur ou client non commerçant, 5 000 € au plus avec intérêts : procédure des petites créances, si le client accepte.
 - Aucun délai convenu entre professionnels : paiement dû au plus tard 30 jours après réception des marchandises ou exécution de la prestation.
-- Délai convenu entre professionnels : 60 jours maximum après l'émission de la facture.
-- Clause expresse entre professionnels : 45 jours fin de mois possibles après l'émission.
+- Délai convenu entre professionnels : 60 jours maximum après l'émission, ou 45 jours fin de mois si le contrat l'écrit, sans abus manifeste.
 - Facture périodique entre professionnels : 45 jours maximum après l'émission, sans report en fin de mois.
-- Transport routier de marchandises ou denrées périssables : délais de paiement propres.
+- Transport routier de marchandises, location de véhicules, commission de transport, transitaire, agent maritime, fret aérien, courtier de fret, commissionnaire en douane : 30 jours maximum après l'émission.
+- Denrées périssables : délais propres.
 - Marché public : pénalités au taux BCE + 8 points, BCE figée au semestre où le retard commence : 2,40 % au 2nd semestre 2026, 2,90 % au 1er semestre 2027.
-- Créance sur l'État, un département ou une commune : prescription de quatre ans à partir du 1er janvier suivant l'année de sa naissance.
-- Établissement public : la prescription de quatre ans vaut seulement s'il a un comptable public.
+- Créance sur l'État, un département, une commune ou un établissement public à comptable public : prescription de quatre ans à partir du 1er janvier suivant l'année de sa naissance.
 
 ## Ce qui vient de changer
 - Ordonnance d'injonction de payer rendue depuis le 01/09/2026 : la faire signifier avec la requête, par commissaire de justice, dans les trois mois de sa date.
-- Ordonnance rendue avant le 01/09/2026 : le délai de signification reste de six mois.
-- Ordonnance non signifiée à temps : non avenue, toute la procédure est à recommencer.
+- Ordonnance rendue avant le 01/09/2026 : six mois pour la signifier.
+- Ordonnance non signifiée à temps : non avenue, tout est à recommencer.
 - Ordonnance rendue depuis le 01/09/2026 : saisie possible deux mois après sa signification, si le créancier n'a reçu ni avis d'opposition ni invitation à consigner.
-- Retard qui court en 2027, hors marché public : nouveaux taux BCE et légal dès le 01/01/2027.
 - Intérêts dus à une entreprise par un particulier : taux légal de 2,75 % au 2nd semestre 2026, 3,33 % au 1er semestre 2027 (celui des particuliers créanciers est bien plus haut).
 - Vendeur et client commerçants : procédure des créances commerciales incontestées ouverte depuis le 19/12/2026, sans plafond.
 - Facture entre commerçants : procédure des petites créances fermée depuis le 25/04/2026.
+- Saisir le tribunal de commerce : 100 € (injonction, référé) ou 200 €, dès une date fixée par décret, au plus tard le 01/08/2027 ; tribunal judiciaire : 50 €, injonction dispensée.
 
 ## Les pièges
-- Lettre de relance, même recommandée : elle n'interrompt pas la prescription.
+- Lettre de relance, même recommandée : elle n'interrompt pas la prescription, sauf recommandé avec accusé de réception d'un assureur pour sa prime (C. assur. L114-2).
 - Réclamation écrite à une personne publique : par exception, elle interrompt la prescription de quatre ans.
-- Prescription à interrompre : action en justice, acte d'exécution ou reconnaissance de dette par le client.
+- Prescription à interrompre : action en justice, acte d'exécution ou dette reconnue par le client.
 - Requête en injonction de payer déposée : la prescription court toujours, seule la signification de l'ordonnance au client l'interrompt.
-- Prescription proche : une assignation délivrée avant la date l'interrompt sans attendre d'ordonnance.
+- Prescription proche : une assignation délivrée avant la date l'interrompt.
 - Désistement, instance éteinte faute de démarches ou demande définitivement rejetée, même en référé : cette interruption est effacée.
-- Ordonnance annoncée par texto, courriel ou lettre : cela ne vaut pas signification.
+- Ordonnance annoncée par texto, courriel ou lettre : pas une signification.
 - Ordonnance n'accordant qu'une partie de la somme : la signifier fait perdre tout recours pour le reste.
-- Ordonnance signifiée : aucune saisie n'est déclenchée.
-- Ordonnance signifiée : le titre est gardé, même en acceptant un paiement plus tardif.
-- Ordonnance signifiée : le client a un mois pour s'opposer.
-- Ordonnance non remise en personne : le mois pour s'opposer court à partir du premier acte d'exécution.
-- Opposition à l'injonction : le greffe convoque les deux parties et l'affaire est rejugée.
-- Opposition à l'injonction, 10 000 € au plus : avocat facultatif.
-- Opposition à l'injonction, 10 000 € au plus : une personne attachée exclusivement à l'entreprise peut la représenter avec un pouvoir spécial.
-- Opposition à l'injonction, 10 000 € au plus, créancier ni présent ni représenté : ses demandes sont abandonnées.
-- Opposition à l'injonction, plus de 10 000 € : avocat obligatoire.
-- Opposition à l'injonction, plus de 10 000 €, tribunal judiciaire : avocat à constituer dans les 15 jours de la notification du greffe, sinon ordonnance non avenue.
+- Ordonnance signifiée : aucune saisie n'est déclenchée ; accepter un paiement plus tardif garde le titre.
+- Ordonnance signifiée : un mois pour s'opposer ; si elle n'a pas été remise en personne, l'opposition reste possible, même après une saisie, un mois après le premier acte remis en personne ou, à défaut, la première saisie qui bloque ses biens.
+- Opposition à l'injonction : l'affaire est rejugée en audience ; 10 000 € au plus, avocat facultatif ; une personne attachée exclusivement à l'entreprise peut la représenter avec un pouvoir spécial ; créancier ni présent ni représenté, ses demandes sont abandonnées.
+- Opposition à l'injonction, plus de 10 000 € : avocat obligatoire ; au tribunal judiciaire, à constituer dans les 15 jours de la notification du greffe, sinon ordonnance non avenue.
 - Retard à cheval sur deux semestres, hors marché public : calcul par morceaux, le taux change au 1er janvier et au 1er juillet.
-- Client professionnel qui a fini par payer en retard : pénalités et 40 € restent dus.
+- Client professionnel ayant payé tard : pénalités et 40 € restent dus.
 - Frais de relance d'un particulier : non refacturables, même par clause, sauf acte imposé par la loi.
 
 ## Ce qu'on oublie de lui dire
-- Règlement partiel : s'il vaut reconnaissance de dette, un délai entier de prescription repart pour toute la créance.
-- Règlement partiel reçu : preuve à garder, avec date, auteur et facture visée.
+- Règlement partiel : s'il vaut reconnaissance de dette, un délai entier de prescription repart pour toute la créance ; garder la preuve de sa date, de son auteur et de la facture visée.
 - Client professionnel, frais de recouvrement au-delà de 40 € : réclamables sur justificatifs.
 - Mise en demeure d'un particulier : l'avis de réception prouve le départ des intérêts.
-- Créances commerciales incontestées : frais à la charge du client.
-- Petites créances : frais à la charge du créancier.
+- Frais de procédure : au client pour les créances commerciales incontestées, au créancier pour les petites créances.
 - Créances commerciales incontestées : s'adresser à un commissaire de justice du ressort de la cour d'appel où demeure le client.
-- Commandement de payer entre commerçants : le client a un mois pour payer ou contester.
-- Commandement contesté dans le mois : la procédure s'arrête, l'action en justice reste ouverte.
+- Commandement de payer entre commerçants : le client a un mois pour payer ou contester ; s'il conteste, la procédure s'arrête, l'action en justice reste ouverte.
 - Commandement ni payé en entier ni contesté : procès-verbal au plus tôt huit jours après le délai d'un mois.
 - Procès-verbal dressé : transmis au greffe dans les trois mois.
-- Procès-verbal exécutoire : à signifier au client dans les six mois, sinon il tombe.
-- Procès-verbal exécutoire signifié : le client a un mois pour s'opposer.
-- Procès-verbal exécutoire non remis en personne : opposition encore possible au-delà du mois.
+- Procès-verbal exécutoire : à signifier au client dans les six mois, sinon il tombe ; il a alors un mois pour s'opposer, plus si l'acte n'a pas été remis en personne.
 - Opposition au procès-verbal : frais à consigner au greffe sous quinze jours, sinon la demande tombe.
-- Client en procédure collective : déclarer la créance antérieure, en principe sous 2 mois après la publication du jugement au BODACC.
 
 ---
 
@@ -158,14 +145,18 @@ retard conventionnel accepté par le particulier reste possible, sous le contrô
 abusives (Code de la consommation L212-1) et la modération du juge (Code civil 1231-5).
 
 L'action en paiement se prescrit en principe par cinq ans entre professionnels, sauf prescription
-spéciale, et par deux ans contre un consommateur. Transport intérieur de marchandises impayé : un an
+spéciale, et par deux ans contre un consommateur. Télécommunications : un an, à partir de l'exigibilité
+([CPCE, L34-2](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006465778)). Contrat d'assurance : deux ans
+([Code des assurances, L114-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044607740)). Transport intérieur de marchandises ou déménagement comprenant un transport
+([Code de commerce, L133-9](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000021486438)) impayé : un an
 seulement, à partir de la remise ou de la présentation au destinataire ou, en cas de perte totale, du
 jour où la livraison était prévue. Transport international : le délai est celui de la convention
 applicable, à vérifier ([Code de commerce, L133-6](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000017853204), relevé le 29/12/2026). Pour des travaux ou un service, le délai court en principe de leur achèvement, et non
 de l'échéance de la facture, sauf contrat ou loi contraire ([Cass. 3e civ., 01/03/2023,
 n° 21-23.176](https://www.legifrance.gouv.fr/juri/id/JURITEXT000047268917) ; [Cass. com., 26/02/2020,
 n° 18-25.036](https://www.legifrance.gouv.fr/juri/id/JURITEXT000041701651)) ; en cas de doute, retenir la date la plus ancienne.
-Une simple lettre de relance n'interrompt pas la prescription ; une
+Une simple lettre de relance n'interrompt pas la prescription (seule exception entre entreprises privées : la lettre recommandée
+avec accusé de réception par laquelle un assureur réclame sa prime, [C. assur., L114-2](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035731305)) ; une
 action en justice, un acte d'exécution ou la reconnaissance de la dette par le client, si. La
 reconnaissance par le client interrompt la prescription (Code civil, art. 2240) et un nouveau
 délai, de la même durée que l'ancien, repart de ce jour (Code civil, art. 2231) : ces deux
@@ -219,6 +210,15 @@ Quand la relance amiable échoue, la voie rapide dépend de vous et de votre cli
   non prescrite et ne peut pas raisonnablement être contestée : l'injonction de payer devant le tribunal,
   dont la procédure a été réformée au 1er septembre 2026.
 
+**Ce que coûte la saisie du juge, à payer par celui qui le saisit :**
+
+- **Tribunal judiciaire ou conseil de prud'hommes** : 50 EUR par instance ([CGI, art. 1635 bis Q](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054373093),
+  version du 01/07/2026, lu le 31/12/2026). L'injonction de payer et l'opposition à son ordonnance en sont dispensées.
+- **Tribunal de commerce ou tribunal des activités économiques** : 100 EUR pour une injonction de payer ou un référé, 200 EUR pour les
+  autres instances (CGI, art. 1635 bis R, créé par la loi n° 2026-1330 du 30 décembre 2026, art. 98, [Journal officiel](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055398620)). Contribution due à partir
+  d'une date fixée par décret, au plus tard le 1er août 2027 ; décret non trouvé au 31/12/2026. Avant cette date, elle ne se
+  compte pas. Elle ne remplace pas les autres frais de greffe et de commissaire de justice.
+
 ### Les valeurs, avec leur source et leur date
 
 | Valeur | 1er semestre 2026 (01/01 au 30/06) | 2nd semestre 2026 (01/07 au 31/12) | 1er semestre 2027 (01/01 au 30/06) | Source (relevée le) |
@@ -237,7 +237,7 @@ débiteur : une entreprise qui réclame des intérêts à un client particulier 
 | Valeur | Montant | Source (relevée le) |
 | --- | --- | --- |
 | Indemnité forfaitaire pour frais de recouvrement (client professionnel) | 40 EUR par facture | C. com. L441-10, II et [D441-5, depuis le 27/02/2021](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043197457) |
-| Prescription de l'action en paiement | 5 ans entre professionnels, sauf prescription spéciale ; 2 ans contre un consommateur ; 1 an pour un transport intérieur de marchandises, dès la remise ou la présentation au destinataire ou, en cas de perte totale, dès la date prévue de livraison (C. com. L133-6) ; transport international : convention applicable ; le délai court du jour où le créancier a connu ou aurait dû connaître les faits (C. civ. 2224) ; pour une facture de travaux ou de service, en principe leur achèvement, sauf contrat ou loi contraire ; 4 ans contre l'État, un département, une commune ou un établissement public doté d'un comptable public | C. com. L110-4, C. consom. L218-2 ; Cass. 3e civ., 01/03/2023, n° 21-23.176 ; loi n° 68-1250, art. 1 ; DGCCRF, fiche « Délais de prescription » (écrite le 16/10/2023, lue le 10/10/2026) |
+| Prescription de l'action en paiement | 5 ans entre professionnels, sauf prescription spéciale ; 2 ans contre un consommateur ; 1 an pour les télécommunications (CPCE L34-2), 2 ans pour l'assurance (C. assur. L114-1) ; 1 an pour un transport intérieur de marchandises ou un déménagement comprenant un transport, dès la remise ou la présentation au destinataire ou, en cas de perte totale, dès la date prévue de livraison (C. com. L133-6) ; transport international : convention applicable ; le délai court du jour où le créancier a connu ou aurait dû connaître les faits (C. civ. 2224) ; pour une facture de travaux ou de service, en principe leur achèvement, sauf contrat ou loi contraire ; 4 ans contre l'État, un département, une commune ou un établissement public doté d'un comptable public | C. com. L110-4, C. consom. L218-2 ; Cass. 3e civ., 01/03/2023, n° 21-23.176 ; loi n° 68-1250, art. 1 ; DGCCRF, fiche « Délais de prescription » (écrite le 16/10/2023, lue le 10/10/2026) |
 | Procédure simplifiée des petites créances | 5 000 EUR au plus, principal et intérêts ; accord du client ; frais au créancier ; fermée aux factures entre commerçants depuis le 25/04/2026 | CPCE L125-1 et R125-1 (19/11/2026) |
 | Procédure des créances commerciales incontestées (facture entre commerçants) | sans plafond ; 1 mois pour payer ou contester ; procès-verbal au plus tôt 8 jours après ; requête du commissaire de justice au greffe dans les 3 mois du procès-verbal ; frais au client | CPCE L126-1 à L126-5 (19/11/2026) ; R126-1 à R126-13, en vigueur depuis le 19/12/2026 (lus le 22/12/2026) |
 | Injonction de payer : signification de l'ordonnance | dans les 3 mois, depuis le 01/09/2026 | décret n° 2026-96 du 16/02/2026 (03/10/2026) |
@@ -254,7 +254,7 @@ taux de 2,75 % à compter de la réception de la mise en demeure seulement.
 - Une reconnaissance même partielle de la dette par le client, qui peut résulter de règlements partiels, interrompt la prescription pour la totalité de la créance, sans qu'il faille prouver qu'il reconnaissait toute la somme (C. civ. 2240 ; [Cass. 3e civ., 14/05/2020, n° 19-16.210](https://juricaf.org/arret/FRANCE-COURDECASSATION-20200514-1916210), lu le 25/12/2026). C'est au juge d'apprécier si un paiement vaut reconnaissance : la preuve de sa date, de son auteur et de la facture visée est donc décisive, et un écrit du client reconnaissant la dette reste plus sûr.
 - Injonction de payer : la requête va au tribunal de commerce (ou des activités économiques) du siège du client si le créancier et le client sont chacun commerçant ou artisan, ou pour un bail commercial ou un acte de commerce, avec 33,47 € de frais de greffe à payer dans les 15 jours qui suivent la présentation de la requête ; elle va au tribunal judiciaire du siège ou du domicile du client dans les autres cas (client particulier ou profession libérale, par exemple), sans frais de greffe. En Alsace-Moselle, la chambre commerciale du tribunal judiciaire remplace le tribunal de commerce, sans frais de greffe. La signification de l'ordonnance par commissaire de justice est payée en plus par le créancier ([Service-Public Entreprendre, F38156](https://entreprendre.service-public.gouv.fr/vosdroits/F38156?lang=fr), vérifiée le 19/12/2026 ; montant et gratuité en Alsace-Moselle confirmés par la [fiche F1746](https://www.service-public.gouv.fr/particuliers/vosdroits/F1746) ; artisans : [fiche F1792](https://entreprendre.service-public.gouv.fr/vosdroits/F1792) ; lu le 25/12/2026).
 - Injonction de payer : pour une ordonnance rendue à compter du 01/09/2026, la requête et l'ordonnance doivent être signifiées au client par un commissaire de justice dans les trois mois de la date de l'ordonnance (et non de la requête ou de sa réception) ; une ordonnance rendue avant cette date garde le délai de six mois. Faute de signification dans ce délai, l'ordonnance est non avenue : le créancier perd sa décision et doit recommencer la procédure. Prévenir le client par texto, courriel ou lettre ne vaut pas signification : quand l'échéance approche, remettre sans attendre la requête et l'ordonnance à un commissaire de justice. Exception : si le juge n'a accordé qu'une partie de la somme, signifier l'ordonnance fait perdre tout recours pour obtenir davantage. Pour réclamer le reste, il faut ne pas la signifier et engager une procédure judiciaire classique ([Service-Public, F1746](https://www.service-public.gouv.fr/particuliers/vosdroits/F1746), confirmé par [Service-Public Entreprendre, F38156](https://entreprendre.service-public.gouv.fr/vosdroits/F38156?lang=fr), lu le 25/12/2026).
-- Signifier l'ordonnance d'injonction de payer ne déclenche aucune saisie : le client a un mois à partir de la signification pour s'opposer (si l'acte ne lui a pas été remis en personne, ce délai court à partir du premier acte d'exécution) et rien ne peut être forcé pendant ce délai. Pour une ordonnance rendue à compter du 01/09/2026, le créancier ne peut poursuivre l'exécution forcée que s'il n'a reçu du greffe ni avis d'opposition ni invitation à consigner les frais d'opposition dans les deux mois de la signification ([Service-Public Entreprendre, F38156](https://entreprendre.service-public.gouv.fr/vosdroits/F38156?lang=fr) et [actualité du 04/09/2026](https://entreprendre.service-public.gouv.fr/actualites/A19062) ; [Service-Public, F1746](https://www.service-public.gouv.fr/particuliers/vosdroits/F1746) ; lu le 25/12/2026). Le créancier peut donc signifier pour conserver son titre tout en acceptant un paiement plus tardif, la saisie restant à son choix.
+- Signifier l'ordonnance d'injonction de payer ne déclenche aucune saisie : le client a un mois à partir de la signification pour s'opposer, et ce premier délai, comme l'opposition faite pendant ce mois, suspend l'exécution ([CPC, 1422](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053497793)). Si l'acte ne lui a pas été remis en personne, il peut encore s'opposer plus tard, jusqu'à un mois après le premier acte remis en personne ou, à défaut, la première mesure d'exécution qui rend ses biens indisponibles en tout ou partie ([CPC, 1416](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006412571)) : cette possibilité n'empêche pas l'exécution de commencer une fois passés le premier mois et les deux mois de la signification (textes lus le 29/12/2026). Pour une ordonnance rendue à compter du 01/09/2026, le créancier ne peut poursuivre l'exécution forcée que s'il n'a reçu du greffe ni avis d'opposition ni invitation à consigner les frais d'opposition dans les deux mois de la signification ([Service-Public Entreprendre, F38156](https://entreprendre.service-public.gouv.fr/vosdroits/F38156?lang=fr) et [actualité du 04/09/2026](https://entreprendre.service-public.gouv.fr/actualites/A19062) ; [Service-Public, F1746](https://www.service-public.gouv.fr/particuliers/vosdroits/F1746) ; lu le 25/12/2026). Le créancier peut donc signifier pour conserver son titre tout en acceptant un paiement plus tardif, la saisie restant à son choix.
 - Si le client s'oppose à l'injonction de payer, le greffe convoque les deux parties à une audience où l'affaire est rejugée. Jusqu'à 10 000 €, l'avocat n'est pas obligatoire : le créancier vient à l'audience ou s'y fait représenter par un avocat ou, avec un pouvoir spécial, par une autre personne autorisée, notamment une personne attachée exclusivement à son entreprise. Son absence vaut alors abandon de ses demandes, et si ni lui ni le client ne viennent, l'ordonnance est non avenue. Au-dessus de 10 000 €, l'avocat est obligatoire : devant le tribunal judiciaire, le créancier doit en constituer un dans les 15 jours de la notification de l'opposition par le greffe, sinon l'ordonnance est non avenue. Devant le tribunal de commerce, le greffe invite en plus le créancier à consigner les frais d'opposition ([Service-Public, F1746](https://www.service-public.gouv.fr/particuliers/vosdroits/F1746) ; [Service-Public Entreprendre, F38156](https://entreprendre.service-public.gouv.fr/vosdroits/F38156?lang=fr) ; lu le 25/12/2026).
 - Client en sauvegarde, redressement ou liquidation judiciaire : la créance née avant le jugement d'ouverture se déclare au mandataire judiciaire (au liquidateur en liquidation), nommé dans l'annonce BODACC, dans les deux mois de la publication de ce jugement au BODACC. Le délai est de quatre mois si la procédure est ouverte en métropole et que le créancier n'y est pas situé, ou si elle est ouverte outre-mer et que le créancier n'est pas situé dans ce même département ou cette même collectivité. Pour le titulaire d'une sûreté publiée ou d'un contrat publié (crédit-bail par exemple), il court à partir de la réception de l'avertissement du mandataire. Si le client a signalé la créance au mandataire dans le délai, elle est présumée déclarée au nom du créancier tant que celui-ci n'a pas envoyé sa propre déclaration ; vérifier alors le montant signalé. Sans déclaration dans le délai, le créancier est forclos et exclu des répartitions, sauf relevé de forclusion demandé au juge-commissaire dans les six mois de la publication au BODACC (de la réception de l'avertissement pour une sûreté ou un contrat publié), s'il prouve que le retard n'est pas de son fait ou que le client l'a omis de la liste de ses créanciers. S'il l'obtient, il déclare sa créance dans le mois de la notification de la décision (deux mois si son délai initial était de quatre mois) ([Service-Public Entreprendre, F22359](https://entreprendre.service-public.gouv.fr/vosdroits/F22359?lang=fr), vérifiée le 08/10/2026 ; [justice.fr](https://www.justice.fr/fiche/declarer-creances-partenaire-commercial-procedure-collective) ; C. com. L622-24, L622-26 et R622-24 ; lu le 25/12/2026).
 
@@ -295,7 +295,11 @@ Données à passer à `penalites_retard` : `facture` (ou `factures`, même clien
 les conditions de vente en fixent un, et pour un particulier `date_mise_en_demeure` (date de
 **réception**) ; pour un client professionnel, `entre_commercants` (vrai si le vendeur et le
 client sont tous deux commerçants) fait choisir la bonne procédure, et `date_jugement_ouverture`
-(client en procédure collective) donne la somme à déclarer. `client_public` (État, collectivité,
+(client en procédure collective) donne la somme à déclarer. `nature_creance` (`ordinaire`, `transport`
+ou `delai_special`, pour la facture ou pour tout le `contexte`) décide du délai pour agir ; pour un transport
+ou un déménagement, ajouter `date_livraison` (remise ou présentation au destinataire). Délai convenu de plus
+de 60 jours : `clause_45_jours_fin_de_mois` (vrai si le contrat l'écrit). Facture qui regroupe un mois de
+livraisons : `facture_periodique`. `client_public` (État, collectivité,
 établissement public) : marché public, BCE + 8 points, dit sans montant. Un paiement en retard
 s'impute d'abord sur les pénalités, puis sur la facture, sauf accord (C. civ. 1343-1) : même égal
 à la facture, il en laisse une part impayée qui porte encore des pénalités, et les 40 EUR restent
@@ -327,8 +331,18 @@ Lire la réponse :
   montants, BCE + 10 points (retenu par CA Paris, 10/01/2024, n° 19/08463) et minimum légal, et dire
   que le choix se discute.
 - `anomalies` : à dire à la personne (délai de paiement hors limite, prescription acquise sauf interruption, paiement daté dans le futur ignoré).
-  `delai_paiement_conforme: true` indique seulement que l'échéance ne dépasse pas le plus tardif
-  des plafonds généraux calculés. Vérifier la clause, la nature de la facture et le secteur.
+  `delai_paiement_conforme` vaut vrai jusqu'à 60 jours après l'émission (45 tant qu'on ne sait pas si la facture
+  est périodique), faux au-delà de tous les plafonds, nul quand la réponse dépend d'un fait inconnu. `delai_paiement_condition` donne la réserve ou la condition, à
+  citer telle quelle : 30 jours au plus pour le transport routier de marchandises, la location de véhicules, la
+  commission de transport, les transitaires, agents maritimes, courtiers de fret, commissionnaires en douane et
+  le fret aérien (C. com. L441-11, II, 5°), 45 pour une facture périodique, plus de 60 seulement si
+  le contrat écrit 45 jours fin de mois, sans abus manifeste. Vérifier aussi le secteur.
+- `prescription_a_preciser` : le délai pour agir dépend de la nature de la facture et peut être passé.
+  Poser la question rendue (transport, déménagement, télécommunications, assurance ou autre), sans
+  annoncer cinq ans ni conseiller une procédure avant la réponse. `prescription_selon_la_nature` donne
+  la date de chaque cas ; `prescription_le` reste nul tant que la nature n'est pas connue. Chaque facture
+  garde sa conclusion : une date sûre et proche se dit d'abord, la question ne vise que les autres.
+  Une date à cinq ans se dit avec sa réserve : plus tôt si le travail s'est achevé avant l'échéance.
 - État de la réponse (`en_clair.fraicheur`) : la formulation indiquée par l'outil, avec la date de vérification des règles ou ce qui reste à confirmer.
   Une ligne de prudence signale ce qui peut avoir bougé depuis.
 

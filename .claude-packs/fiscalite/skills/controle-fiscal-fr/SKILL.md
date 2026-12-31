@@ -4,7 +4,7 @@ description: "Préparer et traverser un contrôle fiscal. Méthode professionnel
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/11/2026 et le 27/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/11/2026 et le 31/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Avant de lire ce qui suit
 
@@ -25,49 +25,45 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 
 ## Le fait qui décide
 
-- Proposition de rectification reçue : sans observations écrites envoyées sous 30 jours francs, ou avant la fin du délai prorogé, elle est acceptée tacitement.
-- Rectification acceptée, même tacitement : la preuve passe au contribuable.
+- Proposition de rectification reçue : sans observations écrites envoyées sous 30 jours francs, ou avant la fin du délai prorogé, elle est acceptée tacitement et la preuve passe au contribuable.
 - Proposition reçue le 16/10 : réponse à envoyer jusqu'au 16/11, ou au 16/12 si le délai est prorogé.
-- Courrier reçu : les délais partent de la réception, pas de sa date.
-- Pli jamais retiré : les délais partent de la première présentation.
+- Courrier reçu : les délais partent de la réception, pas de sa date ; pli jamais retiré, de la première présentation.
 - Délai de réponse qui finit un samedi, un dimanche ou un jour férié : il passe au jour ouvrable suivant.
 - Avis de vérification reçu : fichier des écritures comptables (FEC) dû dès la première intervention.
 - Avis d'examen de comptabilité reçu : FEC à envoyer au plus tard le 16e jour après la réception ; viser le 15e.
 - Réponse aux observations reçue : 30 jours pour le recours hiérarchique, la commission, ou les deux.
 - Avis de mise en recouvrement reçu : payer, ou réclamer en demandant le sursis de paiement.
-- Manœuvres frauduleuses : majoration de 80 % des droits.
-- Manquement délibéré : majoration de 40 % des droits.
+- Majoration des droits : 40 % pour manquement délibéré, 80 % pour manœuvres frauduleuses.
 - Erreur corrigée avant tout acte de l'administration sur l'impôt concerné, droits payés : intérêt de retard réduit de 50 %.
 - Erreur de bonne foi régularisée pendant le contrôle, déclaration initiale déposée à temps, tout payé à l'échéance ou selon un plan accepté : intérêt réduit de 30 % (L. 62).
 - Chiffre d'affaires de chaque exercice jusqu'à 840 000 € (vente, restauration, logement) ou 254 000 € (autres activités) pour 2023 à 2025, 945 000 € ou 286 000 € pour 2026 : trois mois maximum sur place, sous peine de nullité.
-- Un seul exercice vérifié au-dessus du seuil : la limite de trois mois tombe.
-- FEC manquant ou non conforme, même pour un seul exercice : la limite de durée tombe pour tout le contrôle.
+- Graves irrégularités privant la comptabilité de valeur probante : six mois maximum sur place au lieu de trois.
+- Limite de trois mois écartée : un seul exercice vérifié au-dessus du seuil ; activité occulte ; flagrance fiscale, pour l'exercice du procès-verbal et les précédents ; enquête ou information judiciaire pour fraude fiscale (L. 188 B) encore en cours à la fin des trois mois.
+- FEC manquant ou non conforme, même pour un seul exercice : la limite de durée sur place ne court pas, pour tout le contrôle, avant une remise complète et conforme.
 - Limite de trois mois, première intervention le 16 octobre : la dernière a lieu au plus tard le 15 janvier.
-- Chiffre d'affaires inférieur à 1 526 000 € (vente, logement) ou 460 000 € (autres activités) : 60 jours de silence de l'administration valent acceptation des observations, sauf graves irrégularités comptables.
+- Vérification ou examen de comptabilité, chiffre d'affaires inférieur à 1 526 000 € (vente, logement) ou 460 000 € (autres activités) : 60 jours de silence de l'administration valent acceptation des observations, sauf graves irrégularités comptables ou société détenant au moins 7,6 M€ de titres ; jamais en contrôle sur pièces.
 - Examen de comptabilité : l'administration a six mois pour conclure, à partir de la réception des FEC conformes de tous les exercices.
 - Exercice décalé : la TVA du début d'exercice reste contrôlable aussi longtemps que l'impôt de cet exercice (exercice du 01/07/2022 au 30/06/2023 : jusqu'au 31/12/2026).
 
 ## Ce qui vient de changer
 
 - À partir du 01/01/2027 : l'exercice civil 2023 est prescrit, sauf exception ou proposition déjà reçue ; 2024 reste ouvert jusqu'au 31/12/2027.
-- Logiciel de caisse, à partir du 01/01/2027 : seul le certificat met à l'abri de l'amende de 7 500 € par logiciel.
-- Logiciel de caisse, avant le 01/01/2027 : l'attestation individuelle de l'éditeur vaut de nouveau depuis le 21/02/2026, comme le certificat.
+- Logiciel de caisse au 01/01/2027 : l'attestation individuelle de l'éditeur reste admise (CGI 286 maintenu), sans garantie d'écarter l'amende : demander aussi le certificat.
 - Contrôle inopiné des caisses, depuis le 27/06/2026 : il s'étend aux terminaux de paiement, 7 500 € par appareil non présenté.
 - Désaccord sur le lieu du contrôle, depuis le 01/01/2024 : l'administration peut imposer ses locaux.
 - Documents dont le délai de conservation expire après le 01/01/2027 : à garder 10 ans au lieu de 6.
 
 ## Les pièges
 
-- Prorogation de 30 jours : demande à présenter ou à expédier avant la fin des 30 premiers jours, cachet de La Poste faisant foi.
+- Prorogation de 30 jours : demande à expédier avant la fin des 30 premiers jours, cachet de La Poste faisant foi.
 - Taxation ou évaluation d'office : pas de prorogation, observations et preuves à envoyer sous 30 jours.
-- Vérification de comptabilité : régularisation L. 62 à demander avant la proposition ; après, il est trop tard.
+- Vérification de comptabilité : régularisation L. 62 à demander (formulaire 3964) avant la proposition ; après, il est trop tard.
 - Examen de comptabilité ou contrôle sur pièces : régularisation L. 62 possible 30 jours francs après la proposition.
-- Déclaration L. 62 signée : elle vaut reconnaissance des erreurs et engagement de payer.
-- Déclaration L. 62 à signer : n'y laisser que les points acceptés, montants vérifiés.
-- Déclaration L. 62 non déposée signée sous 30 jours : régularisation perdue, intérêt au taux plein.
+- Déclaration L. 62 : la signer reconnaît les erreurs et engage à payer ; n'y laisser que les points acceptés, montants vérifiés.
+- Déclaration L. 62 non signée et déposée sous 30 jours : régularisation perdue.
 - Régularisation L. 62 sans trésorerie : plan à demander par écrit au comptable public dans le délai de paiement, sinon l'avantage est perdu.
-- Plan L. 62 refusé, ou paiement tardif ou partiel : intérêt plein sur toute la déclaration ; après un refus, majoration de recouvrement en plus.
-- Plan L. 62 dénoncé : intérêt plein sur les échéances impayées, majoration de recouvrement, privilège du Trésor publié.
+- Plan L. 62 refusé, ou paiement tardif ou partiel : intérêt plein sur toute la déclaration, plus la majoration de recouvrement après un refus.
+- Plan L. 62 dénoncé : intérêt plein sur les échéances impayées et majoration de recouvrement.
 - Transaction demandée dans le délai de réponse : sans observations sur le fond, elle vaut acceptation sous réserve.
 - Remise gracieuse demandée : elle ne suspend pas le paiement ; seule la réclamation avec demande expresse de sursis le fait.
 - TVA rappelée : aucune remise de la taxe, même en difficulté.
@@ -79,24 +75,19 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 
 ## Ce qu'on oublie de lui dire
 
-- Dépense du dirigeant payée par la société sans intérêt prouvé pour elle : revenu distribué, imposé à son nom.
-- Compte courant d'associé débiteur : revenu distribué, imposé au nom de l'associé.
-- Bénéficiaire d'un revenu distribué non désigné : amende de 100 % des sommes.
-- FEC non remis en vérification : 5 000 €, ou 10 % des droits rappelés si c'est plus, une seule fois par contrôle.
-- FEC non envoyé en examen de comptabilité : amende de 5 000 €.
+- Dépense du dirigeant payée par la société sans intérêt prouvé pour elle, ou compte courant d'associé débiteur, sauf preuve contraire : revenu distribué, imposé à son nom ; bénéficiaire non désigné, amende de 100 %.
+- FEC non remis : amende de 5 000 €, une seule fois par contrôle ; en vérification, 10 % des droits rappelés si c'est plus.
 - FEC à remettre : « Test Compta Demat », gratuit sur economie.gouv.fr, le vérifie avant.
 - Logiciel comptable changé : réclamer aussitôt l'export de l'ancien outil et couvrir les deux parties de l'exercice de bascule.
 - Caisse, tickets Z seuls : insuffisants, il faut le détail des ventes de chaque année contrôlée.
 - Caisse remplacée : tester avant la visite que les anciennes archives restent lisibles.
-- Contrôle inopiné : 30 jours pour présenter le justificatif manquant (certificat en 2027) et éviter l'amende. Si elle est appliquée, les 60 jours de mise en conformité partent de la remise ou réception du procès-verbal ou de la notification applicable. Les délais ne s'ajoutent pas.
-- Caisse en 2027 : le certificat renvoie à L. 216-40. L. 216-48, cité dans le texte du contrôle, traite des données d'encaissement.
-- Rappel mis en recouvrement, même déjà payé : réclamation possible jusqu'au 31 décembre de la deuxième année suivante.
+- Contrôle inopiné : 30 jours pour présenter le justificatif manquant et éviter l'amende ; amende appliquée, 60 jours sans cumul pour se mettre en conformité, dès remise ou réception du procès-verbal ou de la notification.
+- Rappel mis en recouvrement, même déjà payé : réclamation jusqu'au 31 décembre de la deuxième année suivante ou, si c'est plus tard, de la troisième année suivant la proposition (reprise ordinaire de trois ans). Proposition et recouvrement en 2026 : 31/12/2029.
 - Sursis au-delà de 4 500 € de droits contestés : garanties à offrir sous 15 jours après l'invitation du comptable.
 - Insuffisance d'un vingtième de la base au plus, à l'IS ou à l'IR : aucun intérêt de retard, sauf manquement délibéré.
 - Point admis, même tacitement, lors d'un contrôle précédent : il ne peut être rehaussé.
 - Doute avant la proposition : une prise de position formelle demandée par écrit engage l'administration.
 - Années et impôts non visés par le contrôle : la régularisation spontanée reste ouverte.
-- Régularisation L. 62 à demander : formulaire 3964.
 - Dette à étaler : plan auprès du comptable public, dix-huit mois en principe, deux ans exceptionnellement.
 - Commission des impôts saisie à temps et compétente : pas de mise en recouvrement des points soumis avant notification de son avis.
 
@@ -106,7 +97,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 
 # Préparer et traverser un contrôle fiscal
 
-Une seule tâche : accompagner le dirigeant d'une petite entreprise depuis le courrier de l'administration jusqu'à la fin du contrôle : comprendre ce qui est ouvert et sur quelles années, tenir chaque délai qui ne se rattrape pas, remettre le bon fichier au bon moment, chiffrer ce que ça peut coûter, et réduire la facture quand c'est possible. Le sujet est réglementé : chaque règle porte sa source et sa date de lecture. Pages relues entre le 18/11/2026 et le 27/12/2026, articles du livre des procédures fiscales lus dans leur version applicable au 01/01/2027 ; les numéros d'articles sont ceux lus sur Légifrance et sur le BOFiP (la doctrine publiée par l'administration).
+Une seule tâche : accompagner le dirigeant d'une petite entreprise depuis le courrier de l'administration jusqu'à la fin du contrôle : comprendre ce qui est ouvert et sur quelles années, tenir chaque délai qui ne se rattrape pas, remettre le bon fichier au bon moment, chiffrer ce que ça peut coûter, et réduire la facture quand c'est possible. Le sujet est réglementé : chaque règle porte sa source et sa date de lecture. Pages relues entre le 18/11/2026 et le 30/12/2026, articles du livre des procédures fiscales lus dans leur version applicable au 01/01/2027 ; les numéros d'articles sont ceux lus sur Légifrance et sur le BOFiP (la doctrine publiée par l'administration).
 
 ### Forme de la réponse
 
@@ -149,7 +140,7 @@ Chaque papier ouvre une phase et un délai différents :
 | Demande de renseignements, d'éclaircissements ou de justifications | Contrôle sur pièces, ce n'est pas une vérification | Délai écrit sur la lettre ; demande de régularisation possible dans les 30 jours (L. 62) |
 | Proposition de rectification | Fin de la phase d'enquête, début du dialogue écrit | 30 jours francs pour répondre, prorogeables de 30 |
 | Réponse de l'administration à vos observations | Rectifications maintenues ou abandonnées | 30 jours pour le recours hiérarchique et pour demander la commission |
-| Avis de mise en recouvrement | Les droits sont exigibles | Payer, ou réclamer en demandant le sursis de paiement ; sinon mise en demeure de payer (30 jours) puis saisies. Réclamation jusqu'au 31 décembre de la deuxième année suivante |
+| Avis de mise en recouvrement | Les droits sont exigibles | Payer, ou réclamer en demandant le sursis de paiement ; sinon mise en demeure de payer (30 jours) puis saisies. Réclamation jusqu'au 31 décembre de la deuxième année suivante ou, si c'est plus tard, de la troisième année suivant celle de la proposition (étape 7) |
 
 ## Ce qui peut être contrôlé, jusqu'à quand
 
@@ -170,7 +161,7 @@ Chaque papier ouvre une phase et un délai différents :
 1. **Avis préalable écrit** (L. 47) : année(s) vérifiée(s) et mention de la faculté de se faire assister par un conseil, **sous peine de nullité**. Délai minimum : deux jours ouvrés entre la réception de l'avis et la première intervention (jour de réception, jour de début, samedis, dimanches et jours fériés exclus) ; l'administration recommande trois semaines (BOFiP BOI-CF-PGR-20-10, version du 15/11/2023).
 2. **Conseil de son choix** : un seul en principe, deux si la taille de l'entreprise le justifie. L'expert-comptable inscrit à l'Ordre a un mandat implicite pour représenter son client (BOFiP BOI-CF-PGR-20-20, version du 21/01/2026). Son absence ne reporte pas le contrôle.
 3. **Charte des droits et obligations du contribuable vérifié** : consultable sur le site de l'administration ou remise sur simple demande ; ses dispositions sont opposables à l'administration (L. 47, L. 10). Le millésime en vigueur, lu le 18/11/2026 sur economie.gouv.fr, est celui de janvier 2024 ; il reprend les délais de cette méthode (30 jours prorogeables, 60 jours, recours dans les 30 jours).
-4. **Durée maximale sur place : trois mois** (six mois en cas de graves irrégularités qui privent la comptabilité de valeur probante), à partir de la première intervention, **sous peine de nullité de l'imposition** (L. 52). Elle vaut si le chiffre d'affaires ne dépasse pas les seuils du régime simplifié auxquels renvoie L. 52 : **945 000 euros** (vente, restauration, logement) ou **286 000 euros** (autres activités et professions non commerciales) à partir de 2026 (BOFiP BOI-BAREME-000036 du 01/07/2026, seuils « pour l'année 2026 » ; BOI-BAREME-000044 du 19/08/2026 pour 2026 à 2028) ; le barème de 2023 à 2025 était de 840 000 et 254 000 euros, et le BOFiP ne dit pas lequel retenir pour un exercice antérieur à 2026 ; activité agricole : limite de l'article 69 du CGI, non relevée ici. Au **01/01/2027**, L. 52 renverra au c du III de l'article 302 septies A bis du CGI, dont le texte à venir écrit 840 000 et 254 000 euros, actualisés tous les trois ans (loi 2025-127, art. 38) : pour un contrôle commencé en 2027 avec un chiffre d'affaires entre ces valeurs et 945 000 ou 286 000 euros, relire le BOFiP du jour avant de conclure. Exceptions : instruction des observations après la vérification, comptes mixtes, activité occulte, flagrance, enquête judiciaire, comptabilité informatisée sans fichier remis (voir ci-dessous).
+4. **Durée maximale sur place : trois mois** (six mois en cas de graves irrégularités qui privent la comptabilité de valeur probante), à partir de la première intervention, **sous peine de nullité de l'imposition** (L. 52). Elle vaut si le chiffre d'affaires ne dépasse pas les seuils du régime simplifié auxquels renvoie L. 52 : **945 000 euros** (vente, restauration, logement) ou **286 000 euros** (autres activités et professions non commerciales) à partir de 2026 (BOFiP BOI-BAREME-000036 du 01/07/2026, seuils « pour l'année 2026 » ; BOI-BAREME-000044 du 19/08/2026 pour 2026 à 2028) ; le barème de 2023 à 2025 était de 840 000 et 254 000 euros, et le BOFiP ne dit pas lequel retenir pour un exercice antérieur à 2026 ; activité agricole : limite de l'article 69 du CGI, non relevée ici. Au **01/01/2027**, L. 52 renverra au c du III de l'article 302 septies A bis du CGI, dont le texte à venir écrit 840 000 et 254 000 euros, actualisés tous les trois ans (loi 2025-127, art. 38) : pour un contrôle commencé en 2027 avec un chiffre d'affaires entre ces valeurs et 945 000 ou 286 000 euros, relire le BOFiP du jour avant de conclure. Exceptions : instruction des observations après la vérification, comptes mixtes, activité occulte, flagrance fiscale (pour l'exercice du procès-verbal et les années antérieures), enquête ou information judiciaire ouverte dans le cas de L. 188 B (plainte de l'administration pour fraude fiscale) et encore en cours à la fin du délai (BOFiP BOI-CF-PGR-20-30, § 160 à 170, lu le 29/12/2026), comptabilité informatisée sans fichier remis (voir ci-dessous).
 5. **Débat oral et contradictoire** : le vérificateur doit offrir le dialogue pendant le contrôle ; quand il se déroule au siège, l'offre est présumée et c'est à l'entreprise de prouver le contraire (BOFiP BOI-CF-PGR-20-20).
 6. **Lieu** : depuis le 01/01/2024, la vérification peut se tenir ailleurs que dans l'entreprise, d'un commun accord ; à défaut d'accord, l'administration peut décider de la tenir dans ses locaux (L. 13, I). Si les documents quittent l'entreprise, exiger une demande écrite de son côté et un reçu détaillé, restitution comprise.
 7. **Information sur les conséquences financières** (L. 48) : la proposition de rectification doit indiquer le montant des droits, taxes et pénalités avant que le contribuable réponde. Si l'administration modifie ensuite ses rehaussements, elle l'écrit avant la mise en recouvrement.
@@ -182,7 +173,7 @@ Chaque papier ouvre une phase et un délai différents :
 - **Vérification de comptabilité** : si la comptabilité est informatisée, le fichier des écritures comptables sous forme dématérialisée, au format fixé par l'article A. 47 A-1, est remis **au début des opérations de contrôle**, c'est-à-dire à la première intervention (L. 47 A, I). Tous les exercices vérifiés.
 - **Examen de comptabilité (à distance)** : fichier envoyé **dans les 15 jours** suivant la réception de l'avis (L. 47 AA). L'administration doit envoyer sa proposition de rectification ou l'absence de rectification au plus tard **six mois** après réception du fichier.
 - **Si on ne le remet pas ou s'il n'est pas conforme** : amende de **5 000 euros**, ou, en cas de rectification, **10 % des droits** mis à la charge si ce montant est plus élevé (article 1729 D, I) ; une seule fois par contrôle quel que soit le nombre d'exercices. Pour l'examen de comptabilité : amende de **5 000 euros** (1729 D, II) et possible annulation de la procédure, remplacée par une vérification sur place. Les bases d'imposition peuvent être **évaluées d'office** quand le contrôle ne peut avoir lieu du fait du contribuable (L. 74), avec renversement de la charge de la preuve.
-- **Effet sur la durée** : le délai de trois mois (ou six) est **suspendu** jusqu'à la remise ; fichier non remis ou non conforme sur un seul exercice : la limite de durée ne s'applique plus à tout le contrôle (BOFiP BOI-CF-IOR-60-40-10, 15/12/2021).
+- **Effet sur la durée** : le délai de trois mois (ou six) ne court pas tant que le fichier n'est pas remis complet et conforme ; il suffit qu'un seul exercice manque ou soit non conforme pour que ce soit vrai de tout le contrôle. Il court à partir de la remise d'un fichier conforme pour tous les exercices (BOFiP BOI-CF-IOR-60-40-10, 15/12/2021, § 210 à 240, relu le 29/12/2026).
 - **Tests avant remise** : l'administration fournit gratuitement le logiciel « Test Compta Demat » (page « Outil de test des fichiers des écritures comptables (FEC) » sur economie.gouv.fr, lue le 18/11/2026).
 - **Dispensés** par tempérament : les auto-entrepreneurs, et les SCI soumises aux seuls revenus fonciers dont tous les associés sont des personnes physiques (BOFiP BOI-CF-IOR-60-40-10).
 - L'administration ne peut faire que des tris, classements et calculs sur les copies ; elle les détruit avant la mise en recouvrement. Traitements informatiques plus poussés : écrit de l'administration, choix du contribuable entre trois options (L. 47 A, II).
@@ -197,7 +188,7 @@ Table détaillée avec points de départ et exemples : [Délais et étapes d'un 
 4. **Désaccord persistant** : **dans les 30 jours francs** de la réception de la réponse, au choix ou ensemble : **recours hiérarchique** (inspecteur divisionnaire ou principal, nom sur l'avis), puis **interlocuteur** (30 jours francs à partir du compte rendu du recours ; saisie directe possible quand le supérieur du vérificateur a lui-même signé des pénalités exclusives de bonne foi), et **commission départementale** (30 jours, R*59-1 ; compétente sur les résultats et chiffres d'affaires déterminés au réel, les charges déductibles, les amortissements et provisions : L. 59 A ; elle se prononce sur les faits, pas sur une question de droit pure). Délais de recours : BOFiP BOI-CF-PGR-20-10 du 15/11/2023 et charte 2024.
 5. **Mise en recouvrement** : avis de mise en recouvrement pour les impôts d'entreprise. L'administration peut y procéder sans délai après avoir informé des rehaussements modifiés (L. 48). Mais si la commission a été demandée dans les 30 jours francs de la réception de la réponse aux observations, sur un désaccord de sa compétence, les rehaussements qui lui sont soumis ne peuvent être mis en recouvrement qu'après la notification de son avis ([BOI-CF-IOR-10-50-30 du 19/05/2021, § 340](https://bofip.impots.gouv.fr/bofip/12989-PGP.html/identifiant=BOI-CF-IOR-10-50-30-20210519), lu le 25/12/2026). Une demande tardive ou portant sur une pure question de droit ne suspend rien ([BOI-CF-CMSS-20-30 du 24/11/2014, § 140 et 190](https://bofip.impots.gouv.fr/doctrine/BOI-CF-CMSS-20-30), lu le 25/12/2026).
 6. **Paiement** : après un contrôle, pas de lettre de relance. Sans paiement ni réclamation avec demande de sursis, le comptable envoie une **mise en demeure de payer qui laisse 30 jours**, puis peut saisir (L. 257-0 B ; BOFiP BOI-REC-PREA-10-20 du 19/08/2020). Pas de majoration de 5 % sur ces rappels (voir « Chiffrer le risque »). Pour étaler : demander un plan de règlement au comptable.
-7. **Réclamation** : jusqu'au **31 décembre de la deuxième année suivant** celle de la mise en recouvrement (R*196-1, en vigueur depuis le 30/07/2026). **Sursis de paiement** : le demander expressément dans la réclamation en chiffrant le dégrèvement demandé ; la partie contestée n'est plus exigible jusqu'à la décision. Au-delà de **4 500 euros** de droits contestés, il faut offrir des garanties (caution, nantissement, etc.) dans les 15 jours de l'invitation du comptable, sinon il peut prendre des mesures conservatoires (L. 277, R*277-1, R277-7). Une demande de remise gracieuse, elle, ne suspend rien.
+7. **Réclamation** : jusqu'au **31 décembre de la deuxième année suivant** celle de la mise en recouvrement (R*196-1, en vigueur depuis le 30/07/2026) ou, si c'est plus tard, jusqu'à la fin du délai propre au contribuable rectifié, égal à celui de l'administration ([R*196-3](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006316308)) : pour une reprise ordinaire de trois ans, le **31 décembre de la troisième année suivant** celle de la proposition de rectification ([BOI-CTX-PREA-10-40 du 22/04/2026](https://bofip.impots.gouv.fr/bofip/186-PGP.html/identifiant=BOI-CTX-PREA-10-40-20260422), § 45 et 90, lus le 29/12/2026). Exemple : proposition reçue et mise en recouvrement en 2026, réclamation jusqu'au 31/12/2029, et non 31/12/2028. **Sursis de paiement** : le demander expressément dans la réclamation en chiffrant le dégrèvement demandé ; la partie contestée n'est plus exigible jusqu'à la décision. Au-delà de **4 500 euros** de droits contestés, il faut offrir des garanties (caution, nantissement, etc.) dans les 15 jours de l'invitation du comptable, sinon il peut prendre des mesures conservatoires (L. 277, R*277-1, R277-7). Une demande de remise gracieuse, elle, ne suspend rien.
 8. **Charge de la preuve** : si vous avez accepté (même tacitement) ou si votre comptabilité est rejetée pour graves irrégularités, c'est à vous de prouver l'exagération ; sinon, après observations dans le délai, c'est à l'administration (L. 192 ; BOFiP BOI-CF-IOR-10-50-20).
 
 ## Chiffrer le risque
@@ -236,14 +227,14 @@ Aucune statistique officielle de fréquence n'a été relevée : la liste de [Po
 | Conservation des documents (droit de communication) | 6 ans | **10 ans** | Documents dont le délai expire après le 01/01/2027 | Loi 2026-534 du 25/06/2026, art. 36 (L. 102 B) |
 | Contrôle inopiné des caisses | Détention du justificatif du logiciel de caisse | S'étend aux **terminaux de paiement** et aux comptes bancaires qui reçoivent les fonds ; amende de **7 500 euros par appareil** non présenté | 27/06/2026 | Loi 2026-534 art. 87 (L. 80 O en vigueur depuis le 27/06/2026, art. 1770 quaterdecies) |
 | Justificatif du logiciel de caisse | Certificat d'organisme accrédité seul (loi de finances pour 2025) | Certificat **ou** attestation individuelle de l'éditeur ; sans l'un ou l'autre, 7 500 euros par logiciel (1770 duodecies) | 21/02/2026 | Loi 2026-103 de finances pour 2026, art. 125 ; CGI art. 286, I, 3° bis ; BOFiP du 25/03/2026 |
-| Justificatif du logiciel de caisse, à partir de 2027 | Certificat ou attestation individuelle de l'éditeur | L'amende de 7 500 euros par logiciel ne vise plus que l'absence du **certificat** : ne pas promettre qu'une attestation de l'éditeur suffira encore, demander le certificat à l'éditeur ; un décret doit préciser les caractéristiques du logiciel | 01/01/2027 | [CGI art. 1770 duodecies, version au 01/01/2027](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054567638) et [code des impositions sur les biens et services, art. L216-40](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054525377), lus le 22/12/2026 |
+| Justificatif du logiciel de caisse, à partir de 2027 | Certificat ou attestation individuelle de l'éditeur | L'attestation individuelle **reste admise** : l'article 286 est maintenu en vigueur jusqu'au texte réglementaire qui le reprendra, et aucun n'était paru au Journal officiel du 30/12/2026. Point non réglé : l'amende de 7 500 euros par logiciel ne nomme plus que le **certificat** prévu en application de L. 216-40, article qui renvoie à un décret, pas paru non plus ; le contrôle inopiné ne nomme lui aussi que le certificat, mais renvoie à L. 216-48. Rien n'assure donc que l'attestation suffise à écarter l'amende en 2027. À faire : garder sa caisse et son attestation (à son nom, pour la version utilisée), demander à l'éditeur un certificat ou la date à laquelle il l'aura, relire la règle à la parution du décret | 01/01/2027 | [CGI art. 286, I, 3° bis et note](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054337091), [ordonnance 2025-1247, art. 15](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000054567046), [CGI art. 1770 duodecies, version au 01/01/2027](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054567638) et [code des impositions sur les biens et services, art. L216-40](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054525377), lus le 30/12/2026 |
 | Reprise quand l'administration fait jouer l'assistance d'un autre État | Pas de règle | Pour une procédure de L. 45, II ou III annoncée dans le délai normal, reprise des omissions constatées dans cette procédure jusqu'au 31/12 de la troisième année suivant la fin de ce délai. Distinguer une seconde vérification : le 9° de L. 51 qui visait ce cas ne figure plus dans la [version du 01/01/2027](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054567356), lue le 26/12/2026. Vérifier les autres exceptions, notamment le 6° pour L. 188 A | 27/06/2026 | Loi 2026-534 art. 85 (L. 188 AA, L. 51, 9°) |
 | Numéros des articles de TVA | Code général des impôts | Le contrôle inopiné (L. 80 O) renvoie au L. 216-48, qui traite des données d'encaissement. Pour les caractéristiques du logiciel et le certificat, suivre le renvoi de 1770 duodecies à L. 216-40. Au contrôle inopiné, fournir le justificatif manquant sous 30 jours pour éviter l'amende. Si l'amende est appliquée, les 60 jours pour se mettre en conformité courent dès la remise ou réception du procès-verbal, de la proposition de rectification ou de la notification prévue à L. 76 | 01/01/2027 | [LPF L. 80 O](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054895683), [ordonnance 2026-671, L. 216-40 et L. 216-48](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054497160) et [CGI 1770 duodecies](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054567638), lus le 26/12/2026 |
 | Versions au 01/01/2027 de L. 13, L. 47 A et 1727 | Renvois au seul code général des impôts | Renvois ajoutés au code des impositions sur les biens et services. Le lieu du contrôle, le fichier à remettre au début et le taux de 0,20 % ne changent pas. L'intérêt de retard vise aussi la sortie d'un bien d'un régime d'exonération de TVA dont les conditions n'ont pas été respectées | 01/01/2027 | [L. 13](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054567375), [L. 47 A](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053189274) et [1727](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053188950), comparés aux versions de 2026 le 27/12/2026 |
 | Intérêt de retard | 0,40 % par mois (jusqu'au 31/12/2017) | **0,20 %** par mois, pérennisé | 01/01/2018, pérennisé par la loi de finances pour 2021 | Art. 1727 ; BOFiP BOI-CF-INF-10-10-20 |
 | Régularisation en cours de contrôle | Intérêt plein | **70 %** de l'intérêt | 12/08/2018 ; doctrine mise à jour le 21/01/2026 | L. 62 ; BOFiP BOI-CF-IOR-20-10 |
-| Contrôle informatisé (voté, pas encore publié) | Résultat des traitements informatiques remis sous forme dématérialisée ou non, au choix de l'entreprise | Résultat des traitements qui fondent un redressement communiqué **seulement sous forme dématérialisée**, au plus tard avec la proposition de rectification ; normes des copies de fichiers fixées par arrêté | Attend la publication de la loi de finances pour 2027 | [Texte adopté le 18/12/2026, n° 413](https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire), L. 47 A et L. 47 AB, lu le 27/12/2026 ; loi absente du Journal officiel du 27/12/2026 |
-| Contenus publics en ligne (voté, pas encore publié) | Expérimentation (loi 2019-1479, art. 154) | L'administration pourra collecter automatiquement les contenus rendus publics sur les plateformes en ligne, pour rechercher une activité occulte, des recettes dissimulées ou une fausse domiciliation | Attend la publication de la loi et un décret | Même texte, L. 80 S nouveau |
+| Contrôle informatisé | Résultat des traitements informatiques remis sous forme dématérialisée ou non, au choix de l'entreprise | Résultat des traitements qui fondent un redressement communiqué **seulement sous forme dématérialisée**, au plus tard avec la proposition de rectification ; normes des copies de fichiers fixées par arrêté | Contrôles engagés depuis le 01/01/2027 pour L. 47 A | [loi n° 2026-1330 du 30 décembre 2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055398620), L. 47 A et L. 47 AB, lue le 31/12/2026 |
+| Contenus publics en ligne | Expérimentation (loi 2019-1479, art. 154) | L'administration peut collecter automatiquement les contenus rendus publics sur les plateformes en ligne, pour rechercher une activité occulte, des recettes dissimulées ou une fausse domiciliation ; données sans lien détruites sous cinq jours ouvrés | À la parution d'un décret en Conseil d'État ; l'expérimentation actuelle continue d'ici là, au plus tard jusqu'au 30/09/2027 (art. 101, IV) | Même loi, art. 101, L. 80 S nouveau, jugé conforme ([décision n° 2026-919 DC](https://www.conseil-constitutionnel.fr/decision/2026/2026919DC.htm), lue le 31/12/2026) |
 
 Les règles de **durée** (trois mois, L. 52 en vigueur depuis le 01/01/2022), de **réponse** (30 jours, L. 57 depuis le 01/05/2010) et d'**administration** (60 jours, L. 57 A depuis le 01/01/2017) n'ont pas changé sur la période lue.
 
@@ -287,7 +278,7 @@ La personne peut ignorer les méthodes, en changer, sauter une étape. Questions
 
 1. Chaque règle ou chiffre affirmé a une **source datée** (« lu sur Légifrance le 27/12/2026 ») ; une règle dont le texte officiel n'a pas été relu en ligne est signalée comme telle (« relevée le 18/11/2026, texte officiel pas encore relu ; à reconfirmer avant d'agir »).
 2. **Ne jamais inventer** : ni fait, ni chiffre, ni règle ; un fait absent est soit une hypothèse déclarée comme telle, soit une question à la personne, et ce qui n'est pas relevé est dit non relevé. Un délai est toujours calculé avec la date de réception, jamais avec celle du courrier.
-3. **Prévenir** quand une règle vient de changer : seuils 2026 à 2028 et renvoi de L. 52 au 01/01/2027, lieu de contrôle, loi du 25/06/2026, attestation de caisse rétablie le 21/02/2026 puis certificat seul visé au 01/01/2027, articles de TVA renumérotés au 01/01/2027 (ordonnance du 17/12/2025), loi de finances pour 2027 votée le 18/12/2026 et pas encore publiée au 27/12/2026.
+3. **Prévenir** quand une règle vient de changer : seuils 2026 à 2028 et renvoi de L. 52 au 01/01/2027, lieu de contrôle, loi du 25/06/2026, attestation de caisse rétablie le 21/02/2026 et toujours admise au 01/01/2027, sans garantie qu'elle suffise à écarter l'amende, qui ne nomme plus que le certificat, articles de TVA renumérotés au 01/01/2027 (ordonnance du 17/12/2025), résultats du contrôle informatisé remis seulement sous forme dématérialisée (loi de finances pour 2027).
 
 
 ## Pas d'outil de calcul

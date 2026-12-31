@@ -8,5 +8,5 @@
 - **TéléRC** : service en ligne de dépôt de la demande d'homologation.
 - **Indemnité spécifique** : somme versée au salarié, au moins égale à l'indemnité légale de licenciement.
 - **Salaire de référence** : base de calcul, la plus favorable entre deux moyennes.
-- **Contribution patronale** : 40 % de la part exonérée de l'indemnité, à la charge de l'employeur (Code de la sécurité sociale, art. L137-12, depuis le 01/01/2026).
+- **Contribution patronale** : 40 % de la part exonérée de l'indemnité, à la charge de l'employeur (Code de la sécurité sociale, art. L137-12, depuis le 31/12/2025).
 - **PASS** : plafond annuel de la sécurité sociale, qui borne les exonérations : 48 060 € en 2026 (arrêté du 22/12/2025), puis 48 900 € à partir du 1er janvier 2027 (4 075 € par mois, arrêté du 18/11/2026, Journal officiel du 28/11/2026) : 2 fois le plafond = 96 120 € en 2026 et 97 800 € en 2027 ; 10 fois = 480 600 € et 489 000 €.

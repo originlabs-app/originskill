@@ -3,8 +3,8 @@
 Méthode proposée, jamais imposée. Règles relevées le 30/09/2026, textes officiels relus le 29/11/2026 ; l'année de 360 jours
 est une convention de calcul, que le texte ne fixe pas (relu le 12/12/2026).
 
-1. **Fixer la base amortissable.** Prix hors taxes si la TVA est récupérable (assujetti à un régime réel, hors véhicule de tourisme) ; prix toutes
-   taxes comprises si elle ne l'est pas (franchise en base, véhicule de tourisme). Frais d'installation et de mise en route : à ajouter par la
+1. **Fixer la base amortissable.** Prix hors taxes si la TVA est récupérable (assujetti à un régime réel, hors véhicule de tourisme ordinaire) ; prix toutes
+   taxes comprises si elle ne l'est pas (franchise en base, véhicule de tourisme qui n'est pas l'outil d'un taxi, d'un VTC, d'une auto-école ou d'un loueur). Frais d'installation et de mise en route : à ajouter par la
    personne si elle les a payés, l'outil n'en devine pas. Droits de mutation, honoraires, commissions et frais d'actes : au choix de
    l'entreprise, dans le coût (méthode de référence) ou en charges, le même choix pour tous ses biens (plan comptable général, art. 213-8 et 213-22).
 2. **Fixer la durée et la mise en service.** La durée est celle que la personne retient pour ce bien ; une petite entreprise (code de commerce,

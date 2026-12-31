@@ -1,6 +1,6 @@
 # Exemples chiffrés
 
-**Exemple 1. Gérant majoritaire d'EURL, revenu moyen de 38 000 euros, arrêt de 45 jours.** 38 000 / 730 = 52,05 euros par jour ; trois jours de carence, 42 jours indemnisés : 2 186,10 euros bruts. À 60 000 euros de revenu moyen, le plafond de 48 060 euros limite l'indemnité à 65,84 euros par jour (27 jours sur 30 : 1 777,68 euros).
+**Exemple 1. Gérant majoritaire d'EURL, revenu moyen de 38 000 euros, arrêt de 45 jours.** 38 000 / 730 = 52,05 euros par jour ; trois jours de carence, 42 jours indemnisés : 2 186,10 euros bruts. À 60 000 euros de revenu moyen, le plafond de 48 060 euros limite l'indemnité d'un artisan ou d'un commerçant à 65,84 euros par jour (27 jours sur 30 : 1 777,68 euros).
 
 **Exemple 2. Président de SASU payé 2 000 euros bruts par mois, arrêt de 30 jours à partir du 5 octobre 2026.** Indemnité du régime général de 32,88 euros par jour, 27 jours indemnisés : 887,76 euros.
 

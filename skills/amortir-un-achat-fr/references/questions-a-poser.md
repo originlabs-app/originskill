@@ -7,6 +7,7 @@ Le montant et la nature du bien permettent déjà de distinguer charge et immobi
 | Durée d'amortissement | « Sur combien d'années comptez-vous amortir ce bien ? » | Aucune : pas de plan sans durée | Tout le plan |
 | Date de mise en service | « À quelle date le bien est-il mis en service ? » | Aucune | Le prorata de la première année |
 | Nature du bien | « De quel bien s'agit-il (matériel, outil, mobilier, logiciel, ordinateur, véhicule, agencement) ? » | Autre bien : seuil non appliqué | Le seuil de 500 €, le dégressif, le plafond |
+| Usage de la voiture | « À quoi sert cette voiture : taxi ou VTC, ambulance, auto-école, location à des clients ? » À poser seulement si l'activité le laisse penser | Voiture ordinaire, dit | La TVA récupérable, le plafond |
 | Taux de CO2 (véhicule) | « Quel est le taux d'émission de CO2 en g/km (WLTP, carte grise) ? » | Aucune : plafond non appliqué | Le plafond, la part à réintégrer |
 | Régime de TVA | « Êtes-vous en franchise en base de TVA ou assujetti ? » | TVA récupérable : base hors taxes | La base amortissable (hors taxes ou TTC) |
 | Taux de TVA | « Quel taux de TVA a été appliqué à l'achat ? » | 20 % | Le passage du HT au TTC |

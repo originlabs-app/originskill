@@ -25,35 +25,39 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 
 ## Le fait qui décide
 
-- Décision ordinaire de SARL, dont nommer ou révoquer un gérant : plus de la moitié de toutes les parts à la première consultation (L223-29).
-- Décision ordinaire de SARL, et elle seule, en seconde consultation : la majorité des votes émis suffit, sauf clause contraire.
-- SARL créée après le 03/08/2005, modification des statuts : deux tiers des parts présentes ou représentées, ou plus si les statuts l'exigent, jamais l'unanimité (L223-30).
+- Décision ordinaire de SARL, dont nommer un gérant : plus de la moitié de toutes les parts à la première consultation (L223-29).
+- Décision ordinaire de SARL, et elle seule, au second vote : la majorité des votes émis suffit, sauf clause contraire.
+- SARL, déplacer le siège en France : plus de la moitié de toutes les parts, sans second vote aux votes émis (L223-30).
+- SARL, siège déplacé par le gérant : ratifié comme une décision ordinaire.
+- SARL, incorporer des réserves ou bénéfices au capital : au moins la moitié de toutes les parts (L223-30).
+- SARL, passer en SAS (L227-3) ou changer de nationalité : unanimité.
+- SARL créée après le 03/08/2005, autre modification des statuts : deux tiers des parts présentes ou représentées, ou plus si les statuts l'exigent, sans aller à l'unanimité (L223-30).
 - SARL créée après le 03/08/2005, quorum de ce vote : un quart des parts à la première convocation, un cinquième à la seconde, ou plus si les statuts l'exigent.
-- SARL créée avant le 03/08/2005 et restée à l'ancien régime, modification des statuts : trois quarts de toutes les parts, sans quorum (L223-30, à confirmer).
-- Gérant de SARL nommé dans les statuts : le remplacer relève aussi de la majorité ordinaire, second vote compris, sauf statuts plus exigeants.
-- Gérant nommé hors des statuts : son remplacement relève de la majorité ordinaire.
-- SAS à plusieurs associés : seule la clause exacte des statuts donne forme, quorum et majorité (L227-9).
+- SARL créée avant le 03/08/2005 et restée à l'ancien régime, autre modification des statuts : trois quarts de toutes les parts, sans quorum (L223-30).
+- Révoquer ou remplacer un gérant de SARL, nommé ou non dans les statuts : majorité ordinaire, second vote compris, sauf statuts plus exigeants (L223-25).
+- SAS à plusieurs associés : la clause exacte des statuts donne forme, quorum et majorité (L227-9), avec au moins la majorité des voix exprimées.
 - SASU ou EURL : l'associé unique décide par écrit, sans convocation, quorum ni vote.
 - Clause « voix exprimées » : les abstentions ne comptent pas.
 - Clause « présentes ou représentées » : les abstentions comptent dans la base.
-- Clause « toutes les voix » : les absents comptent aussi dans la base.
+- Clause « toutes les voix » : les absents comptent aussi.
 - Seuil « plus de la moitié » : 50 sur 100 échoue, il faut 51.
 - Seuil « au moins deux tiers » ou « trois quarts » : l'égalité exacte suffit.
-- Quorum manqué, ou majorité ordinaire manquée en SARL : une seconde consultation s'ouvre.
+- Majorité ordinaire manquée en SARL : une seconde consultation s'ouvre, sauf clause contraire des statuts (L223-29).
+- Quorum manqué : seconde convocation en SARL ; en SAS, selon les statuts.
 - Quorum atteint et majorité manquée, hors décision ordinaire de SARL : résolution rejetée ; revoter exige une nouvelle assemblée.
 - Nouveau gérant de SARL au-delà de 50 % du capital : il est majoritaire, donc travailleur indépendant.
 - Gérant de SARL avec conjoint, partenaire de Pacs ou enfants mineurs associés : leurs parts s'ajoutent aux siennes pour ces 50 %.
 - Plusieurs gérants de SARL : chacun est majoritaire dès que les cogérants ont ensemble plus de la moitié des parts.
 - Gérant de SARL minoritaire, égalitaire ou non associé : il est assimilé-salarié au régime général, sans assurance chômage.
-- Gérant rémunéré devenant assimilé-salarié : paie et déclarations sociales se préparent avec le comptable avant le premier versement.
+- Gérant rémunéré devenant assimilé-salarié : paie et déclarations sociales à préparer avant le premier versement.
 - Pacte d'associés : il peut ajouter ses clauses de décision, d'agrément ou de préemption.
 
 ## Ce qui vient de changer
 
-- Clause de SAS sous la majorité des voix exprimées : depuis l'arrêt du 15/11/2024, elle ne peut pas faire adopter une décision (Cass., ass. plén., n° 23-16.670).
+- Clause de SAS sous la majorité des voix exprimées : elle est réputée non écrite (Cass., ass. plén., 15/11/2024, n° 23-16.670).
 - Décision prise depuis le 01/10/2025 et contestée : le juge contrôle en plus le grief du demandeur, l'incidence sur le sens de la décision et l'absence de conséquences excessives pour la société (C. civ. 1844-12-1).
 - Action en nullité : deux ans au lieu de trois (C. civ. 1844-14) ; décision d'avant le 01/10/2025 : deux ans depuis cette date, trois ans au plus depuis la décision.
-- SARL sans assemblée : L223-27, version du 14/09/2024, ouvre d'autres modalités, sous conditions à lire dans l'article.
+- SARL sans assemblée : L223-27 (14/09/2024) ouvre d'autres modalités, sous conditions à y lire.
 
 ## Les pièges
 
@@ -61,8 +65,8 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Associé de SARL mal convoqué : le risque d'annulation se mesure en refaisant le calcul avec son vote contre.
 - SARL créée après le 03/08/2005, vote refait aux deux tiers : les parts de l'associé mal convoqué entrent aussi dans la base.
 - SARL, convocation irrégulière, avant annonce légale et déclaration : on peut reconvoquer tous les associés par lettre recommandée et revoter, au plus tôt 15 jours après l'envoi, jour d'envoi non compté, ou plus tard si les statuts l'exigent.
-- SARL, convocation irrégulière, autre solution avant ces formalités : se réunir sans reconvoquer, tous présents ou représentés ; l'action en nullité pour ce motif n'est alors pas recevable. Résolutions et rapport du gérant doivent quand même avoir été envoyés 15 jours avant.
-- SARL réunie sans reconvoquer, tous présents ou représentés : le PV le constate pour chaque associé avec ses parts, pouvoirs annexés.
+- SARL, convocation irrégulière, autre solution avant ces formalités : se réunir sans reconvoquer, tous présents ou représentés ; l'action en nullité pour ce motif n'est alors pas recevable. Résolutions et rapport du gérant s'envoient quand même 15 jours avant.
+- SARL réunie sans reconvoquer : le PV constate que tous sont présents ou représentés, avec les parts de chacun, pouvoirs annexés.
 - PV à antidater : interdit, il porte la date et le lieu réels de la réunion (R223-24).
 - Démission ou date d'effet antérieure au vote : elle se rappelle dans la résolution avec sa propre date.
 - Augmentation de capital en argent, capital de départ pas entièrement versé : opération impossible, et nulle en SARL (L223-7) ; le solde se verse avant de convoquer.
@@ -76,16 +80,15 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 ## Ce qu'on oublie de lui dire
 
 - Convocation en SARL, même par courriel : date limite, l'assemblée moins 15 jours ; un ou deux jours plus tôt par sécurité.
-- Décision prise, même par un associé unique : elle s'inscrit au registre, oubli courant (R223-26 en SARL et EURL).
+- Décision prise, même par un associé unique : elle s'inscrit au registre (R223-26 en SARL et EURL).
 - Transfert de siège de SAS ou SASU : un mois après la décision pour publier l'annonce légale et déclarer au guichet des formalités.
-- Siège de SAS ou SASU transféré dans le ressort d'un autre tribunal : deux avis et liste signée des sièges successifs.
-- Siège de SAS ou SASU transféré vers un autre tribunal : déclaration des bénéficiaires effectifs à refaire.
+- Siège de SAS ou SASU transféré dans le ressort d'un autre tribunal : deux avis, liste signée des sièges successifs, déclaration des bénéficiaires effectifs à refaire.
 - Augmentation en argent dans une SAS : droit préférentiel des associés, ouvert au moins 5 jours de bourse, sauf clôture anticipée.
 - Actions de SAS souscrites en argent : un quart du nominal au moins et toute la prime d'émission se versent aussitôt.
 - Fonds d'une augmentation de SAS : dépôt en banque ou chez un notaire sous 8 jours.
-- Augmentation en argent dans une SAS qui a des salariés : consulter aussi les associés sur une souscription réservée aux adhérents du plan d'épargne d'entreprise.
-- Augmentation votée en SAS : l'annonce légale paraît dans le mois de la décision.
-- Décision manquée : le vote ou le mandat d'un absent peut la faire passer lors d'un nouveau vote.
+- Augmentation en argent dans une SAS qui a des salariés : soumettre aussi au vote une souscription réservée aux adhérents du plan d'épargne d'entreprise.
+- Augmentation votée en SAS : annonce légale dans le mois.
+- Décision manquée : le vote ou le mandat d'un absent peut la faire passer au vote suivant.
 - Registre de SARL ou d'EURL : coté et paraphé sur papier, ou électronique avec signature avancée et horodatage.
 - PV d'assemblée de SARL : il mentionne aussi documents et rapports soumis, résumé des débats et incident technique à distance (R223-24).
 - Consultation écrite en SARL : la réponse de chaque associé s'annexe au PV.
@@ -132,7 +135,7 @@ Si les statuts sont ambigus ou muets sur un point décisif, le dire et faire qua
   jours francs.
 - **Seconde convocation ou seconde consultation** : seulement quand la première n'a pas
   réuni le quorum (ou, en SARL pour les décisions ordinaires, la majorité de plus de la
-  moitié des parts). Quorum atteint et majorité manquée : la résolution est rejetée ; pour
+  moitié des parts, sauf clause contraire des statuts). Quorum atteint et majorité manquée : la résolution est rejetée ; pour
   revoter, convoquer une nouvelle assemblée dans les formes de la première.
 
 Repères clés en SARL (détail plus bas ; majorités en lecture courante, le texte de l'article fait foi) :
@@ -146,6 +149,7 @@ Repères clés en SARL (détail plus bas ; majorités en lecture courante, le te
   présents ou représentés ; quorum d'un quart des parts sur première convocation, d'un
   cinquième sur seconde ; les statuts peuvent exiger plus, sans imposer l'unanimité. SARL d'avant et restée à l'ancien régime : trois quarts de toutes
   les parts, sans quorum. Incorporation de réserves : au moins la moitié des parts.
+  Passage en SAS : unanimité (L227-3).
 - Convocation : au moins 15 jours avant, par lettre recommandée, ou par courriel accepté par
   écrit au moins 20 jours avant. En SAS, tout cela vient des statuts : les lire.
 
@@ -182,6 +186,7 @@ trancher sur ce régime au lieu de laisser deux lectures ouvertes.
 | Modifier les statuts, SARL créée avant le 03/08/2005 et restée à l'ancien régime | trois quarts de toutes les parts (présents ou non), sans quorum ; le nouveau régime ne s'applique que si les associés l'ont adopté dans les conditions de l'article | C. com. L223-30 |
 | Augmenter le capital par incorporation de réserves ou de bénéfices | au moins la moitié des parts sociales (égalité exacte suffisante), par dérogation aux modifications ordinaires | C. com. L223-30 |
 | Augmenter les engagements des associés, changer la nationalité | unanimité | C. com. L223-30 |
+| Transformer la SARL en SAS | unanimité des associés (article lu le 29/12/2026) | C. com. L227-3 |
 | Transférer le siège en France, décidé par les associés | plus de la moitié de toutes les parts, sans second vote aux votes émis | C. com. L223-30 |
 | Ratifier un transfert de siège décidé par le gérant | conditions des décisions ordinaires (L223-29) : plus de la moitié de toutes les parts, puis, sauf statuts contraires, majorité des votes émis en seconde consultation (45 pour, 20 contre, 5 abstentions et 30 absents : non ratifié au premier vote, ratifié au second) | C. com. L223-18 |
 

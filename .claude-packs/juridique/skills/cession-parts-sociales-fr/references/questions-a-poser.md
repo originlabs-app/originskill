@@ -11,4 +11,4 @@ La forme de la société, les clauses des statuts et l'identité de l'acheteur d
 | Situation matrimoniale | « Êtes-vous marié sous la communauté ou pacsé en indivision ? » | Accord du conjoint. |
 | Compte courant | « Avez-vous un compte courant dans la société ? » | Remboursement ou cession de créance. |
 | Taille de la cession | « Cédez-vous plus de la moitié du capital, et combien la société a-t-elle de salariés ? » | Information des salariés. |
-| Retraite du dirigeant | « Partez-vous en retraite dans les deux ans, et dirigez-vous la société depuis cinq ans avec au moins 25 % ? » | Abattement fixe de 500 000 euros. |
+| Retraite du dirigeant | « Partez-vous en retraite dans les deux ans, vendez-vous tous vos titres ou plus de la moitié des droits de vote, et dirigez-vous la société depuis cinq ans avec au moins 25 % et une rémunération qui fait plus de la moitié de vos revenus professionnels ? » | Abattement fixe de 500 000 euros. |

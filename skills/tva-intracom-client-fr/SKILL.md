@@ -4,7 +4,7 @@ description: "Facturer un client professionnel d'un autre pays de l'Union europ�
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 11/12/2026 et le 27/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Le compte gratuit vérifie en direct le numéro de TVA de votre client européen, contrôle les mentions de la facture et convertit une devise au taux de la BCE.
+> **Version gratuite : règles datées entre le 11/12/2026 et le 29/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Le compte gratuit vérifie en direct le numéro de TVA de votre client européen, contrôle les mentions de la facture et convertit une devise au taux de la BCE.
 
 # Avant de lire ce qui suit
 
@@ -28,50 +28,51 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Biens expédiés de France vers un autre État membre : facture sans TVA française si le client a donné, avant le départ, un numéro de TVA d'un autre État membre, actif dans VIES le jour de l'opération.
 - Numéro non valide : TVA française en principe, même si le client se dit professionnel.
 - Biens restés en France ou transport non prouvé : TVA française due, même avec un numéro valide.
-- Service à un professionnel de l'Union : en règle générale, facture sans TVA française, mention « Autoliquidation », TVA due par le client dans son pays.
-- Service rattaché à un immeuble en France (travaux, architecte, agence, hôtel) : TVA française, même pour un client étranger.
-- Restauration sur place, accès à un salon ou à un spectacle en France : TVA française aussi.
+- Service à un professionnel de l'Union, règle générale : facture sans TVA française, mention « Autoliquidation », TVA due par le client dans son pays, sauf franchise européenne du vendeur dans ce pays.
+- Vendeur en franchise européenne dans le pays du client (numéro finissant par EX) : service exonéré s'il est situé dans ce pays, sans TVA, « Autoliquidation » ni déclaration européenne de services (DES).
+- Service rattaché à un immeuble en France (travaux, architecte, agence, hôtel) : TVA française, même si le client est étranger.
+- Restauration sur place, accès à un salon ou spectacle en France : TVA française.
 - Transport de passagers : TVA française sur la distance parcourue en France.
 - Véhicule terrestre remis en France pour trente jours au plus : TVA française. Vérifier lieu, dates et heures sur les bons de remise et retour.
-- VIES ou pays en panne : rien n'est tranché ; relancer plus tard, ou obtenir une attestation d'assujettissement du fisc du client.
-- Client particulier de l'Union : TVA française en principe, régime des ventes à distance à examiner.
+- VIES en panne : rien n'est tranché ; relancer plus tard, ou obtenir une attestation d'assujettissement du fisc du client.
+- Client particulier de l'Union : TVA française en principe, ventes à distance à examiner.
 - Sous-traitant de travaux en France pour une entreprise assujettie : facture hors taxe, mention « Autoliquidation », TVA payée par le donneur d'ordre.
 - Sous-traitant en franchise en base : pas d'autoliquidation, « TVA non applicable, article 293 B du CGI », ou « article L. 233-3 du CIBS » dès 2027.
-- Travaux en France facturés en direct au client final : TVA française sur la facture.
-- Nettoyage, location d'engins ou études sous contrat séparé des travaux : facture avec TVA.
+- Travaux en France facturés en direct au client final : TVA française, sauf vendeur en franchise en base ou opération exonérée.
+- Nettoyage, engins ou études sous contrat séparé des travaux : facture avec TVA.
 - Nettoyage, engins ou études dans le contrat des travaux sous-traités : autoliquidation pour le tout.
-- Maintenance sous-traitée limitée à l'intervention, pièces facturées à part : facture avec TVA.
+- Maintenance sous-traitée, intervention seule, pièces facturées à part : facture avec TVA.
 - Vendeur en franchise en base : pas d'exonération des livraisons intracommunautaires.
-- Même vendeur, service à un professionnel de l'Union : « Autoliquidation », la franchise ne couvre que les opérations situées en France.
-- Acheteur sans activité réelle, ce que le vendeur ne pouvait ignorer : exonération perdue.
+- Même vendeur, service à un professionnel de l'Union : « Autoliquidation », la franchise française ne couvre que la France.
+- Acheteur sans activité réelle, le vendeur ne pouvant l'ignorer : exonération perdue.
 
 ## Ce qui vient de changer
 
-- Facture ou pièce fiscale dont le délai de conservation expire après le 1er janvier 2027 : il passe de six à dix ans le 01/01/2027.
-- Règles de TVA : du CGI au CIBS à droit constant le 01/01/2027, et non plus le 01/09/2026.
+- Facture ou pièce fiscale dont le délai de conservation expire après le 1er janvier 2027 : dix ans au lieu de six.
+- Règles de TVA : du CGI au CIBS à droit constant le 01/01/2027, pas le 01/09/2026.
 - Facture de biens exonérée dès le 01/01/2027 : « art. L. 213-12 et L. 213-13 du CIBS » ; « art. 262 ter I du CGI » admise jusqu'au 30/06/2028.
 - Facturation électronique : calendrier inchangé, 01/09/2026 et 01/09/2027.
-- Facture entre professionnels dès le 01/01/2027 : échéance, pénalités de retard et indemnité de 40 € restent obligatoires.
+- Facture entre professionnels en 2027 : échéance, pénalités de retard et indemnité de 40 € restent obligatoires.
 
 ## Les pièges
 
-- État récapitulatif absent ou incomplet : l'exonération tombe, sauf manquement justifié auprès de l'administration.
-- Numéro de TVA demandé au moment de facturer : trop tard, l'acheteur doit l'avoir communiqué avant le départ des biens, sinon la TVA est due en principe.
-- Preuve du numéro reçu à temps : courriel ou bon de commande daté, à garder.
-- Livraison ou facture décalée : numéro à revérifier.
-- Acheteur qui envoie son transporteur : transport présumé avec sa déclaration écrite et deux preuves concordantes, de deux parties indépendantes entre elles, du vendeur et de l'acheteur : deux documents de transport (CMR signée, facture du transporteur), ou un seul avec l'assurance ou la preuve bancaire du paiement du transport. S'il transporte lui-même : aucune présomption.
-- Déclaration écrite de cet acheteur : à recevoir au plus tard le 10 du mois suivant la livraison.
-- Présomption non remplie : le transport se prouve encore par tout moyen.
-- Enlèvement en France : sans preuve immédiate du transport, le vendeur choisit le régime sous sa responsabilité.
-- Client régulier qui enlève en France : obtenir à chaque livraison sa confirmation de réception dans l'autre État, ou copie des documents de transport ou d'assurance.
-- Client occasionnel qui enlève en France : réunir avant la livraison pièce d'identité, justificatif d'établissement et certificat d'immatriculation du véhicule.
-- Client occasionnel, justificatifs insuffisants, par exemple en paiement comptant : facturer la TVA.
+- État récapitulatif absent ou incomplet : l'exonération tombe, sauf manquement justifié au fisc.
+- Numéro de TVA demandé au moment de facturer : trop tard, il doit être communiqué avant le départ des biens, sinon la TVA est due en principe.
+- Preuve du numéro reçu à temps : garder courriel ou bon de commande daté.
+- Livraison ou facture décalée : revérifier le numéro.
+- Acheteur qui envoie son transporteur : transport présumé avec sa déclaration écrite et deux preuves concordantes, de deux parties indépendantes entre elles, du vendeur et de l'acheteur : deux documents de transport (CMR signée, facture du transporteur), ou un seul avec l'assurance ou la preuve bancaire du paiement du transport. Transport par l'acheteur lui-même : aucune présomption.
+- Déclaration écrite de cet acheteur : reçue au plus tard le 10 du mois suivant la livraison.
+- Présomption non remplie : transport à prouver par tout moyen.
+- Enlèvement en France sans preuve immédiate du transport : régime choisi sous la responsabilité du vendeur.
+- Client régulier qui enlève en France : à chaque livraison, confirmation de réception dans l'autre État ou copie des documents de transport ou d'assurance.
+- Client occasionnel qui enlève en France : avant la livraison, pièce d'identité, justificatif d'établissement et carte grise du véhicule.
+- Client occasionnel, justificatifs insuffisants, en paiement comptant par exemple : facturer la TVA.
 - Client occasionnel, justificatifs attendus : une garantie égale à la TVA peut être demandée.
-- Livraison avec son propre véhicule : faire signer à l'arrivée une confirmation de réception et apposer le cachet de l'acheteur sur un double de la facture.
-- CA3 déposée : l'état récapitulatif (biens) et la déclaration européenne de services (DES) restent à transmettre aux douanes.
+- Livraison avec son propre véhicule : confirmation de réception signée à l'arrivée et cachet de l'acheteur sur un double de la facture.
+- CA3 déposée : l'état récapitulatif (biens) et la DES (services) restent à transmettre aux douanes.
 - Service taxé en France, rattaché à un lieu ou exonéré dans le pays du client : pas de DES.
 - Immeuble, repas ou salon hors de France : règles de ce pays à vérifier, « Autoliquidation » non automatique.
-- Livraison de biens exonérée : référence de l'exonération sur la facture, pas « Autoliquidation ».
+- Livraison de biens exonérée : référence de l'exonération à écrire, pas « Autoliquidation ».
 - Livraison exonérée jusqu'à 150 € HT : aucune dispense de mentions.
 - Acompte sur une livraison exonérée : aucune obligation de le facturer.
 - Dans la CA3 : livraison exonérée ligne F2, service non imposable en France ligne E2.
@@ -79,22 +80,22 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 ## Ce qu'on oublie de lui dire
 
 - État récapitulatif ou DES : dépôt sur pro.douane.gouv.fr dans les dix jours ouvrables suivant le mois où la TVA est devenue exigible.
-- Date limite exacte : publiée mois par mois par la douane ; pas de dépôt avant le premier jour du mois suivant.
-- État récapitulatif oublié : le déposer et justifier le manquement avant de refacturer avec TVA.
+- Date limite : publiée chaque mois par la douane ; pas de dépôt avant le premier jour du mois suivant.
+- État récapitulatif oublié : le déposer et se justifier avant de refacturer avec TVA.
 - État récapitulatif ou DES en retard : déposer sans attendre, l'amende est de 750 €.
-- Déclaration non déposée dans les trente jours d'une mise en demeure : amende de 1 500 €.
+- Déclaration toujours absente trente jours après mise en demeure : amende de 1 500 €.
 - Erreur ou oubli dans ces déclarations : 15 € chacun, 1 500 € au plus.
-- Service de faible montant : DES due dès le premier euro.
+- Service autoliquidé de faible montant : DES due dès le premier euro.
 - DES d'un service : mois de l'encaissement pour un acompte, mois de l'exécution pour le solde.
-- Livraison exonérée ou service autoliquidé : facture au plus tard le 15 du mois suivant le fait générateur.
-- Plusieurs opérations du mois pour un client : une facture périodique suffit, au plus tard à la fin du mois.
-- Preuve VIES : saisir son propre numéro de TVA donne un numéro de consultation, à garder avec date, heure et résultat.
+- Livraison exonérée ou service autoliquidé : facture au plus tard le 15 du mois suivant l'opération.
+- Plusieurs opérations du mois pour un client : facture périodique admise, au plus tard à la fin du mois.
+- Preuve VIES : saisir son propre numéro de TVA donne un numéro de consultation à garder, avec date, heure et résultat.
 - Consultation VIES oubliée : la noter faite après coup, sans valeur pour le jour de la vente.
-- Nom rendu par VIES : à rapprocher de celui du client ; non publié, un autre document établit l'identité.
-- TVA française due, client ayant droit à déduction dans son pays : remboursement, dans la limite de ce droit, sur le portail de son pays, au plus tard le 30 septembre de l'année suivante.
+- Nom rendu par VIES : à rapprocher du client ; non publié, un autre document établit l'identité.
+- TVA française due, client ayant droit à déduction dans son pays : remboursement, dans cette limite, sur le portail de son pays, au plus tard le 30 septembre de l'année suivante.
 - Même client, voiture de tourisme louée ou salariés hébergés : TVA non remboursable.
-- Client établi en France ou y devant la TVA sur ses opérations : pas de remboursement, il la déduit en France.
-- TVA facturée par erreur : facture rectificative, après renonciation du client au remboursement par courrier postal et justificatif du service.
+- Client établi en France ou y devant la TVA : pas de remboursement, il la déduit en France.
+- TVA facturée par erreur : facture rectificative, après renonciation postale du client au remboursement et justificatif du service.
 - TVA déjà remboursée au client : facture rectificative interdite.
 - Facture dans une autre monnaie : admise si la TVA est déterminée en euros.
 - Facture en langue étrangère : admise, traduction exigible.
@@ -123,7 +124,7 @@ Pour les ventes à distance à des particuliers dans l’Union européenne, cons
 
 Quand **ne pas** l'utiliser : client hors de l'Union (exportation), vente à un particulier de
 l'Union (régime des ventes à distance et guichet unique, non couvert), vendeur en franchise en
-base, transfert de stocks entre États membres, opération triangulaire, régimes de marge,
+base (sauf les repères donnés plus bas), transfert de stocks entre États membres, opération triangulaire, régimes de marge,
 transport de moyens neufs : ces règles ne sont pas dans cette fiche, elles se lisent à la source officielle ou se voient avec l'expert-comptable. Le calcul complet de la
 CA3 relève de `tva-ca3-fr`, le contrôle d'une facture mention par mention de `facture-conforme-fr`.
 
@@ -144,7 +145,7 @@ un numéro de TVA actif d'un autre État membre, les biens partant de France ver
 262 ter I du CGI), facturée sans TVA, avec le numéro de TVA des deux parties et la référence de
 l'exonération. Vente d'un service à un professionnel de l'Union : en règle générale le client est
 redevable de la TVA dans son pays, la facture porte la mention « Autoliquidation » et le numéro de
-TVA du client. **Le pays du client ne suffit pas : c'est la nature du service qui décide.** Restent taxés
+TVA du client, sauf si le vendeur bénéficie de la franchise européenne dans ce pays (voir « À connaître aussi »). **Le pays du client ne suffit pas : c'est la nature du service qui décide.** Restent taxés
 en France, même pour un client allemand ([article 259 A du CGI](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048835181), lu le
 22/12/2026) : un service rattaché à un immeuble situé en France (travaux, architecte, agence, hôtel),
 la restauration sur place en France, l'accès à un salon ou à un spectacle en France, le transport de
@@ -164,7 +165,7 @@ pas d'activité réelle. La liste des preuves de transport donnée par le BOFiP 
 | Client | Numéro de TVA | Vente | Facturation |
 | --- | --- | --- | --- |
 | Professionnel de l'Union | Actif (VIES « valide »), délivré par un autre État membre et communiqué avant le départ | Biens expédiés vers un autre État membre | Livraison exonérée, sans TVA : numéros de TVA des deux parties, référence de l'exonération, preuve du transport |
-| Professionnel de l'Union | Actif | Service | Sans TVA française en règle générale : « Autoliquidation », numéro de TVA du client ; qualification du lieu de la prestation à confirmer |
+| Professionnel de l'Union | Actif | Service | Sans TVA française en règle générale : « Autoliquidation », numéro de TVA du client, sauf franchise européenne du vendeur dans ce pays ; qualification du lieu de la prestation à confirmer |
 | Professionnel de l'Union | Non valide | Biens ou service | Ne pas facturer hors TVA sur cette base : vérifier la saisie, demander confirmation au client, refaire la consultation |
 | Professionnel de l'Union | Non vérifié (VIES ou pays en panne) | Biens ou service | Ne pas conclure : relancer plus tard, ou demander l'attestation d'assujettissement du client |
 | Particulier | Aucun | Biens ou service | Pas d'exonération sur cette base ; TVA française en principe, régime des ventes à distance à voir avec l'expert-comptable |
@@ -249,7 +250,8 @@ l'Union, les textes du CIBS à citer à partir du 01/01/2027 (lus sur Légifranc
 
 ## À connaître aussi (lu à la source le 25/12/2026)
 
-- Travaux sur un immeuble situé en France : la TVA française est facturée au client final, mais le sous-traitant établi en France qui travaille pour un donneur d'ordre assujetti facture hors taxe avec la mention « Autoliquidation », et le donneur d'ordre acquitte la TVA française. Exception : le sous-traitant en franchise en base n'autoliquide pas et sa facture porte « TVA non applicable, article L. 233-3 du CIBS » à partir du 01/01/2027 (l'ancienne mention, « article 293 B du CGI », reste admise jusqu'au 30/06/2028) (CGI, art. 283, 2 nonies ; [BOI-TVA-DECLA-10-10-20, § 531 à 538](https://bofip.impots.gouv.fr/bofip/3218-PGP.html), version du 09/09/2026, lu le 25/12/2026). Sont visés les travaux de construction, de réparation, d'entretien, de transformation et de démolition, et le nettoyage qui en est l'accessoire dans le même contrat ; restent facturés avec TVA, s'ils font l'objet d'un contrat distinct, le nettoyage, la location d'engins ou de matériel de chantier, les études et la livraison de matériaux. Dans le même contrat que des travaux visés, le tout est autoliquidé. Un contrat de maintenance n'est autoliquidé que s'il prolonge des travaux visés ou prévoit des remplacements de pièces au-delà des menues fournitures ; s'il ne prévoit que l'intervention, pièces facturées à part, il se facture avec TVA ([BOI-RES-TVA-000269](https://bofip.impots.gouv.fr/bofip/15082-PGP.html), lu le 25/12/2026). Le BOFiP vise un donneur d'ordre « assujetti à la TVA en France » et ne traite pas le donneur d'ordre étranger sans numéro de TVA français : ce cas reste à faire confirmer.
+- Travaux sur un immeuble situé en France : la TVA française est facturée au client final, sauf vendeur en franchise en base (CGI, art. 293 B et 293 E, lus le 29/12/2026) ou opération exonérée, mais le sous-traitant établi en France qui travaille pour un donneur d'ordre assujetti facture hors taxe avec la mention « Autoliquidation », et le donneur d'ordre acquitte la TVA française. Exception : le sous-traitant en franchise en base n'autoliquide pas et sa facture porte « TVA non applicable, article L. 233-3 du CIBS » à partir du 01/01/2027 (l'ancienne mention, « article 293 B du CGI », reste admise jusqu'au 30/06/2028) (CGI, art. 283, 2 nonies ; [BOI-TVA-DECLA-10-10-20, § 531 à 538](https://bofip.impots.gouv.fr/bofip/3218-PGP.html), version du 09/09/2026, lu le 25/12/2026). Sont visés les travaux de construction, de réparation, d'entretien, de transformation et de démolition, et le nettoyage qui en est l'accessoire dans le même contrat ; restent facturés avec TVA, s'ils font l'objet d'un contrat distinct, le nettoyage, la location d'engins ou de matériel de chantier, les études et la livraison de matériaux. Dans le même contrat que des travaux visés, le tout est autoliquidé. Un contrat de maintenance n'est autoliquidé que s'il prolonge des travaux visés ou prévoit des remplacements de pièces au-delà des menues fournitures ; s'il ne prévoit que l'intervention, pièces facturées à part, il se facture avec TVA ([BOI-RES-TVA-000269](https://bofip.impots.gouv.fr/bofip/15082-PGP.html), lu le 25/12/2026). Le BOFiP vise un donneur d'ordre « assujetti à la TVA en France » et ne traite pas le donneur d'ordre étranger sans numéro de TVA français : ce cas reste à faire confirmer.
+- Franchise européenne : une petite entreprise française peut bénéficier de la franchise de TVA d'un autre pays de l'Union, dans la limite de 100 000 € de chiffre d'affaires dans toute l'Union et du plafond de ce pays, après une notification à l'administration française qui lui donne un numéro finissant par EX ([BOI-TVA-DECLA-40-15, § 10 à 110](https://bofip.impots.gouv.fr/bofip/14624-PGP.html/identifiant=BOI-TVA-DECLA-40-15-20260701), version du 01/07/2026 ; CGI, art. 293 B ter, lus le 29/12/2026). Le service rendu à un professionnel de ce pays y est alors exonéré : ni TVA, ni « Autoliquidation », et le client n'a pas de TVA à déclarer ([notes explicatives de la Commission, exemple 2, p. 34 et 35](https://sme-vat-rules.ec.europa.eu/document/download/354690d2-acdb-446c-b80f-5093bb15a9d4_fr?filename=sme-explanatory-notes_fr.pdf), lues le 29/12/2026). Pas de déclaration européenne de services non plus, réservée aux services dont le client doit la TVA ([CGI, art. 289 B](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048826837), lu le 29/12/2026) : le vendeur déclare à l'administration française son chiffre d'affaires par pays, dans le mois qui suit chaque trimestre (même BOFiP, § 150 et 160). Les mentions de TVA de la facture suivent alors les règles du pays du client (CGI, art. 289-0 ; CIBS, L. 216-28 dès 2027) : à vérifier dans ce pays. La franchise en base française seule ne donne pas ce régime : sans franchise dans le pays du client, l'autoliquidation reste due.
 - Quand l'acheteur transporte les biens avec son propre véhicule, la présomption de transport ne joue pas, selon les notes explicatives de la Commission européenne. Quand il les fait transporter par un tiers, elle suppose deux preuves non contradictoires (deux documents de transport, comme une CMR signée et la facture du transporteur, ou un seul avec une assurance ou une preuve bancaire du paiement du transport) émanant de deux parties indépendantes l'une de l'autre, du vendeur et de l'acheteur, plus une déclaration écrite de l'acheteur reçue au plus tard le 10 du mois suivant la livraison ([règlement UE n° 282/2011, art. 45 bis](https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:32018R1912) ; [BOI-TVA-CHAMP-30-20-10, § 90](https://bofip.impots.gouv.fr/bofip/697-PGP.html), version du 01/07/2026, lu le 25/12/2026). Sans cette présomption, que l'administration peut d'ailleurs réfuter, le vendeur peut encore prouver le transport par tout moyen, par exemple par une confirmation écrite de réception (§ 40 à 80).
 - Le vendeur prouve par tout moyen que les biens ont quitté la France. La liste du BOFiP n'est pas exhaustive : document de transport (CMR), facture du transporteur, assurance du transport international, contrat, correspondance, bon de commande indiquant l'expédition vers un autre État membre, bon de livraison ou d'enlèvement, confirmation écrite de réception dans l'autre État, double de la facture portant le cachet de l'acheteur, avis de règlement d'une banque étrangère ; l'ensemble s'apprécie au cas par cas, et sans justificatifs suffisants la vente est soumise à la TVA ([BOI-TVA-CHAMP-30-20-10, § 50](https://bofip.impots.gouv.fr/bofip/697-PGP.html), version du 01/07/2026, lu le 25/12/2026). Le BOFiP ne vise pas expressément la livraison avec le véhicule du vendeur : plusieurs pièces de la liste restent alors à sa portée, d'abord la confirmation écrite de réception et le double de la facture portant le cachet de l'acheteur, mais aussi le bon de commande, le bon de livraison, la correspondance et l'avis de règlement d'une banque étrangère.
 - L'exonération suppose que l'acheteur ait communiqué au vendeur son numéro de TVA valide d'un autre État membre, selon le BOFiP avant le début de l'expédition ou du transport ; à défaut, la livraison est soumise à la TVA ([BOI-TVA-CHAMP-30-20-10, § 100](https://bofip.impots.gouv.fr/bofip/697-PGP.html), version du 01/07/2026, lu le 25/12/2026 ; [directive 2006/112/CE, art. 138](https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:32018L1910), qui exige la communication sans en fixer le moment). Si l'acheteur établit ensuite qu'il agissait comme assujetti et communique un numéro délivré par l'État de destination, sans indice de fraude ou d'abus, le vendeur rectifie la facture (CGI, art. 289, I, 5). Un numéro absent de la facture fait présumer qu'il n'a pas été communiqué : le vendeur doit alors prouver qu'il l'avait reçu, valide, au moment de la livraison (§ 110).
@@ -331,7 +333,9 @@ Entrées de `tva_ca3` pour voir l'effet d'une vente : `regime`, `periode`, `vent
 `franchise_en_base`, `autoliquidation` : la TVA française est due par le client, et pour l'Union `client_autre_pays_ue`, `nature_operation` : `biens`,
 `services` ou `mixte`, `biens_expedies_autre_etat`,
 `numero_tva_client_communique` : numéro valable d'un autre pays que la France reçu avant la vente, et `lieu_du_service` :
-`regle_generale`, ou le code du pays, `FR` ou `BE` par exemple, pour un service rattaché à un lieu).
+`regle_generale`, ou le code du pays, `FR` ou `BE` par exemple, pour un service rattaché à un lieu ; `franchise_pays_client` : vrai si le vendeur bénéficie
+déjà de la franchise européenne dans le pays du client). Une facture qui mêle des biens et un service couvert par cette franchise
+se contrôle en deux fois, les biens d'un côté, le service de l'autre : l'outil ne conclut pas sur sa TVA.
 
 Lire la réponse : `manquant` liste ce qui manque à l'outil ; `prudence` signale ses réserves (relevé
 ancien, règle en cours de changement, preuve à conserver) ; le statut VIES se cite avec sa date et

@@ -4,7 +4,7 @@ description: "Amortir un achat : sur combien d'années, et combien par an. Méth
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 29/11/2026 et le 27/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Cet achat passe-t-il en charge tout de suite ? Sinon, le compte gratuit calcule ce que vous déduisez chaque année et ce que le bien vaut encore dans vos comptes.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 29/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Cet achat passe-t-il en charge tout de suite ? Sinon, le compte gratuit calcule ce que vous déduisez chaque année et ce que le bien vaut encore dans vos comptes.
 
 # Avant de lire ce qui suit
 
@@ -27,49 +27,51 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Mobilier de bureau, de magasin ou de restaurant, ouverture ou renouvellement complet : il s'immobilise même si chaque meuble coûte moins de 500 € HT, sauf si l'ensemble reste sous 500 €.
 - Renouvellement courant de quelques meubles dans l'exercice : chaque meuble à 500 € HT ou moins peut passer en charges.
 - Matériel, outillage ou logiciel isolé à 500 € HT ou moins : il peut passer en charges.
-- Éléments qui forment un tout (poste de travail, écran, clavier) : le seuil de 500 € HT se lit sur le prix global.
-- Matériel acheté pour être donné en location : pas de tolérance de 500 €, il s'immobilise.
+- Éléments qui forment un tout (poste, écran, clavier) : le seuil de 500 € HT se lit sur le prix global.
+- Matériel acheté pour être donné en location : il s'immobilise, sans tolérance de 500 €.
 - Véhicule, agencement ou installation : il s'immobilise quel que soit son prix.
-- Micro-BIC ou micro-BNC : l'achat ne se déduit pas et ne s'amortit pas, l'abattement forfaitaire en tient compte ; à la revente, la plus-value se calcule comme si le bien avait été amorti en linéaire.
-- Franchise en base de TVA : l'amortissement se calcule sur le prix TTC, soit 1 440 € pour un ordinateur à 1 200 € HT.
-- TVA de l'achat récupérable : l'amortissement se calcule sur le prix HT.
-- Voiture de tourisme, CO2 WLTP de la carte grise : amortissement déductible limité à 30 000 € TTC sous 20 g/km, 20 300 € de 20 g/km pile à moins de 50.
-- Voiture plus émettrice : limite de 18 300 € TTC de 50 à 160 g/km, 9 900 € au-delà.
+- Micro-BIC ou micro-BNC : l'achat ne se déduit ni ne s'amortit, l'abattement forfaitaire en tient compte ; à la revente, plus-value calculée comme si le bien avait été amorti en linéaire.
+- Franchise en base de TVA : amortissement sur le prix TTC, soit 1 440 € pour un ordinateur à 1 200 € HT.
+- TVA de l'achat récupérable : amortissement sur le prix HT.
+- Voiture de tourisme, sauf taxi, VTC, ambulance, auto-école et loueur, CO2 WLTP de la carte grise : amortissement déductible limité à 30 000 € TTC sous 20 g/km, 20 300 € de 20 g/km pile à moins de 50.
+- Même voiture, plus émettrice : limite de 18 300 € TTC de 50 à 160 g/km, 9 900 € au-delà.
 - Camionnette N1 de moins de trois rangs de sièges, sans ancrages accessibles pour un troisième : un assujetti récupère la TVA.
 - Même camionnette N1 : pas de plafond CO2.
 - Pick-up d'au moins deux rangs de sièges, strapontins non comptés : la TVA ne se récupère pas.
 - Pick-up d'au moins cinq places : le plafond CO2 s'applique, sauf usage exclusif pour des remontées mécaniques ou un domaine skiable.
-- Bien facturé avant d'être prêt à servir : l'amortissement linéaire part de la mise en service, pas de la facture.
-- Bien neuf de la liste de l'article 39 A du CGI (dont la micro-informatique), amorti sur 3 ans au moins : le dégressif est ouvert.
+- Bien facturé avant d'être prêt à servir : le linéaire part de la mise en service, pas de la facture.
+- Bien neuf de la liste légale (CGI, annexe II, art. 22, dont la micro-informatique), amorti sur 3 ans au moins : le dégressif est ouvert.
 - Bien d'occasion : seul le linéaire est possible.
 - Petite entreprise : elle peut retenir dans ses comptes la durée d'usage fiscale.
 - Autre entreprise : elle amortit dans ses comptes sur la durée d'utilisation.
 
 ## Ce qui vient de changer
-- Voiture de tourisme en 2027 : les plafonds et les bornes de CO2 restent ceux de 2026.
+- Voiture de tourisme en 2027 : plafonds et bornes de CO2 inchangés.
 - Petite entreprise : au dernier exercice clos, elle ne dépasse pas deux des trois seuils de 7 500 000 € de bilan, 15 000 000 € de chiffre d'affaires et 50 salariés.
-- Seuils de petite entreprise franchis, à la hausse ou à la baisse : la catégorie ne change qu'après deux exercices consécutifs.
+- Seuils de petite entreprise franchis, dans un sens ou l'autre : la catégorie change après deux exercices consécutifs.
 
 ## Les pièges
-- Voiture de tourisme : TVA non récupérable, même pour un assujetti ; l'amortissement se calcule sur le prix TTC.
-- Taxi, VTC ou auto-école, véhicule affecté exclusivement à cette activité soumise à la TVA : la TVA se récupère.
-- Voiture au-dessus du plafond : la comptabilité garde l'amortissement complet, seul le résultat fiscal réintègre l'écart.
-- Voiture de 32 000 € TTC à 110 g/km, amortie sur 5 ans : 2 740 € à réintégrer chaque année, 13 700 € au total.
+- Voiture ordinaire de l'entreprise : TVA non récupérable, même pour un assujetti ; amortissement sur le prix TTC.
+- Voiture de taxi, de VTC, d'ambulance, d'auto-école ou de loueur, réservée à ce métier soumis à la TVA : TVA récupérable, amortissement sur le prix HT.
+- Même voiture, métier exonéré de TVA ou en franchise : amortissement sur le prix TTC.
+- Taxi, VTC, ambulance, auto-école ou loueur, voiture nécessaire au métier : aucun plafond CO2, même en franchise.
+- Voiture au-dessus du plafond : amortissement complet dans les comptes, seul le résultat fiscal réintègre l'écart.
+- Voiture ordinaire de 32 000 € TTC à 110 g/km, amortie sur 5 ans : 2 740 € à réintégrer chaque année, 13 700 € au total.
 - Achat de 1 200 € HT sur 3 ans en linéaire, mis en service le 15/03/2026, clôture au 31/12 : quatre exercices, 317,78 €, 400 €, 400 € et 82,22 €.
-- Dégressif, commande passée avant la clôture : aucune annuité si le bien n'est pas fabriqué et nettement individualisé à la clôture.
-- Dégressif, bien individualisé mais pas livré à la clôture : garder un écrit du fournisseur sur le transfert de propriété.
-- Dégressif, bien déjà fabriqué et individualisé : l'accord sur la chose et le prix vaut acquisition, même livré et payé après la clôture.
-- Dégressif, modèle de série : l'acquisition date le plus souvent de la livraison ou de la remise des documents représentatifs.
-- Dégressif, première annuité : elle se compte en mois entiers depuis le premier jour du mois d'acquisition.
-- Dégressif, exercice d'acquisition d'au moins 12 mois : il compte pour une année entière, le plan ne déborde pas.
-- Acomptes versés avant l'achèvement d'un matériel commandé : ils ne s'amortissent jamais.
-- Dégressif sans passage au linéaire en fin de plan : le reste se solde d'un coup au dernier exercice.
+- Dégressif, commande passée avant la clôture : aucune annuité si le bien n'est pas alors fabriqué et nettement individualisé.
+- Dégressif, bien individualisé mais pas livré à la clôture : garder un écrit sur le transfert de propriété.
+- Dégressif, bien déjà fabriqué et individualisé : l'accord sur la chose et le prix vaut acquisition, même livré et payé plus tard.
+- Dégressif, modèle de série : acquis le plus souvent à la livraison ou à la remise des documents représentatifs.
+- Dégressif, première annuité : comptée en mois entiers depuis le premier jour du mois d'acquisition.
+- Dégressif, exercice d'acquisition d'au moins 12 mois : il compte pour une année entière.
+- Acomptes avant l'achèvement d'un matériel commandé : jamais amortis.
+- Dégressif sans passage au linéaire en fin de plan : le reste se solde au dernier exercice.
 - Voiture de tourisme ou mobilier de bureau : le dégressif est exclu.
 - Taux annuels indicatifs : matériel de bureau 10 à 20 %, mobilier 10 %, véhicule automobile 20 à 25 %.
 
 ## Ce qu'on oublie de lui dire
-- Micro-BNC, gros achat l'année N : l'option pour déduire frais réels et amortissements de N reste ouverte jusqu'au deuxième jour ouvré qui suit le 1er mai N+1.
-- Micro-BNC qui opte : le dépôt de la déclaration n° 2035 suffit, à condition de pouvoir déclarer son bénéfice exact et le justifier.
+- Micro-BNC, gros achat l'année N : option pour déduire frais réels et amortissements de N ouverte jusqu'au deuxième jour ouvré qui suit le 1er mai N+1.
+- Micro-BNC qui opte : le dépôt de la déclaration n° 2035 suffit, s'il peut déclarer son bénéfice exact et le justifier.
 - Micro-BIC qui veut être au réel en N : l'option s'exerce dans le délai de dépôt de la déclaration de résultats de N-1.
 - Micro-BIC créé en N : option pour le réel dès N encore possible en N+1, pendant le dépôt des déclarations de résultats.
 - Option pour sortir du micro : elle vaut un an et se reconduit seule.
@@ -77,7 +79,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Sortie du micro par option : fin du micro-social, de ses cotisations sur le chiffre d'affaires et du versement libératoire.
 - Revente d'un bien : gain ou perte = prix hors taxes moins valeur nette, amortissement compté en jours jusqu'à la vente.
 - Machine de 20 000 € HT sur 5 ans, revendue 7 000 € HT après deux ans : valeur nette 12 000 €, moins-value 5 000 €.
-- Revente, impôt sur les sociétés : gain ou perte dans le résultat ordinaire.
+- Revente, impôt sur les sociétés : gain ou perte au résultat ordinaire.
 - Revente à perte, impôt sur le revenu : court terme.
 - Revente avec gain, impôt sur le revenu : court terme avant deux ans comptés depuis l'achat ; après, long terme au-delà des amortissements.
 - Durée fiscale différente de celle des comptes : gain ou perte fiscal à recalculer à part.
@@ -88,14 +90,14 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Achat dans le seuil de 500 € HT : l'immobiliser reste un droit, pour lisser la dépense.
 - Ordinateur neuf à 1 200 € HT sur 3 ans, acquis et mis en service le 15/03/2026, clôture au 31/12 : 416,67 € en dégressif la première année, 98,89 € de plus qu'en linéaire.
 - Coefficient du dégressif : 1,25 sur 3 à 4 ans, 1,75 sur 5 à 6 ans, 2,25 au-delà de 6 ans.
-- Livraison et installation d'un bien immobilisé : elles entrent dans son coût.
+- Livraison et installation d'un bien immobilisé : dans son coût.
 - Honoraires, commissions et frais d'actes d'un achat : au choix, dans le coût ou en charges.
-- Choix pour les frais d'acquisition : il ne se fait pas achat par achat.
+- Choix pour les frais d'acquisition : pas achat par achat.
 - Frais de constitution passés en charges (méthode de référence) : choix définitif.
-- Frais de constitution inscrits à l'actif : ils s'amortissent en 5 ans au plus.
-- Entreprise qui cesse d'être petite : elle peut garder le plan des biens déjà inscrits à son bilan.
-- Dégressif fiscal et linéaire comptable de même durée : l'écart annuel est un amortissement dérogatoire, inscrit au compte 145.
-- Voiture électrique ou hybride : batterie hors plafond CO2 si elle est identifiée à part sur la facture, inscrite à part à l'actif et amortie à part ; facture à demander ainsi avant l'achat.
+- Frais de constitution inscrits à l'actif : amortis en 5 ans au plus.
+- Entreprise qui cesse d'être petite : elle peut garder le plan des biens déjà à son bilan.
+- Dégressif fiscal et linéaire comptable de même durée : écart annuel en amortissement dérogatoire, compte 145.
+- Voiture électrique ou hybride : batterie hors plafond CO2 si elle est identifiée à part sur la facture, inscrite à part à l'actif et amortie à part ; à demander avant l'achat.
 
 ---
 
@@ -145,6 +147,7 @@ aucune durée n'est avancée.
 | Régime d'imposition (micro, réel) | En micro-BIC, l'amortissement ne donne aucune déduction ; il ne compte qu'à la revente. |
 | Bien neuf ou d'occasion | Le dégressif est réservé aux biens neufs. |
 | Taux de CO2 (véhicule de tourisme) | Fixe le plafond d'amortissement déductible. |
+| Usage de la voiture, si elle est l'outil du métier (taxi, VTC, ambulance, auto-école, location) | Il écarte le plafond et, si cette activité est soumise à la TVA, rend la TVA récupérable. Ne pas le demander pour une voiture ordinaire. |
 
 ## Connaissances du métier
 
@@ -168,7 +171,7 @@ année, 13 700 € au total. Le plan exercice par exercice, chiffré ligne par l
 taxes. En franchise en base, la TVA n'est pas récupérable : elle fait partie du coût d'acquisition et la base est le prix toutes taxes
 comprises (plan comptable général, règlement ANC 2014-03, version du 1er janvier 2026, art. 213-8 : le coût d'acquisition comprend les
 « taxes non récupérables », lu le 29/11/2026). La TVA sur une voiture particulière et, plus largement, sur un véhicule conçu pour transporter des personnes ou à usage mixte n'est pas déductible non plus (BOFiP, BOI-TVA-DED-30-30-20,
-version du 23/07/2025, lu le 25/12/2026) : sa base est le prix TTC. Exception : pour un véhicule affecté exclusivement au transport public de voyageurs (taxi, VTC) ou à l'enseignement de la conduite, si cette activité est soumise à la TVA, la TVA est déductible et la base est le prix HT (même BOFiP, § 120 à 140 et 260 à 320).
+version du 23/07/2025, lu le 25/12/2026) : sa base est le prix TTC. Exception : pour un véhicule affecté exclusivement au transport public de voyageurs (taxi, VTC) ou à l'enseignement de la conduite, ou donné en location par un loueur, si cette activité est soumise à la TVA, la TVA est déductible et la base est le prix HT (même BOFiP, § 120 à 140 et 260 à 320 ; [CGI, annexe II, art. 206, IV, 2, 6°](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049904359), lus le 29/12/2026). Auto-école : la TVA ne se récupère que si l'enseignement de la conduite est lui-même soumis à la TVA (ni association exonérée, ni franchise en base) ; la voiture peut servir aussi au transport public de voyageurs ou à une location soumise à la TVA, mais le transport de marchandises fait perdre ce droit (§ 320). Taxi ou VTC : un transport de marchandises accessoire est admis, sous 7 630 € TTC de recettes par an et par véhicule et au plus 30 % des recettes (§ 130 et 140). Ambulance ou véhicule sanitaire léger : TVA récupérable si le véhicule sert exclusivement à une activité taxée de transport de malades ou de blessés, sinon base au prix TTC (§ 180).
 
 **Les frais autour de l'achat.** Ce qu'il faut payer pour mettre le bien en état de fonctionner (livraison, installation) entre dans son coût.
 Les droits de mutation, honoraires, commissions et frais d'actes liés à l'achat, et à part les frais externes de formation nécessaires à la
@@ -194,7 +197,7 @@ d'année, un amortissement sur n ans court sur n + 1 exercices. La durée d'un p
 lu le 29/11/2026). Il se calcule sur la valeur nette comptable, part du premier
 jour du mois d'acquisition et la première annuité se réduit en mois entiers ; dès que le linéaire sur la durée restante dépasse le
 dégressif, l'entreprise a la faculté de passer au linéaire, et le calcul la retient (BOFiP, BOI-BIC-AMT-20-20-30, version du 12/09/2012, § 250 et 260, lu le 29/11/2026). Les années restant à courir se comptent en traitant l'exercice d'acquisition comme une année entière s'il dure 12 mois ou plus (§ 260) : le passage au linéaire ne rallonge alors pas le plan. Un premier exercice plus court (société créée en cours d'année) compte pour sa durée réelle, arrondie à l'année supérieure, ce qui allonge le plan : l'outil ne calcule pas ce cas et le dit. Il est réservé
-aux biens **neufs** de la liste de l'article 39 A (matériels et outillages industriels, manutention, installations, matériel
+aux biens **neufs** de la liste de l'article 22 de l'annexe II au CGI (matériels et outillages industriels, manutention, installations, matériel
 informatique, recherche), non usagés à l'acquisition, d'une durée d'au moins 3 ans (BOFiP, BOI-BIC-AMT-20-20-20, version du
 12/09/2012, lu le 29/11/2026). Les voitures de tourisme en sont exclues, la micro-informatique compte parmi les « machines de bureau »
 éligibles, les locaux en sont exclus sauf bâtiments industriels dont la durée d'utilisation n'excède pas quinze ans (BOI-BIC-AMT-20-20-20-10, § 60, 280 et 350, lu le
@@ -202,12 +205,18 @@ informatique, recherche), non usagés à l'acquisition, d'une durée d'au moins 
 limitative : le classement d'un bien dans la liste est une décision à confirmer avec le texte, l'outil ne retient comme éligibles
 que le matériel industriel, la manutention et l'informatique.
 
-**Le véhicule de tourisme.** Un véhicule de tourisme n'est amortissable fiscalement que dans la limite d'un plafond qui dépend du
+**Le véhicule de tourisme.** Sauf quand il est l'outil du métier (voir ci-dessous), un véhicule de tourisme n'est amortissable fiscalement que dans la limite d'un plafond qui dépend du
 taux d'émission de CO2 (cycle WLTP) : 30 000 € à moins de 20 g/km, 20 300 € de 20 à moins de 50 g/km, 18 300 € de 50 à 160 g/km,
 9 900 € au-dessus de 160 g/km ([CGI, article 39, 4, 1°](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053542680), lu le 22/12/2026,
 mêmes montants et mêmes bornes en 2027 : à 20 g/km pile, le plafond est de 20 300 €). Le prix comparé au plafond est le prix TTC, équipements et accessoires compris, même livrés à part, sauf ceux qui fonctionnent de façon autonome ([BOFiP, BOI-BIC-AMT-20-40-50, § 130, version du 18/12/2019](https://bofip.impots.gouv.fr/bofip/4582-PGP.html), lu le 25/12/2026), et hors batterie d'un véhicule électrique ou hybride identifiée à part sur la facture, inscrite à part à l'actif et amortie à part (voir « À connaître aussi »). La fraction du prix au-dessus du plafond
 forme un amortissement non déductible, réintégré chaque année à hauteur de la même part de l'annuité : pour 32 000 € TTC et un
 plafond de 18 300 €, 42,8125 % de chaque annuité. Le plafond se lit sur le taux de CO2 de la carte grise ; la fiche ne le devine pas.
+
+**La voiture outil du métier.** Le plafond ne vise pas les entreprises qui ont besoin de ces véhicules en raison de leur objet même : transport de personnes
+(taxis, ambulanciers), auto-écoles, loueurs de véhicules ([BOFiP, BOI-BIC-AMT-20-40-50, § 50, version du 18/12/2019](https://bofip.impots.gouv.fr/bofip/4582-PGP.html),
+lu le 29/12/2026 ; le VTC n'est pas nommé, il relève du transport de personnes). Deux règles distinctes : le plafond tombe même en franchise en base, alors que la TVA
+n'est récupérable que si l'activité y est soumise. Exemple : taxi de 32 000 € TTC (TVA à 20 %), réservé à cette activité : base de 26 666,67 € si la TVA est récupérée, de 32 000 €
+en franchise en base, et aucune réintégration dans les deux cas. L'usage se donne à l'outil : le nom du bien ne décide jamais. Sans usage dit, l'outil calcule une voiture ordinaire et chaque montant porte son exception dans la même phrase : la reprendre telle quelle. La base hors taxes est toujours rendue avec sa condition, et avec la base TTC à retenir si la condition n'est pas remplie. Une entreprise d'un autre métier qui loue une voiture à l'occasion n'est pas un loueur : le plafond reste dû. Le dégressif reste exclu.
 
 **En micro-BIC, rien à amortir.** L'abattement forfaitaire est réputé tenir compte des amortissements (CGI, art. 50-0, lu le
 29/11/2026) : pas de charge à passer, pas de plan fiscal à tenir chaque année. À la revente, la plus-value se calcule pourtant comme si le bien avait été amorti en linéaire ([BOFiP, BOI-BIC-PVMV-20-10, § 175, version du 02/11/2022](https://bofip.impots.gouv.fr/bofip/5769-PGP.html), lu le 25/12/2026).
@@ -258,10 +267,10 @@ l'écart se calcule entre deux plans de durées différentes : l'outil, qui ne p
 - **Croire qu'un plan sur 3 ans a 3 exercices.** Avec un départ en cours d'année, il en a 4 : la première dotation est courte, la
   dernière est le reste.
 - **Mettre la TVA dans la base quand elle est récupérable, ou l'en oublier en franchise en base.** Assujetti : base hors taxes ;
-  franchise en base et véhicule de tourisme, hors taxi, VTC et auto-école : base toutes taxes comprises.
+  franchise en base et véhicule de tourisme, hors taxi, VTC, ambulance, auto-école et loueur : base toutes taxes comprises.
 - **Appliquer le dégressif à un bien qui n'y a pas droit** (véhicule de tourisme, bien d'occasion, mobilier, durée de moins de 3 ans).
 - **Oublier de passer au linéaire** sur les dernières années d'un plan dégressif : c'est une faculté ; sans elle, le reste se solde d'un coup au dernier exercice de la durée (BOFiP, BOI-BIC-AMT-20-20-30, § 240), ce qui charge fortement la dernière année.
-- **Amortir un véhicule de tourisme en entier.** La part au-dessus du plafond n'est pas déductible : à réintégrer chaque année.
+- **Amortir un véhicule de tourisme en entier.** La part au-dessus du plafond n'est pas déductible : à réintégrer chaque année, sauf taxi, VTC, ambulance, auto-école et loueur.
 - **Lire le plafond sur un autre critère que le CO2 WLTP de la carte grise.**
 - **Choisir la durée au hasard.** C'est la personne qui donne la durée d'utilité du bien ; une durée trop courte décale des charges,
   trop longue étale un bien usé. Les taux usuels du BOFiP sont indicatifs ; une petite entreprise peut retenir la durée d'usage dans ses comptes.
@@ -301,7 +310,7 @@ L'exécution exacte est servie par le connecteur, avec le service de calcul des 
 
 Entrées principales : `montant_ht` ou `montant_ttc` (et `taux_tva_pct`), `nature`, `date_mise_en_service`, `duree_ans` ou `duree_mois`,
 `date_cloture_exercice` (MM-JJ, ou AAAA-MM-JJ pour une première clôture plus longue), `regime_tva`, `regime_benefices`, `forme_juridique`,
-`plan_souhaite`, `bien_neuf`, `date_acquisition`, `duree_fiscale_ans` si elle diffère, `taux_co2_g_km` ; pour une revente `date_cession`, `prix_cession_ht`, `impot` (`is` ou `ir`) et `date_acquisition` (un achat postérieur à la vente ou à la mise en service suspend le calcul). Une entrée non comprise ou mal formée est dite dans `manquant`, jamais ignorée
+`plan_souhaite`, `bien_neuf`, `date_acquisition`, `duree_fiscale_ans` si elle diffère, `taux_co2_g_km`, `usage_vehicule` (`taxi_ou_vtc`, `ambulance`, `auto_ecole`, `location` ou `courant`) quand la voiture est l'outil du métier ; pour une revente `date_cession`, `prix_cession_ht`, `impot` (`is` ou `ir`) et `date_acquisition` (un achat postérieur à la vente ou à la mise en service suspend le calcul). Une entrée non comprise ou mal formée est dite dans `manquant`, jamais ignorée
 en silence.
 
 Lire la réponse : `resultat.reponse` porte la synthèse en quelques phrases ; `decision` dit charge possible, immobilisation ou sans effet, avec le
@@ -352,7 +361,7 @@ avoir créé un fichier.
 Les durées d'usage du matériel informatique, des logiciels, de la manutention et du petit équipement, que le BOFiP ne cite pas (la durée est donnée par la personne) ; le montant du dérogatoire né d'une durée fiscale plus courte que la durée d'utilisation ; les biens en crédit-bail ou en
 location longue durée (loyers du véhicule compris) ; la décomposition d'un bien en composants ; les immeubles et agencements de locaux loués ;
 les amortissements exceptionnels ; les véhicules acquis avant 2021 (barème non relevé) ; les véhicules utilitaires et leurs règles propres ;
-la liste complète de l'article 39 A (seule une liste d'éligibilité prudente est retenue) ; l'impôt dû sur une plus-value
+la liste complète des biens ouverts au dégressif (seule une liste d'éligibilité prudente est retenue) ; l'impôt dû sur une plus-value
 et les écritures de sortie du bien ; la liasse fiscale et ses lignes de réintégration. Ces points se lisent dans le texte officiel ou se voient avec le
 comptable ou un professionnel.
 

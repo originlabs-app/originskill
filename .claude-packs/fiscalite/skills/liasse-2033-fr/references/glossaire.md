@@ -5,9 +5,9 @@
 | Liasse 2033 | Ensemble des tableaux 2033-A à 2033-G joints à la déclaration de résultat au régime réel simplifié. |
 | Régime réel simplifié (RSI) | Régime d'imposition au bénéfice réel avec des obligations allégées, sous des seuils de chiffre d'affaires. |
 | Réel normal | Régime au-delà des seuils ; sa liasse est la 2050, pas la 2033. |
-| Micro-BIC | Régime forfaitaire des petites entreprises individuelles ; pas de liasse 2033 sauf option pour le réel. |
+| Micro-BIC | Régime forfaitaire des petites entreprises individuelles et des EURL à l'IR dont l'associé unique est une personne physique qui les dirige, jamais d'une SASU ; pas de liasse 2033, sauf option pour le réel ou activité exclue (agent immobilier, marchand de biens). |
 | N-1, N-2 | Les deux années (ou exercices) qui précèdent celle dont on cherche le régime. |
-| Premier dépassement | Chiffre d'affaires au-dessus du seuil en N-1 mais pas en N-2 : le régime simplifié reste en place pour N. |
+| Premier dépassement | Chiffre d'affaires au-dessus du seuil en N-1 mais pas en N-2 : le régime simplifié reste en place pour N, sauf changement d'activité ou option pour le réel normal. |
 | Activité mixte | Vente et services à la fois : deux seuils à respecter, le global et la part des services. |
 | Résultat comptable | Produits moins charges ; il figure au passif du bilan. |
 | Réintégration | Charge comptabilisée mais non déductible, ajoutée pour passer au résultat fiscal. |

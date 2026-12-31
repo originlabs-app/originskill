@@ -1,7 +1,7 @@
 # Cas types et arbitrages
 
-Cas types pour situer une question, avec ce qui décide et les questions à peser. Les chiffres viennent du calcul, à la date
-du relevé du 30/09/2026 ; ce sont des exemples, pas des règles.
+Cas types pour situer une question, avec ce qui décide et les questions à peser. Les chiffres viennent du calcul, taux de 2026
+et barème de l'impôt sur les revenus de 2026 ; ce sont des exemples, pas des règles.
 
 ## A. Président de SASU, première année, bénéfice faible ou nul
 
@@ -18,7 +18,7 @@ SMIC du 1er janvier 2026, article R351-9 lu le 19/11/2026) ; les aides de début
 ## B. Président de SASU, société qui dégage un résultat
 
 - Exemple : 100 000 € avant rémunération et impôt sur les sociétés, capital de 1 000 €, célibataire : tout en salaire laisse
-  49 123,84 € nets après impôt sur le revenu, tout en dividendes 58 691,77 € (barème retenu), moitié-moitié 56 097,11 €.
+  49 275,58 € nets après impôt sur le revenu, tout en dividendes 58 843,51 € (barème retenu), moitié-moitié 56 125,16 €.
 - Ce qui décide : les dividendes ne supportent aucune cotisation en SAS, donc l'écart de net favorise souvent les dividendes.
 - À peser : la retraite et la protection que seul le salaire ouvre ; la prévoyance et la mutuelle ; un projet de crédit (demander
   à la banque comment elle lit salaire et dividendes) ; les autres revenus du foyer, qui changent le choix entre flat tax et
@@ -29,8 +29,8 @@ SMIC du 1er janvier 2026, article R351-9 lu le 19/11/2026) ; les aides de début
 - Ce qui décide : le seuil de 10 % du capital. Avec 1 000 € de capital et sans compte courant, le seuil est de 100 € : presque
   tous les dividendes supportent des cotisations de travailleur indépendant, au lieu des prélèvements sociaux de 18,6 %.
 - Illustration avec un taux supposé de 45 % de la rémunération nette (ordre de grandeur de sites professionnels, non
-  officiel, à remplacer par le taux du simulateur de l'Urssaf) : 100 000 € d'enveloppe laissent environ 57 240,84 € nets après
-  impôt en tout salaire, 47 249,69 € en tout dividendes. Dans ce cas les dividendes ne sont plus l'avantage qu'ils sont en SASU.
+  officiel, à remplacer par le taux du simulateur de l'Urssaf) : 100 000 € d'enveloppe laissent environ 57 392,58 € nets après
+  impôt en tout salaire, 47 401,43 € en tout dividendes. Dans ce cas les dividendes ne sont plus l'avantage qu'ils sont en SASU.
 - Chiffrer une augmentation de capital : en donnant le montant de l'augmentation de capital, l'outil rend le seuil de 10 % avant et après et le gain
   annuel à dividendes constants (exemple, capital et comptes courants du foyer de 23 000 €, 36 000 € de dividendes,
   taux de 40 % supposé par l'expert-comptable : 33 700 € soumis à cotisations, puis 30 700 € après une augmentation de

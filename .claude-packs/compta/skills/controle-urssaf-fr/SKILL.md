@@ -25,15 +25,13 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 
 ## Le fait qui décide
 - Lettre d'observations reçue : 30 jours dès réception pour répondre.
-- Prolongation à 60 jours : l'Urssaf doit recevoir la demande avant la fin des 30 jours.
-- Prolongation demandée à temps, Urssaf silencieuse : acceptée, sauf cas exclus.
+- Prolongation à 60 jours : l'Urssaf doit recevoir la demande avant la fin des 30 jours ; son silence vaut accord, sauf cas exclus.
 - Mise en demeure reçue : un mois pour payer.
 - Mise en demeure, même déjà payée : 2 mois dès réception pour saisir la commission de recours amiable.
-- Contrainte reçue : 15 jours pour faire opposition, directement au tribunal et jamais à la commission.
-- Total redressé sous le plafond annuel en vigueur à la notification, de bonne foi : pas de majoration initiale de 5 %.
-- Réitération, abus de droit, travail dissimulé ou obstacle : 5 % dus quel que soit le montant.
+- Contrainte reçue : 15 jours pour faire opposition au greffe du tribunal, sur place ou en recommandé avec avis de réception, jamais à la commission ; écrit motivé, copie de la contrainte jointe.
+- Total redressé sous le plafond annuel en vigueur à la notification, de bonne foi : pas de majoration initiale de 5 %, mais la complémentaire reste due.
+- Réitération, abus de droit, travail dissimulé ou obstacle : 5 % dus quel que soit le montant, et complémentaire à 0,2 % même en payant vite.
 - Mise en demeure payée dans les 30 jours de son émission, et non de sa réception : majoration complémentaire de 0,1 % par mois au lieu de 0,2 %.
-- Paiement rapide après réitération, abus de droit, travail dissimulé ou obstacle : le taux reste à 0,2 %.
 - Année la plus ancienne, employeur, hors travail dissimulé : prescrite si aucune lettre d'observations n'est reçue au plus tard le 31 décembre de la troisième année qui suit.
 - Année prescrite mais redressée : à contester par écrit dès la réponse.
 - Année la plus ancienne, indépendant : les 3 ans partent du 30 juin de l'année suivante.
@@ -50,13 +48,10 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 
 ## Ce qui vient de changer
 - Plafond annuel, redressement notifié en 2026 : 48 060 € ; en 2027 : 48 900 €.
-- Travail dissimulé, procédure engagée avant le 01/06/2026 : majoration de 25 ou 40 %.
-- Travail dissimulé, procédure engagée du 01/06/2026 au 31/12/2026 : 35 ou 50 %.
+- Travail dissimulé : majoration de 25 ou 40 % si la procédure est engagée avant le 01/06/2026, 35 ou 50 % ensuite, et 60 % en bande organisée si elle l'est dès le 01/01/2027.
 - Contrôle engagé dès le 01/01/2027, travail dissimulé : si un procès-verbal de flagrance sociale existe, vérifier sa référence dans la lettre d'observations et, si le constat a été transmis aux agents, les faits constatés.
-- Travail dissimulé, procédure engagée dès le 01/01/2027 : 35 ou 50 %, et 60 % en bande organisée.
 - Récidive de travail dissimulé dans les 5 ans : 45 ou 60 %, jusqu'à 70 % pour une procédure engagée dès le 01/01/2027.
-- Travail dissimulé, tout payé ou plan accepté dans les 30 jours de la mise en demeure, hors récidive : 10 points de moins.
-- Même cas, procédure engagée dès le 01/01/2027 : 20 points de moins.
+- Travail dissimulé, tout payé ou plan accepté dans les 30 jours de la mise en demeure, hors récidive : 10 points de moins, 20 si la procédure est engagée dès le 01/01/2027.
 - Contrainte pour travail illégal décernée dès le 01/01/2027 : exécutoire après 2 jours calendaires malgré l'opposition, pour les seules sommes redressées à ce titre.
 - Donneur d'ordre solidaire, contrôle engagé dès le 25/12/2026 : pas de majoration si tout est payé ou un plan accepté dans les 30 jours de la mise en demeure.
 
@@ -67,7 +62,6 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Réponse de l'agent : elle clôt l'échange ; l'essentiel doit être dans le premier envoi.
 - Échéance un week-end ou un jour férié : report non acquis, le 30e ou le 60e jour reste la date limite.
 - Contestation en cours : les majorations de retard continuent de courir.
-- Bonne foi sous le plafond : la majoration complémentaire reste due.
 - Remise de la majoration complémentaire : seulement si cotisations payées dans les 30 jours de leur échéance ou événement irrésistible et extérieur.
 - Majoration pour travail dissimulé : aucune remise possible.
 - Bons d'achat et cadeaux : exonérés si le total annuel par salarié ne dépasse pas 200 € en 2026, 204 € en 2027.
@@ -76,7 +70,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Bons de Noël : un seuil pour le salarié et un par enfant de 16 ans au plus dans l'année.
 - Total dépassé, bon sans événement reconnu : soumis en entier, sans effet sur les autres.
 - Point déjà contrôlé sans observation : redressement exclu si l'Urssaf avait jugé en connaissance de cause et si droit et faits n'ont pas changé.
-- Documents remis plus de 15 jours après réception de la demande, ou visite reportée par le dirigeant : la limite de 3 mois ne joue plus.
+- Limite de 3 mois écartée : comptabilité insuffisante, documents inexploitables ou remis plus de 15 jours après réception de la demande, visite reportée par le dirigeant, travail dissimulé, obstacle ou abus de droit.
 - Avis de contrôle reçu : le rescrit social est fermé.
 
 ## Ce qu'on oublie de lui dire
@@ -87,9 +81,8 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Mise en demeure envoyée plus de 2 mois après la période contradictoire : pas de majoration complémentaire sur l'intervalle, sauf abus de droit, non-mise en conformité, obstacle ou travail dissimulé.
 - Attestation de vigilance malgré un impayé : délivrée si plan respecté, recours contentieux sur le montant, ou seules majorations dues.
 - Attestation après verbalisation pour travail dissimulé : cotisations dues à payer d'abord.
-- Majorations, pénalités, extrapolation, avantages en nature ou frais difficiles à évaluer : transaction possible, sauf travail dissimulé ou manœuvres dilatoires.
-- Commission saisie : transaction suspendue.
-- Commission muette 2 mois : rejet implicite, le tribunal judiciaire peut être saisi.
+- Majorations, pénalités, extrapolation, avantages en nature ou frais difficiles à évaluer : transaction possible, sauf travail dissimulé ou manœuvres dilatoires ; suspendue si la commission est saisie.
+- Commission muette 2 mois après réception de la réclamation, ou des dernières pièces envoyées ensuite : rejet implicite, le tribunal judiciaire peut être saisi.
 - Décision sans délais ni voies de recours : les 2 mois ne sont pas opposables.
 - Extrapolation proposée : 15 jours pour s'y opposer par écrit.
 - Extrapolation appliquée : 30 jours dès réception de la lettre pour annoncer son propre calcul.

@@ -6,6 +6,9 @@ Le statut du dirigeant et le risque qui le préoccupe déterminent le volet à e
 | --- | --- | --- |
 | Statut et risque | Quel est votre statut et quel risque vous préoccupe : arrêt maladie, saisie de biens, caution, déduction Madelin ? | Le volet à traiter. |
 | Revenu | Quel est votre revenu d'activité annuel moyen des trois dernières années ? | L'indemnité journalière d'un indépendant. |
+| Revenu, trois premières années civiles d'affiliation | Quel est votre revenu depuis le début de l'activité, et sur combien de jours ? | Le revenu ramené à l'année, qui remplace la moyenne de trois ans. |
+| Profession, au-dessus du plafond ou de 90 jours d'arrêt | Êtes-vous artisan ou commerçant, ou en profession libérale ? | Un plafond trois fois plus haut, mais 87 jours indemnisés au plus, pour une profession libérale. |
+| RSA ou prime d'activité, à très faible revenu | Touchez-vous le RSA ou la prime d'activité, sans avoir demandé à payer les cotisations sociales minimales ? | Une indemnité nulle si la réponse est non ; un calcul particulier de la caisse, sans chiffre ici, si elle est oui. |
 | Rémunération et dates | Quelle rémunération brute, quelle date de début et quelle durée d'arrêt ? | Les indemnités du régime général d'un dirigeant assimilé salarié. |
 | Forme | Exercez-vous en entreprise individuelle, ou à la tête d'une société ? | L'application de l'article L526-1. |
 | Créancier | Le créancier est-il professionnel (dette née de l'activité) ou une dette personnelle ? | La protection de la résidence principale. |

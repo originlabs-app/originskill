@@ -4,7 +4,7 @@ description: "Quelles aides pour créer mon entreprise ?. Méthode professionnel
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Droit à l'Acre et date limite pour la demander, capital ou allocations chômage chaque mois : le compte gratuit chiffre votre cas et donne les dates à ne pas manquer.
+> **Version gratuite : règles datées entre le 18/11/2026 et le 31/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Droit à l'Acre et date limite pour la demander, capital ou allocations chômage chaque mois : le compte gratuit chiffre votre cas et donne les dates à ne pas manquer.
 
 # Avant de lire ce qui suit
 
@@ -29,21 +29,20 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Acre refusée : l'ARCE est perdue aussi.
 - ARCE ou maintien de l'allocation : c'est l'un ou l'autre, à préparer avec le conseiller France Travail avant de créer.
 - Contrat de travail fini depuis le 01/07/2023 : l'ARCE vaut 60 % des droits restants, 45 % s'il a fini avant.
-- Entreprise créée avant la fin du contrat de travail qui ouvre l'ARE : pas d'ARCE, il faut créer après.
-- Allocation maintenue, contrat fini depuis le 01/04/2025 : elle s'arrête quand 60 % des droits restants à la création sont consommés.
-- Allocation maintenue, contrat fini avant le 01/04/2025 : elle dure jusqu'à épuisement des droits, à confirmer avec France Travail.
+- Entreprise créée avant la fin du contrat de travail qui ouvre l'ARE, ou avant l'inscription à France Travail : pas d'ARCE ; s'inscrire d'abord, créer au plus tôt le même jour.
+- Allocation maintenue, contrat fini depuis le 01/04/2025 : elle s'arrête quand 60 % des droits restants à la création sont consommés, sauf si le licenciement a été engagé avant cette date.
+- Allocation maintenue, contrat fini ou licenciement engagé avant le 01/04/2025 : elle dure jusqu'à épuisement des droits, à confirmer avec France Travail.
 - Rémunération pendant le maintien : 70 % du brut est retiré de l'allocation du mois, payée sur trente jours.
 - Rémunération dont 70 % atteignent trente allocations journalières : l'allocation du mois est nulle.
 - Rémunération après le choix de l'ARCE : elle ne réduit pas le capital.
 - Démission d'un CDI de droit privé pour créer (agents publics exclus) : elle ouvre l'ARE avec 1 300 jours travaillés continus sur 60 mois (1 825 à Mayotte) et un projet attesté par Transitions Pro.
-- Démission pour créer sans conseil en évolution professionnelle demandé avant : pas d'ARE.
-- Démission donnée avant la validation du projet par Transitions Pro : pas d'ARE.
-- Projet attesté par Transitions Pro : 6 mois dès la notification pour s'inscrire à France Travail et y demander l'ARE.
+- Démission pour créer donnée sans conseil en évolution professionnelle demandé avant, ou avant la validation du projet par Transitions Pro : pas d'ARE.
+- Projet attesté par Transitions Pro : 6 mois dès la notification pour finir son préavis, s'inscrire à France Travail et y demander l'ARE.
 - Au début d'activité, être indemnisé, inscrit à France Travail six mois sur dix-huit, au RSA ou à l'ASS, âgé de 18 à 25 ans ou bénéficiaire de la PreParE : une seule suffit pour l'Acre.
 - Salarié en CDI sans autre situation prévue par la loi : pas d'Acre.
 - Entreprise implantée en ZFRR, ZFRR+ ou quartier prioritaire (QPV) : l'Acre s'ouvre même à un salarié en CDI.
 - De 26 à 29 ans : l'âge n'ouvre l'Acre que si l'on est handicapé ou si l'on n'a pas assez travaillé pour avoir droit au chômage.
-- Acre obtenue dans les trois années précédentes : pas de nouvelle Acre.
+- Acre déjà obtenue : une nouvelle est possible trois ans après la fin de la précédente exonération, pas avant.
 - Micro commencée avant le 01/07/2026 : avec l'Acre, cotisations à 50 % des taux habituels.
 - Hors micro ou en société, revenu jusqu'à 36 045 € en 2026, 36 675 € en 2027 : l'Acre retire 25 % des cotisations concernées pendant 12 mois.
 - Hors micro ou en société, revenu au-delà : l'Acre baisse, puis s'annule à 48 060 € (48 900 € en 2027).
@@ -57,7 +56,6 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - CDI à temps plein avant le second versement de l'ARCE : ce versement, la moitié de l'aide, est perdu (règle du 01/04/2025).
 - Scop créée ou reprise depuis le 01/09/2026 : le CDI à temps plein du créateur ou repreneur dans cette Scop préserve le second versement de l'ARCE.
 - CDD ou CDI à temps partiel avant le second versement de l'ARCE : il reste possible si l'activité créée continue.
-- Offre de CDI à temps plein : le signer et le commencer après le second versement de l'ARCE se négocie.
 - CDI à temps plein prévu autour du second versement de l'ARCE : la date d'appréciation n'est pas précisée ; par prudence, faire confirmer les dates par écrit par France Travail avant de signer.
 - Début d'activité en 2027 : une baisse du taux et de la durée de l'Acre est envisagée, sans chiffre ni date ; vérifier si un décret est paru.
 - Micro en vente, début depuis le 01/07/2026 : 9,3 % avec l'Acre, 12,3 % sans.
@@ -72,7 +70,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Second versement de l'ARCE attendu six mois après la création : il tombe six mois après le paiement du premier.
 - Capital de l'ARCE de 12 432 € : après 3 % de retraite complémentaire, environ 12 059 € en deux fois.
 - Micro qui compte douze mois d'Acre : elle finit avec le troisième trimestre civil suivant celui du début ; un départ le 1er février donne 11 mois.
-- Maintien qui « rapporte plus » : au plafond de 60 %, il a versé autant que le capital de l'ARCE avant retenue.
+- Maintien qui « rapporte plus » : au plafond de 60 %, il a versé autant que l'ARCE avant retenue.
 - Micro avec allocation maintenue : 70 % calculés après abattement de 71 % en vente, 50 % en services, 34 % en libéral.
 - Micro en ZFRR simple : pas d'exonération d'impôt, le régime réel est exigé.
 - Micro en ZFRR+ : l'exonération d'impôt reste possible.
@@ -81,7 +79,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 
 - Second versement de l'ARCE : préparer un justificatif d'activité et l'attestation sur l'honneur de ne pas être en CDI à temps plein.
 - Année de création, micro compris : déclaration 1447-C-SD au service des impôts, sur papier avec preuve d'envoi, au plus tard le 31 décembre, même sans rien à payer.
-- CFE de l'année suivante : base réduite de moitié.
+- CFE de l'année après la création : la base calculée sur un local est réduite de moitié ; la base minimum, si elle s'applique, reste entière.
 - ARCE choisie : elle ne valide aucun trimestre de retraite de base.
 - Allocation maintenue : elle donne des périodes assimilées pour la retraite.
 - Activité arrêtée après une ARCE à 60 % versée en entier : 40 % des droits restent, soit 200 jours sur 500.
@@ -96,10 +94,8 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Plafond de 60 % du maintien atteint, activité réelle sans rémunération ni dividendes : l'instance paritaire régionale peut accorder les 40 % restants.
 - Allocation maintenue : déclaration à France Travail chaque mois.
 - Président de SAS ou SASU, 20 000 € bruts sur 12 mois : l'Acre économise environ 1 810 €, société et dirigeant compris, à faire chiffrer par l'Urssaf.
-- Microcrédit de l'Adie, jusqu'à 15 000 € : à partir de 8,4 % d'intérêt, plus 6 % du montant emprunté.
-- Microcrédit de l'Adie, garantie : un proche garant pour 50 % du montant.
+- Microcrédit de l'Adie, jusqu'à 15 000 € : à partir de 8,4 % d'intérêt, plus 6 % du montant emprunté, et un proche garant pour 50 % du montant.
 - Prêt bancaire de création : la garantie Bpifrance se demande par la banque.
-- Démission pour créer : préavis fini et ARE demandée dans les 6 mois suivant la notification de l'attestation Transitions Pro.
 - Démission pour créer : Transitions Pro (région du domicile ou du travail) répond sous 2 mois ; attendre l'accord pour démissionner.
 
 ---
@@ -235,10 +231,11 @@ Une baisse est envisagée sans décret paru : le dire avec le montant, et vérif
 vente de marchandises, 83 600 € pour les prestations de services et les professions libérales. Ne pas les intervertir.
 
 **Plafond de 60 % du maintien de l'ARE.** Il limite la consommation de l'allocation (l'ARE versée s'arrête quand 60 % des droits
-restants à la création sont consommés), pas la somme « allocation + revenus de l'entreprise ».
+restants à la création sont consommés), pas la somme « allocation + revenus de l'entreprise ». Il vaut pour une fin de contrat, ou une procédure de licenciement engagée, à compter du 01/04/2025 : un licenciement engagé avant cette date y échappe, même si le contrat a fini après.
 
 **Autre allègement du départ : la CFE** (cotisation foncière des entreprises, service-public.gouv.fr, page à jour au 02/04/2026) :
-exonération l'année de création (jusqu'au 31 décembre de cette année), base réduite de moitié l'année suivante, exonération aussi
+exonération l'année de création (jusqu'au 31 décembre de cette année), base réelle (celle d'un local ou de biens imposables) réduite de moitié l'année suivante, alors que la base minimum, quand
+elle s'applique, reste entière ([BOFiP, BOI-IF-CFE-20-20-40-10, § 180](https://bofip.impots.gouv.fr/bofip/9617-PGP.html/identifiant=BOI-IF-CFE-20-20-40-10-20261216), lu le 29/12/2026) ; exonération de cotisation minimum aussi
 si le chiffre d'affaires de l'avant-dernière année n'a pas dépassé 5 000 €. Cet allègement s'ajoute aux aides de tout créateur.
 
 ## Connaissances du métier
@@ -259,7 +256,7 @@ D131-6-3, L5141-1, R5141-2) et sur service-public.gouv.fr (page de l'Acre à jou
 | --- | --- | --- |
 | Qui | Créateurs et repreneurs dans une situation de l'article L5141-1 du code du travail : 1° demandeur d'emploi indemnisé ; 2° non indemnisé inscrit six mois sur dix-huit ; 3° RSA ou ASS ; 4° personne de 18 ans à moins de 26 ans, sans autre condition ; 5° moins de 30 ans handicapée ou qui n'a pas assez travaillé pour ouvrir des droits au chômage (le handicap ouvre le droit jusqu'à 29 ans, pas au-delà) ; 6° salarié ou licencié d'une entreprise en sauvegarde, redressement ou liquidation judiciaire qui la reprend ; 7° contrat d'appui au projet d'entreprise (CAPE), si l'une des conditions 1° à 6° était remplie à sa signature ; 8° création ou reprise dans un quartier prioritaire de la politique de la ville (QPV) ; PreParE ; création ou reprise d'une entreprise implantée dans une commune en zone France ruralités revitalisation (ZFRR ou ZFRR+). Le CDI ne suffit pas ; la zone suffit, même pour un salarié. Avant : tous les créateurs | 01/01/2026 |
 | Demande | À l'Urssaf, au plus tard le soixantième jour qui suit la date d'ouverture de l'activité du justificatif de création (article D131-6-1, IV). En micro, délai applicable aux créations ou reprises depuis le 01/07/2026 seulement (D131-6-3, III). Micro : formulaire de demande transmis par la messagerie du compte Urssaf avec le justificatif de création et la pièce de la situation (RSA ou ASS : attestation de la CAF ou de France Travail ; indemnisé : notification d'ouverture de droits ; 26 à moins de 30 ans non indemnisé : attestation sur l'honneur ; ZFRR ou QPV : justificatif d'adresse de l'établissement). Autres : urssaf.fr, motif « Aide à la création d'activité ». Plus automatique : jusqu'au 31/12/2025, aucune formalité pour les créateurs hors micro. L'Urssaf répond dans un délai de 30 jours ; sans réponse, l'Acre est considérée comme accordée (Service-Public, F11677). Le Code du travail compte plus d'un mois depuis le récépissé ([article R5141-12 du Code du travail](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000034728034)) : garder ce récépissé et ne compter sur l'accord qu'à la date la plus tardive. Le texte fixe le délai ; la conséquence exacte d'une demande tardive n'est pas dite par la source lue : ne pas écrire « l'Acre est perdue » comme un fait, conseiller de déposer sans attendre et de demander à l'Urssaf. Un refus d'Acre prive aussi de l'ARCE (pas d'attestation) | 01/01/2026 |
-| Conditions | Ne pas avoir eu l'Acre dans les trois années précédentes ; pour une société, en exercer effectivement le contrôle (conditions de capital et de qualité de dirigeant de l'article R5141-2 du code du travail) et le conserver pendant deux ans, sinon l'Urssaf retire l'Acre et réclame les cotisations exonérées (article R5141-4). Un gérant seul associé d'une SARL remplit le contrôle (plus de la moitié du capital, dont 35 % en propre) ; il reste à vérifier sa situation de la liste | 01/01/2026 (trois ans : date non relevée) |
+| Conditions | Ne pas avoir bénéficié de l'Acre dans les trois ans : ils se comptent à partir du jour où la précédente exonération a cessé, non de la demande ni de la création ([article L131-6-4, IV](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053282569)) ; pour une société, en exercer effectivement le contrôle (conditions de capital et de qualité de dirigeant de l'article R5141-2 du code du travail) et le conserver pendant deux ans, sinon l'Urssaf retire l'Acre et réclame les cotisations exonérées (article R5141-4). Un gérant seul associé d'une SARL remplit le contrôle (plus de la moitié du capital, dont 35 % en propre) ; il reste à vérifier sa situation de la liste | 01/01/2026 (trois ans : date non relevée) |
 | Indépendant hors micro, dirigeant du régime général (SARL, SAS, EURL, SASU : même taux, article L131-6-4 et D131-6-1) | Exonération de 25 % au plus des cotisations de maladie-maternité, allocations familiales, retraite de base et invalidité-décès, pendant 12 mois : 25 % si le revenu est au plus égal à 75 % du plafond de la Sécurité sociale (36 045 € en 2026, 36 675 € en 2027), puis dégressif jusqu'à zéro au plafond (48 060 € en 2026, 48 900 € en 2027). Si l'activité débute en cours d'année, ces deux seuils sont réduits au prorata de la durée d'affiliation : pour un début le 1er juillet 2026, environ 18 000 € et 24 000 €. Entre les deux seuils, l'exonération ne se calcule pas sur les cotisations du revenu réel : elle vaut les cotisations dues pour un revenu de 75 % du plafond × (plafond − revenu) ÷ plafond (D131-6-1, II). Un début en cours d'année se calcule séparément pour chaque année civile. Donner le montant de chaque période chiffrable, puis le total uniquement si les deux sont connues. Avant : totale sous 75 % du plafond | 01/01/2026 |
 | Micro-entrepreneur | Cotisations à 50 % des taux habituels pour un début d'activité avant le 01/07/2026, à 75 % (exonération de 25 %), arrondi au dixième de point supérieur, à compter du 01/07/2026 (D131-6-3) ; jusqu'à la fin du troisième trimestre civil qui suit celui du début d'activité (service-public.gouv.fr). L'Acre s'arrête au chiffre d'affaires qui donne, après abattement, un revenu égal au plafond de la Sécurité sociale (D131-6-3, II) : en 2027, 168 620 € en vente, 97 800 € en services, 74 090 € en libéral, réduits au prorata l'année du début ; au-delà, taux habituel | 01/07/2026 pour le 75 % |
 
@@ -274,7 +271,9 @@ fin de contrat de travail à compter du 1er juillet 2023, 45 % avant (circulaire
 le délai d'attente), le second six mois après le premier si l'activité continue et sans CDI à temps plein (condition
 ajoutée le 1er avril 2025 ; pour une Scop créée ou reprise à compter du 1er septembre 2026, le CDI à temps plein que le créateur ou repreneur occupe dans cette Scop ne compte pas).
 Conditions : allocataire de l'ARE avec des droits restants, Acre obtenue (attestation d'admission), justificatif de
-création (Kbis ou synthèse du guichet unique), création après la fin du contrat qui a ouvert les droits. De l'ARCE est
+création (Kbis ou synthèse du guichet unique), création après la fin du contrat qui a ouvert les droits et au plus tôt le jour de l'inscription
+comme demandeur d'emploi : une entreprise créée le 2 du mois par une personne inscrite le 5 n'ouvre pas l'ARCE
+([France Travail, l'ARCE](https://www.francetravail.fr/candidat/je-creereprends-une-entreprise/les-aides-financieres-creation-d/aide-a-la-reprise-et-a-la-creati.html), lu le 29/12/2026) ; le maintien de l'ARE, lui, reste possible. De l'ARCE est
 déduite la participation de 3 % aux retraites complémentaires. Si l'activité cesse, les droits non consommés (40 % pour
 une ARCE à 60 %) se reprennent en se réinscrivant, après un différé (les allocations journalières que représente le
 second versement, comptées à partir de son paiement). Le délai limite pour demander l'ARCE n'est pas relevé : en parler au conseiller avant de créer. Sans Acre
@@ -316,7 +315,7 @@ France Travail pour l'ARCE et le cumul ; dire la divergence plutôt que choisir 
 
 - **Salarié en CDI de droit privé qui veut démissionner pour créer** (agents publics exclus) : la démission ouvre l'ARE, aux mêmes règles que pour tout demandeur d'emploi, s'il justifie de 1 300 jours travaillés d'activité salariée continue dans les 60 mois précédents (1 825 à Mayotte), s'il a demandé un conseil en évolution professionnelle avant de démissionner (Apec, Cap emploi ou autre opérateur agréé ; France Travail et les missions locales sont exclus) et si la commission Transitions Pro de sa région atteste que le projet est réel et sérieux (étude de marché, plan de financement à 3 ans). La démission se donne après la validation du projet par Transitions Pro : donnée avant, elle prive de l'allocation chômage (F89). Un refus de la commission laisse sans indemnisation ; après la notification de l'attestation, il reste 6 mois pour s'inscrire à France Travail et y déposer la demande d'ARE ; Au plus tard 6 mois après l'ouverture des droits, France Travail vérifie que les démarches du projet sont bien engagées ; le texte n'exige pas que l'activité ait déjà démarré ([Code du travail, L5426-1-2](https://code.travail.gouv.fr/code-du-travail/l5426-1-2)). Sans démarches justifiées ni motif légitime : radiation et allocation supprimée pendant 4 mois. Références : [Unédic, page à jour au 03/11/2026](https://www.unedic.org/indemnisation/fiches-thematiques/demission-pour-poursuivre-un-projet-professionnel) et [service-public.gouv.fr, F89, page du 01/04/2025](https://www.service-public.gouv.fr/particuliers/vosdroits/F89), lu le 25/12/2026.
 - **CFE, la démarche** : l'année de création, même sans rien à payer, le créateur (micro-entrepreneur compris) dépose la déclaration initiale 1447-C-SD au service des impôts des entreprises au plus tard le 31 décembre de cette année ; elle sert à établir la CFE de l'année suivante et, selon Service-Public, il faut la déposer pour bénéficier de l'exonération de l'année de création. Les fiches Service-Public divergent sur l'envoi : F23999 et F23547 demandent le papier, [F32389, page du 26/03/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F32389) admet aussi le compte fiscal en ligne et Portailpro. Dans le doute, le papier envoyé au service des impôts des entreprises avant l'échéance, avec une preuve d'envoi, satisfait les trois fiches. Références : [F23999, page du 26/03/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F23999), [F23547, page du 02/04/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F23547) et [BOI-IF-CFE-30-20, CGI art. 1477](https://bofip.impots.gouv.fr/bofip/2223-PGP.html), lu le 25/12/2026.
-- **Acre en 2027, baisse envisagée** : le rapport du Sénat sur le projet de loi de finances pour 2027 (n° 156, tome III, annexe 32, déposé le 19/11/2026) signale « une mesure paramétrique à venir qui réduirait le taux d'exonération et la durée de bénéfice » pour les futurs bénéficiaires, le coût de l'Acre pour l'État passant de 321 à 91 millions d'euros (- 71,7 %). Le rapport ne donne ni taux, ni durée, ni date d'effet, la rapporteure relève que la baisse n'est pas documentée, aucun décret n'est paru au 27/12/2026, la loi de financement de la sécurité sociale pour 2027 votée le 18/12/2026 (pas encore parue) ne change ni le taux ni la durée, et la fiche Service-Public de l'Acre (page du 01/07/2026) n'annonce aucun changement : les règles publiées s'appliquent à un début en 2027 tant qu'aucun texte ne les change, et l'avantage pourrait devenir plus faible ou plus court. Références : [Sénat, rapport n° 156](https://www.senat.fr/rap/l26-156-332/l26-156-332_mono.html) et [service-public.gouv.fr, F11677](https://www.service-public.gouv.fr/particuliers/vosdroits/F11677), lu le 25/12/2026.
+- **Acre en 2027, baisse envisagée** : le rapport du Sénat sur le projet de loi de finances pour 2027 (n° 156, tome III, annexe 32, déposé le 19/11/2026) signale « une mesure paramétrique à venir qui réduirait le taux d'exonération et la durée de bénéfice » pour les futurs bénéficiaires, le coût de l'Acre pour l'État passant de 321 à 91 millions d'euros (- 71,7 %). Le rapport ne donne ni taux, ni durée, ni date d'effet, la rapporteure relève que la baisse n'est pas documentée, aucun décret n'est paru au 27/12/2026, la loi de financement de la sécurité sociale pour 2027 ([loi n° 2026-1331 du 30 décembre 2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055399939)) ne change ni le taux ni la durée, et la fiche Service-Public de l'Acre (page du 01/07/2026) n'annonce aucun changement : les règles publiées s'appliquent à un début en 2027 tant qu'aucun texte ne les change, et l'avantage pourrait devenir plus faible ou plus court. Références : [Sénat, rapport n° 156](https://www.senat.fr/rap/l26-156-332/l26-156-332_mono.html) et [service-public.gouv.fr, F11677](https://www.service-public.gouv.fr/particuliers/vosdroits/F11677), lu le 25/12/2026.
 - **Coût du microcrédit de l'Adie** (de 300 à 15 000 €, sur 48 mois au plus, premier paiement reportable de 3 mois au maximum) : taux fixe à partir de 8,4 % (au 06/07/2026), plus une contribution de solidarité de 6 % du montant du crédit, soit 600 € pour 10 000 € empruntés, avec un proche garant à hauteur de 50 % du montant emprunté. Dans l'exemple de l'Adie (2 000 € sur 18 mois), le coût total est de 271,94 € et le TAEG de 16,54 % ; un prêt d'honneur est sans intérêt, et le taux exact se confirme auprès de l'agence. Références : [adie.org](https://www.adie.org/pour-creer-ou-developper-mon-entreprise/) et [Infogreffe, fiche du microcrédit Adie](https://mesaidespubliques.infogreffe.fr/aides/micro-credit-pour-creation-developpement-entreprises), lu le 25/12/2026.
 - **Pièces du second versement de l'ARCE** : six mois après le premier paiement, il faut démontrer que l'activité non salariée existe toujours, par tout justificatif (notamment une attestation sur l'honneur ou un autre document demandé par France Travail), et attester sur l'honneur ne pas exercer un emploi en CDI à temps plein. France Travail vérifie aussi ce second point dans les déclarations sociales des employeurs (DSN) ; il ne s'applique pas au créateur ou repreneur d'une Scop créée ou reprise à compter du 01/09/2026, en CDI à temps plein dans cette Scop. Référence : [service-public.gouv.fr, F15252](https://www.service-public.gouv.fr/particuliers/vosdroits/F15252), à jour du 13/08/2026, lu le 25/12/2026.
 - **Reliquat en jours après l'ARCE** : seule la durée que représente l'aide versée est imputée sur les droits (art. 35) ; pour 500 jours restants, les deux versements en consomment 300 et en laissent 200 (40 %), tandis que le premier seul en consomme 150 et en laisserait 350 (70 %), chiffre déduit du texte et non écrit par lui. La reprise suppose que l'activité ait cessé et intervient au plus tôt après le second versement, puis après un différé égal aux jours qu'il représente (art. 26) ; le texte ne dit rien de la date de reprise si ce versement n'a jamais été payé, à faire confirmer par écrit par France Travail. Référence : [règlement d'assurance chômage, art. 26 et 35](https://www.unedic.org/la-reglementation/conventions-d-assurance-chomage/texte-consolide-du-reglement-general-annexe-a-la-convention-du-15-novembre-2024-4), lu le 25/12/2026.
@@ -351,7 +350,7 @@ France Travail pour l'ARCE et le cumul ; dire la divergence plutôt que choisir 
 - **Croire que l'ARCE et le maintien se cumulent.** L'un ou l'autre ; choisir l'ARCE met fin au cumul.
 - **Confondre « 60 % » de l'ARCE (des droits restants) avec 60 % d'un salaire.** Une allocation de 40 € par jour et
   518 jours restants font 12 432 € (60 %), avant la retenue de 3 %.
-- **Oublier le plafond de 60 % du maintien.** Pour une fin de contrat depuis le 1er avril 2025, l'allocation s'arrête
+- **Oublier le plafond de 60 % du maintien.** Pour une fin de contrat depuis le 1er avril 2025 (sauf licenciement engagé avant), l'allocation s'arrête
   quand 60 % des droits sont consommés ; sans rémunération, cela arrive en une dizaine de mois pour 500 jours de droits
   (0,02 mois par jour de droits restants : 10,4 mois pour 518 jours).
 - **Dater le second versement de l'ARCE du début d'activité.** Il est six mois après le premier versement *effectif*,

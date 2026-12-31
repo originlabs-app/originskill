@@ -4,7 +4,7 @@ description: "Mettre en place la mutuelle et la prévoyance de mes salariés. M�
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 29/11/2026 et le 28/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Avec votre SIREN, le compte gratuit retrouve la convention collective à consulter, et donne le plafond de la Sécurité sociale qui sert à calculer la prévoyance des cadres.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 29/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Avec votre SIREN, le compte gratuit retrouve la convention collective à consulter, et donne le plafond de la Sécurité sociale qui sert à calculer la prévoyance des cadres.
 
 # Avant de lire ce qui suit
 
@@ -32,7 +32,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Salarié présent lors d'une décision unilatérale qui lui demande une cotisation : il peut refuser, même si l'acte n'en dit rien (loi n° 89-1009, art. 11).
 - Décision unilatérale avec cotisation : y écrire ce droit de refus protège l'exonération (R242-1-6).
 - Salarié ayant droit de son conjoint : dispense de droit si le régime du conjoint est collectif et obligatoire, même si sa couverture y est facultative (D911-2).
-- Salarié couvert par un contrat santé individuel : dispense de droit, seulement jusqu'à l'échéance de ce contrat, puis à relancer (D911-2).
+- Contrat santé individuel déjà en cours à l'embauche ou à la mise en place du régime : dispense de droit, jusqu'à son échéance, puis à relancer (D911-2).
 - CDD dont la couverture collective dure moins de 3 mois : dispense de droit, avec une couverture responsable justifiée (L911-7, III).
 - CDD plus long, de moins de 12 mois : sauf autre cas de dispense de droit, dispense seulement si l'acte la prévoit.
 - CDD d'au moins 12 mois : sauf autre cas de dispense de droit, dispense seulement si l'acte la prévoit et si le salarié a une couverture individuelle pour les mêmes garanties.
@@ -49,44 +49,42 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Versement santé 2026, part patronale inconnue ou sous 22,27 € par mois (7,44 € en Alsace-Moselle) : ce forfait, proratisé de même, sert de base avant coefficient.
 
 ## Les pièges
-- « Il a dit non, c'est réglé » : il faut une demande écrite du salarié, avec justificatifs, disant qu'il a été informé des conséquences.
+- « Il a dit non, c'est réglé » : il faut sa demande écrite et justifiée, disant qu'il a été informé des conséquences.
 - « Le contrat signé avec l'organisme suffit » : il faut un accord, un référendum ou une décision unilatérale écrite remise à chaque intéressé (L911-1).
 - « Les CDD n'ont pas la mutuelle » : une catégorie fondée sur le contrat, l'horaire ou l'âge est interdite (R242-1-1).
 - « Une mutuelle réservée aux cadres » : en santé, ce découpage ne vaut que si tous les salariés sont couverts.
 - « 15 heures par semaine ou moins, il peut refuser » : ce seuil n'ouvre rien seul ; il faut un accord ou une décision de l'employeur (L911-7-1, III).
-- « Dispensé de mutuelle, donc de tout » : la dispense pour autre couverture ne vaut que pour la santé ; il reste affilié à la prévoyance.
+- « Dispensé de mutuelle, donc de tout » : la dispense pour autre couverture ne vaut que pour la santé ; il reste en prévoyance.
 - Prévoyance : dispense seulement si l'acte la prévoit, ou pour le salarié présent lors d'une décision unilatérale avec cotisation.
 - « CDD court ou petit temps partiel, donc versement santé » : son contrat responsable doit être individuel ; à vérifier avant de payer (L911-7-1, II).
-- Salarié couvert par un régime collectif et obligatoire (même comme ayant droit), par la complémentaire santé solidaire ou avec l'aide d'une collectivité publique : aucun versement santé.
+- Salarié couvert par un régime collectif et obligatoire (même comme ayant droit), la complémentaire santé solidaire ou l'aide d'une collectivité publique : aucun versement santé.
 - « La branche impose son assureur » : elle peut seulement en recommander un (L912-1).
 - « La mutuelle ne compte pas dans le 1,50 % » : la part patronale santé compte (Cass., 30/03/2022).
 - « La part patronale santé est neutre pour le salarié » : elle s'ajoute à son salaire imposable (CGI, art. 83).
-- « Tout est exonéré » : santé et prévoyance ensemble, la limite par salarié et par an est de 6 % du plafond annuel + 1,5 % de sa rémunération, au plus 12 % du plafond (D242-1).
+- « Tout est exonéré » : santé et prévoyance ensemble, limite par salarié et par an de 6 % du plafond annuel + 1,5 % de sa rémunération, au plus 12 % du plafond (D242-1).
 
 ## Ce qu'on oublie de lui dire
 - Dossier incomplet au contrôle URSSAF : le redressement porte en principe sur toute la part patronale du régime (L133-4-8).
-- Demande de dispense ou justificatif manquant : redressement réductible à 1,5 fois les sommes en cause, si l'employeur les reconstitue.
-- Autre manquement : redressement réductible à 3 fois ces sommes, à la même condition.
-- Particulière gravité, avantage personnel ou discrimination : redressement sans réduction.
-- Même manquement, travail dissimulé, obstacle au contrôle ou abus de droit dans les 5 années civiles avant le contrôle : aucune réduction.
-- Cotisations redressées : la part salariale ne peut pas être réclamée aux salariés.
-- Lettre d'observations de l'URSSAF : répondre au plus tard le 30e jour après sa réception. Ce délai peut passer à 60 jours si l'URSSAF reçoit la demande avant la fin des 30 jours (R243-59, L243-7-1 A).
-- Remise de l'acte et de la notice : à prouver par l'employeur, avec un émargement daté par salarié, embauchés suivants compris.
-- Départ d'un salarié : mentionner la portabilité au certificat de travail et prévenir l'organisme.
-- Portabilité, durée : celle du chômage, dans la limite du dernier contrat (ou des contrats successifs chez l'employeur) arrondi au mois supérieur, 12 mois au plus.
-- Conjoint et enfants couverts à la fin du contrat : ils le restent comme l'ancien salarié.
-- Ancien salarié en portabilité : il justifie de son chômage auprès de l'organisme, à l'ouverture puis pendant tout le maintien (attestation France Travail).
-- Fin de ses allocations : l'ancien salarié doit prévenir l'organisme.
+- Demande de dispense ou justificatif manquant : redressement réductible à 1,5 fois la seule part patronale manquante ou versée en trop, si l'employeur la prouve.
+- Autre manquement : redressement réductible à 3 fois cette part, à la même condition.
+- Particulière gravité, avantage personnel ou discrimination, ou, dans les 5 années civiles avant le contrôle, même manquement, travail dissimulé, obstacle au contrôle ou abus de droit : aucune réduction.
+- Cotisations redressées : part salariale jamais réclamée aux salariés.
+- Lettre d'observations de l'URSSAF : répondre dans les 30 jours de sa réception, ou 60 si l'URSSAF reçoit la demande de prolongation avant la fin des 30 (R243-59).
+- Demande de prolongation sans réponse de l'URSSAF : elle est acceptée.
+- Contrôle qui constate un travail dissimulé, un marchandage, un prêt illicite de main-d'œuvre ou l'emploi d'un étranger non autorisé : pas de prolongation (L243-7-1 A).
+- Sommes versées à tort que l'URSSAF réclame à un prestataire de services à la personne : pas de prolongation (L133-8-7).
+- Remise de l'acte et de la notice : à prouver par émargement daté par salarié, nouveaux compris.
+- Départ d'un salarié : portabilité à mentionner au certificat de travail, organisme à prévenir.
+- Portabilité, durée : celle du chômage, dans la limite du dernier contrat, ou des derniers s'ils sont consécutifs chez le même employeur, arrondie au mois supérieur, 12 mois au plus.
+- Conjoint et enfants couverts à la fin du contrat : maintenus comme l'ancien salarié.
+- Ancien salarié en portabilité : il justifie de son chômage à l'organisme, à l'ouverture puis pendant le maintien, et lui signale la fin de ses allocations.
 - Fin de la portabilité : l'organisme a 2 mois pour proposer la santé seule, à titre individuel et aux frais de l'ancien salarié.
-- Demande de cette santé : à faire dans les 6 mois suivant la fin de la portabilité (loi Évin, article 4).
-- Santé ainsi maintenue : garanties identiques, sans limite de durée.
-- Tarif de cette santé : celui des actifs la 1re année, au plus + 25 % la 2e, au plus + 50 % la 3e, puis libre.
-- Arrêt de travail indemnisé : les garanties continuent et l'employeur maintient sa part.
-- Changement d'organisme qui modifie la cotisation : chaque salarié est informé par écrit.
-- Même changement : les présents peuvent redemander une dispense.
+- Demande de cette santé : dans les 6 mois suivant la fin de la portabilité (loi Évin, article 4).
+- Santé ainsi maintenue : garanties identiques, sans limite de durée. Tarif : celui des actifs la 1re année, au plus + 25 % la 2e, au plus + 50 % la 3e, puis libre.
+- Arrêt de travail indemnisé : garanties et part de l'employeur maintenues.
+- Changement d'organisme qui modifie la cotisation : informer chaque salarié par écrit ; dispense à nouveau ouverte aux présents.
 - Dispense pour autre régime collectif prévue par l'acte : à justifier chaque année.
 - Chaque janvier, à contrôler : plafond, nouveaux cadres ou classifications, effectif, dispenses échues, avenants de branche.
-- Redressement mutuelle réduit : 1,5 ou 3 fois la seule part patronale manquante ou versée en trop, si l'employeur la prouve.
 
 ---
 
@@ -155,7 +153,7 @@ Plafond annuel de la Sécurité sociale (PASS) **2026 : 48 060 €, 4 005 € pa
 
 **8. Acte mal fait, départ du salarié, changement d'organisme**
 - **Redressement URSSAF** : en principe sur **toute** la part patronale du régime ; réduit, si l'employeur reconstitue les sommes manquantes ou en trop, à **1,5 fois** ces sommes quand il manque une demande de dispense ou un justificatif, à **3 fois** dans les autres cas, si le manquement ne révèle pas une méconnaissance d'une particulière gravité ; pas de réduction si le redressement vient d'un avantage personnel ou d'une discrimination, ou si, dans les 5 années civiles précédant le contrôle, le même manquement avait déjà été relevé ou il y a eu travail dissimulé, obstacle au contrôle ou abus de droit ; l'employeur ne peut pas réclamer aux salariés la part salariale des cotisations redressées ([L133-4-8, en vigueur depuis le 01/01/2016](https://www.legifrance.gouv.fr/codes/id/LEGIARTI000031667404/2026-11-29)). D'où : un dossier par salarié (preuve de remise de l'acte, de la notice, demandes de dispense datées).
-- **Portabilité** : en cas de rupture ouvrant droit au chômage, sauf faute lourde, les garanties santé et prévoyance dont le salarié bénéficiait sont maintenues **gratuitement** pendant le chômage, dans la limite de la durée du dernier contrat (ou des contrats successifs chez l'employeur), arrondie au mois supérieur, **12 mois au plus** ; l'employeur le mentionne sur le certificat de travail et prévient l'organisme ([L911-8, en vigueur depuis le 17/06/2013](https://www.legifrance.gouv.fr/codes/id/LEGIARTI000027549338/2026-11-29)). Exemple : CDD de 4 mois et 10 jours → 5 mois ; CDI de 3 ans → 12 mois.
+- **Portabilité** : en cas de rupture ouvrant droit au chômage, sauf faute lourde, les garanties santé et prévoyance dont le salarié bénéficiait sont maintenues **gratuitement** pendant le chômage, dans la limite de la durée du dernier contrat, ou des derniers contrats s'ils sont consécutifs chez le même employeur, arrondie au mois supérieur, **12 mois au plus** ; l'employeur le mentionne sur le certificat de travail et prévient l'organisme ([L911-8, en vigueur depuis le 17/06/2013](https://www.legifrance.gouv.fr/codes/id/LEGIARTI000027549338/2026-11-29)). Exemple : CDD de 4 mois et 10 jours → 5 mois ; CDI de 3 ans → 12 mois.
 - **Arrêt de travail** : garanties maintenues tant que le salarié est payé par l'employeur ou indemnisé par la Sécurité sociale (maladie, maternité, accident, activité partielle) ; la part de l'employeur est maintenue et le salarié paie la sienne. Sans aucune indemnisation, le maintien n'est pas exigé : lire l'acte (Service-Public, 20/01/2026 ; [Bulletin officiel de la Sécurité sociale, § 1440 à 1550](https://boss.gouv.fr/portail/accueil/autres-elements-de-remuneration/protection-sociale-complementair.html)).
 - **Changer d'organisme** : un contrat collectif santé souscrit auprès d'une institution de prévoyance se résilie à tout moment **après un an** depuis la première souscription, effet **un mois** après la réception de la notification par l'institution, sans frais ni pénalités, pour les branches fixées par décret (décret non relu) ([article L932-12-1, en vigueur depuis le 01/12/2020](https://www.legifrance.gouv.fr/codes/id/LEGIARTI000046194184/2026-11-29), lu sur la page de la section : l'adresse ouvre l'article voisin L932-12-2 ; textes voisins des assureurs et mutuelles non relus) ; la prévoyance se résilie à l'échéance annuelle selon le contrat. Garder les garanties et la part patronale de l'acte, sinon modifier l'acte : informer chaque salarié par écrit, et ouvrir une nouvelle dispense aux présents si leur cotisation change (Service-Public, 16/05/2024). Procédure de dénonciation d'une décision unilatérale : jurisprudence non relue.
 
@@ -189,7 +187,7 @@ Détail : [Mutuelle et prévoyance des salariés : règles détaillées](referen
 - Versement santé, calcul : le coefficient (105 % en CDI, 125 % en CDD ou mission) s'applique aussi à la part patronale réelle. Chaque mois, on prend la contribution mensuelle de l'employeur pour la catégorie du salarié et on la multiplie par le coefficient ; si elle est forfaitaire, on la proratise d'abord selon la durée de travail du contrat rapportée à la durée légale, sans dépasser 1. Le forfait de 22,27 € en 2026 (7,44 € en Alsace-Moselle), proratisé de la même façon, sert si cette contribution ne peut pas être déterminée. Il est aussi un plancher : avant coefficient, le montant retenu ne peut pas être inférieur à ce forfait proratisé (D911-8 ; [Service-Public Entreprendre, vérifié le 20/01/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F33754) ; lu le 25/12/2026).
 - Versement santé, non-cumul : il n'est pas dû au salarié qui bénéficie de la complémentaire santé solidaire, d'une couverture collective et obligatoire, y compris comme ayant droit (par exemple par le régime de son conjoint), ou d'une couverture financée en partie par une collectivité publique. Cela vaut aussi pour un contrat court ou un temps partiel jusqu'à 15 heures par semaine : il faut donc vérifier que le contrat responsable justifié par le salarié est bien individuel (L911-7-1, II).
 - Redressement réduit, calcul : les sommes à multiplier par 1,5 ou par 3 sont les contributions que l'employeur aurait dû verser, ou a versées en trop, pour les seuls salariés concernés ; ne pas y ajouter la part salariale. Le résultat est le montant du redressement lui-même, pas une assiette. Exemple : 4 salariés non couverts, 600 € de part patronale par an chacun, soit 2 400 € : redressement de 3 600 € ou de 7 200 €. Plafond : il ne peut pas dépasser les cotisations qui seraient dues sur toute la part patronale du régime ([L133-4-8, II, en vigueur depuis le 01/01/2016](https://www.legifrance.gouv.fr/codes/id/LEGIARTI000031667404/2026-11-29) ; [Bulletin officiel de la Sécurité sociale, § 670 à 690, copie](https://kohenavocats.com/bulletins-officiels/boss/protection-sociale-complementaire/) ; lu le 25/12/2026).
-- Contrôle de l'URSSAF, lettre d'observations : l'employeur dispose de 30 jours à compter de sa réception pour y répondre ; ce délai peut être porté à 60 jours s'il le demande et que l'URSSAF reçoit la demande avant la fin des 30 jours. Sans réponse de l'URSSAF, la prolongation est considérée comme acceptée. Elle n'est pas possible en cas de travail illégal constaté (Code de la sécurité sociale, articles L243-7-1 A et R243-59).
+- Contrôle de l'URSSAF, lettre d'observations : l'employeur dispose de 30 jours à compter de sa réception pour y répondre ; ce délai peut être porté à 60 jours s'il le demande et que l'URSSAF reçoit la demande avant la fin des 30 jours. Sans réponse de l'URSSAF, la prolongation est considérée comme acceptée. Elle n'est pas possible si le contrôle constate un travail dissimulé, un marchandage, un prêt illicite de main-d'œuvre ou l'emploi d'un étranger non autorisé à travailler, ni quand l'URSSAF récupère des sommes versées à tort à un prestataire selon l'article L133-8-7 (Code de la sécurité sociale, articles [L243-7-1 A](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048700716) et [R243-59](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000055307858) ; Code du travail, article L8211-1, 1° à 4° ; lus le 29/12/2026).
 
 ## À connaître aussi (lu à la source le 28/12/2026)
 

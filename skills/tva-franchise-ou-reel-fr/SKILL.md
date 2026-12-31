@@ -4,7 +4,7 @@ description: "Dois-je facturer la TVA, et à partir de quand ?. Méthode profess
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 29/11/2026 et le 29/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Le compte gratuit dit combien vous pouvez encore facturer sans TVA et, si un plafond est franchi, à partir de quelle date l'ajouter.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 31/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Le compte gratuit dit combien vous pouvez encore facturer sans TVA et, si un plafond est franchi, à partir de quelle date l'ajouter.
 
 # Avant de lire ce qui suit
 
@@ -354,8 +354,8 @@ TVA (un sixième du prix à 20 %) est prélevée sur la marge. L'outil chiffre l
   l'article 293 D, III du CGI et le BOFiP, plus précis et plus récents, et le dit dans sa prudence.
 - *Le plafond unique de 25 000 €* voté par la loi de finances pour 2025 est supprimé par la loi n° 2025-1044 du
   03/11/2025 : les plafonds ci-dessus sont maintenus. Un article ou une vidéo qui parle encore de 25 000 € est périmé.
-- *La loi de finances pour 2027*, adoptée le 18/12/2026 ([texte adopté n° 413](https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire), lu le 27/12/2026), ne modifie pas
-  les plafonds de la franchise. Elle n'était pas parue au Journal officiel du 27/12/2026 : vérifier sa parution avant de conclure pour 2027.
+- *La loi de finances pour 2027* ([loi n° 2026-1330 du 30 décembre 2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055398620), lue le 31/12/2026) ne modifie pas
+  les plafonds de la franchise.
 - *La recodification de la TVA au code des impositions sur les biens et services (CIBS)* renumérote l'article
   293 B à droit constant. Elle entre en vigueur le 01/01/2027, et non le 01/09/2026 : l'ordonnance n° 2026-671 du
   27/07/2026 (art. 17, texte lu le 03/10/2026) a reporté la date. Jusqu'au 31/12/2026, l'article 293 B du CGI

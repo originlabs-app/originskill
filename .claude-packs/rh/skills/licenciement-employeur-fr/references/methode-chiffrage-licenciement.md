@@ -13,13 +13,14 @@ praticiens de la paie.
    la date de sortie du lendemain, retirer un jour. Les mois complets d'une année incomplète
    comptent au prorata (R1234-1).
 2. **Salaire de référence** : le plus favorable entre la moyenne des 12 derniers mois (primes pour leur
-   total) et le tiers des 3 derniers mois, avec 1/12 de chaque prime annuelle ou exceptionnelle ajouté à
+   total ; avec moins de 12 mois d'ancienneté à la lettre, moyenne de tous les mois qui la précèdent, prime divisée par leur nombre) et le tiers des 3 derniers mois, avec 1/12 de chaque prime annuelle ou exceptionnelle ajouté à
    chacun des 3 mois, qu'elle ait été versée dans ces mois ou avant (R1234-4 ; Service-Public F987 : « si une
    prime annuelle a été perçue, il faut ajouter 1/12 de son montant à chacun des 3 derniers mois »). Le texte
    de R1234-4 vise la prime « versée pendant cette période » : signaler l'écart, chiffrer les deux formules.
 3. **Indemnité légale**, dès 8 mois d'ancienneté hors faute grave (L1234-9) : 1/4 de mois
    de salaire par année jusqu'à 10 ans, 1/3 par année à partir de 10 ans (R1234-2), arrondi
-   au centime ; doublée si l'inaptitude est d'origine professionnelle (L1226-14). Exemple :
+   au centime ; doublée si l'inaptitude est d'origine professionnelle, sauf refus abusif du
+   reclassement prouvé par l'employeur (L1226-14). Exemple :
    10 ans et 7 mois à 3 000 € = 7 500 + 583,33 = 8 083,33 €.
 4. **Indemnité conventionnelle** : lire la convention collective ; retenir la plus
    favorable (à calculer sur le texte de la convention).
@@ -66,7 +67,8 @@ licenciement.
   exécuté et n'est pas payé, sauf clause conventionnelle à qualifier ; sa durée légale
   (L1234-1) compte pour l'ancienneté de l'indemnité de licenciement.
 - **Inaptitude professionnelle** (L1226-14) : indemnité spéciale égale au double de
-  l'indemnité légale et indemnité égale au préavis ; une règle conventionnelle plus
+  l'indemnité légale et indemnité égale au préavis ; l'ancienneté s'arrête à la notification, ce
+  préavis ne l'allonge pas (Cass. soc. 22 octobre 2025, n° 24-17.826) ; une règle conventionnelle plus
   favorable s'applique.
 - **Contrat de sécurisation professionnelle accepté** (licenciement économique) : le
   préavis n'est pas exécuté ; à partir d'un an d'ancienneté, son montant est versé à France Travail,

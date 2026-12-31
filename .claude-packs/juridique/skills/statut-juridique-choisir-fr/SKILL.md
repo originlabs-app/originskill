@@ -4,7 +4,7 @@ description: "Quel statut choisir pour créer mon entreprise. Méthode professio
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 29/11/2026 et le 29/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Avec votre chiffre d'affaires et vos charges, le compte gratuit compare ce qui vous resterait en micro-entreprise et en SASU, et en EURL si vous donnez le taux de cotisations.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 31/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Avec votre chiffre d'affaires et vos charges, le compte gratuit compare ce qui vous resterait en micro-entreprise et en SASU, et en EURL si vous donnez le taux de cotisations.
 
 # Avant de lire ce qui suit
 
@@ -26,22 +26,18 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 ## Le fait qui décide
 
 - Charges élevées en micro : cotisations sur le chiffre d'affaires, pas sur le bénéfice ; le réel ou une société peuvent laisser plus.
-- Vente à 150 000 € avec 115 000 € de charges : la micro prend 18 450 € de cotisations et laisse 10 396,01 € nets après impôt.
+- Vente à 150 000 € avec 115 000 € de charges : la micro prend 18 450 € de cotisations et laisse 10 547,75 € nets après impôt.
 - Charges faibles : la micro est souvent la moins chère.
-- Libéral non réglementé (BNC) en micro : 25,6 % de cotisations.
-- Libéral de la Cipav en micro : 23,2 % de cotisations.
-- Services BIC en micro : 21,2 % de cotisations.
-- Vente en micro : 12,3 % de cotisations.
+- Cotisations en micro : 12,3 % en vente, 21,2 % en services BIC, 23,2 % pour un libéral de la Cipav, 25,6 % pour un libéral non réglementé (BNC).
 - Micro imposée au barème : abattement de 71 % en vente, 50 % en services BIC, 34 % en BNC.
 - Versement libératoire : fermé si le revenu fiscal de référence de l'avant-dernière année dépasse le seuil par part, même avec un revenu actuel bas.
-- BNC à 60 000 €, une part, sans autre revenu : 1 320 € d'impôt au versement libératoire, 4 983,99 € au barème.
+- BNC à 60 000 €, une part, sans autre revenu : 1 320 € d'impôt au versement libératoire, 4 832,25 € au barème.
 - Création après l'inscription à France Travail, fin de contrat depuis le 01/04/2025 : le cumul allocation et activité s'arrête à 60 % des droits restants à la création.
 - Activité indépendante déjà exercée et rémunérée en même temps que l'emploi salarié perdu involontairement, sur une même période des 24 derniers mois (36 selon l'âge) : cumul intégral avec l'allocation, sans ARCE.
 - Allocation chômage en micro : réduite chaque mois de 70 % du chiffre d'affaires après abattement.
 - Président de SASU sans rémunération : il garde son allocation chômage, même avec des dividendes.
-- Président de SASU qui ne se verse rien : l'argent reste dans la société, il ne vit que de l'allocation.
 - Gérants de SARL détenant ensemble plus de la moitié des parts, même à 50 % chacun : chacun cotise comme indépendant.
-- Gérant majoritaire, dividendes au-delà de 10 % du capital : cotisations dues sur cette part.
+- Gérant majoritaire, dividendes et intérêts de comptes courants du foyer : cotisations au-delà de 10 % du total de son capital, de ses primes et du solde moyen annuel de ces comptes.
 - Gérance minoritaire ou égalitaire : gérant assimilé salarié.
 - Artisan ou commerçant en entreprise individuelle au réel : cotisations sur le bénéfice avant cotisations, abattu de 26 %.
 - Artisan ou commerçant au réel, assiette sous 48 060 €, taux de 2026 (plafond 2027 : 48 900 €) : retraite de base 17,87 %, complémentaire 8,1 %, invalidité-décès 1,30 %, CSG-CRDS 9,70 %, maladie progressive en plus.
@@ -56,7 +52,8 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 
 ## Ce qui vient de changer
 
-- Plafond de la micro de 2026 à 2028 : 83 600 € en services ou libéral, 203 100 € en vente ou logement.
+- Plafond de la micro de 2026 à 2028 : 83 600 € en services ou libéral, 203 100 € en vente ou hébergement, hors location meublée.
+- Location meublée en 2026 : plafond fiscal de la micro de 15 000 € en tourisme non classé, 83 600 € en tourisme classé, chambre d'hôtes ou longue durée.
 - Versement libératoire, revenu fiscal de référence par part : au plus 29 579 € en 2025 pour l'avoir en 2027, 29 315 € en 2024 pour 2026.
 - Dividendes payés depuis le 01/01/2026 : flat tax de 31,4 %.
 - Libéral réglementé (Cipav, CNAVPL) au réel ou gérant majoritaire : cotisation pour les indemnités journalières à 0,40 % dès 2027 au lieu de 0,30 %, en général 78 € à 587 € par an, hors exonérations.
@@ -71,8 +68,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Plafond micro dépassé une seule année : la micro continue ; c'est l'année pour comparer réel et société.
 - Franchise de TVA, tous statuts : jusqu'à 37 500 € en services et 85 000 € en vente.
 - Franchise de TVA, seuils majorés : 41 250 € en services, 93 500 € en vente.
-- Franchise de TVA dépassée : la TVA encaissée n'est pas un revenu.
-- Franchise de TVA dépassée : la micro continue, les deux plafonds sont indépendants.
+- Franchise de TVA dépassée : la TVA encaissée n'est pas un revenu ; la micro continue, les deux plafonds sont indépendants.
 - Président de SAS ou SASU, gérant majoritaire : aucun droit au chômage à ce titre.
 - Sortie de la micro, sans société : entreprise individuelle au réel possible, cotisations et impôt sur le bénéfice.
 - Artisan ou commerçant au réel, bénéfice faible, nul ou négatif : au moins 1 255 € (commerçant) ou 1 274 € (artisan) de cotisations en 2026.
@@ -170,7 +166,7 @@ l'indépendant.
 
 | | Micro-entreprise | Entreprise individuelle au réel | EURL ou SARL à l'IS | SASU ou SAS |
 | --- | --- | --- | --- | --- |
-| Cotisations calculées sur | le chiffre d'affaires encaissé (taux fixe par activité) | le bénéfice réel (taux de l'indépendant) | la rémunération du gérant majoritaire (indépendant) et les dividendes au-delà de 10 % du capital | le salaire du président (assimilé salarié) ; aucune sur les dividendes |
+| Cotisations calculées sur | le chiffre d'affaires encaissé (taux fixe par activité) | le bénéfice réel (taux de l'indépendant) | la rémunération du gérant majoritaire (indépendant) et les dividendes et intérêts de comptes courants au-delà de 10 % du capital, des primes et du solde moyen annuel de ces comptes, pour tout le foyer | le salaire du président (assimilé salarié) ; aucune sur les dividendes |
 | Impôt sur le revenu sur | le chiffre d'affaires moins un abattement forfaitaire (les vraies charges ne comptent pas), ou versement libératoire | le bénéfice | le salaire, puis les dividendes (flat tax ou barème) | le salaire, puis les dividendes |
 | Impôt sur les sociétés | non | non | oui, 15 % puis 25 % | oui, 15 % puis 25 % |
 | Plafond de chiffre d'affaires | oui | non | non | non |
@@ -180,21 +176,21 @@ l'indépendant.
 charges sont faibles, parce qu'il paie sur le chiffre d'affaires et non sur le bénéfice : mais avec des charges élevées, il
 paie des cotisations sur de l'argent qui n'a jamais été gagné (exemple 2 plus bas). Une société permet de ne pas tout se
 verser, mais coûte des cotisations sur le salaire, de l'impôt sur les sociétés sur le reste et des frais de tenue. Le versement
-libératoire peut coûter bien moins que le barème (1 320 € contre 4 983,99 € dans l'exemple 1), mais seulement si le revenu fiscal de référence de l'avant-dernière année est
+libératoire peut coûter bien moins que le barème (1 320 € contre 4 832,25 € dans l'exemple 1), mais seulement si le revenu fiscal de référence de l'avant-dernière année est
 sous le seuil du foyer. Un dépassement de plafond d'une année ne fait pas sortir de la micro ; deux années de suite, si.
 Sur des chiffres réels ces effets se croisent ; le tableau de l'outil les rend visibles ligne par ligne.
 
-**Exemple chiffré 1** (taux de 2026, relevé du 30/09/2026 ; prestation BNC, 60 000 € de chiffre d'affaires hors taxes,
+**Exemple chiffré 1** (taux de 2026 et barème de l'impôt sur les revenus de 2026 ; prestation BNC, 60 000 € de chiffre d'affaires hors taxes,
 8 000 € de charges, foyer d'une part sans autre revenu, capital de 1 000 € ; cotisations de l'indépendant à 45 % du
 revenu net avant impôt, *hypothèse d'exemple* non officielle ; ni honoraires de comptable ni Acre) :
 
 | Statut | Cotisations | Impôt sur le revenu | Net après impôt sur le revenu |
 | --- | --- | --- | --- |
-| Micro-entreprise (barème) | 15 360 € | 4 983,99 € | 31 656,01 € |
+| Micro-entreprise (barème) | 15 360 € | 4 832,25 € | 31 807,75 € |
 | Micro-entreprise, si le versement libératoire est ouvert | 15 360 € | 1 320 € | 35 320 € |
-| Entreprise individuelle au réel | 16 137,93 € | 3 862,61 € | 31 999,46 € |
-| EURL, tout en salaire | 16 137,93 € | 2 786,75 € | 33 075,32 € |
-| SASU, tout en dividendes | 0 € de cotisations, mais 8 025,90 € de prélèvements sociaux sur 43 150 € de dividendes (et 8 750 € d'impôt sur les sociétés) | 1 249,14 € | 33 874,96 € |
+| Entreprise individuelle au réel | 16 137,93 € | 3 710,87 € | 32 151,20 € |
+| EURL, tout en salaire | 16 137,93 € | 2 635,01 € | 33 227,06 € |
+| SASU, tout en dividendes | 0 € de cotisations, mais 8 025,90 € de prélèvements sociaux sur 43 150 € de dividendes (et 8 750 € d'impôt sur les sociétés) | 1 221,09 € | 33 903,01 € |
 
 Sur ces seuls chiffres, la société ressort devant, et le micro avec versement libératoire devant tout. Mais la SASU en
 dividendes ne verse aucune cotisation de retraite et son président ne valide aucun trimestre à ce titre (le gérant associé unique d'EURL, lui, doit en principe des cotisations minimales même sans rémunération, qui valident 3 trimestres par an : [Bpifrance Création, comparaison EURL/SASU](https://bpifrance-creation.fr/encyclopedie/structures-juridiques/entreprendre-seul/comparaison-eurlsasu-entreprise-unipersonnelle?block_id=186), lu le 25/12/2026) ; « 0 € de cotisations » ne veut pas dire
@@ -206,16 +202,16 @@ dividendes ne verse aucune cotisation de retraite et son président ne valide au
 
 | Repère | Valeur | Source |
 | --- | --- | --- |
-| Plafonds de la micro-entreprise | années 2026 à 2028 : 203 100 € (vente, logement) ; 83 600 € (prestations de services BIC, BNC, libéral) ; année 2025 : 188 700 € et 77 700 € ; le code ne porte les nouveaux montants que depuis le 01/07/2026, mais l'administration les applique à toute l'année 2026 (relu le 25/12/2026) ; régime perdu au 1er janvier suivant si dépassé deux années civiles consécutives ; plafond proratisé l'année de création | BOFiP BOI-BAREME-000044 ; Service-Public Entreprendre F32353 |
+| Plafonds de la micro-entreprise | années 2026 à 2028 : 203 100 € (vente, hébergement hors location meublée) ; 83 600 € (prestations de services BIC, BNC, libéral) ; location meublée en 2026 : 15 000 € en tourisme non classé (abattement de 30 %, plus de régime micro-social), 83 600 € en tourisme classé, chambre d'hôtes ou longue durée (abattement de 50 %) ; année 2025 : 188 700 € et 77 700 € ; le code ne porte les nouveaux montants que depuis le 01/07/2026, mais l'administration les applique à toute l'année 2026 (relu le 25/12/2026) ; régime perdu au 1er janvier suivant si dépassé deux années civiles consécutives ; plafond proratisé l'année de création | BOFiP BOI-BAREME-000044 ; Service-Public Entreprendre F32353 ; location meublée : [Service-Public F39451](https://entreprendre.service-public.gouv.fr/vosdroits/F39451) et Code général des impôts, art. 50-0 (lus le 29/12/2026) |
 | Taux de cotisations de la micro, 2026, inchangés au 01/01/2027 (art. D613-4, lu le 25/12/2026) | 12,3 % (vente) ; 21,2 % (prestations BIC) ; 25,6 % (BNC) ; 23,2 % (Cipav) du chiffre d'affaires encaissé | Urssaf, taux des auto-entrepreneurs ; Service-Public Entreprendre F36232 (lus le 29/11/2026 : 25,6 % en BNC à partir du 01/01/2026) |
 | Abattement forfaitaire de la micro | 71 % (vente) ; 50 % (services BIC) ; 34 % (BNC) ; minimum 305 € | Service-Public Entreprendre F23267 |
 | Versement libératoire | 1 % (vente) ; 1,7 % (services BIC) ; 2,2 % (BNC, libéral) du chiffre d'affaires ; revenu fiscal de référence de 2024 au plus égal à 29 315 € par part pour 2026, de 2025 au plus égal à 29 579 € pour 2027 (le calcul prend le seuil de l'année d'application ; pour une entreprise déjà en activité, il dit aussi l'année où s'appliquerait une option demandée maintenant : le 1er janvier suivant si la demande est faite au plus tard le 30 septembre, sinon un an plus tard) | impots.gouv.fr, le versement libératoire (taux) ; Urssaf, L'essentiel du statut et Modalités d'adhésion au versement libératoire en 2026 (seuil) ; Service-Public Entreprendre F23267 (29 579 €, seuil de 2027 d'après l'Urssaf) |
 | Franchise de TVA | 85 000 € (vente) et 37 500 € (services) ; plafonds majorés 93 500 € et 41 250 € ; distincte du plafond de la micro | règles de comptabilité d'OriginSkill (fiche `tva-franchise-ou-reel-fr`) |
 | Acre depuis le 01/01/2026 | réservée à certaines situations, à demander dans les 60 jours (en micro, pour les créations ou reprises depuis le 01/07/2026, décret 2026-69, art. 2 et 3) ; micro : 75 % des taux habituels pour un début à partir du 01/07/2026 ; indépendant et dirigeant : 25 % au plus | règles des aides à la création d'OriginSkill (fiche `aides-creation-entreprise-fr`) |
-| Coûts de formalités | micro gratuit ; entreprise individuelle commerciale 21,74 € ; société commerciale 33,83 €, plus 19,33 € de déclaration obligatoire des bénéficiaires effectifs ; annonce légale 2026 en métropole : 148,80 € (EURL), 177,60 € (SARL), 170,40 € (SASU), 238,80 € (SAS), soit 124 €, 148 €, 142 € et 199 € hors taxes. Tout en TTC, une EURL revient à 201,96 € | Service-Public Entreprendre F37688, F23282, A18724 ; greffe du tribunal de commerce de Brive |
-| Impôt sur les sociétés, flat tax, barème | 15 % jusqu'à 42 500 € puis 25 % ; 31,4 % sur les dividendes payés depuis le 01/01/2026 ; barème des revenus de 2025 | fiche `remuneration-dirigeant-fr` |
+| Coûts de formalités | micro gratuit ; entreprise individuelle commerciale 21,74 € ; société commerciale 33,83 €, plus 19,33 € de déclaration obligatoire des bénéficiaires effectifs ; annonce légale en métropole, publiée en 2027 : 151,20 € (EURL), 181,20 € (SARL), 174 € (SASU), 242,40 € (SAS), soit 126 €, 151 €, 145 € et 202 € hors taxes ; publiée en 2026 : 124 €, 148 €, 142 € et 199 € hors taxes. Tout en TTC, une EURL créée en 2027 revient à 204,36 € | Service-Public Entreprendre F37688, F23282, A18724 ; [arrêté du 20 novembre 2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055378919), Journal officiel du 30/12/2026, lu le 31/12/2026 ; greffe du tribunal de commerce de Brive |
+| Impôt sur les sociétés, flat tax, barème | 15 % jusqu'à 42 500 € puis 25 % ; 31,4 % sur les dividendes payés depuis le 01/01/2026 ; barème des revenus de 2026 | fiche `remuneration-dirigeant-fr` |
 
-Le barème des revenus perçus en 2026 est voté depuis le 18 décembre 2026, mais n'était pas paru au Journal officiel du 27/12/2026 : l'estimation prend celui des revenus de 2025, sans décote
+L'estimation prend le barème des revenus de 2026 ([loi n° 2026-1330 du 30 décembre 2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055398620), art. 2), sans décote
 ni plafonnement du quotient familial.
 
 ## À connaître aussi (lu à la source le 25/12/2026)

@@ -15,7 +15,7 @@ L'assistant du client a internet. Pour chaque règle qui bouge, ouvrir la page o
 | Taux de l'intérêt de retard, majorations | Légifrance CGI 1727, 1728, 1729 ; BOFiP BOI-CF-INF-10-10-20 | 0,20 % par mois, point de départ, point d'arrêt |
 | Régularisation | Légifrance L. 62 ; BOFiP BOI-CF-IOR-20-10 | Délais et paiement |
 | Remise, transaction | impots.gouv.fr/professionnel/remises-ou-moderations ; BOFiP BOI-CTX-GCX-10-20 | Conditions, délais de réponse |
-| Réclamation, sursis de paiement | Légifrance R*196-1, L. 277, R*277-1, R277-7 | 31 décembre de la 2e année ; garanties au-delà de 4 500 euros |
+| Réclamation, sursis de paiement | Légifrance R*196-1, R*196-3, L. 277, R*277-1, R277-7 ; BOFiP BOI-CTX-PREA-10-40 | 31 décembre de la 2e année suivant la mise en recouvrement ou, si c'est plus tard, de la 3e année suivant la proposition ; garanties au-delà de 4 500 euros |
 | Paiement après l'avis de mise en recouvrement | Légifrance L. 257-0 A, L. 257-0 B ; BOFiP BOI-REC-PREA-10-20 | Mise en demeure de payer, 30 jours, poursuites |
 | Logiciel de caisse, contrôle inopiné | Légifrance CGI 286 (I, 3° bis), 1770 duodecies, 1770 quaterdecies, LPF L. 80 O ; BOFiP BOI-TVA-DECLA-30-10-30 | Certificat ou attestation, 7 500 euros par logiciel ou par terminal |
 | Lois récentes | Légifrance, loi 2026-534 du 25/06/2026 ; loi de finances pour 2026 (2026-103) ; ordonnance 2025-1247 du 17/12/2025 | Articles 36, 85, 87 de la première ; article 125 de la seconde ; renumérotation de la TVA au 01/01/2027 |

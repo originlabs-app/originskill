@@ -22,7 +22,7 @@ Taux relevés le 18/11/2026 : FNAL (Urssaf, vérifié le 14/10/2026), PEEC (Serv
 ## Passage à 11 : exemple (11 salariés à 30 000 euros, masse 330 000)
 
 - Formation : (1 % - 0,55 %) x 330 000 = **1 485 euros** par an après les cinq ans.
-- Versement mobilité : masse x taux de la commune ; avec un taux d'exemple de 1 % : 3 300 euros ; le vrai taux se lit dans le moteur de recherche Urssaf du versement mobilité (changement possible au 1er janvier ou au 1er juillet).
+- Versement mobilité : masse des salariés de la zone x taux de la commune, dans les seules zones qui comptent 11 salariés ou plus ; avec tous les salariés dans une même zone et un taux d'exemple de 1 % : 3 300 euros ; le vrai taux se lit dans le moteur de recherche Urssaf du versement mobilité (changement possible au 1er janvier ou au 1er juillet).
 - CSE : 1 titulaire x 10 heures x 12 = 120 heures ; 120 x 30 000 / 1 820 = **1 978,02 euros** au salaire brut sans charges.
 - Forfait social de 8 % : seulement si l'employeur finance de la prévoyance complémentaire exonérée de cotisations.
 

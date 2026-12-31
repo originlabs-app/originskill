@@ -63,12 +63,12 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 ## Les pièges
 
 - « 1 acheté = 1 offert » en alimentaire : la remise est de 50 %, donc interdite.
-- « 2 achetés = 1 offert » en alimentaire : la remise est de 33,3 %, donc permise.
+- « 2 achetés = 1 offert » en alimentaire : la remise est de 33,3 %, permise si aucun autre avantage cumulé ne la porte au-delà de 34 %.
 - « 2 achetés = 1 gratuit » en alimentaire : le mot « gratuit » est interdit en promotion, « offert » est permis (Code de commerce, L443-1).
 - Petit magasin ou site vendant de l'alimentaire aux consommateurs : le plafond de 34 % s'applique aussi.
 - Cagnotte ou bon de fidélité sur un produit plafonné : l'avantage différé compte dans le plafond.
 - Noël, anniversaire ou travaux avec réouverture : la revente à perte reste interdite.
-- Seuil de revente à perte : transport, taxes spécifiques et TVA s'ajoutent au prix HT facturé.
+- Prix d'achat effectif : prix unitaire net facturé, moins les autres avantages financiers du vendeur, plus transport, taxes spécifiques et TVA.
 - Périssables menacés d'altération rapide : ils échappent aux plafonds seulement sans publicité hors du point de vente.
 - Vente sur le parking du magasin : c'est une vente au déballage.
 - Vente au déballage : 2 mois au plus par année civile et par emplacement (L310-2).
@@ -90,8 +90,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Courrier annonçant une amende : le délai d'observations qu'il indique fait foi.
 - Courrier annonçant une amende : le procès-verbal se demande aussitôt.
 - Sanction prononcée : elle peut être publiée aux frais de l'entreprise (L522-6).
-- Magasin alimentaire de moins de 300 m² : il peut s'aligner à perte sur un concurrent de la zone.
-- Magasin non alimentaire de moins de 1 000 m² : il peut s'aligner à perte sur un concurrent de la zone.
+- Produit alimentaire en magasin de moins de 300 m², ou autre produit en magasin de moins de 1 000 m² : alignement à perte permis sur le prix légalement pratiqué par un concurrent de la zone pour le même produit.
 - Déballage au-delà des 2 mois : 1 500 €, ou 7 500 € pour une société.
 - Déballage sur la voie publique : il faut l'autorisation de la commune.
 - Bulletin de jeu utilisé pour prospecter par courriel : il faut un accord séparé, case décochée (CNIL).
@@ -164,7 +163,7 @@ Une date se compte au jour exact, depuis son point de départ.
 
 - Interdit de revendre un produit en l'état, ou de l'annoncer, sous son **prix d'achat effectif** : prix unitaire net de la facture, moins les autres avantages financiers du fournisseur, **plus les taxes sur le chiffre d'affaires** (TVA), les taxes spécifiques et le transport ; l'interdiction vise **tout commerçant**, quelle que soit sa taille ([Code de commerce, article L442-5, en vigueur depuis le 15/04/2025](https://www.legifrance.gouv.fr/codes/id/LEGISCTA000038414289/2026-11-29)).
 - **Amende jusqu'à 0,4 % du chiffre d'affaires annuel hors taxes réalisé en France** (dernier exercice clos), ou la moitié des dépenses de publicité ; le « 75 000 € » de beaucoup de pages est périmé (loi n° 2025-337 du 14/04/2025).
-- Exceptions : cessation ou changement d'activité ; produits saisonniers en fin de saison ; produits démodés ; réassort acheté moins cher (au nouveau prix) ; alignement sur un concurrent de la zone (magasin alimentaire de moins de 300 m², non alimentaire de moins de 1 000 m²) ; périssables menacés, sans publicité hors du magasin ; **soldes**.
+- Exceptions : cessation ou changement d'activité ; produits saisonniers en fin de saison ; produits démodés ; réassort acheté moins cher (au nouveau prix) ; alignement sur le prix légalement pratiqué par un concurrent de la zone pour les mêmes produits (produits alimentaires dans un magasin de moins de 300 m², autres produits dans un magasin de moins de 1 000 m²) ; périssables menacés, sans publicité hors du magasin ; **soldes**.
 - **Alimentaire et produits pour animaux de compagnie** revendus en l’état au consommateur : prix d’achat effectif × **1,10** jusqu’au 15/04/2028, aucune exception de taille lue ([article 125, I et VIII](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051467681)) ; exemple : 2,00 € × 1,10 = 2,20 €. Exclus : les fruits et légumes et les bananes ([règlement (UE) n° 1308/2013, annexe I, parties IX et XI](https://eur-lex.europa.eu/eli/reg/2013/1308/oj/fra)) (I ter), sauf arrêté. Alcools soumis aux droits de consommation : calcul propre (I bis).
 - Noël, anniversaire, travaux avec réouverture dans la même activité : pas des exceptions. Code promo ou remise panier : comparer au seuil le prix **réellement payé** pour l'article. Lot : comparer le prix du lot à la somme des seuils ; aucune règle lue sur l'appréciation d'un lot, donc un **risque**, qui se réduit avec un prix au-dessus du plancher du lot, marge comprise.
 - Exemple non alimentaire : facture 20 € HT, remise 5 % → 19 € ; transport 1 € ; TVA 20 % : (19 + 1) × 1,20 = **24 € TTC**. À 22 € hors soldes et hors exception : revente à perte.
@@ -172,7 +171,7 @@ Une date se compte au jour exact, depuis son point de départ.
 ## 5. Promotions sur l'alimentaire et les produits d'hygiène : les plafonds
 
 - **Alimentaire et produits pour animaux de compagnie** vendus aux consommateurs : avantages promotionnels limités à **34 % du prix** (ou une hausse de quantité équivalente) et à **25 % du volume** ou du chiffre d'affaires prévu avec le fournisseur ; prolongé jusqu'au **15/04/2028** ([article 125, II, B et C de la loi n° 2020-1525](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051467681), prolongé par la [loi n° 2025-337](https://www.legifrance.gouv.fr/eli/loi/2025/4/14/2025-337/jo/texte)). Le plafond de 34 % se mesure sur le **prix de vente au consommateur** : il vise tout magasin ou site qui vend ces produits aux consommateurs, quelle que soit sa taille ; celui de 25 % se calcule selon le contrat avec le fournisseur (II.C). Cas d'un artisan ou d'un producteur qui vend sa propre fabrication : **application à vérifier**.
-- Calcul sur le lot : « 1 acheté = 1 offert » = 1 ÷ 2 = **50 % : interdit** ; « 2 achetés = 1 offert » = 1 ÷ 3 = **33,3 % : permis** ; « -60 % sur le 2e » = 60 ÷ 2 = 30 % : permis. Un avantage différé (cagnotte, bon de fidélité) compte aussi : le texte vise les avantages « immédiats ou différés » (II, A).
+- Calcul sur le lot : « 1 acheté = 1 offert » = 1 ÷ 2 = **50 % : interdit** ; « 2 achetés = 1 offert » = 1 ÷ 3 = **33,3 % : permis** si aucun autre avantage ne s'y ajoute ; « -60 % sur le 2e » = 60 ÷ 2 = 30 % : permis. Un avantage différé (cagnotte, bon de fidélité) compte aussi : le texte vise les avantages « immédiats ou différés », et le plafond porte sur leur total, « le cas échéant cumulés » (II, A et B).
 - Champ : les **produits de grande consommation** au sens de L441-4, I, dont la liste est fixée par décret (article 125, II, A).
 - Périssables menacés d’altération rapide : les plafonds sont écartés seulement sans publicité hors du point de vente (II, D). Manquement : jusqu’à 75 000 € (personne physique) ou 375 000 € (société, ou la moitié de ses dépenses de publicité) (II, E).
 - **Droguerie, parfumerie et hygiène** : pour les produits de grande consommation non alimentaires visés, plafond de 34 % depuis le 01/03/2024, porté à **40 %** jusqu’au 15/04/2028 ([article 125, II.B et VIII](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051467681)). Affichage : situation 10.

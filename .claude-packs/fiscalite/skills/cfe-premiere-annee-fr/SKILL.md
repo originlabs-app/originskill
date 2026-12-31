@@ -4,7 +4,7 @@ description: "Quand et combien je paie de CFE après la création. Méthode prof
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 29/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Le compte gratuit dit quelle année arrive votre première CFE, si votre chiffre d'affaires vous en dispense et à quoi vous attendre avec le taux de votre commune.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 29/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Le compte gratuit dit quelle année arrive votre première CFE, si votre chiffre d'affaires vous en dispense et à quoi vous attendre avec le taux de votre commune.
 
 # Avant de lire ce qui suit
 
@@ -39,8 +39,8 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Reprise d'entreprise, ou transfert total d'activité dans la même commune : ce n'est pas une création, et l'exonération de la première année peut ne pas jouer.
 - Artisan en entreprise individuelle ou en EURL à l'impôt sur le revenu, qui travaille seul de ses mains, installations modestes et revente accessoire : exonération totale possible, au cas par cas, sans limite de durée (CGI, art. 1452), à demander par écrit au service des impôts des entreprises.
 - Aide admise pour cet artisan : conjoint ou partenaire de Pacs, enfants et apprentis sous contrat, âgés de vingt ans au plus au début de l'apprentissage.
-- CFE et taxes additionnelles de l'année précédente à 3 000 € ou plus, hors mensualisation : acompte de 50 % en juin (CGI, art. 1679 quinquies).
-- Moins de 3 000 € l'année précédente, hors mensualisation : tout se paie en décembre.
+- Un établissement dont l'avis de l'année précédente atteint 3 000 €, taxes additionnelles comprises, hors mensualisation : acompte de 50 % en juin, sauf réduction (CGI, art. 1679 quinquies).
+- Chaque établissement sous 3 000 € l'année précédente, hors mensualisation : tout se paie en décembre, même si les avis additionnés dépassent 3 000 €.
 - Micro-entrepreneur : mêmes règles de CFE ; le chiffre d'affaires retenu est celui encaissé.
 
 ## Ce qui vient de changer
@@ -95,7 +95,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 
 Une seule tâche : dire à un créateur ce qu'il doit à la CFE, quand, et ce qu'il doit faire pour ne rien rater. La CFE est un impôt local dû par
 les entreprises qui exercent une activité au 1er janvier de l'année : une entreprise créée en cours d'année n'en doit donc pas cette année-là
-(Service-Public, actualité sur la déclaration avant le 31 décembre). Le reste se calcule : quelle année, quelle base, quelle tranche, quelles dates.
+(Service-Public, actualité sur la déclaration au plus tard le 31 décembre). Le reste se calcule : quelle année, quelle base, quelle tranche, quelles dates.
 Fiche relue le 30/09/2026, sources officielles relues le 29/11/2026 ; une règle dont le texte n'a pas été relu le dit (« relevée le 30/09/2026, texte officiel pas encore relu ; à reconfirmer avant d'agir »).
 
 ## Quand l'utiliser
@@ -123,7 +123,7 @@ Le calcul se fait avec les faits connus ; chaque fait absent y est remplacé par
 | **Forme** (micro-entrepreneur ou non) | Sans effet sur les règles de la CFE ; pour un micro-entrepreneur le chiffre d'affaires est celui encaissé hors taxes. |
 | **Base minimum et taux de la commune** (sur l'avis de CFE) | Ils sont votés par la commune ou son groupement : ils donnent le montant en euros. Sans eux, pas de montant, jamais de taux supposé. |
 | **Local ou biens imposables ?** | Avec un local, la CFE se calcule sur la valeur locative ; la cotisation minimum n'est alors qu'un plancher. |
-| **Avis de CFE de l'année précédente** | Décide de l'acompte du 15 juin (dû à partir de 3 000 €). |
+| **Avis de CFE de l'année précédente** | Décide de l'acompte du 15 juin (dû à partir de 3 000 € pour un même établissement ; les avis de plusieurs établissements ne s'additionnent pas). |
 
 ## Connaissances du métier
 
@@ -135,7 +135,7 @@ les articles 1478 et 1647 D du CGI ont été relus sur Légifrance le 18/11/2026
 **Ce que le calcul apporte que le texte seul ne donne pas.**
 
 - *Le chiffre d'affaires est ramené à douze mois.* Pour une entreprise créée en cours d'année, la référence est le chiffre d'affaires de la création au
-  31 décembre, corrigé pour correspondre à une année pleine (BOFiP, BOI-IF-CFE-20-20-40-10, lu le 23/12/2026).
+  31 décembre, ramené à douze mois (CGI, art. 1647 D, I, 1 ; notice de la déclaration 1447-C-SD, lue le 29/12/2026).
   Une création le 10 décembre 2026 avec 2 000 € facturés n'est pas « sous 5 000 € » : 22 jours d'activité sur 365 donnent 33 181,82 € de référence, tranche 3.
   Une création le 10 mars 2025 avec 12 000 € donne 14 747,47 € (297 jours), tranche 2. Le prorata en jours est le choix de l'outil, dit comme tel : la source ne
   détaille pas si c'est en jours ou en mois.
@@ -155,7 +155,7 @@ les articles 1478 et 1647 D du CGI ont été relus sur Légifrance le 18/11/2026
   lu le 23/12/2026). Un créateur sans local paie donc la cotisation minimum entière dès la première année, **sauf jusqu'à 5 000 €
   de chiffre d'affaires de référence, ramené à douze mois** (CGI, art. 1647 D, I) : à 4 000 € sur une année pleine, il ne paie rien. Exemple fictif : commune à 500 € de base et 28,5 % de
   taux, 500 € x 28,5 % = 142,50 € la première année comme la deuxième, hors taxes additionnelles.
-- *Les dates.* Déclaration 1447-C au plus tard le 31 décembre inclus de l'année de création. Ensuite, le solde se paie au plus tard le 15 décembre. Hors mensualisation ou réduction, acompte de 50 % si la CFE et les taxes additionnelles de l’année précédente mises en recouvrement avant le 1er avril atteignent 3 000 €. Arrondir à l’euro le plus proche, 0,50 € comptant pour 1 €. Exigible le 31 mai, à payer au plus tard le 15 juin. Voir l’article 1679 quinquies du CGI, relu le 14/12/2026, et l’avis pour les dates limites. Un créateur n'a en pratique pas d'acompte la première
+- *Les dates.* Déclaration 1447-C au plus tard le 31 décembre inclus de l'année de création. Ensuite, le solde se paie au plus tard le 15 décembre. Hors mensualisation ou réduction, acompte de 50 % si la CFE et les taxes additionnelles de l’année précédente mises en recouvrement avant le 1er avril atteignent 3 000 €. Ce seuil se lit établissement par établissement, sur chaque avis, taxes additionnelles comprises : deux avis de 2 000 € ne donnent aucun acompte. Une réduction se demande quand la base baisse d'au moins 25 % ou que l'activité cesse ([BOFiP, BOI-IF-CFE-40-10, § 10 à 30](https://bofip.impots.gouv.fr/bofip/291-PGP.html/identifiant=BOI-IF-CFE-40-10-20240925), lu le 29/12/2026). Arrondir à l’euro le plus proche, 0,50 € comptant pour 1 €. Exigible le 31 mai, à payer au plus tard le 15 juin. Voir l’article 1679 quinquies du CGI, relu le 14/12/2026, et l’avis pour les dates limites. Un créateur n'a en pratique pas d'acompte la première
   année d'imposition (la CFE de l'année de création est nulle). Une date qui tombe un samedi, un dimanche ou un jour férié est signalée : l'acompte et le solde se
   paient jusqu'au premier jour ouvrable suivant (CGI, annexe IV, article 199-0, lu le 22/12/2026) ; la déclaration 1447-C, que ce texte ne vise pas, se dépose la veille ouvrée.
 

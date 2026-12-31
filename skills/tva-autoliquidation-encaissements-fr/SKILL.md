@@ -4,7 +4,7 @@ description: "Savoir quand et par qui la TVA est due. Méthode professionnelle f
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 29/11/2026 et le 27/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Pour chaque vente ou achat, le compte gratuit dit qui doit la TVA, à quelle date et dans quelle déclaration, et si la mention obligatoire manque sur la facture.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 29/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Pour chaque vente ou achat, le compte gratuit dit qui doit la TVA, à quelle date et dans quelle déclaration, et si la mention obligatoire manque sur la facture.
 
 # Avant de lire ce qui suit
 

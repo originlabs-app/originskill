@@ -13,7 +13,8 @@
 - **Mise en demeure** : sommation claire de payer, en général par lettre recommandée ; pour un
   particulier, point de départ des intérêts au taux légal.
 - **Prescription** : délai au-delà duquel le paiement ne peut plus être exigé en justice ; pour
-  des travaux ou un service, il court en principe de leur achèvement, sauf contrat ou loi contraire.
+  des travaux ou un service, il court en principe de leur achèvement, sauf contrat ou loi contraire ; un an seulement
+  pour un transport ou un déménagement, depuis la livraison.
 - **Procédure simplifiée de recouvrement des petites créances** : procédure menée par un
   commissaire de justice pour 5 000 EUR au plus, qui suppose l'accord du débiteur ; fermée aux
   factures entre commerçants depuis le 25/04/2026.

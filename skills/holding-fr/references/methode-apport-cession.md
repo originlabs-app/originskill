@@ -1,7 +1,7 @@
 # Méthode : sécuriser un apport-cession
 
-1. **Le contrôle.** À la date de l'apport, l'apporteur contrôle-t-il la holding (majorité, ou 33,33 % sans associé plus important) ? Condition du report.
-2. **La date de cession.** Elle fixe la version de la règle : jusqu'au 20/02/2026, 60 % du produit sous deux ans ; à compter du 21/02/2026, 70 % sous trois ans.
+1. **Le contrôle.** À la date de l'apport, l'apporteur contrôle-t-il la holding (majorité réunie seul, avec la famille proche ou par un accord entre associés, ou pouvoir de décision de fait ; contrôle présumé, sauf preuve contraire, dès 33,33 % sans associé plus important) ? Condition du report.
+2. **La date de cession.** Elle fixe la version de la règle : du 01/01/2019 au 20/02/2026, 60 % du produit sous deux ans (avant 2019 : 50 %, non chiffré par l'outil) ; à compter du 21/02/2026, 70 % sous trois ans.
 3. **Le délai de trois ans après l'apport.** La cession tombe-t-elle dans les trois ans de l'apport, de date à date ? Sinon, aucune obligation de réinvestir au titre du 2° du I. Si oui, le réinvestissement se fait dans les trois ans de la cession : une date limite calculée de date à date (cession le 15/12/2026, au plus tard le 15/12/2029).
 4. **Le montant et la date limite.** Appeler l'outil avec le prix fixé à la vente (net des frais, paiements différés certains compris), la plus-value en report et le réinvestissement prévu : lire le minimum, la date limite, le manque éventuel, la durée de conservation.
 5. **Les compléments de prix et les déclarations.** Chaque complément ouvre un nouveau délai de trois ans ; plus-value déclarée sur la 2074-I, attestations de la holding à sa déclaration de résultats.

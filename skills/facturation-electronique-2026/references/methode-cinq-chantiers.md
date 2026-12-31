@@ -5,8 +5,8 @@ Sources : la page « Je découvre la facturation électronique » d'impots.gouv 
 les mêmes étapes de préparation. L'ordre et les noms des chantiers sont les nôtres.
 
 1. **Situer l'entreprise.** Concernée ou non, catégorie (au 01/01/2025), dates de réception
-   (01/09/2026 pour toutes) et d'émission (01/09/2026 pour les grandes entreprises et les ETI,
-   01/09/2027 pour les PME et les micro-entreprises) (`reforme_calendrier`). Pour un cabinet :
+   (01/09/2026 pour toutes) et d'émission (01/09/2026 pour les grandes entreprises, les ETI
+   et tout membre d'un groupe TVA, 01/09/2027 pour les autres PME et micro-entreprises) (`reforme_calendrier`). Pour un cabinet :
    une ligne par client.
 2. **Cartographier les flux.** Factures émises et reçues entre entreprises en France, ventes
    aux particuliers, opérations avec l'étranger, volumes, logiciels utilisés. Ce qui ne passe

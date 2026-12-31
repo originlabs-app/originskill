@@ -21,7 +21,8 @@ Le calcul se limite aux contrôles qui s'appuient sur une source.
 - Signaler « actions et totaux F1, F3, F4 incohérents » quand le total de stagiaires dérive des
   actions fournies diffère d'un total F1, F3 ou F4 déclaré.
 - Signaler « commissaire aux comptes à vérifier » si les données fournies dépassent au
-  moins deux des trois seuils: 3 salariés, 153000 EUR HT, 230000 EUR total bilan.
+  moins deux des trois seuils: 3 salariés, 153000 EUR HT, 230000 EUR total bilan, à cette clôture ou
+  à la précédente (l'obligation ne cesse qu'après deux exercices de suite avec au plus un seuil dépassé).
 
 ## Alerte interne de rapprochement
 
@@ -45,4 +46,4 @@ ci-dessous.
 - Service-Public R53727/R73152: BPF annuel, MAF/EFP Connect, Cerfa 10443*17 en secours.
 - Notice DGEFP 50199#17: montants HT, produits, stagiaires, heures et contrôles F1/F3/F4.
 - Code du travail R6352-22/R6352-23: contenu et échéance légale de référence; pour 2026, l'actualité MAF officielle ouvre la campagne jusqu'au 31 mai 2026.
-- Code du travail R6352-19: seuils commissaire aux comptes.
+- Code du travail R6352-19 et R6352-20: seuils commissaire aux comptes et fin de l'obligation.

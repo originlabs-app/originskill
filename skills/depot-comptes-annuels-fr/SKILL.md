@@ -4,7 +4,7 @@ description: "Déposer les comptes annuels au greffe. Méthode professionnelle f
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/07/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Faut-il déposer, avant quel jour, avec quelles pièces, et peut-on garder les comptes confidentiels ? Le compte gratuit répond selon votre forme, votre taille et vos dates.
+> **Version gratuite : règles datées entre le 18/07/2026 et le 29/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Faut-il déposer, avant quel jour, avec quelles pièces, et peut-on garder les comptes confidentiels ? Le compte gratuit répond selon votre forme, votre taille et vos dates.
 
 # Avant de lire ce qui suit
 
@@ -28,13 +28,12 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Confidentialité voulue : la déclaration se joint au dépôt des comptes lui-même ; sans elle, les comptes déposés restent publics.
 - Comptes déjà déposés sans déclaration : une demande faite ensuite au greffe a peu de chances d'aboutir ; la cour d'appel de Paris l'a rejetée pour le compte de résultat d'une petite entreprise (6 juin 2023, n° 23/00062).
 - Déclaration oubliée cette fois : l'option reste ouverte à chaque dépôt suivant, si la société y a encore droit et joint la déclaration.
-- Société de taille micro : elle peut soustraire tous ses comptes à la publication (C. com. L232-25).
+- Société de taille micro : elle peut soustraire tous ses comptes à la publication, sauf si elle gère des participations et valeurs mobilières (holding) ou relève de L123-16-2, comme le crédit ou l'assurance (C. com. L232-25).
 - Société de taille petite, hors groupe : elle peut cacher son seul compte de résultat ; son bilan et son annexe restent publiés.
 - Société de taille moyenne, hors groupe : elle peut ne publier qu'un bilan et une annexe simplifiés.
 - Société d'un groupe, c'est-à-dire liée à d'autres par un contrôle, comme une mère et ses filiales (C. com. L233-16) : les options petite et moyenne lui sont fermées.
-- Micro appartenant à un groupe : le groupe ne lui retire pas la confidentialité totale.
+- Micro appartenant à un groupe : elle garde la confidentialité totale, sauf si elle gère des participations et valeurs mobilières ou relève de L123-16-2.
 - Société de groupe qui passe de micro à petite : elle perd toute confidentialité.
-- Holding gérant des participations et valeurs mobilières : pas de confidentialité intégrale, même de taille micro.
 - Holding de taille petite, hors groupe et hors L123-16-2 : elle peut cacher son compte de résultat.
 - Société relevant de L123-16-2, comme le crédit ou l'assurance : aucune des trois options.
 - Seuils franchis une seule année : la catégorie ne change que si deux des trois seuils sont franchis sur deux exercices consécutifs.
@@ -44,8 +43,8 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - SASU dont l'approbation résulte de ce dépôt dans les 6 mois : l'associé unique président n'a pas à l'inscrire au registre.
 - Associé unique personne morale, dirigeant tiers ou 6 mois dépassés : l'associé unique doit prendre une décision d'approbation avant le dépôt.
 - Décision d'approbation de l'associé unique, en EURL comme en SASU : elle doit être répertoriée au registre.
-- SARL, EURL et SA : les comptes s'approuvent dans les 6 mois de la clôture.
-- SAS et SASU : les statuts fixent le délai d'approbation, souvent 6 mois.
+- SARL, EURL, SA et SASU : les comptes s'approuvent dans les 6 mois de la clôture, c'est la loi.
+- SAS à plusieurs associés : les statuts fixent le délai d'approbation, souvent 6 mois.
 - SCI, même à l'IS : ni L232-21 à L232-23 ni L612-1 ne lui imposent le dépôt au greffe.
 
 ## Ce qui vient de changer
@@ -62,8 +61,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Approbation en retard : la liasse et le solde d'IS gardent leurs dates et peuvent être en retard aussi.
 - Comptes refusés par les associés : la décision de refus se dépose dans le même délai que des comptes approuvés.
 - Petite entreprise qui veut cacher son résultat : il reste lisible au bilan, dans les capitaux propres.
-- Annexe d'une micro : elle en est dispensée (C. com. L123-16-1).
-- Micro qui gère des participations et valeurs mobilières, ou visée par L123-16-2 : l'annexe reste obligatoire.
+- Annexe d'une micro : elle en est dispensée, sauf si elle gère des participations et valeurs mobilières ou relève de L123-16-2 (C. com. L123-16-1).
 - Dispense d'annexe perdue : l'annexe doit figurer dans les comptes approuvés, ou dans les comptes signés déposés quand le dépôt vaut approbation.
 - Annexe obligatoire mais manquante : elle est à établir avant le dépôt.
 - Annexe obligatoire absente des comptes approuvés : une nouvelle décision d'approbation peut être nécessaire, point à vérifier avec le comptable ou un juriste avant le dépôt.
@@ -79,7 +77,8 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Dépôt en retard : l'amende va jusqu'à 1 500 €, 3 000 € en récidive (C. com. R247-3).
 - Comptes non déposés : le président du tribunal peut ordonner le dépôt sous astreinte, et tout intéressé peut le demander (C. com. L611-2, L123-5-1).
 - Approbation impossible à temps : la prorogation se demande avant l'échéance, pas après.
-- Clôture hors 31 décembre : la liasse est due trois mois après la clôture, plus quinze jours si elle est télétransmise.
+- Société à l'IS, clôture hors 31 décembre : la liasse est due trois mois après la clôture, plus quinze jours si elle est télétransmise.
+- Société à l'IS close au 31 décembre, ou société à l'impôt sur le revenu quelle que soit sa clôture : liasse due le deuxième jour ouvré suivant le 1er mai, plus quinze jours si elle est télétransmise.
 - Clôture hors 31 décembre : le solde d'IS se paie au plus tard le 15 du quatrième mois suivant, soit le 15 juillet pour un 31 mars (CGI art. 1668).
 - Clôture au 31 décembre : le solde d'IS se paie au plus tard le 15 mai.
 - Dossier de dépôt : la proposition et la résolution d'affectation du résultat accompagnent les comptes.
@@ -130,7 +129,7 @@ l'enjeu est important.
 
 | Point | Valeur | Source |
 | --- | --- | --- |
-| Délai d'approbation | SARL, EURL et SA : dans les **6 mois de la clôture** ; SAS et SASU : délai fixé par les statuts, 6 mois le plus souvent | Entreprendre Service-Public F31214 (vérifié le 11/06/2025, lu le 10/10/2026) |
+| Délai d'approbation | SARL, EURL, SA et SASU : dans les **6 mois de la clôture** (pour la SASU, c'est la loi qui le fixe à l'associé unique, pas les statuts) ; SAS à plusieurs associés : délai fixé par les statuts, 6 mois le plus souvent | Entreprendre Service-Public F31214 (vérifié le 11/06/2025, lu le 10/10/2026) ; SASU : C. com. L227-9, al. 3 (lu le 29/12/2026) |
 | Délai de dépôt | 1 mois après l'approbation sur papier, 2 mois par voie électronique ; en cas de refus d'approbation, la décision de refus se dépose dans le même délai | C. com. L232-22, L232-23 (version du 01/01/2025) |
 | EURL dont l'associé unique, personne physique, est le seul gérant | le dépôt de l'inventaire et des comptes signés dans les 6 mois de la clôture vaut approbation ; sinon (associé personne morale, gérant tiers, ou délai de 6 mois passé), l'associé unique approuve par une décision répertoriée au registre, à prendre avant de déposer | C. com. L223-31 (EURL seulement) |
 | SASU dont l'associé unique, personne physique, est le président | même règle : le dépôt de l'inventaire et des comptes signés dans les 6 mois vaut approbation ; sinon, décision de l'associé unique avant le dépôt | C. com. L227-9 (SAS et SASU seulement, version du 01/10/2025) |
@@ -177,8 +176,9 @@ l'enjeu est important.
   dépassée, la prorogation se demande avant, pas après.
 - **Croire que le retard d'approbation est le seul retard.** La déclaration de résultats (liasse) et
   le solde d'impôt sur les sociétés d'un exercice clos ont leurs propres dates, sans attendre
-  l'approbation : pour une clôture hors 31 décembre, la liasse est due trois mois après la clôture (plus
-  quinze jours si elle est télétransmise, fiche `calendrier-obligations-fr`), et le relevé de solde d'IS se dépose et se paie au plus
+  l'approbation : pour une société à l'IS qui clôt hors 31 décembre, la liasse est due trois mois après la clôture ; pour une société
+  à l'IS close au 31 décembre, ou à l'impôt sur le revenu quelle que soit sa clôture, le deuxième jour ouvré suivant le 1er mai (plus
+  quinze jours si elle est télétransmise, fiche `calendrier-obligations-fr`). À l'IS, le relevé de solde d'IS se dépose et se paie au plus
   tard le 15 du quatrième mois qui suit la clôture (15 juillet pour une clôture au 31 mars), sauf pour une clôture au 31 décembre, qui a sa propre date, le 15 mai
   (CGI art. 1668, texte lu sur Légifrance le 03/10/2026 ; calcul avec `is-acomptes-solde-fr`). Quand une approbation est en retard, le dépôt de la liasse et le paiement du
   solde peuvent l'être aussi : ils font partie de la régularisation.

@@ -20,7 +20,7 @@ pas encore de chiffre d'affaires sûr : on cherche quels statuts peuvent le donn
 6. **Passer en revue ce qui n'est pas dans le chiffre.** Retraite, protection, chômage, honoraires de comptable, trésorerie des
    premiers mois, image auprès des clients, associés.
 7. **Conclure avec les hypothèses et le statut de la source.** Dire que les taux de 2026 sont appliqués, que le barème de l'impôt
-   sur le revenu est celui des revenus de 2025, puis reprendre l’état de la réponse indiqué par l’outil (`en_clair.fraicheur`). Préciser que le taux de cotisations
+   sur le revenu est celui des revenus de 2026, puis reprendre l’état de la réponse indiqué par l’outil (`en_clair.fraicheur`). Préciser que le taux de cotisations
    de l’indépendant vient de la personne.
 
 ## Questions à poser, au maximum deux à la fois

@@ -4,7 +4,7 @@ description: "Préparer l'audit Qualiopi de mon organisme de formation. Méthode
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 30/08/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Le compte gratuit liste les indicateurs à préparer selon vos formations, et date l'audit de surveillance, la fin du certificat et la correction d'un écart.
+> **Version gratuite : règles datées entre le 30/08/2026 et le 29/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Le compte gratuit liste les indicateurs à préparer selon vos formations, et date l'audit de surveillance, la fin du certificat et la correction d'un écart.
 
 # Avant de lire ce qui suit
 
@@ -26,6 +26,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 ## Le fait qui décide
 - Financement par un OPCO, Transitions Pro, l'État, une région, la Caisse des dépôts, France Travail ou l'Agefiph : Qualiopi est obligatoire (L6316-1).
 - Entreprises sur leur budget ou particuliers en direct : Qualiopi n'est pas obligatoire.
+- Sous-traitant d'une formation CPF au micro-social, 83 600 € de chiffre d'affaires au plus en 2026 : dispensé de Qualiopi (R6333-6-3).
 - Organisme sans Qualiopi : la déclaration d'activité reste obligatoire.
 - Organisme sans Qualiopi : le bilan pédagogique et financier reste dû chaque année (L6352-11).
 - Bilan pédagogique et financier non transmis : la déclaration d'activité est à refaire (L6351-6).
@@ -75,7 +76,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Renouvellement tardif, prestations en cours : l'organisme informe ses clients des effets, et le certificateur le vérifie.
 - Renouvellement tardif : le nouveau certificat court de la décision, sans prolonger l'ancienne échéance.
 - Manque partiel sur 4, 5, 6, 7, 10, 11, 14, 15, 16, 20, 21, 22, 26, 27, 29, 31 ou 32 : déjà une non-conformité majeure.
-- Cinq mineures non levées à la décision : elles valent une majeure.
+- Au moins cinq mineures encore ouvertes à la décision : elles valent une majeure et bloquent la certification.
 - Mineure non levée à l'audit suivant : elle devient majeure.
 - Certificat affiché seulement à l'accueil malgré un site internet : non-conformité majeure.
 - Majeure sur un seul site, non corrigée sous 3 mois : la certification de tout l'organisme est refusée ou suspendue.
@@ -93,7 +94,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Première formation par apprentissage : financement possible 6 mois sans certificat, si le contrat avec un certificateur est transmis au financeur sous 2 mois (R6316-9).
 - Sous-traitant sans contrat précis : tous les indicateurs sont vérifiés.
 - Sous-traitant aux missions bien décrites au contrat : le périmètre vérifié se limite à elles.
-- Nouvel entrant, changement substantiel de gouvernance ou de statuts dans les 14 mois de la première certification : suspension jusqu'à un audit complémentaire sur site.
+- Nouvel entrant, changement substantiel de gouvernance et de statuts dans les 14 mois de la première certification : avertir aussitôt le certificateur ; suspension jusqu'à un audit complémentaire sur site.
 - Opposition au contrôle d'un financeur : les nouveaux financements sont refusés (R6316-7-1).
 - Manquement vu par un financeur : il peut le signaler directement au certificateur.
 - Prix de l'audit : aucun tarif officiel, les devis des certificateurs accrédités se comparent.
@@ -202,10 +203,10 @@ certains organismes : voir la ligne « Régime transitoire » du tableau.
 | Catégorie sans activité | aucune action de formation, ou aucune formation par apprentissage, réalisée depuis l'audit initial : le certificateur retire la certification sur cette catégorie à la surveillance ; au renouvellement, pas de candidature possible sur une catégorie sans nouvelle prestation | même arrêté, art. 2 VI et 3 (lus le 22/12/2026) |
 | Liste publique | les certificateurs transmettent eux-mêmes au ministre la liste des prestataires certifiés : l'organisme n'a aucune démarche à faire pour y figurer ; un prestataire se vérifie dans la liste publique (outil `qualiopi_organisme`) | C. trav. R6316-5 (19/11/2026) |
 | Exigibilité | s'apprécie à la date de la convention ou de l'accord de prise en charge (CPF : constat de la Caisse des dépôts) ; première formation par apprentissage : financement possible 6 mois sans certificat si le contrat avec un certificateur est transmis au financeur sous 2 mois | C. trav. R6316-8 et R6316-9 (19/11/2026) |
-| Non-conformités | délais comptés à partir de la notification des non-conformités à l'organisme (pas de la date de l'audit) ; majeure : actions correctives effectives sous 3 mois, vérifiées par le certificateur avant toute décision relative à la certification, au plus tard un mois après l'expiration de ces 3 mois ; à l'audit initial, pas de certificat tant qu'elle n'est pas levée ; faute de correction dans les 3 mois, certification refusée ou suspendue, puis retirée ou non renouvelée si rien n'est fait dans les 3 mois suivant la notification de la suspension ; mineure : plan d'action adressé au certificateur dans le délai qu'il fixe, mis en œuvre dans les 6 mois, vérifié à l'audit suivant, requalifiée majeure si elle n'est pas levée ; cinq non-conformités mineures non levées à la décision valent une majeure | même arrêté, art. 1 bis et 5 (version en vigueur depuis le 09/06/2023, lue le 19/11/2026) |
-| Nouvel entrant (première année d'activité ou nouvelle catégorie d'actions) | à l'audit initial, seule la formalisation du processus est vérifiée pour les indicateurs 2, 3, 11, 13, 14, 19, 24, 25, 26 (sous les conditions antérieures au 01/11/2026, aussi 22 et 32) ; à la surveillance, revue de tous les indicateurs applicables, durée majorée ; si la gouvernance ou les statuts changent substantiellement dans les 14 mois de la première certification, suspension jusqu'à un audit complémentaire sur site | arrêté du 06/06/2019 modifié, art. 1 bis IV et 2 III (lus le 22/12/2026) |
+| Non-conformités | délais comptés à partir de la notification des non-conformités à l'organisme (pas de la date de l'audit) ; majeure : actions correctives effectives sous 3 mois, vérifiées par le certificateur avant toute décision relative à la certification, au plus tard un mois après l'expiration de ces 3 mois ; à l'audit initial, pas de certificat tant qu'elle n'est pas levée ; faute de correction dans les 3 mois, certification refusée ou suspendue, puis retirée ou non renouvelée si rien n'est fait dans les 3 mois suivant la notification de la suspension ; mineure : plan d'action adressé au certificateur dans le délai qu'il fixe, mis en œuvre dans les 6 mois, vérifié à l'audit suivant, requalifiée majeure si elle n'est pas levée ; au moins cinq non-conformités mineures non levées à la décision valent une majeure et bloquent la certification | même arrêté, art. 1 bis et 5 (version en vigueur depuis le 09/06/2023, lue le 19/11/2026) |
+| Nouvel entrant (première année d'activité ou nouvelle catégorie d'actions) | à l'audit initial, seule la formalisation du processus est vérifiée pour les indicateurs 2, 3, 11, 13, 14, 19, 24, 25, 26 (sous les conditions antérieures au 01/11/2026, aussi 22 et 32) ; à la surveillance, revue de tous les indicateurs applicables, durée majorée ; si la gouvernance et les statuts changent substantiellement dans les 14 mois de la première certification, avertir sans délai le certificateur ; suspension jusqu'à un audit complémentaire sur site | arrêté du 06/06/2019 modifié, art. 1 bis IV et 2 III (lus le 22/12/2026) |
 | Contrôle par les financeurs | depuis le 01/01/2024, un financeur peut signaler un manquement directement au certificateur ; conclusions communiquées avec un préavis de 7 jours ; refus de nouveaux financements en cas d'opposition au contrôle | C. trav. R6316-7-1 (décret n° 2023-1396), lu sur Légifrance le 27/09/2026 |
-| Sous-traitance d'une action CPF | depuis le 01/04/2024, le sous-traitant doit être certifié, sauf micro-entrepreneur sous le plafond de chiffre d'affaires (77 700 € cité, ancien seuil : à confirmer) | décret n° 2023-1350 du 28/12/2023, selon une seule source (27/09/2026) |
+| Sous-traitance d'une action CPF | depuis le 01/04/2024, le sous-traitant doit être certifié, sauf s'il relève du micro-social avec un chiffre d'affaires d'au plus 83 600 € en 2026 (seuil micro des services, CGI art. 50-0, 1, 2°) | [C. trav. R6333-6-3](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048810210), lu le 29/12/2026 |
 
 **Exemples chiffrés.**
 

@@ -40,7 +40,7 @@ Avec 4 classes : 850 + 50 + 2 x 150 = 1 200 EUR.
 
 ## Ce que l'exemple ne dit pas
 
-Marque internationale : 62 EUR à l'INPI, plus des frais de l'OMPI en francs suisses selon pays et classes, non relevés. Honoraires d'un conseil en propriété industrielle, aide du dispositif PME de l'EUIPO : non relevés. Aucun remboursement n'est présumé si le dépôt est refusé.
+Marque internationale : 62 EUR à l'INPI, 653 francs suisses en noir et blanc ou 903 en couleurs à l'OMPI pour dix ans, plus des frais selon pays et classes, non relevés. Honoraires d'un conseil en propriété industrielle, aide du dispositif PME de l'EUIPO : non relevés. Aucun remboursement n'est présumé si le dépôt est refusé.
 
 ## Question à poser
 

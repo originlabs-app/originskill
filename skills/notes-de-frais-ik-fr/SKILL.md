@@ -4,7 +4,7 @@ description: "Rembourser des notes de frais et des kilomètres. Méthode profess
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 09/10/2026 et le 27/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Kilomètres, repas, hôtel, péages : le compte gratuit calcule ligne par ligne la part exonérée de cotisations, la TVA à récupérer et ce qui dépasse.
+> **Version gratuite : règles datées entre le 09/10/2026 et le 31/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Kilomètres, repas, hôtel, péages : le compte gratuit calcule ligne par ligne la part exonérée de cotisations, la TVA à récupérer et ce qui dépasse.
 
 # Avant de lire ce qui suit
 
@@ -30,7 +30,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Salarié, trajet professionnel avec son véhicule personnel : indemnités exonérées dans la limite du barème.
 - Salarié avec justificatif : repas et nuits de déplacement professionnel exonérés au montant réel.
 - Salarié sans justificatif de dépense : repas et nuits exonérés dans la limite du forfait, si le déplacement et ses conditions sont prouvés.
-- Gérant majoritaire ou entrepreneur individuel : les limites des salariés ne s'appliquent pas à lui.
+- Gérant majoritaire ou entrepreneur individuel : les limites des salariés ne s'appliquent pas.
 - Dirigeant non salarié, ses kilomètres : le barème évalue ses frais déductibles.
 - Micro-entreprise : aucun frais réel ne se déduit.
 - Kilomètres déjà faits dans l'année par le véhicule : 1 200 km en 5 CV thermique valent 763,20 € sous 5 000 km, 428,40 € en deuxième tranche, 512,40 € au-delà de 20 000 km.
@@ -42,18 +42,19 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Repas sur le lieu de travail, imposé par les horaires ou l'organisation : forfait de 7,50 € en 2026.
 - Entreprise en franchise en base : aucune TVA récupérable.
 - Véhicule de l'entreprise : pas d'indemnité kilométrique, carburant remboursé au réel.
-- Grand déplacement : forfait ouvert à 50 km au moins du domicile (aller), sans transport en commun en moins de 1 h 30.
+- Grand déplacement : présumé à 50 km au moins du domicile (aller), sans transport en commun en moins de 1 h 30.
+- Sous 50 km ou 1 h 30, retour du soir empêché de fait : grand déplacement aussi, à prouver.
 - Nuit de grand déplacement à Paris ou petite couronne : forfait de 76,60 € en 2026 les trois premiers mois.
 - Même lieu du 4e au 24e mois : forfaits réduits de 15 %, soit 65,10 € pour une nuit à 76,60 €.
 
 ## Ce qui vient de changer
-- Prime carburant, recharge ou mobilités durables, exonération de cotisations par an et par salarié : 1 000 € si elle est versée jusqu'au 31 décembre 2026, 600 € dont 300 € de carburant à compter du 1er janvier 2027.
-- Impôt sur le revenu du salarié sur cette prime : exonération de 600 €, dont 300 € de carburant. La loi de finances 2027, votée, non parue au 27 décembre 2026, porterait le carburant à 1 000 € pour 2026 et 2027 ; vérifier sa parution.
+- Prime sans cotisations, par an et par salarié : 1 000 € au total si versée jusqu'au 31 décembre 2026 ; en 2027, 1 000 € pour le carburant et 600 € pour la recharge et les mobilités durables.
+- Impôt sur le revenu du salarié sur cette prime : carburant exonéré jusqu'à 1 000 € par an en 2026 et 2027, recharge et mobilités durables jusqu'à 600 €.
 - Prime déjà versée en 2026 : elle compte dans les 1 000 €, plafond annuel sans prorata.
-- Abonnement de transport pris en charge : cumul permis avec la prime carburant jusqu'au 31 décembre 2026 seulement ; avec le forfait mobilités durables, plafond commun de 1 000 € en 2026, 900 € en 2027, ou la part remboursée si elle est plus élevée.
-- Forfaits repas de 21,10 €, 10,30 € et 7,40 € : plafonds de 2025, périmés depuis le 1er janvier 2026.
+- Abonnement de transport pris en charge : cumul permis avec la prime carburant ou recharge en 2026 et 2027 ; avec le forfait mobilités durables, plafond commun de 1 000 € en 2026, 900 € en 2027, ou la part remboursée si elle est plus élevée.
+- Forfaits repas de 21,10 €, 10,30 € et 7,40 € : plafonds de 2025, périmés.
 - Barème kilométrique : inchangé en 2026, dernière hausse en 2023.
-- Pièces dont le délai fiscal expire après le 1er janvier 2027 : dix ans de conservation au lieu de six.
+- Pièces dont le délai fiscal expire après le 1er janvier 2027 : conservation dix ans au lieu de six.
 
 ## Les pièges
 - Indemnités au-dessus du barème : l'excédent supporte des cotisations, sauf frais réels prouvés au moins égaux au montant versé.
@@ -64,34 +65,34 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Preuve des kilomètres : carte grise et relevé daté avec trajet, motif et kilomètres.
 - Puissance fiscale : ligne P.6 de la carte grise.
 - Voiture personnelle 100 % électrique : barème majoré de 20 %, pas pour une hybride.
-- Deux voitures : un calcul par voiture, sans additionner les kilomètres.
-- Indemnités sous le barème : l'employeur doit quand même rembourser les frais réels engagés.
+- Deux voitures : un calcul par voiture, sans additionner.
+- Indemnités sous le barème : l'employeur doit quand même les frais réels engagés.
 - Hôtel du personnel ou d'un dirigeant : TVA non récupérable.
-- Hôtel payé pour des clients : TVA déductible si leur nom et leur qualité sont portés sur la facture.
-- Véhicule de l'entreprise gardé le soir, rendu les week-ends et congés : pas d'avantage en nature si son usage est nécessaire au travail et si l'employeur prouve que les transports en commun ne conviennent pas.
+- Hôtel payé pour des clients : TVA déductible si leur nom et leur qualité sont sur la facture.
+- Véhicule de l'entreprise gardé le soir, rendu les week-ends et congés : pas d'avantage en nature si le travail l'exige et si l'employeur prouve que les transports en commun ne conviennent pas.
 - Véhicule loué fourni depuis le 01/02/2025, usage privé, carburant payé par l'employeur : avantage de 67 % du coût annuel, tout le carburant compris, ou 50 % hors carburant plus le carburant privé réel.
 - Carburant d'un véhicule personnel : aucune TVA récupérable.
 - Essence ou gazole d'une voiture de tourisme de l'entreprise : TVA récupérable à 80 %.
 - Recharge professionnelle sur facture, droit intégral : TVA à 100 % pour le tout électrique. Hybride de tourisme : 0 % jusqu'en 2026, 100 % dès le 01/01/2027.
-- Hausse de 3,2 % des indemnités, du 1er juin au 31 décembre 2026 : réservée aux agents de l'État.
+- Hausse de 3,2 % des indemnités, de juin à décembre 2026 : réservée aux agents de l'État.
 
 ## Ce qu'on oublie de lui dire
-- Abonnement domicile-travail éligible de 90 € par mois, salarié au moins à mi-temps : remboursement minimum de 45 €. Sous le mi-temps, prorata par rapport au mi-temps. Les tickets à l’unité sont exclus.
+- Abonnement domicile-travail éligible de 90 € par mois, salarié au moins à mi-temps : remboursement minimum de 45 €. Sous le mi-temps, prorata par rapport au mi-temps. Tickets à l'unité exclus.
 - Président de SAS qui retrouve ses tickets : 145 € exonérés au lieu de 0 € pour un repas de 25 € et une nuit de 120 €.
 - Péages et stationnement : ils s'ajoutent au barème, sur justificatif.
-- Note de restaurant sans le nom de l'entreprise, jusqu'à 150 € hors taxes : le client y inscrit nom et adresse de l'entreprise, dans l'espace prévu ; au-delà, facture complète du restaurateur.
-- TVA d'un repas : le justificatif porte aussi la TVA, les participants et l'objet du repas.
-- Ticket de carte bancaire seul : aucune TVA récupérable, il faut la facture du commerçant.
-- Péage professionnel, même avec la voiture personnelle du salarié : TVA déductible.
-- Reçu de péage pris à la barrière : TVA perdue sans nom et adresse de l'entreprise ; y noter aussi immatriculation, conducteur et objet du déplacement.
+- Note de restaurant sans le nom de l'entreprise, jusqu'à 150 € hors taxes : le client y inscrit nom et adresse de l'entreprise, dans l'espace prévu ; au-delà, facture complète.
+- TVA d'un repas : le justificatif porte aussi la TVA, les participants et l'objet.
+- Ticket de carte bancaire seul : aucune TVA récupérable, il faut la facture.
+- Péage professionnel, même en voiture personnelle du salarié : TVA déductible.
+- Reçu de péage pris à la barrière : TVA perdue sans nom et adresse de l'entreprise ; y noter aussi immatriculation, conducteur et objet du trajet.
 - Péage par abonnement ou badge : la TVA exige une facture complète.
 - Véhicule d'un membre du foyer fiscal : accepté au barème.
-- Part requalifiée : à déclarer en DSN dans la paie du mois de versement, avec cotisations et CSG-CRDS.
-- Moins de 50 salariés, ou paie versée après le mois travaillé : cotisations dues le 15 du mois suivant la période travaillée.
+- Part requalifiée : à déclarer dans la paie (DSN) du mois de versement, avec cotisations et CSG-CRDS.
+- Moins de 50 salariés ou paie décalée : cotisations dues le 15 du mois suivant le travail, ou du trimestre suivant sur option sous 11 salariés.
 - Prime carburant : facultative, fixée par accord ou, à défaut, par l'employeur ; mêmes règles pour tous les éligibles, selon la distance domicile-travail ; justificatifs de chaque bénéficiaire à détenir.
 - Véhicule fourni en permanence avec carburant ou recharge payés, logement sans frais de trajet ou transport gratuit par l'employeur : pas de prime carburant ou recharge.
 - Prime carburant, même exonérée : elle figure sur la fiche de paie avec son montant.
-- Toutes les pièces : les garder dix ans couvre l'Urssaf, le fisc et la comptabilité.
+- Pièces gardées dix ans : l'Urssaf, le fisc et la comptabilité sont couverts.
 - Frais dus à un salarié : 2 ans pour agir dès qu'il a connu ou aurait dû connaître les faits, pas 3 ; saisir les prud'hommes l'interrompt.
 - Reconnaître cette dette ou verser un acompte avant la fin des 2 ans fait repartir un délai entier.
 
@@ -210,8 +211,8 @@ BOI-BAREME-000001, version du 20/07/2023, lue le 29/11/2026 ; service-public.gou
 
 Le plafond de 21,10 € est celui de 2025 : toute réponse qui l'emploie pour 2026 est périmée. Chaque plafond suppose sa condition : si elle n'est pas réunie, le plafond ne couvre pas ce repas (à confirmer sur urssaf.fr).
 
-**Le grand déplacement.** Il suppose que le salarié ne puisse pas rentrer chaque jour : lieu de travail à au moins 50 km de sa résidence (aller) et
-transports en commun ne permettant pas le trajet en moins de 1 h 30 (Urssaf, annexe lue le 29/11/2026). Limites par repas et par
+**Le grand déplacement.** Il suppose que le salarié ne puisse pas rentrer chaque jour. C'est présumé si le lieu de travail est à au moins 50 km de sa résidence (aller) et
+si les transports en commun ne permettent pas le trajet en moins de 1 h 30. Ce n'est pas un minimum : sous ces seuils, le salarié empêché de rentrer le soir par les circonstances est aussi en grand déplacement, à l'employeur d'en garder la preuve ([arrêté du 04/09/2025](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052198430), art. 5, lu le 29/12/2026). Limites par repas et par
 nuit (logement et petit déjeuner) en métropole, 2026, dégressives selon le mois du séjour sur le même lieu (15 % de moins du 4e au 24e mois, 30 % à partir du 25e mois) :
 
 | | 3 premiers mois | 4e au 24e mois | 25e au 60e mois ; du 61e au 72e, non acquis : textes divergents, voir sous le tableau |
@@ -285,12 +286,12 @@ Détail : [Pratiques de notes de frais et désaccords](references/pratiques-et-d
 - **Annoncer une règle, un taux ou un barème sans l'avoir lu** : ce qui n'est pas dans la fiche se lit à la source officielle.
 - **Croire que la TVA d'un hôtel se récupère.** Elle ne se récupère pas pour le personnel ni les dirigeants.
 - **Compter de la TVA récupérable sans facture au nom de l'entreprise**, ou dans une entreprise en franchise en base.
-- **Oublier que le grand déplacement a ses conditions** (50 km et 1 h 30) et qu'il est dégressif après le 3e mois.
+- **Oublier que le grand déplacement a ses conditions** (présumé à 50 km et 1 h 30, à prouver en dessous) et qu'il est dégressif après le 3e mois.
 - **Appliquer les limites des salariés à un dirigeant non salarié**, ou accorder un forfait de repas ou de nuit à un président de SAS ou SASU au titre de son mandat.
 - **Utiliser le barème d'une autre année.** Les valeurs de la fiche sont celles de 2026 (repas, nuits) et du barème des dépenses de 2025. Pour un repas ou une nuit de 2027, les limites de l'Urssaf n'étaient pas parues au 27/12/2026 : ne pas reprendre celles de 2026, rembourser la dépense réelle sur justificatif, ou lire la limite de l'année sur urssaf.fr.
 - **Prendre la revalorisation de 3,2 % des agents de l'État pour une règle générale** : elle ne vise pas les salariés du privé.
 - **Croire que le barème forfaitaire dispense de prouver les déplacements, ou jeter les justificatifs trop tôt** (remesure du 02/12/2026). Le forfait dispense de justifier la dépense réelle, pas le déplacement : la réalité du trajet professionnel et les kilomètres se prouvent (règle de réponse 4 ci-dessus), sinon l'indemnité est réintégrée. Conserver le relevé des trajets et les pièces au moins six ans : pour l'Urssaf, à compter de leur établissement (CSS L243-16, version du 23/12/2018) ; pour le fisc, six ans à compter de la dernière opération inscrite sur un registre ou de l'établissement de la pièce (LPF L102 B, version en vigueur au 02/12/2026), porté à **dix ans** pour les pièces dont le délai expire après le 01/01/2027 (version à venir du même article, lue sur Légifrance le 02/12/2026). Les pièces comptables se gardent déjà dix ans (C. com. L123-22, lu le 22/12/2026) : conseiller dix ans pour tout.
-- **Trancher le cas d'un salarié qui roule avec sa voiture sans savoir si le trajet est professionnel ou domicile-travail** (remesure du 03/12/2026). La nature des trajets décide des règles applicables. Un déplacement professionnel ouvre les indemnités kilométriques au barème. Le trajet domicile-travail suit d'autres conditions : lorsque le salarié est contraint d'utiliser son véhicule, l'employeur peut lui verser soit une prime carburant ou recharge, soit des indemnités kilométriques (BOSS, frais professionnels, § 820, version au 01/01/2026, lu le 03/12/2026). La prime est facultative (C. trav. L3261-3), fixée par accord ou, à défaut, par décision de l'employeur (L3261-4), selon les mêmes modalités pour tous les salariés éligibles et en fonction de la distance (R3261-11). En droit commun, elle est réservée aux salariés remplissant les conditions de L3261-3 et ne se cumule pas avec la prise en charge de l'abonnement de transport public. **Pour les sommes versées jusqu'au 31/12/2026**, ces conditions d'éligibilité sont assouplies et ce non-cumul est suspendu, pour le carburant comme pour la recharge électrique (BOSS, communiqué du 30/10/2026 ; modalités à préciser par la loi de finances pour 2027). Exonération de cotisations et contributions sociales en droit commun : 600 € par an et par salarié au total pour le carburant, la recharge électrique et le forfait mobilités durables, dont 300 € au plus pour le carburant ; 900 € (ou la part de l'abonnement remboursée par l'employeur, si elle est plus élevée ; jamais le prix de l'abonnement) en cas de cumul du forfait mobilités durables avec l'abonnement de transport public. Pour les sommes versées jusqu'au 31/12/2026, ces montants sont portés à **1 000 €** (décret n° 2026-974 du 20/10/2026, art. 2) ; le plafond est annuel, sans prorata, et les sommes déjà versées en 2026 comptent (BOSS, 30/10/2026). Pour l'impôt sur le revenu, le texte en vigueur au 03/12/2026 reste à 600 € dont 300 € pour le carburant (CGI art. 81, 19° ter b). La loi de finances pour 2027, adoptée le 18/12/2026, porterait ce plafond à 1 000 € pour le carburant, pour 2026 et 2027 ([texte adopté n° 413](https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire), art. 2, lu le 27/12/2026). Elle n'était pas parue au Journal officiel du 27/12/2026 : le relèvement n'est acquis qu'à sa parution, à vérifier avant de conclure ([entreprendre.service-public.gouv.fr, F38462](https://entreprendre.service-public.gouv.fr/vosdroits/F38462), lu le 25/12/2026). Ne jamais dire qu'une somme domicile-travail est « impossible » sans avoir présenté ces deux voies.
+- **Trancher le cas d'un salarié qui roule avec sa voiture sans savoir si le trajet est professionnel ou domicile-travail** (remesure du 03/12/2026). La nature des trajets décide des règles applicables. Un déplacement professionnel ouvre les indemnités kilométriques au barème. Le trajet domicile-travail suit d'autres conditions : lorsque le salarié est contraint d'utiliser son véhicule, l'employeur peut lui verser soit une prime carburant ou recharge, soit des indemnités kilométriques (BOSS, frais professionnels, § 820, version au 01/01/2026, lu le 03/12/2026). La prime est facultative (C. trav. L3261-3), fixée par accord ou, à défaut, par décision de l'employeur (L3261-4), selon les mêmes modalités pour tous les salariés éligibles et en fonction de la distance (R3261-11). En droit commun, elle est réservée aux salariés remplissant les conditions de L3261-3 et ne se cumule pas avec la prise en charge de l'abonnement de transport public. **Pour les sommes versées jusqu'au 31/12/2026**, ces conditions d'éligibilité sont assouplies et ce non-cumul est suspendu, pour le carburant comme pour la recharge électrique (BOSS, communiqué du 30/10/2026) ; la loi de finances pour 2027 écarte ces conditions et ce non-cumul pour 2026 et 2027 (art. 2, III, B). Exonération de cotisations et contributions sociales en droit commun : 600 € par an et par salarié au total pour le carburant, la recharge électrique et le forfait mobilités durables, dont 300 € au plus pour le carburant ; 900 € (ou la part de l'abonnement remboursée par l'employeur, si elle est plus élevée ; jamais le prix de l'abonnement) en cas de cumul du forfait mobilités durables avec l'abonnement de transport public. Pour les sommes versées jusqu'au 31/12/2026, ces montants sont portés à **1 000 €** (décret n° 2026-974 du 20/10/2026, art. 2) ; le plafond est annuel, sans prorata, et les sommes déjà versées en 2026 comptent (BOSS, 30/10/2026). **Du 01/01 au 31/12/2027**, l'exonération de cotisations est de **1 000 € pour le carburant** et de **600 € pour la recharge électrique et le forfait mobilités durables** ([décret n° 2026-1363 du 30 décembre 2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055402406), lu le 31/12/2026). Pour l'impôt sur le revenu, la loi de finances pour 2027 retient les mêmes 1 000 € et 600 € pour 2026 et 2027 (CGI, art. 81, 19° ter b ; [loi n° 2026-1330 du 30 décembre 2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055398620), art. 2, lue le 31/12/2026). Exemple : 900 € de carburant versés en 2027 sont exonérés en entier ; 900 € de recharge le sont à hauteur de 600 €. Ne jamais dire qu'une somme domicile-travail est « impossible » sans avoir présenté ces deux voies.
 
 ## Méthodes proposées (jamais imposées)
 

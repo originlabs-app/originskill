@@ -4,7 +4,7 @@ description: "Vérifier un client ou un fournisseur avant de signer. Méthode pr
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 29/11/2026 et le 26/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Un SIREN ou toute votre liste : le compte gratuit dit qui est encore en activité. Pour une entreprise, il lit aussi ses dirigeants et les procédures collectives publiées.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 29/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Un SIREN ou toute votre liste : le compte gratuit dit qui est encore en activité. Pour une entreprise, il lit aussi ses dirigeants et les procédures collectives publiées.
 
 # Avant de lire ce qui suit
 
@@ -25,16 +25,17 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 
 ## Le fait qui décide
 - Client en procédure collective, créance née avant le jugement : elle se déclare dans les 2 mois de la publication au BODACC, pas du jugement.
-- Créancier établi hors de France métropolitaine : il a 4 mois pour déclarer.
-- Créancier avec une sûreté ou un contrat publié : le délai court de l'avertissement du mandataire.
-- Délai de déclaration dépassé : la créance n'est plus payée, sauf relevé de forclusion demandé au juge-commissaire dans les 6 mois de la publication.
-- Client en redressement qui promet de tout régler : payer une créance d'avant le jugement lui est interdit, elle reste à déclarer.
+- Créancier hors du territoire du tribunal (la métropole, ou le même département ou la même collectivité d'outre-mer) : il a 4 mois pour déclarer.
+- Créancier avec une sûreté publiée ou un contrat publié : le délai court de l'avertissement du mandataire.
+- Délai de déclaration dépassé : créance non payée, sauf relevé de forclusion demandé au juge-commissaire dans les 6 mois de la publication, ou de l'avis reçu pour une sûreté publiée ou un contrat publié.
+- Créance prouvée impossible à connaître à temps : les 6 mois du relevé de forclusion courent du jour où elle ne pouvait plus être ignorée.
+- Client en redressement qui promet de tout régler : il ne peut pas payer une créance d'avant le jugement, elle reste à déclarer.
 - Livraison après un jugement de redressement, nécessaire à l'activité en période d'observation : elle se paie à son échéance et se facture à part.
-- Prestation fournie après le jugement : elle n'a pas à être déclarée (F22359).
-- Client livré après le jugement : paiement en principe prioritaire, mais sans garantie.
+- Client livré après le jugement : créance à ne pas déclarer, payée en principe en priorité, mais sans garantie (F22359).
 - Client en procédure, marchandises sous réserve de propriété : revendication dans les 3 mois de la publication au BODACC.
 - Réserve de propriété non écrite au plus tard à la livraison : pas de revendication (L624-16).
-- Marchandises n'existant plus en nature à l'ouverture de la procédure : pas de revendication.
+- Marchandises sous réserve de propriété revendues par le client avant le jugement : la part du prix ni payée ni compensée à cette date se revendique (L624-18).
+- Marchandises sous réserve de propriété consommées ou transformées avant l'ouverture : se revendiquent encore des biens interchangeables de même nature et qualité, en stock chez le client.
 - Mission d'au moins 5 000 € HT au total, même en factures fractionnées : vigilance obligatoire à la signature, puis tous les 6 mois (F31422).
 - Sous-traitant qui débute : l'attestation Urssaf provisoire est recevable une fois authentifiée, à remplacer à son échéance.
 - Travaux privés de plus de 12 000 € HT, acomptes déduits : le client professionnel doit garantir le paiement (Code civil, art. 1799-1).
@@ -42,7 +43,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Particulier avec un crédit dédié aux travaux : la banque ne paie que l'entrepreneur, sur ordre écrit du client.
 - Maître de l'ouvrage qui sait qu'un sous-traitant non accepté est sur le chantier : il doit mettre en demeure l'entrepreneur principal (loi de 1975, art. 14-1).
 - Particulier construisant son propre logement : il est dispensé de mettre en demeure l'entrepreneur.
-- SARL, SAS ou SA sans avis au BODACC pour l'exercice : comptes non déposés, car même un dépôt confidentiel y paraît.
+- SARL, SAS ou SA sans avis de dépôt au BODACC : demander le récépissé du greffe avant de conclure à un défaut, l'avis paraît après le dépôt, même confidentiel.
 
 ## Ce qui vient de changer
 - Maître de l'ouvrage, opération engagée à partir du 25/12/2026 : il vérifie aussi les sous-traitants qu'il accepte, dès 5 000 € HT (L8222-1-1).
@@ -50,45 +51,39 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Sous-traitant établi à l'étranger : autre liste, celle de D8222-7 (numéro de TVA, situation sociale, registre professionnel), en français ou avec une traduction (D8222-8).
 - Particulier qui contracte pour lui, son conjoint, partenaire de pacs ou concubin, ses parents, grands-parents, enfants ou petits-enfants : il échappe à la vigilance du maître de l'ouvrage.
 - Donneur d'ordre ou maître de l'ouvrage appelé en solidarité, contrôle engagé à partir du 25/12/2026 : pas de majorations pour travail dissimulé s'il paie tout le reste, ou obtient un échelonnement, dans les 30 jours de la notification de la mise en demeure (R243-60-2).
-- Virement SEPA en euros, depuis le 09/10/2025 : la banque compare le nom et l'IBAN, c'est obligatoire et gratuit.
+- Virement SEPA en euros, depuis le 09/10/2025 : la banque compare le nom et l'IBAN, obligatoire et gratuit.
 - Virement vers le Royaume-Uni ou la Suisse : cette comparaison du nom et de l'IBAN ne s'applique pas.
 - Vrais propriétaires d'une société, depuis le 31/07/2024 : plus d'accès libre, il faut un intérêt légitime motivé, que l'INPI peut refuser.
 
 ## Les pièges
 - « La banque confirme le nom, donc le RIB est bon » : seul un rappel au numéro habituel confirme le changement.
 - « Rien au BODACC, donc pas de procédure » : la publication peut prendre 15 jours.
-- Client en conciliation ou en mandat ad hoc : ce n'est jamais publié.
+- Client en conciliation ou mandat ad hoc : jamais publié.
 - « Attestations à jour, donc couvert » : après un signalement écrit d'un agent de contrôle ou d'un syndicat, il faut enjoindre aussitôt par écrit de faire cesser, sinon la solidarité joue (L8222-5).
-- Attestation obtenue après coup : elle ne répare pas le passé.
 - « La solidarité est plafonnée au prix du contrat » : elle est proportionnelle à la valeur des travaux, sans plafond en euros à en déduire (L8222-3).
 - Prestataire à son compte, attestations à jour, mais en subordination juridique permanente envers son client : un contrat de travail peut être reconnu (L8221-6).
 - « 45 jours fin de mois » : une facture du 01/02/2027 échoit le 14/04 ou le 31/03/2027 selon le calcul, à fixer au contrat (F23211).
 - Sous-traitant du bâtiment sans décennale : elle ne le vise pas, signer reste possible (F32258).
 - Décennale : tout constructeur lié par contrat au maître de l'ouvrage (entrepreneur, architecte, artisan) doit s'assurer, pas le sous-traitant (F32258).
-- « Comptes confidentiels, mauvais signe » : c'est légal et fréquent.
 - Client micro-entreprise : tous ses comptes peuvent être confidentiels (L232-25).
 - Client petite entreprise hors groupe : elle ne peut cacher que son compte de résultat.
-- Cotation Banque de France d'un client : un fournisseur n'y a pas accès.
-- Interdiction de gérer : le fichier n'est pas public.
+- Cotation Banque de France, fichier des interdictions de gérer : un fournisseur n'y a pas accès.
 - Passé du dirigeant : les liquidations de ses autres sociétés se lisent gratuitement au BODACC.
 
 ## Ce qu'on oublie de lui dire
 - Virement parti sur un faux RIB : appeler d'abord la banque pour suspendre ou faire revenir les fonds, puis le vrai fournisseur, et porter plainte.
-- Créance à déclarer : elle s'envoie en recommandé avec accusé de réception au mandataire ou liquidateur nommé dans l'annonce, pas au débiteur.
+- Créance à déclarer : en recommandé avec accusé de réception au mandataire ou liquidateur nommé dans l'annonce, pas au débiteur.
 - Contenu de la déclaration : sommes échues et à venir, calcul des intérêts, sûretés et bordereau des pièces.
 - Déclaration signée par un salarié : son pouvoir doit être joint.
 - Relevé de forclusion : il suppose un retard non imputable au créancier ou une omission du débiteur sur sa liste (L622-26).
 - Relevé de forclusion obtenu : la créance se déclare dans le mois de la notification.
 - Attestation de vigilance : elle date de moins de 6 mois et s'authentifie sur le site de l'Urssaf (D8222-5).
 - Salariés étrangers soumis à autorisation de travail : leur liste nominative s'obtient à la signature (D8254-2).
-- Attestation de vigilance montrant un effectif bien inférieur à l'équipe annoncée : une explication écrite est utile avant de signer.
-- Sous-traitant du bâtiment : il répond de ses engagements envers l'entrepreneur principal.
+- Attestation de vigilance, effectif bien inférieur à l'équipe annoncée : demander une explication écrite avant de signer.
 - Entrepreneur principal : il a intérêt à exiger les attestations d'assurance du sous-traitant et un contrat décrivant précisément les travaux.
 - Client professionnel sans garantie de travaux et impayé : le chantier peut être suspendu 15 jours après une mise en demeure sans effet.
-- Comptes absents ou confidentiels : les derniers comptes ou une attestation de l'expert-comptable se demandent avant de signer.
-- Refus de montrer ses comptes : cela justifie de réduire le crédit.
-- Société qui ne dépose pas ses comptes : 1 500 € d'amende, 3 000 € en récidive (F31214).
-- Comptes toujours non déposés : le président du tribunal de commerce peut ordonner leur dépôt.
+- Comptes absents ou confidentiels : demander avant de signer les derniers comptes ou une attestation de l'expert-comptable.
+- Société qui ne dépose pas ses comptes : 1 500 € d'amende, 3 000 € en récidive ; le président du tribunal de commerce peut ordonner le dépôt (F31214).
 - Client à crédit : le BODACC propose une alerte gratuite par courriel (F31195).
 - Numéro de TVA validé sur VIES : valable le jour même seulement, la capture datée sert de preuve.
 
@@ -140,10 +135,10 @@ Un registre décrit le passé : aucune vérification ne garantit qu'une entrepri
 
 - Chercher sur [bodacc.fr](https://www.bodacc.fr/) et dans l'onglet « Annonces » de l'annuaire. Le jugement d'ouverture doit être publié au BODACC **dans les 15 jours** ; une alerte gratuite par courriel existe ([Service-Public, vérifié le 22/10/2025](https://entreprendre.service-public.gouv.fr/vosdroits/F31195)).
 - **L'absence d'annonce ne prouve rien** : jugement de moins de 15 jours, conciliation et mandat ad hoc confidentiels, jamais publiés.
-- Si elle est en procédure et vous doit de l'argent : **déclarer la créance dans les 2 mois de la publication du jugement au BODACC** (4 mois pour un créancier établi hors de la France métropolitaine ; créancier titulaire d'une sûreté publiée ou d'un contrat publié : le délai court de l'avertissement que lui envoie le mandataire), au mandataire judiciaire (sauvegarde, redressement) ou au liquidateur, nommé dans l'annonce, en recommandé avec accusé de réception (pas de téléprocédure).
+- Si elle est en procédure et vous doit de l'argent : **déclarer la créance dans les 2 mois de la publication du jugement au BODACC** (4 mois pour un créancier établi hors du territoire du tribunal : la métropole, ou le même département ou la même collectivité d'outre-mer, [R622-24](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029175247) ; créancier titulaire d'une sûreté publiée ou d'un contrat publié : le délai court de l'avertissement que lui envoie le mandataire), au mandataire judiciaire (sauvegarde, redressement) ou au liquidateur, nommé dans l'annonce, en recommandé avec accusé de réception (pas de téléprocédure).
 - **Contenu** : montant dû au jour du jugement avec ses échéances (échues et à venir), mode de calcul des intérêts, sûreté éventuelle, factures et bons joints avec un bordereau ; signée par le dirigeant, par un salarié muni d'un pouvoir joint, ou par un avocat ou un commissaire de justice. Les sommes nées après le jugement pour une prestation fournie à l'entreprise n'ont pas à être déclarées ([Service-Public, vérifié le 08/10/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F22359)).
-- **Hors délai, la créance n'est plus payée** (forclusion), sauf relevé de forclusion demandé au juge-commissaire **dans les 6 mois** de la publication, si le retard n'est pas imputable au créancier ou vient d'une omission du débiteur sur sa liste ([L622-26](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044052612)) ; puis déclaration dans le mois de la notification de la décision (même page).
-- **Marchandises livrées sous réserve de propriété** : les revendiquer **dans les 3 mois** de la publication du jugement ([article L624-9, en vigueur depuis le 15/02/2009](https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000005634379/LEGISCTA000006161365/)), si elles existent encore en nature à l'ouverture de la procédure ; la clause doit avoir été convenue **par écrit au plus tard à la livraison** (article L624-16, en vigueur depuis le 15/02/2009, même page).
+- **Hors délai, la créance n'est plus payée** (forclusion), sauf relevé de forclusion demandé au juge-commissaire **dans les 6 mois** de la publication (de la réception de l'avis du mandataire pour une sûreté publiée ou un contrat publié ; du jour où la créance ne pouvait plus être ignorée, si le créancier prouve qu'il ne pouvait pas la connaître avant), si le retard n'est pas imputable au créancier ou vient d'une omission du débiteur sur sa liste ([L622-26](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044052612)) ; puis déclaration dans le mois de la notification de la décision (même page).
+- **Marchandises livrées sous réserve de propriété** : les revendiquer **dans les 3 mois** de la publication du jugement ([article L624-9, en vigueur depuis le 15/02/2009](https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000005634379/LEGISCTA000006161365/)), si elles existent encore en nature à l'ouverture de la procédure ; déjà consommées ou transformées, on peut encore revendiquer des biens interchangeables de même nature et de même qualité, en stock chez le client ou chez un tiers pour son compte ([L624-16](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019984038), lu le 29/12/2026) ; si le client les a revendues, c'est la part du prix que l'acheteur n'avait ni payée, ni réglée en valeur, ni compensée au jour du jugement qui se revendique ([L624-18](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019984041), lu le 29/12/2026) ; la clause doit avoir été convenue **par écrit au plus tard à la livraison** (article L624-16, en vigueur depuis le 15/02/2009, même page).
 - Calcul : jugement publié au BODACC le mercredi 10/03/2027 → déclaration au plus tard le lundi 10/05/2027 ; revendication au plus tard le jeudi 10/06/2027 ; relevé de forclusion au plus tard le vendredi 10/09/2027. Envoyer avant.
 - Continuer à livrer une entreprise en procédure : les sommes nées après le jugement sont en principe payées en priorité, sans garantie ; le paiement comptant est un choix (notre conseil).
 - Fait décisif : la date de publication au BODACC, pas celle du jugement.
@@ -220,7 +215,7 @@ Changement de RIB ou procédure publiée : les gestes et les délais pressent, m
 
 - Prestataire à son compte : son immatriculation fait présumer l'absence de contrat de travail, pour la seule activité immatriculée, mais un contrat de travail peut être établi s'il travaille, directement ou par personne interposée, dans un lien de subordination juridique permanente envers le donneur d'ordre. La dissimulation d'emploi salarié n'est retenue que si le donneur d'ordre s'est soustrait intentionnellement à ses obligations d'employeur ; condamné pénalement à ce titre, il doit les cotisations et contributions patronales sur les sommes versées pendant la période établie ([article L8221-6 du Code du travail, page mise à jour le 01/01/2023](https://code.travail.gouv.fr/code-du-travail/l8221-6), lu le 25/12/2026).
 - Fraude au virement subie ou tentée : après l'appel à la banque, le service public 17Cyber, ouvert aux entreprises, propose un diagnostic en ligne qui couvre les escroqueries aux faux ordres de virement. Si la menace le nécessite, un policier ou un gendarme accompagne gratuitement par tchat, alors que l'assistance technique d'un prestataire peut être facturée ([ministère de l'Intérieur, Ma Sécurité, mis à jour le 12/11/2026](https://www.masecurite.interieur.gouv.fr/fr/demarches-en-ligne/17-cyber-dispositif-cybersecurite) ; [cybermalveillance.gouv.fr, page 17Cyber sans date](https://www.cybermalveillance.gouv.fr/17cyber), lu le 25/12/2026). Ce service ne remplace ni l'appel à la banque ni la plainte.
-- Client en redressement judiciaire : dès le jugement d'ouverture, il lui est interdit de payer toute créance née avant ce jugement. Sa promesse de tout régler plus tard ne vaut donc rien pour cette part et ne dispense pas de la déclarer dans les 2 mois de la publication au BODACC (4 mois pour un créancier établi hors de France métropolitaine). À l'inverse, une livraison faite après le jugement et nécessaire à l'activité pendant la période d'observation se paie à son échéance : la facturer et la réclamer à part, sans la mêler à la créance antérieure ([Service-Public F37434, vérifié le 01/01/2025](https://entreprendre.service-public.gouv.fr/vosdroits/F37434) ; [Justice.fr, mis à jour le 01/01/2025](https://www.justice.fr/fiche/redressement-judiciaire-societe), lu le 25/12/2026).
+- Client en redressement judiciaire : dès le jugement d'ouverture, il lui est interdit de payer toute créance née avant ce jugement. Sa promesse de tout régler plus tard ne vaut donc rien pour cette part et ne dispense pas de la déclarer dans les 2 mois de la publication au BODACC (4 mois pour un créancier établi hors du territoire du tribunal : la métropole, ou le même département ou la même collectivité d'outre-mer). À l'inverse, une livraison faite après le jugement et nécessaire à l'activité pendant la période d'observation se paie à son échéance : la facturer et la réclamer à part, sans la mêler à la créance antérieure ([Service-Public F37434, vérifié le 01/01/2025](https://entreprendre.service-public.gouv.fr/vosdroits/F37434) ; [Justice.fr, mis à jour le 01/01/2025](https://www.justice.fr/fiche/redressement-judiciaire-societe), lu le 25/12/2026).
 - Quand le cocontractant emploie des salariés, l'attestation de vigilance indique aussi le nombre de salariés et le montant total des rémunérations déclarées sur sa dernière déclaration à l'Urssaf ([Service-Public F31422, vérifié le 06/07/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F31422) ; [Justice.fr, mis à jour le 25/06/2025](https://www.justice.fr/fiche/obtenir-attestation-vigilance), lu le 25/12/2026). Comparer cet effectif aux personnes annoncées pour la mission : si l'attestation n'en mentionne aucun ou nettement moins, demander une explication écrite (embauche récente, intérim, sous-traitance) avant de signer (notre conseil).
 - Bâtiment : le sous-traitant est exclu du champ de la garantie décennale, faute de lien direct avec le maître de l'ouvrage. L'absence d'assurance décennale n'interdit donc pas de signer avec lui, mais il reste responsable envers l'entrepreneur principal de ce qu'il s'est engagé à faire ([Service-Public F32258, vérifié le 10/04/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F32258), lu le 25/12/2026). Tout constructeur lié par contrat au maître de l'ouvrage (entrepreneur, architecte, artisan) doit, lui, avoir une assurance décennale (F32258). L'entrepreneur principal répond aussi des travaux sous-traités envers le maître de l'ouvrage : il a intérêt à exiger les attestations d'assurance du sous-traitant avant de signer et à décrire précisément les travaux au contrat ([CAPEB, 12/12/2021](https://www.capeb.fr/actualites/sous-traitance-et-responsabilite-de-lentreprise-principale), source professionnelle, lu le 25/12/2026).
 

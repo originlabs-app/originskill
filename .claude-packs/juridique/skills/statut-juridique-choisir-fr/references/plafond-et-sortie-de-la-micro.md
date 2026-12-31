@@ -5,8 +5,9 @@ Entreprendre F32353 et F23267).
 
 ## Les plafonds
 
-Chiffre d'affaires annuel hors taxes, 2026 à 2028 : 203 100 € pour la vente de marchandises et la fourniture de logement ; 83 600 € pour
-les prestations de services (BIC et BNC) et les professions libérales. Le chiffre d'affaires est celui de l'année civile. Égal au plafond,
+Chiffre d'affaires annuel hors taxes, 2026 à 2028 : 203 100 € pour la vente de marchandises et la fourniture de logement, hors location meublée ; 83 600 € pour
+les prestations de services (BIC et BNC) et les professions libérales. Location meublée en 2026 : 15 000 € pour un meublé de tourisme non
+classé, 83 600 € pour un meublé de tourisme classé, une chambre d'hôtes ou une location de longue durée. Le chiffre d'affaires est celui de l'année civile. Égal au plafond,
 on reste dans la micro ; un euro de plus le dépasse (comparaison stricte).
 
 ## Dépassement
