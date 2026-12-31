@@ -51,7 +51,7 @@ Pour une seule compétence, ajoutez son nom, par exemple `--skill relances-impay
 Les ventes sont ouvertes depuis le 25 décembre 2026.
 
 - **Ici, gratuit et sans compte.** Toutes les compétences sont lisibles et téléchargeables.
-- **Découverte, gratuit et sans carte.** 50 appels gratuits par mois pour les outils de calcul et les données officielles en accès libre. [Créer mon compte](https://originskill.ai/creer-compte?ref=github&utm_source=github&utm_medium=depot-public).
+- **Découverte, gratuit et sans carte.** 300 appels gratuits par mois pour les outils de calcul et les données officielles en accès libre. [Créer mon compte](https://originskill.ai/creer-compte?ref=github&utm_source=github&utm_medium=depot-public).
 - **Pro, 1 € TTC le premier mois** pour un abonnement pris jusqu’au 15 janvier 2027 inclus, puis 60 € TTC par mois, sans engagement. 3 000 appels inclus par mois, et les données officielles dont OriginSkill paie l’accès, selon leur disponibilité.
 
 Un appel est une demande envoyée par votre assistant au service OriginSkill, par exemple pour faire un calcul. L’abonnement Pro est prélevé chaque mois jusqu’à sa résiliation. [Voir les offres](https://originskill.ai/tarif?ref=github&utm_source=github&utm_medium=depot-public).

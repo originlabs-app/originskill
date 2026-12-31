@@ -169,7 +169,7 @@ Exemple : création le 01/10/2026 et première clôture le 30/09/2027, aucune CA
 période du 01/10 au 31/12/2026, au plus tard le 04/05/2027, puis la dernière CA12E au plus tard le 31/12/2027.
 
 **Impôts.** La liasse fiscale : deuxième jour ouvré suivant le 1er mai pour une clôture au 31
-décembre, trois mois après la clôture pour une autre clôture d'une société à l'IS, plus quinze jours si
+décembre, trois mois après la clôture pour une autre clôture d'une société à l'IS (clôture au 30 septembre : 31 décembre), plus quinze jours si
 elle est télétransmise. Les acomptes d'impôt sur les sociétés (15 mars, 15 juin, 15 septembre, 15
 décembre) ne sont relevés que pour une clôture au 31 décembre, et ne sont pas dus si l'IS du dernier
 exercice clos n'excède pas 3 000 €. La cotisation foncière des entreprises (CFE) : solde au 15

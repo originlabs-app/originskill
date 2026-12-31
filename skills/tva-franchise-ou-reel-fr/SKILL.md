@@ -341,7 +341,7 @@ court, la TVA se facture même sous les plafonds** : pas de mention de franchise
 principe au régime simplifié (CA12) jusqu'au 31/12/2026 en exercice civil, puis en CA3 (BOFiP BOI-TVA-DECLA-40-10-20, § 250, lu le 23/12/2026).
 L'option ne taxe que les opérations taxables : celles que la loi exonère (formation avec attestation, soins, location
 nue) le restent (§ 220). Après un remboursement de TVA, la reconduction pour deux ans est obligatoire (§ 230).
-Option de plus de deux ans : demander si elle a été dénoncée avant de conclure. Personne déjà au réel avec des chiffres
+Option de plus de deux ans, même des années 1990 : demander si elle a été dénoncée avant de conclure. Exemple : option du 10/05/1998 jamais dénoncée, la TVA se facture encore en 2026, même avec 20 000 € de services. Personne déjà au réel avec des chiffres
 sous les plafonds : demander la date de son option, ne jamais lui dire de retirer la TVA avant sa réponse. Intérêt : récupérer la TVA sur les
 achats et les investissements. Coût : facturer la TVA. Avec des clients professionnels, la TVA s'ajoute au prix
 hors taxes : s'ils la déduisent, elle ne leur coûte rien et l'option est souvent favorable ; s'ils ne la déduisent pas, comme un client en franchise, elle renchérit leur achat ; avec des particuliers, à prix payé inchangé, la

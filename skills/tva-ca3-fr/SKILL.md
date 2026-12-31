@@ -244,7 +244,10 @@ simplifié, que dois-je déposer l'an prochain ? », « trimestriel ou mensuel ?
   exercice civil (juillet ni décembre) ; l'acompte de juillet 2027 reste dû pour un exercice qui se
   clôt de juillet à novembre 2027 si la TVA exigible de l'exercice précédent, avant déduction de la TVA sur les immobilisations, atteint 1 000 EUR. Première
   CA3 : janvier ou 1er trimestre 2027. **Exercice décalé** : le régime simplifié dure jusqu'à la clôture de
-  l'exercice qui comprend le 31/12/2026, puis la CA3 commence le mois ou le trimestre suivant.
+  l'exercice qui comprend le 31/12/2026, puis la CA3 reprend les seules opérations réalisées après cette clôture (loi n° 2025-127, art. 38, VI). L'option pour le mini-réel disparaît avec lui.
+  Clôture au milieu d'une période, au 31/05/2027 par exemple : la CA3 du 2e trimestre 2027, en juillet, reprend juin seulement ; 7 500 EUR de ventes à 20 % en juin et 500 EUR de TVA récupérable font 1 000 EUR.
+  L'outil fait ce calcul et demande si les montants donnés portent seulement sur les opérations réalisées à compter du 1er juin. La page de l'administration ne traite pas ce cas : le service des impôts confirme la période.
+  Exemple, exercice civil, décembre 2027 : 7 500 EUR de ventes à 20 % et 500 EUR de TVA récupérable font une CA3 au réel normal de 1 000 EUR, même si l'entreprise se dit encore au simplifié ou au mini-réel.
 - **Les dates de l'entreprise** : `tva_ca3_echeance` avec `regime: reel_simplifie`, `date_cloture_exercice`
   (par exemple `06-30`) et `chiffre_affaires_annee_precedente` rend la fin du régime, la dernière déclaration
   annuelle, les derniers acomptes et la première CA3. Exemple : clôture au 30/06, fin du régime le 30/06/2027,
@@ -355,8 +358,10 @@ ne le passe pas : l'outil le demande, on ne met pas 0 à la place.
 
 | Clé | Type | Contenu |
 | --- | --- | --- |
-| `regime` | texte | `reel_normal`, `mini_reel` (CA3) ; `reel_simplifie` (hors champ, signalé) ; `franchise_en_base` (CA3 calculée, sans déduction, dès que `autoliquidations` contient un achat ; liste vide : aucune CA3 ; clé absente : l'outil pose la question) |
+| `regime` | texte | `reel_normal`, `mini_reel` (CA3 ; à compter du 01/01/2027, la même CA3 au réel normal) ; `reel_simplifie` (hors champ jusqu'au 31/12/2026 ; pour une période de 2027, CA3 calculée au réel normal, sauf exercice décalé pas encore clos à la fin de la période) ; `simplifie_agricole` (hors champ, aucun montant : `tva_ca3_echeance` donne les dates) ; `franchise_en_base` (CA3 calculée, sans déduction, dès que `autoliquidations` contient un achat ; liste vide : aucune CA3 ; clé absente : l'outil pose la question) |
 | `periode` | texte | `"2026-08"` (mois) ou `"2026-T3"` (trimestre) |
+| `regime_agricole` | booléen | vrai : régime simplifié de l'agriculture, hors champ de ce calcul ; faux : l'outil ne pose plus la question à une entreprise au réel simplifié |
+| `date_cloture_exercice` | texte | réel simplifié et période de 2027 : clôture de l'exercice, jour et mois (`"12-31"`, `"06-30"`). Absente, l'outil calcule pour un exercice civil et la demande. Clôture pendant la période : donner les seuls montants d'après la clôture |
 | `ventes` | liste | une entrée par taux ou par type de vente : `libelle` (texte), `base_ht` (montant), `taux` (20, 10, 5,5, 2,1 ; 0 pour export, livraison intracommunautaire, exonération), `tva` (montant lu, pour contrôler) |
 | `autoliquidations` | liste | `libelle`, `nature` (voir ci-dessous), `base_ht`, `taux` (taux français), `deductible` (`true`, `false`, `"oui"`, `"non"` ; toute autre valeur part dans `manquant`, jamais lue comme « non »), `affectation` (`immobilisation` ou `biens_services`), `taxable_en_france` (`true` ou `false` : achat de biens dans l'Union par une entreprise en franchise) |
 | `tva_deductible` | objet | `immobilisations`, `biens_services` (lignes 19 et 20, **hors TVA autoliquidée**), `autres` (ligne 21). Les trois sont exigées, 0 compris : une absente sort dans `manquant` |
@@ -421,7 +426,8 @@ autoliquidations), lignes de taux, 16, 17, 19 à 24, TD, 25 à 28. Les hypothès
 | TVA-08 | Date limite dans l'espace professionnel, fenêtre du 15 au 24 (CIBS, art. A161-29) ; report après un samedi, un dimanche ou une fête légale nationale, jamais pour un jour férié local |
 | TVA-20 | Guyane et Mayotte : TVA non applicable, aucune CA3 pour les opérations sur place |
 | TVA-21 | Exploitation agricole au régime simplifié de l'agriculture : CA3 trimestrielle le 5 du deuxième mois suivant, CA3 mensuelle au calendrier ordinaire |
-| TVA-09 | Régimes : CA3 au réel normal et mini-réel, CA12 au réel simplifié (jusqu'à sa suppression, TVA-17) |
+| TVA-09 | Périodes jusqu'au 31/12/2026, régimes : CA3 au réel normal et mini-réel, CA12 au réel simplifié |
+| TVA-09-2027 | Périodes à compter du 01/01/2027 : CA3 pour toute entreprise au régime réel, par mois ou par trimestre ; exercice décalé en cours au 31/12/2026, voir TVA-17 |
 | TVA-10 | Franchise en base : pas de CA3 pour les ventes ; CA3 due pour les services étrangers taxés en France, les importations et les achats de biens dans l'Union taxables en France (seuil de 10 000 EUR ou option) |
 | TVA-11 | Franchise en base : mention sur factures |
 | TVA-12 | CIBS à compter du 01/01/2027 (report du 01/09/2026), pour toute déclaration déposée à compter de cette date |

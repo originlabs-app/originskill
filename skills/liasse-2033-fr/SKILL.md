@@ -154,7 +154,7 @@ cette fiche, puis du comptable qui signe. Le calcul ne tranche jamais ces points
 | Activité mixte | chiffre d'affaires global sous le seuil de la vente ET part des services sous le seuil des services | BOFiP BOI-BIC-DECLA-10-10-20, § 70 et 90 (CGI art. 50-0) |
 | Année de création ou de cessation | chiffre d'affaires ramené à 12 mois au prorata des jours d'activité sur 365 | BOFiP BOI-BIC-DECLA-10-10-20, § 30 |
 | Dépôt, IR ou IS avec clôture au 31/12 | au plus tard le deuxième jour ouvré qui suit le 1er mai de l'année suivante | CGI art. 175 et 223 (relevés sur Légifrance le 07/10/2026) ; BOFiP BOI-BIC-DECLA-30-20-10, § 230 |
-| Dépôt, IS avec clôture à une autre date | dans les 3 mois de la clôture | CGI art. 223 (relevé le 07/10/2026) |
+| Dépôt, IS avec clôture à une autre date | dans les 3 mois de la clôture ; clôture au dernier jour d'un mois : dernier jour du 3e mois | CGI art. 223, calendrier fiscal d'impots.gouv (relevés le 31/12/2026) |
 | Télétransmission (EDI-TDFC ou EFI) | 15 jours calendaires de plus | BOFiP BOI-BIC-DECLA-30-10-10-20, § 60, relevé le 03/10/2026 |
 | Déficits antérieurs d'une société à l'IS | imputables dans la limite de 1 000 000 €, majorée de 50 % du bénéfice qui dépasse 1 000 000 €, et au plus le bénéfice | CGI art. 209, I (relevé le 07/10/2026) ; BOFiP BOI-IS-DEF-10-30 |
 | Tableaux à joindre | 2033-A à 2033-G ; 2033-F et 2033-G pour les sociétés seulement ; valeur ajoutée du 2033-E exigée au-delà de 152 500 € HT de chiffre d'affaires | BOFiP BOI-BIC-DECLA-30-20-10, § 90 ; notice 2033-NOT-SD 2026 |
@@ -167,7 +167,7 @@ cette fiche, puis du comptable qui signe. Le calcul ne tranche jamais ces points
   liasse 2050.
 - Société à l'IS, clôture au 31/12/2025 : liasse au plus tard le 05/05/2026 (le 1er mai 2026
   est un vendredi, le 4 mai est le premier jour ouvré, le 5 le deuxième), le 20/05/2026 en
-  télétransmission. Clôture au 30/09/2025 : 30/12/2025, ou 14/01/2026 en télétransmission.
+  télétransmission. Clôture au 30/09/2025, dernier jour du mois : 31/12/2025, ou 15/01/2026 en télétransmission.
   Clôture au 30/11/2025 : 28/02/2026 et 15/03/2026, deux samedis (report à vérifier).
 - Société à l'IS, bénéfice 1 500 000 €, déficits antérieurs 2 000 000 € : plafond
   1 000 000 + 50 % × 500 000 = 1 250 000 € imputés ; résultat fiscal 250 000 € ; reste à

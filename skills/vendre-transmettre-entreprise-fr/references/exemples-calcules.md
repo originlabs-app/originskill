@@ -4,7 +4,7 @@
 
 **Exemple 2. Conditions du départ à la retraite non données.** Tous les titres vendus 1 000 000 euros, acquisition 200 000 euros : gain de 800 000 euros, 102 400 euros d'impôt. Si l'abattement s'appliquait : 38 400 euros, soit 64 000 euros de moins au prélèvement forfaitaire (au barème, l'impôt du foyer est à recalculer).
 
-**Exemple 3. Option pour le barème.** Gain de 400 000 euros sur la vente de tous les titres d'une société, acquis en 2012 et cédés fin 2026 : 51 200 euros au prélèvement forfaitaire. Sur option pour le barème, abattement de 65 % pour durée de détention : 140 000 euros de base, 15 400 euros d'impôt à un taux marginal de 11 %. Pour des titres acquis en 2020, aucun abattement : 120 000 euros à 30 %.
+**Exemple 3. Option pour le barème.** Gain de 400 000 euros sur la vente de tous les titres d'une société, acquis en 2012 et cédés fin 2026 : 51 200 euros au prélèvement forfaitaire. Sur option pour le barème, abattement de 65 % pour durée de détention : 140 000 euros de base. Aucun montant au barème n'est annoncé : tranches, décote et quotient familial dépendent du foyer, et un taux marginal de 11 % ne suffit pas pour choisir. Simuler l'impôt du foyer avec et sans l'option. Pour des titres acquis en 2020, aucun abattement : 400 000 euros de base, et le prélèvement forfaitaire est moins cher, même pour un couple avec trois enfants sans autre revenu (86 962 euros au barème, CSG déductible comprise).
 
 **Exemple 4. Trois méthodes de valeur.** EBE de 300 000 euros × 5 = 1 500 000 euros de valeur d'entreprise ; moins 200 000 euros de dette nette : 1 300 000 euros pour les titres. Actif net réévalué donné : 1 100 000 euros. Rendement : 150 000 euros / 12 % = 1 250 000 euros. Fourchette : de 1 100 000 euros à 1 300 000 euros.
 

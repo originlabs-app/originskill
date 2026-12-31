@@ -329,7 +329,7 @@ Le plan peut se calculer sans mémoire : on lui donne les faits. Il prend, avec 
 
 - `date_cloture_exercice` (jour et mois, par exemple le 31 décembre) : donne la clôture de chaque exercice, au lieu du 31/12 supposé ;
 - `regime_tva` (`reel_normal`, `reel_simplifie` ou `franchise` dans la mémoire) : décide si la TVA de l'achat entre dans la base amortissable ;
-- `forme_juridique` : sert seulement à contrôler la cohérence avec un régime micro (une SAS, une SASU ou une SA n'est pas en micro-BIC) ;
+- `forme_juridique` : une SAS, une SASU ou une SA n'est jamais en micro-BIC. Sans forme ni régime, ou pour une EI ou une EURL, l'outil rend les deux cas : le plan au régime réel, et rien à déduire en micro-entreprise ;
 - `regime_benefices` (réel normal, réel simplifié ; l'outil accepte aussi micro).
 
 Un dossier de faits collé tel quel est accepté ; les faits qui n'ont pas d'effet sur un plan (effectif, convention collective, périodicité de
