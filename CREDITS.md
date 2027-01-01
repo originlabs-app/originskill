@@ -2223,6 +2223,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 
 ## Licencier un salarié en CDI (côté employeur) (`licenciement-employeur-fr`)
 
+- Arrêté du 28 décembre 2026 portant agrément de l'avenant n° 12 du 24 novembre 2026 à la convention du 26 janvier 2015 relative au contrat de sécurisation professionnelle (JO du 31/12/2026) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055400810>, relevée le 01/01/2027
 - CJUE, 22 octobre 2009, Meerts, C-116/08 (congé parental à temps partiel) <https://publications.europa.eu/resource/celex/62008CJ0116>, relevée le 26/12/2026
 - Cass. soc., 14 avril 2021, n° 19-21.508 (texte reproduit par Doctrine) <https://www.doctrine.fr/d/CASS/2021/JURITEXT000043473620>, relevée le 26/12/2026
 - Cass. soc., 18 décembre 2013, n° 12-18.548 (extrait Legisocial) <https://www.legisocial.fr/jurisprudences-sociales/425-quand-une-mise-pied-conservatoire-nest-pas-suivie-dun-licenciement-pour-faute-grave-ou-lourde.html>, relevée le 25/12/2026
@@ -2356,6 +2357,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 ## Savoir quels produits ou clients me rapportent vraiment (`marge-par-produit-fr`)
 
 - Ann Irons (ACCA), Throughput accounting and the theory of constraints, novembre 2011 (d'après Goldratt) <https://www.accaglobal.com/content/dam/acca/global/pdf/sa_nov11_throughput2.pdf>, relevée le 22/12/2026
+- Arrêté du 28 décembre 2026 portant agrément de l'avenant n° 12 du 24 novembre 2026 à la convention du 26 janvier 2015 relative au contrat de sécurisation professionnelle (JO du 31/12/2026) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055400810>, relevée le 01/01/2027
 - Code du travail numérique, article L1233-4 <https://code.travail.gouv.fr/code-du-travail/l1233-4>, relevée le 25/12/2026
 - Insee, définition « Marge commerciale » <https://www.insee.fr/fr/metadonnees/definition/c1774>, relevée le 25/12/2026
 - Insee, « Ratios du commerce selon le secteur d'activité », données annuelles 2024 <https://www.insee.fr/fr/statistiques/2015453>, relevée le 25/12/2026
