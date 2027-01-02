@@ -13,7 +13,7 @@
 | Taux d'accident du travail | Taux propre à chaque entreprise, notifié chaque année par la Carsat (l'assurance maladie des risques professionnels). |
 | Versement mobilité | Contribution de l'employeur pour les transports, au taux de la commune. |
 | RGDU | Réduction générale dégressive unique : baisse des cotisations patronales sur les salaires inférieurs à 3 SMIC, appliquée après le calcul des cotisations, depuis le 1er janvier 2026. |
-| Net imposable | Le brut moins les cotisations déductibles : base du prélèvement à la source. |
+| Net imposable | Le brut moins les cotisations déductibles, plus la part de mutuelle (frais de santé) payée par l'employeur, sans sa part de prévoyance : base du prélèvement à la source. |
 | Net à payer avant impôt | Le brut moins toutes les cotisations salariales, avant prélèvement à la source. |
 | Prélèvement à la source | Impôt sur le revenu retenu sur le net imposable, avec le taux transmis par l'administration fiscale. |
 | Net social | Montant net social, mention obligatoire du bulletin depuis 2023. |

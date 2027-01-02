@@ -18,7 +18,7 @@ SMIC du 1er janvier 2026, article R351-9 lu le 19/11/2026) ; les aides de début
 ## B. Président de SASU, société qui dégage un résultat
 
 - Exemple : 100 000 € avant rémunération et impôt sur les sociétés, capital de 1 000 €, célibataire : tout en salaire laisse
-  49 275,58 € nets après impôt sur le revenu, tout en dividendes 58 843,51 € (barème retenu), moitié-moitié 56 125,16 €.
+  49 275,58 € nets après impôt sur le revenu, tout en dividendes 58 843,51 € (barème retenu), moitié-moitié 56 272,79 €.
 - Ce qui décide : les dividendes ne supportent aucune cotisation en SAS, donc l'écart de net favorise souvent les dividendes.
 - À peser : la retraite et la protection que seul le salaire ouvre ; la prévoyance et la mutuelle ; un projet de crédit (demander
   à la banque comment elle lit salaire et dividendes) ; les autres revenus du foyer, qui changent le choix entre flat tax et

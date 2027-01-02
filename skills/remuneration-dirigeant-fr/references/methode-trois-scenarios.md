@@ -19,7 +19,7 @@ l'effet de chaque répartition sur le net, l'impôt sur les sociétés et les pr
    après impôt, pas le meilleur choix : il ne tient compte ni de la retraite ni de la prévoyance ni de la trésorerie.
 6. **Passer en revue ce qui n'est pas dans le chiffre.** Retraite (trimestres, montant), prévoyance et mutuelle, chômage
    (aucun droit pour un président ou un gérant majoritaire), aides de début d'activité, cotisations propres à l'entreprise,
-   décote et plafonnement du quotient familial de l'impôt sur le revenu.
+   réductions et crédits d'impôt, contributions sur les hauts revenus.
 7. **Conclure avec les hypothèses et le statut de la source.** Dire que les taux de 2026 sont appliqués, que le barème de
    l'impôt sur le revenu est celui des revenus de 2026. Reprendre l’état de la réponse indiqué par l’outil
    (`en_clair.fraicheur`).

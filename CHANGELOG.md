@@ -2,6 +2,10 @@
 
 Une entrée par date de relevé la plus récente.
 
+## 2027-01-02
+
+- 114 compétences publiées, règles datées entre le 26/06/2026 et le 02/01/2027.
+
 ## 2027-01-01
 
 - 114 compétences publiées, règles datées entre le 26/06/2026 et le 01/01/2027.

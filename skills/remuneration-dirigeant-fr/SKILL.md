@@ -4,7 +4,7 @@ description: "Combien me verser en salaire et en dividendes. Méthode profession
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 29/11/2026 et le 31/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Salaire, dividendes ou les deux : le compte gratuit compare ce qui vous reste après impôt et ce que paie la société. Gérant majoritaire, ajoutez votre taux de cotisations.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 01/01/2027.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Salaire, dividendes ou les deux : le compte gratuit compare ce qui vous reste après impôt et ce que paie la société. Gérant majoritaire, ajoutez votre taux de cotisations.
 
 # Avant de lire ce qui suit
 
@@ -145,7 +145,7 @@ Sept faits décident du résultat, auxquels s'ajoute ce que la personne veut pr�
   dividendes seuls ne cotisent pas ; avec 4 000 € d'intérêts en plus, 4 000 € cotisent. Ils comptent aussi, pour tout dirigeant, dans le choix entre forfait et barème :
   l'option vaut pour tous les revenus du capital du foyer, avec abattement de 40 % sur les dividendes et aucun sur les intérêts.
 - **La part des dividendes du foyer** : 100 % pour un associé unique, moins s'il y a d'autres associés.
-- **Le foyer fiscal** : nombre de parts, autres revenus imposables, et tranche marginale d'imposition (dividende
+- **Le foyer fiscal** : seul, en couple avec déclaration commune ou parent vivant seul avec ses enfants, nombre de parts, autres revenus imposables, et tranche marginale d'imposition (dividende
   compris) : sans elle, la comparaison flat tax ou barème reste conditionnelle.
 - **Les autres associés** : leur nature (personnes physiques, sociétés, fonds) décide du taux réduit d'impôt sur les
   sociétés ; leur part décide de ce qui revient au dirigeant.
@@ -269,7 +269,8 @@ balayage de 0 à 100 % de salaire les rend visibles.
    le barème coûte 0,6 × t − 0,068 × t = 0,532 × t du dividende brut (t, la tranche marginale dividende compris) contre
    0,128 pour l'impôt de la flat tax : il gagne tant que t reste sous 12,8 / 53,2 soit environ 24 %, donc à 0 % et 11 %, pas
    à 30 % sauf dividende à cheval sur deux tranches ; les prélèvements sociaux sont les mêmes des deux côtés. Un seuil
-   « autour de 21 % » (12,8 / 0,6) oublierait la CSG déductible. Décote et quotient familial non calculés.
+   « autour de 21 % » (12,8 / 0,6) oublierait la CSG déductible. L'outil compare les deux sur l'impôt du foyer, plafond des
+   demi-parts et décote compris.
    Pour chiffrer le barème, poser dans l'ordre : dividende brut D ; prélèvements sociaux 18,6 % × D ; revenu imposable
    0,6 × D − 0,068 × D = 0,532 × D ; impôt = 0,532 × D × t ; net = D − prélèvements sociaux − impôt. Repère pour
    1 000 € de dividende brut, à multiplier ensuite : prélèvements sociaux 186 € ; flat tax : 128 € d'impôt, net 686 € ;
@@ -312,7 +313,7 @@ avant rémunération et impôt sur les sociétés, capital de 1 000 €, céliba
 | --- | --- | --- | --- |
 | Tout en salaire | brut de 73 801,50 € + 26 198,50 € de cotisations patronales | 58 624,08 € | 49 275,58 € |
 | Tout en dividendes | 20 750 € d'impôt sur les sociétés, 100 € de réserve légale, 79 150 € distribués | 64 428,10 € | 58 843,51 € (barème retenu) |
-| Moitié-moitié | 50 000 € de coût de salaire, 8 250 € d'impôt sur les sociétés | 63 152,19 € | 56 125,16 € |
+| Moitié-moitié | 50 000 € de coût de salaire, 8 250 € d'impôt sur les sociétés | 63 152,19 € | 56 272,79 € |
 
 Sur ces seuls chiffres les dividendes laissent plus de net. Mais le salaire ouvre des droits (retraite, protection) que
 les dividendes n'ouvrent pas, et les cotisations patronales non comptées (accident du travail, versement mobilité,
@@ -329,6 +330,7 @@ prévoyance) baissent encore le net du salaire. Un exemple n'est pas une règle 
 | Impôt sur les sociétés | 25 % ; 15 % sur les 42 500 premiers euros par période de douze mois, sous conditions (chiffre d'affaires inférieur ou égal à 10 M€, capital entièrement libéré, détenu en continu à 75 % au moins par des personnes physiques, ou par des sociétés qui ont elles-mêmes 10 M€ de chiffre d'affaires au plus et un capital entièrement libéré, détenu directement et en continu à 75 % au moins par des personnes physiques ; parts de sociétés de capital-risque, fonds de capital investissement et assimilés, sans lien de dépendance, neutralisées) | Code général des impôts, art. 219, I, b (Légifrance, lu le 18/11/2026) ; Service-Public Entreprendre (F23575) ; [BOFiP IS-LIQ-20-10](https://bofip.impots.gouv.fr/bofip/2062-PGP.html), § 120 à 160 (relu le 29/12/2026) |
 | Gérant majoritaire, dividendes | fraction des dividendes **et des intérêts de comptes courants**, additionnés, perçus par le dirigeant, son conjoint ou partenaire de PACS et ses enfants mineurs non émancipés, qui dépasse 10 % de la somme du capital et des primes d'émission **détenus par eux** (au dernier jour de l'exercice précédent) et du solde moyen annuel de leurs comptes courants d'associé ; le texte prévoit aussi un abattement de 26 % sur l'assiette | [Code de la sécurité sociale, art. L136-3, II, 2° et III](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051284498) ; notice Urssaf des revenus 2026, rubrique ZC (lus le 29/12/2026) |
 | Barème de l'impôt sur le revenu (revenus de 2026, déclarés en 2027) | 0 % jusqu'à 11 855 € ; 11 % jusqu'à 30 230 € ; 30 % jusqu'à 86 438 € ; 41 % jusqu'à 185 919 € ; 45 % au-delà, par part | [loi n° 2026-1330 du 30 décembre 2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055398620), art. 2 (CGI, art. 197) |
+| Après le barème (revenus de 2026) | 1. avantage des enfants plafonné à 1 847 € par demi-part au-delà de 2 parts (couple) ou de 1 part (personne seule) ; 4 356 € pour la part entière du premier enfant d'un parent qui vit seul ; 2. décote : 915 € (personne seule) ou 1 513 € (couple) moins 45,25 % de l'impôt du barème ; jamais sur les 12,8 % de la flat tax | même article ; [Service-Public, F34328](https://www.service-public.gouv.fr/particuliers/vosdroits/F34328), lu le 01/01/2027 |
 | Plafond de la Sécurité sociale | 48 060 € en 2026 ; 48 900 € en 2027 | arrêté du 22 décembre 2025 ; [arrêté du 18 novembre 2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159295), lu le 25/12/2026 |
 | Président (ou gérant minoritaire ou égalitaire) assimilé salarié, cotisations patronales 2026 | maladie 13 % (12,93 % pour les périodes d'emploi à compter du 01/01/2027, [décret n° 2026-1364 du 30 décembre 2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055402421), lu le 31/12/2026) ; vieillesse plafonnée 8,55 % (jusqu'au plafond) ; vieillesse déplafonnée 2,11 % ; allocations familiales 5,25 % ; Fnal 0,10 % (moins de 50 salariés, jusqu'au plafond) ; contribution solidarité autonomie 0,30 % ; ni assurance chômage ni réduction générale | [Urssaf, taux de cotisations du secteur privé](https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/taux-cotisations-secteur-prive.html) (mise à jour au 01/01/2026) ; pas de réduction générale pour le dirigeant assimilé salarié : [simulateur de l'Urssaf](https://mon-entreprise.urssaf.fr/simulateurs/sasu) |
 | Assimilé salarié, cotisations salariales 2026 | vieillesse plafonnée 6,90 % (jusqu'au plafond) ; vieillesse déplafonnée 0,40 % ; ni chômage ni maladie | Urssaf, taux du secteur privé (même page) |
@@ -461,7 +463,7 @@ fraction libérée supporte les prélèvements sociaux à la place des cotisatio
 réserve légale, qui monte avec le capital et réduit les dividendes distribués : ne jamais comparer deux enveloppes à capitaux
 différents sans cette séparation ; sans dividendes visés ni enveloppe, l'outil pose la question. Facultatives : `gerant_majoritaire` (indispensable en
 SARL), `impot`, `part_salaire_mixte` (0,5 par défaut), `capital_social`, `reserve_legale_existante`, `taux_reduit_is`,
-`parts_fiscales`, `autres_revenus_imposables_foyer`, `autres_cotisations_patronales_pct`, `cotisations_tns_pct_assiette`, `cotisations_tns_pct_du_net`,
+`parts_fiscales`, `situation_foyer` (`seul`, `couple`, `parent_isole`, `veuf` avec enfant à charge, ou `autre` pour une invalidité ou un ancien combattant, montants alors à confirmer : à donner dès qu'il y a plus d'une part), `autres_revenus_imposables_foyer`, `autres_cotisations_patronales_pct`, `cotisations_tns_pct_assiette`, `cotisations_tns_pct_du_net`,
 `quote_part_foyer_gerant`, `capital_primes_comptes_courants`, `interets_et_autres_dividendes_foyer`. Une entrée non comprise est dite dans la prudence, jamais
 ignorée en silence. Les mêmes noms de faits que la mémoire d'entreprise servent : `forme_juridique`, `impot`.
 
@@ -510,9 +512,9 @@ comparaison ne contient pas.
 
 Le taux global officiel des cotisations du gérant majoritaire en 2026 (les taux officiels par poste sont donnés dans la fiche ; le total n'est qu'un ordre de grandeur non officiel, avec ses sources secondaires) ; le taux d'accident du travail, le versement mobilité, la
 prévoyance et la mutuelle obligatoires, la formation professionnelle et la taxe d'apprentissage ; le montant de la pension
-(seuls les trimestres validés sont comptés) ; les modalités 2026 de l'ACRE et des autres aides de début d'activité ; la décote et le
-plafonnement du quotient familial de l'impôt sur le revenu ; le barème des revenus de 2026 ; les contributions sur les hauts
-revenus ; l'assiette exacte des cotisations sur les dividendes du gérant majoritaire (le texte prévoit un abattement de 26 % sur l'assiette,
+(seuls les trimestres validés sont comptés) ; les modalités 2026 de l'ACRE et des autres aides de début d'activité ; les réductions et
+crédits d'impôt, les demi-parts particulières (invalidité, ancien combattant, enfants majeurs élevés seul : montants dits à confirmer) et les contributions sur les hauts
+revenus ; le barème des revenus de 2027 ; l'assiette exacte des cotisations sur les dividendes du gérant majoritaire (le texte prévoit un abattement de 26 % sur l'assiette,
 son effet est de multiplier chaque taux par 0,74, hors plancher et plafond ; l'abattement fiscal de 40 % ne s'applique pas à cette assiette, Cour de cassation, 21 mars 2024, n° 22-11.587, arrêt rendu pour des cotisations de 2017) ; les règles de décision de la rémunération selon les statuts. Où les trouver : l'Urssaf, le
 simulateur de l'Urssaf, les statuts ou un professionnel pour un enjeu important.
 

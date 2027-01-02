@@ -11,21 +11,21 @@ d'exemple** (45 % de la rémunération nette), non officielle, jamais un taux re
 d'exemple de 45 % de cotisations pour l'indépendant. Micro au barème : 15 360 € de cotisations (25,6 %), abattement de 20 400 €, impôt de
 4 832,25 €, net de 31 807,75 €. Si le revenu fiscal de référence de l'avant-dernière année ne dépasse pas 29 315 € (application en 2026 ; 29 579 € en 2027), le versement libératoire
 (2,2 % du chiffre d'affaires, 1 320 €) porte le net à 35 320 €. Entreprise au réel : 32 151,20 €. EURL tout en salaire : 33 227,06 € ;
-SASU tout en dividendes : 33 903,01 € (8 750 € d'impôt sur les sociétés, 0 € de cotisations mais 8 025,90 € de prélèvements sociaux sur les dividendes). Arbitrage : la micro avec versement libératoire gagne ici tant
+SASU tout en dividendes : 34 265,47 € (8 750 € d'impôt sur les sociétés, 0 € de cotisations mais 8 025,90 € de prélèvements sociaux sur les dividendes). Arbitrage : la micro avec versement libératoire gagne ici tant
 que le chiffre d'affaires reste sous 83 600 € et que le revenu fiscal le permet ; la société ne vaut que si le chiffre d'affaires monte ou
 si l'on veut laisser du bénéfice dedans. Protection et retraite ne sont pas dans le chiffre.
 
 ## Cas 2 : vente avec peu de marge (150 000 € de chiffre d'affaires, 115 000 € de charges)
 
 Micro : 18 450 € de cotisations (12,3 % du chiffre d'affaires, charges ou pas), impôt de 6 002,25 €, net de 10 547,75 €. Entreprise
-individuelle au réel, hypothèse d'exemple de 45 % : cotisations de 10 862,07 € sur le bénéfice de 35 000 €, impôt de 1 351,12 €, net de
-22 786,81 €. Arbitrage : quand les charges sont élevées, le micro paie sur un chiffre d'affaires qui n'est pas du revenu ; le réel, même
+individuelle au réel, hypothèse d'exemple de 45 % : cotisations de 10 862,07 € sur le bénéfice de 35 000 €, impôt de 1 047,51 €, net de
+23 090,43 €. Arbitrage : quand les charges sont élevées, le micro paie sur un chiffre d'affaires qui n'est pas du revenu ; le réel, même
 avec des honoraires de comptable à ajouter, peut laisser plus du double. Toute la décision est dans le rapport charges sur chiffre d'affaires.
 
 ## Cas 3 : versement libératoire ouvert (services BIC à 40 000 €)
 
 40 000 € de chiffre d'affaires, 5 000 € de charges, autres revenus du foyer de 15 000 €, revenu fiscal de référence de 20 000 € pour une
-part. Versement libératoire de 1,7 % : 680 €, contre 3 106,30 € au barème ; cotisations de 8 480 € ; net de 25 840 €. Arbitrage : avec un
+part. Versement libératoire de 1,7 % : 680 €, plus 1 234,03 € d'impôt sur les autres revenus, taxés au taux de l'ensemble, soit 1 914,03 € contre 3 452,25 € au barème ; cotisations de 8 480 € ; net de 24 605,97 €. Arbitrage : avec un
 revenu fiscal de référence de 30 000 €, l'option serait fermée (seuil de 29 315 € pour une part en 2026, 29 579 € en 2027) ; avec deux parts le seuil est de 58 630 € en 2026, 59 158 € en 2027.
 Le revenu fiscal de référence compte, pas le revenu du jour.
 
@@ -55,7 +55,7 @@ est indépendant, avec le taux de cotisations à fournir et les dividendes au-de
 
 100 000 € de bénéfice avant rémunération, capital de 1 000 €, revenu voulu de 30 000 € nets par an avant impôt : l'outil cherche le
 salaire qui donne exactement 30 000 € nets, l'impôt sur les sociétés est de 7 929,09 € sur le reste, et le reste distribué porte le net
-après impôt à 56 138,62 €. Arbitrage : le salaire minimum dicte la retraite et la protection, pas le net ; le reste peut aussi ne pas être
+après impôt à 56 251,40 €. Arbitrage : le salaire minimum dicte la retraite et la protection, pas le net ; le reste peut aussi ne pas être
 distribué (il reste alors dans la société et n'est pas dans le net).
 
 ## Arbitrages à poser à la personne

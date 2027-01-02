@@ -22,13 +22,13 @@ Barème d'un 4 CV : (10 000 × 0,340) + 1 330 = 4 730 €. Majoration de 20 % po
 
 ## 3. Un repas de 25 € au restaurant, avec et sans justificatif
 
-Salarié en déplacement professionnel, contraint de manger au restaurant : limite de 21,40 €. Sans justificatif : 21,40 € exonérés, 3,60 € requalifiés. Avec le ticket : 25 € exonérés (la dépense réelle), rien de requalifié.
+Salarié en déplacement professionnel, contraint de manger au restaurant. Repas de 2026, limite de 21,40 € : sans justificatif, 21,40 € exonérés, 3,60 € requalifiés. Repas de 2027, limite de 21,80 € : 21,80 € exonérés, 3,20 € requalifiés. Avec le ticket : 25 € exonérés (la dépense réelle), rien de requalifié.
 Président de SAS ou de SASU, au titre de son mandat : 0 € exonéré sans justificatif, 25 € avec le ticket.
 TVA contenue à 10 % : 25 × 10 / 110 = 2,27 € ; récupérable seulement avec une facture ou une note au nom de l'entreprise, pas avec le seul ticket de carte bancaire.
 
 ## 4. Une nuit à Paris, 120 €, au 5e mois du séjour
 
-Salarié en grand déplacement (au moins 50 km et 1 h 30 de transport en commun, à confirmer). Limite de la nuit à Paris du 4e au 24e mois : 65,10 €. Sans justificatif : 65,10 € exonérés, 54,90 € requalifiés.
+Salarié en grand déplacement (au moins 50 km et 1 h 30 de transport en commun, à confirmer). Limite de la nuit à Paris du 4e au 24e mois, en 2026 : 65,10 € (66,20 € en 2027). Sans justificatif : 65,10 € exonérés, 54,90 € requalifiés.
 TVA contenue à 10 % : 10,91 €, non récupérable (hébergement du personnel). Avec un justificatif, 120 € seraient exonérés. Président de SAS ou de SASU, au titre de son mandat : 0 € exonéré sans justificatif, 120 € avec.
 
 ## 5. Le carburant d'un véhicule de l'entreprise : 120 € TTC de gazole

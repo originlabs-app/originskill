@@ -27,5 +27,5 @@ Elle ne juge pas qu'un déplacement est professionnel, ne vérifie pas les 50 km
 
 ## Limite assumée
 
-Les valeurs sont celles de 2026 (limites de l'Urssaf) et du barème des dépenses de 2025. Un frais daté d'une autre année n'est pas calculé ; une revalorisation du barème ou de nouvelles limites changeraient les
+Les valeurs sont celles de 2026 et de 2027 (limites de l'Urssaf, selon la date de chaque dépense) et du barème des dépenses de 2025. Un frais daté d'une autre année n'est pas calculé ; une revalorisation du barème ou de nouvelles limites changeraient les
 chiffres : la réponse le dit dans `prudence` quand elle le sait.

@@ -95,7 +95,7 @@ Il faut un compte OriginSkill gratuit.
 
 ## Les 114 skills, par métier
 
-Les règles datées s’étendent du 26/06/2026 au 01/01/2027.
+Les règles datées s’étendent du 26/06/2026 au 02/01/2027.
 
 ### Fiscalité : TVA, impôt sur les sociétés, CFE
 

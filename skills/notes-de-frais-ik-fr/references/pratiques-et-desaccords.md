@@ -19,8 +19,8 @@ le 29/11/2026 : seul le sens général de chaque page est repris, aucune phrase 
    ne choisit pas à la place de la personne. Pour un dirigeant non salarié, elle ne calcule aucune exonération.
 2. **Indemnités kilométriques ou frais réels du véhicule.** Les pages de cabinets relevées posent la question et penchent, selon le résultat de recherche, vers les indemnités kilométriques quand le kilométrage
    monte ; aucune n'est relue. La fiche propose la comparaison chiffrée (méthode 2) et ne dit pas de règle générale.
-3. **Les montants eux-mêmes.** Les pages de vulgarisation divergent parfois sur un chiffre (la nuit hors Paris : 56,80 € ou 56,10 € ; un plafond de « repas déductible » de 15,90 € cité pour les indépendants sans source
-   claire). La fiche ne retient que les valeurs que plusieurs résultats concordent à donner et dont les abattements se recoupent, le dit, et renvoie à la page officielle de l'Urssaf.
+3. **Les montants eux-mêmes.** Les pages de vulgarisation divergent parfois sur un chiffre (un plafond de « repas déductible » de 15,90 € cité pour les indépendants sans source
+   claire) ou gardent celui de l'année d'avant. La fiche ne retient que les montants lus sur la page officielle de l'Urssaf, avec l'année de la dépense.
 
 Ce sur quoi les résultats de recherche s'accordent : récupérer systématiquement les pièces justificatives de chaque frais. La fiche suit cet accord : justificatif demandé en premier.
 

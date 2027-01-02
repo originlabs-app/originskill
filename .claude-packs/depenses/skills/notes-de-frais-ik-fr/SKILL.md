@@ -4,7 +4,7 @@ description: "Rembourser des notes de frais et des kilomètres. Méthode profess
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 09/10/2026 et le 31/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Kilomètres, repas, hôtel, péages : le compte gratuit calcule ligne par ligne la part exonérée de cotisations, la TVA à récupérer et ce qui dépasse.
+> **Version gratuite : règles datées entre le 09/10/2026 et le 01/01/2027.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date. Kilomètres, repas, hôtel, péages : le compte gratuit calcule ligne par ligne la part exonérée de cotisations, la TVA à récupérer et ce qui dépasse.
 
 # Avant de lire ce qui suit
 
@@ -36,16 +36,16 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Kilomètres déjà faits dans l'année par le véhicule : 1 200 km en 5 CV thermique valent 763,20 € sous 5 000 km, 428,40 € en deuxième tranche, 512,40 € au-delà de 20 000 km.
 - Domicile-travail, salarié contraint d'utiliser son véhicule : indemnités kilométriques ou prime carburant ou recharge possibles.
 - Domicile-travail en voiture par convenance personnelle : indemnités kilométriques non exonérées.
-- Repas et nuits de 2027 : limites non parues au 27/12/2026 ; rembourser la dépense réelle sur justificatif, sans reprendre les forfaits de 2026.
-- Repas en déplacement, restaurant imposé : forfait de 21,40 € en 2026.
-- Repas en déplacement, sans retour possible ni restaurant imposé : forfait de 10,40 € en 2026.
-- Repas sur le lieu de travail, imposé par les horaires ou l'organisation : forfait de 7,50 € en 2026.
+- La date de la dépense choisit le forfait, pas celle du remboursement : un repas du 31 décembre 2026 payé en janvier garde celui de 2026.
+- Repas en déplacement, restaurant imposé : forfait de 21,80 € en 2027, 21,40 € en 2026.
+- Repas en déplacement, sans retour possible ni restaurant imposé : forfait de 10,60 € en 2027, 10,40 € en 2026.
+- Repas sur le lieu de travail, imposé par les horaires ou l'organisation : forfait de 7,60 € en 2027, 7,50 € en 2026.
 - Entreprise en franchise en base : aucune TVA récupérable.
 - Véhicule de l'entreprise : pas d'indemnité kilométrique, carburant remboursé au réel.
 - Grand déplacement : présumé à 50 km au moins du domicile (aller), sans transport en commun en moins de 1 h 30.
 - Sous 50 km ou 1 h 30, retour du soir empêché de fait : grand déplacement aussi, à prouver.
-- Nuit de grand déplacement à Paris ou petite couronne : forfait de 76,60 € en 2026 les trois premiers mois.
-- Même lieu du 4e au 24e mois : forfaits réduits de 15 %, soit 65,10 € pour une nuit à 76,60 €.
+- Nuit de grand déplacement à Paris ou petite couronne : forfait de 77,90 € en 2027, 76,60 € en 2026, les trois premiers mois.
+- Même lieu du 4e au 24e mois : forfaits réduits de 15 %, soit 66,20 € pour une nuit de 2027 à 77,90 €.
 
 ## Ce qui vient de changer
 - Prime sans cotisations, par an et par salarié : 1 000 € au total si versée jusqu'au 31 décembre 2026 ; en 2027, 1 000 € pour le carburant et 600 € pour la recharge et les mobilités durables.
@@ -134,8 +134,8 @@ Chaque fait absent oblige le calcul à retenir une hypothèse, qui peut changer 
 | Indemnité réellement versée (par kilomètre ou au total) | Sans elle, l'indemnité est supposée égale au barème et rien ne dépasse |
 | Pour chaque frais : nature, montant TTC, taux de TVA, date | Le plafond et la TVA en dépendent |
 | Justificatif (ticket, facture) de chaque frais | Avec lui, le remboursement réel est exonéré à hauteur de la dépense ; sans lui, seul le plafond forfaitaire l'est, et pour un salarié seulement : rien pour un président ou dirigeant de SAS ou de SASU au titre de son mandat |
-| Repas : au restaurant par contrainte, hors restaurant, sur le lieu de travail, en grand déplacement | Le plafond est de 21,40 €, 10,40 €, 7,50 € ou dégressif |
-| Hébergement : Paris et petite couronne ou non, rang du mois de séjour | Le plafond de la nuit en dépend |
+| Repas : au restaurant par contrainte, hors restaurant, sur le lieu de travail, en grand déplacement | Le plafond est de 21,80 €, 10,60 €, 7,60 € en 2027 (21,40 €, 10,40 €, 7,50 € en 2026), ou dégressif |
+| Hébergement : Paris et petite couronne ou non ; depuis combien de temps dure la mission au même endroit | Le plafond en dépend. Durée non dite : l'outil retient les trois premiers mois, à confirmer, et la demande |
 | Facture, note ou reçu au nom de l'entreprise avec la TVA | Condition de la TVA récupérable ; un ticket de carte bancaire seul ne suffit pas |
 | Régime de TVA de l'entreprise (franchise en base ou non) | En franchise en base, aucune TVA n'est récupérable |
 | Mois de paie et effectif | Pour dater le paiement des cotisations sur la part requalifiée |
@@ -158,9 +158,9 @@ Chaque fait absent oblige le calcul à retenir une hypothèse, qui peut changer 
    une convention collective, un contrat ou un usage plus favorables : ne jamais écrire « si vous versez moins, vous ne risquez rien ». Dire de lire la convention collective applicable.
 6. **Frais réels sur justificatifs : exonérés sous conditions.** L'exonération du montant réel suppose que les conditions du déplacement soient réunies (déplacement empêchant de rentrer, dépense engagée dans l'intérêt de l'entreprise,
    justificatif, montant non supérieur à la dépense). Hors de ces conditions, le montant réel n'est pas exonéré.
-7. **Le forfait repas se choisit sur la situation réelle.** Chaque limite suppose sa condition (tableau des repas plus bas). Ne pas retenir 10,40 € par défaut : poser la question « où le salarié déjeune-t-il, et pouvait-il rentrer ou
+7. **Le forfait repas se choisit sur la situation réelle.** Chaque limite suppose sa condition (tableau des repas plus bas). Ne pas retenir la limite hors restaurant par défaut : poser la question « où le salarié déjeune-t-il, et pouvait-il rentrer ou
    déjeuner sur place ? ». Si le montant versé dépasse la limite, la différence, par repas, est l'assiette réintégrée, sauf dépense réelle plus élevée et prouvée ; les cotisations qui s'y appliquent dépendent de taux que la fiche ne donne pas, à lire sur urssaf.fr, sans fourchette inventée.
-8. **Question « quelque chose a-t-il changé ? ».** État des postes en 2026 : barème kilométrique du secteur privé (inchangé), plafonds de repas (relevés au 1er janvier 2026), grand déplacement, et une mesure qui ne concerne pas
+8. **Question « quelque chose a-t-il changé ? ».** État des postes : barème kilométrique du secteur privé (inchangé en 2026, celui de 2027 non paru au 01/01/2027), plafonds de repas et de grand déplacement (relevés au 1er janvier 2026, puis au 1er janvier 2027), et une mesure qui ne concerne pas
    l'interlocuteur (la hausse temporaire de 3,2 % des indemnités kilométriques vise les seuls personnels de l'État, du 1er juin au 31 décembre 2026 : service-public.gouv.fr, A18943, lu le 18/11/2026).
 9. **Question sur les kilomètres d'avant.** Les kilomètres déjà parcourus ne changent le calcul que si la distance donnée ne couvre pas l'année entière. Une distance annuelle donnée suffit.
 
@@ -201,28 +201,30 @@ Les voitures thermiques, à hydrogène et hybrides suivent le même tableau ; se
 assurance, carburant) : on ne rembourse pas le carburant en plus ; péages et stationnement restent remboursables au réel sur justificatif (BOFiP
 BOI-BAREME-000001, version du 20/07/2023, lue le 29/11/2026 ; service-public.gouv.fr, A14686, lu le 29/11/2026). Un barème revalorisé pour les dépenses de 2026 ne serait publié qu'après l'année : à surveiller.
 
-**Les limites d'exonération 2026 pour les frais de repas** (relevées au 1er janvier 2026 ; entreprendre.service-public.gouv.fr, A17991, publiée le 06/01/2026, lue le 18/11/2026) :
+**Les limites d'exonération pour les frais de repas, selon la date de la dépense** (2026 : entreprendre.service-public.gouv.fr, A17991, publiée le 06/01/2026, lue le 18/11/2026 ; 2027 : [Urssaf, frais professionnels](https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/frais-professionnels.html), page mise à jour et lue le 01/01/2027) :
 
-| Situation du salarié | Limite par repas |
-| --- | --- |
-| Restauration sur le lieu de travail : dépenses supplémentaires causées par des conditions particulières d'organisation ou d'horaires de travail | 7,50 € (7,40 € en 2025) |
-| Collation hors des locaux de l'entreprise : salarié en déplacement ou sur un chantier, ne pouvant rejoindre sa résidence ou son lieu de travail pour le repas et non contraint de prendre son repas au restaurant | 10,40 € (10,30 € en 2025) |
-| Repas au restaurant : salarié en déplacement professionnel, empêché de rejoindre sa résidence ou son lieu habituel de travail, contraint de manger au restaurant | 21,40 € (21,10 € en 2025) |
+| Situation du salarié | Repas de 2026 | Repas de 2027 |
+| --- | --- | --- |
+| Restauration sur le lieu de travail : dépenses supplémentaires causées par des conditions particulières d'organisation ou d'horaires de travail | 7,50 € | 7,60 € |
+| Collation hors des locaux de l'entreprise : salarié en déplacement ou sur un chantier, ne pouvant rejoindre sa résidence ou son lieu de travail pour le repas et non contraint de prendre son repas au restaurant | 10,40 € | 10,60 € |
+| Repas au restaurant : salarié en déplacement professionnel, empêché de rejoindre sa résidence ou son lieu habituel de travail, contraint de manger au restaurant | 21,40 € | 21,80 € |
 
-Le plafond de 21,10 € est celui de 2025 : toute réponse qui l'emploie pour 2026 est périmée. Chaque plafond suppose sa condition : si elle n'est pas réunie, le plafond ne couvre pas ce repas (à confirmer sur urssaf.fr).
+C'est la date du repas qui compte, pas celle du remboursement : un repas du 31 décembre 2026 remboursé en janvier garde la limite de 2026, et une note à cheval prend les deux. Les limites de 7,40 €, 10,30 € et 21,10 € sont celles de 2025 : une réponse qui les emploie pour 2026 ou 2027 est périmée. Chaque plafond suppose sa condition : si elle n'est pas réunie, le plafond ne couvre pas ce repas (à confirmer sur urssaf.fr).
 
 **Le grand déplacement.** Il suppose que le salarié ne puisse pas rentrer chaque jour. C'est présumé si le lieu de travail est à au moins 50 km de sa résidence (aller) et
 si les transports en commun ne permettent pas le trajet en moins de 1 h 30. Ce n'est pas un minimum : sous ces seuils, le salarié empêché de rentrer le soir par les circonstances est aussi en grand déplacement, à l'employeur d'en garder la preuve ([arrêté du 04/09/2025](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052198430), art. 5, lu le 29/12/2026). Limites par repas et par
-nuit (logement et petit déjeuner) en métropole, 2026, dégressives selon le mois du séjour sur le même lieu (15 % de moins du 4e au 24e mois, 30 % à partir du 25e mois) :
+nuit (logement et petit déjeuner) en métropole, dégressives selon le mois du séjour sur le même lieu (15 % de moins du 4e au 24e mois, 30 % à partir du 25e mois) :
 
 | | 3 premiers mois | 4e au 24e mois | 25e au 60e mois ; du 61e au 72e, non acquis : textes divergents, voir sous le tableau |
 | --- | --- | --- | --- |
-| Repas | 21,40 € | 18,20 € | 15,00 € |
-| Nuit à Paris, Hauts-de-Seine, Seine-Saint-Denis, Val-de-Marne | 76,60 € | 65,10 € | 53,60 € |
-| Nuit dans les autres départements | 56,80 € | 48,30 € | 39,80 € |
+| Repas de 2026 | 21,40 € | 18,20 € | 15,00 € |
+| Repas de 2027 | 21,80 € | 18,50 € | 15,30 € |
+| Nuit de 2026 à Paris, Hauts-de-Seine, Seine-Saint-Denis, Val-de-Marne | 76,60 € | 65,10 € | 53,60 € |
+| Nuit de 2027 à Paris, Hauts-de-Seine, Seine-Saint-Denis, Val-de-Marne | 77,90 € | 66,20 € | 54,50 € |
+| Nuit de 2026 dans les autres départements | 56,80 € | 48,30 € | 39,80 € |
+| Nuit de 2027 dans les autres départements | 57,80 € | 49,10 € | 40,50 € |
 
-Du 61e au 72e mois, les textes officiels divergent : l'arrêté du 4 septembre 2025 (art. 5, II) arrête l'exonération au 60e mois ; le Bulletin officiel de la sécurité sociale (frais professionnels, § 1300) l'ouvre pendant six ans et l'Urssaf publie un montant jusqu'au 72e mois (lus le 22/12/2026). Ne pas l'annoncer comme acquise : demander une réponse écrite à l'Urssaf, ou rembourser au réel sur justificatifs. Au-delà de 72 mois, plus de forfait : l'outil dit « à confirmer ». Le montant de la nuit hors Paris diffère selon les pages relevées
-(56,80 € ou 56,10 €) : 56,80 € est retenu car ses deux abattements concordent ; lire le montant sur la page Urssaf avant d'agir.
+Du 61e au 72e mois, les textes officiels divergent : l'arrêté du 4 septembre 2025 (art. 5, II) arrête l'exonération au 60e mois ; le Bulletin officiel de la sécurité sociale (frais professionnels, § 1300) l'ouvre pendant six ans et l'Urssaf publie un montant jusqu'au 72e mois (lus le 22/12/2026). Ne pas l'annoncer comme acquise : demander une réponse écrite à l'Urssaf, ou rembourser au réel sur justificatifs. L'outil laisse donc ce forfait « à confirmer » du 61e au 72e mois ; seul ce qui dépasse la limite publiée est réintégré. Au-delà de 72 mois, plus de forfait : l'outil dit aussi « à confirmer ». Montants de 2027 : page de l'Urssaf mise à jour et lue le 01/01/2027. Ce jour-là, le Bulletin officiel de la sécurité sociale affichait encore ceux de 2026.
 
 **Justificatif ou forfait.** Un remboursement de frais réels sur justificatifs (repas, nuit, péage, stationnement, carburant d'un véhicule de l'entreprise),
 engagé dans l'intérêt de l'entreprise et dans les conditions du déplacement, est exonéré pour son montant réel, sans plafond forfaitaire ; il ne l'est pas si ces conditions manquent. Sans justificatif de la dépense, seul le plafond forfaitaire est exonéré, si les circonstances du déplacement sont établies ([BOFiP, BOI-RSA-CHAMP-20-50-10-20, § 20 et 40](https://bofip.impots.gouv.fr/doctrine/BOI-RSA-CHAMP-20-50-10-20), version du 26/06/2020, lu le 25/12/2026), et la suite est
@@ -288,7 +290,7 @@ Détail : [Pratiques de notes de frais et désaccords](references/pratiques-et-d
 - **Compter de la TVA récupérable sans facture au nom de l'entreprise**, ou dans une entreprise en franchise en base.
 - **Oublier que le grand déplacement a ses conditions** (présumé à 50 km et 1 h 30, à prouver en dessous) et qu'il est dégressif après le 3e mois.
 - **Appliquer les limites des salariés à un dirigeant non salarié**, ou accorder un forfait de repas ou de nuit à un président de SAS ou SASU au titre de son mandat.
-- **Utiliser le barème d'une autre année.** Les valeurs de la fiche sont celles de 2026 (repas, nuits) et du barème des dépenses de 2025. Pour un repas ou une nuit de 2027, les limites de l'Urssaf n'étaient pas parues au 27/12/2026 : ne pas reprendre celles de 2026, rembourser la dépense réelle sur justificatif, ou lire la limite de l'année sur urssaf.fr.
+- **Utiliser le barème d'une autre année.** Les limites de repas et de nuit de la fiche valent pour les dépenses de 2026 et de 2027, chacune avec sa colonne ou sa ligne ; pour une autre année, rembourser la dépense réelle sur justificatif, ou lire la limite de l'année sur urssaf.fr. Le barème kilométrique est celui des dépenses de 2025 : aucun barème propre à 2027 n'était paru au 01/01/2027, le dire pour des kilomètres de 2027. Un dépassement calculé sur eux reste provisoire : ni réintégration ni date de paiement fermes avant la parution.
 - **Prendre la revalorisation de 3,2 % des agents de l'État pour une règle générale** : elle ne vise pas les salariés du privé.
 - **Croire que le barème forfaitaire dispense de prouver les déplacements, ou jeter les justificatifs trop tôt** (remesure du 02/12/2026). Le forfait dispense de justifier la dépense réelle, pas le déplacement : la réalité du trajet professionnel et les kilomètres se prouvent (règle de réponse 4 ci-dessus), sinon l'indemnité est réintégrée. Conserver le relevé des trajets et les pièces au moins six ans : pour l'Urssaf, à compter de leur établissement (CSS L243-16, version du 23/12/2018) ; pour le fisc, six ans à compter de la dernière opération inscrite sur un registre ou de l'établissement de la pièce (LPF L102 B, version en vigueur au 02/12/2026), porté à **dix ans** pour les pièces dont le délai expire après le 01/01/2027 (version à venir du même article, lue sur Légifrance le 02/12/2026). Les pièces comptables se gardent déjà dix ans (C. com. L123-22, lu le 22/12/2026) : conseiller dix ans pour tout.
 - **Trancher le cas d'un salarié qui roule avec sa voiture sans savoir si le trajet est professionnel ou domicile-travail** (remesure du 03/12/2026). La nature des trajets décide des règles applicables. Un déplacement professionnel ouvre les indemnités kilométriques au barème. Le trajet domicile-travail suit d'autres conditions : lorsque le salarié est contraint d'utiliser son véhicule, l'employeur peut lui verser soit une prime carburant ou recharge, soit des indemnités kilométriques (BOSS, frais professionnels, § 820, version au 01/01/2026, lu le 03/12/2026). La prime est facultative (C. trav. L3261-3), fixée par accord ou, à défaut, par décision de l'employeur (L3261-4), selon les mêmes modalités pour tous les salariés éligibles et en fonction de la distance (R3261-11). En droit commun, elle est réservée aux salariés remplissant les conditions de L3261-3 et ne se cumule pas avec la prise en charge de l'abonnement de transport public. **Pour les sommes versées jusqu'au 31/12/2026**, ces conditions d'éligibilité sont assouplies et ce non-cumul est suspendu, pour le carburant comme pour la recharge électrique (BOSS, communiqué du 30/10/2026) ; la loi de finances pour 2027 écarte ces conditions et ce non-cumul pour 2026 et 2027 (art. 2, III, B). Exonération de cotisations et contributions sociales en droit commun : 600 € par an et par salarié au total pour le carburant, la recharge électrique et le forfait mobilités durables, dont 300 € au plus pour le carburant ; 900 € (ou la part de l'abonnement remboursée par l'employeur, si elle est plus élevée ; jamais le prix de l'abonnement) en cas de cumul du forfait mobilités durables avec l'abonnement de transport public. Pour les sommes versées jusqu'au 31/12/2026, ces montants sont portés à **1 000 €** (décret n° 2026-974 du 20/10/2026, art. 2) ; le plafond est annuel, sans prorata, et les sommes déjà versées en 2026 comptent (BOSS, 30/10/2026). **Du 01/01 au 31/12/2027**, l'exonération de cotisations est de **1 000 € pour le carburant** et de **600 € pour la recharge électrique et le forfait mobilités durables** ([décret n° 2026-1363 du 30 décembre 2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055402406), lu le 31/12/2026). Pour l'impôt sur le revenu, la loi de finances pour 2027 retient les mêmes 1 000 € et 600 € pour 2026 et 2027 (CGI, art. 81, 19° ter b ; [loi n° 2026-1330 du 30 décembre 2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055398620), art. 2, lue le 31/12/2026). Exemple : 900 € de carburant versés en 2027 sont exonérés en entier ; 900 € de recharge le sont à hauteur de 600 €. Ne jamais dire qu'une somme domicile-travail est « impossible » sans avoir présenté ces deux voies.
@@ -326,7 +328,7 @@ Une entrée non comprise est dite dans `manquant`, jamais ignorée en silence ; 
 Lire la réponse : `resultat.reponse` porte la synthèse en quelques phrases ; `synthese` donne le total remboursé, le total non soumis à cotisations, le total requalifié, le reste à confirmer et la TVA ;
 `indemnites_kilometriques_par_vehicule_et_annee` le bilan annuel de chaque véhicule (formule, barème, indemnité versée, exonéré, requalifié) ; `deplacements` la part de chaque déplacement ; `frais` chaque frais avec son plafond,
 ses montants avec et sans justificatif et sa TVA ; `regularisation_cotisations` la date limite de paiement ; `hypotheses` ce qui a été retenu faute de fait ; `questions` et `question_decisive` ce qu'il faut demander.
-Chaque appel répond sous la forme unique `resultat` / `regles` / `manquant` / `prudence` / `garanti`. Conventions dites par l'outil : barème sur l'année civile et par véhicule, limites de 2026 jamais appliquées à une dépense d'une autre année,
+Chaque appel répond sous la forme unique `resultat` / `regles` / `manquant` / `prudence` / `garanti`. Conventions dites par l'outil : barème sur l'année civile et par véhicule, limites de repas et de nuit prises à l'année de chaque dépense (2026 ou 2027), jamais appliquées à une dépense d'une autre année,
 indemnité versée égale au barème sauf indication, aucun impôt sur le revenu calculé.
 
 L'outil calcule et range ; il ne rédige rien, ne juge pas la réalité professionnelle d'un déplacement et ne décide pas à la place de la personne ni de son expert-comptable.
@@ -362,7 +364,7 @@ partir des résultats du calcul, avec les hypothèses en légende ; il ne préte
 
 ## Ce qui n'est pas relevé
 
-Le montant des cotisations et de la CSG-CRDS sur la part requalifiée ; le calcul de l'impôt sur le revenu et l'option pour les frais réels d'un salarié ; les limites d'exonération des années autres que 2026 (un repas ou une nuit d'une autre année
+Le montant des cotisations et de la CSG-CRDS sur la part requalifiée ; le calcul de l'impôt sur le revenu et l'option pour les frais réels d'un salarié ; les limites d'exonération des années autres que 2026 et 2027 (un repas ou une nuit d'une autre année
 est compté pour sa dépense réelle s'il est justifié, reste à confirmer sans justificatif pour un salarié, et n'est pas exonéré sans justificatif pour un dirigeant au titre de son mandat) ; le barème revalorisé des dépenses de 2026 ; les frais des indépendants (repas, forfaits) ; les forfaits et indemnités hors métropole ; l'indemnité kilométrique vélo ; les conditions du forfait mobilités durables ; le calcul des trajets domicile-travail par l'outil (la fiche n'en donne que les voies, les conditions et les plafonds, dans ses pièges, remesure du 03/12/2026) ; les frais de représentation, cadeaux et avantages en nature (véhicule de société, carte carburant) ; les conditions propres à une convention collective. Chacun se cherche sur la page Urssaf, dans le texte officiel ou auprès d'un professionnel.
 
 ## Annexes

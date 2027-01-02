@@ -1144,6 +1144,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Boss, Allègements généraux, § 140 (contrat de travail exigé) <https://boss.gouv.fr/portail/accueil/exonerations/allegements-generaux.html>, relevée le 30/12/2026
 - Bulletin officiel de la sécurité sociale (Boss), Allègements généraux, Réduction générale dégressive unique (version en vigueur au 01/08/2026, §§ 10, 160, 210 et 670) et actualité du Boss du 01/12/2026 (revalorisation du SMIC) <https://boss.gouv.fr/portail/accueil/allegements-et-exonerations/allegements-generaux.html>, relevée le 04/12/2026
 - Bulletin officiel de la sécurité sociale (Boss), Avantages en nature, chapitre 4 : mise à disposition d'un véhicule <https://boss.gouv.fr/portail/accueil/autres-elements-de-remuneration/avantages-en-nature.html>, relevée le 27/12/2026
+- Bulletin officiel des finances publiques, BOI-RSA-BASE-30-10-20, paragraphes 200 à 300 <https://bofip.impots.gouv.fr/bofip/5956-PGP.html/identifiant=BOI-RSA-BASE-30-10-20-20260810>, relevée le 02/01/2027
 - Code de la sécurité sociale, art. L130-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051287151>, relevée le 29/12/2026
 - Code de la sécurité sociale, art. L242-1 (assiette des cotisations : rémunérations versées au salarié) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053282401>, relevée le 22/12/2026
 - Code de la sécurité sociale, art. L311-3, 23° (président de SAS) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053151645>, relevée le 30/12/2026
@@ -1159,6 +1160,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Code du travail, article R3262-10 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046346263>, relevée le 27/12/2026
 - Code du travail, article R3262-5 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000028699414>, relevée le 27/12/2026
 - Code général des impôts, article 54 bis <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044873799>, relevée le 27/12/2026
+- Code général des impôts, article 83, 1° quater <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054373766>, relevée le 02/01/2027
 - Cour de cassation, chambre sociale, 2 mars 1994, n° 89-45.881 <https://www.legifrance.gouv.fr/juri/id/JURITEXT000007032288>, relevée le 29/12/2026
 - Décret n° 2026-1037 du 6 novembre 2026 (réduction générale, branches dont le minimum est sous le SMIC) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055075486>, relevée le 28/12/2026
 - Décret n° 2026-1082 du 25 novembre 2026 portant relèvement du salaire minimum de croissance (12,51 € brut de l'heure et 1 897,35 € pour 35 heures par semaine à compter du 1er décembre 2026 ; minimum garanti de 4,39 €) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055143987>, relevée le 29/11/2026
@@ -1179,10 +1181,11 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Service-Public, bulletin de paie (F559) <https://www.service-public.gouv.fr/particuliers/vosdroits/F559>, relevée le 04/12/2026
 - Unédic, Affiliation au régime d'assurance chômage (président de SAS) <https://www.unedic.org/la-reglementation/fiches-thematiques/affiliation-au-regime-dassurance-chomage>, relevée le 30/12/2026
 - Urssaf, Assurance chômage et AGS <https://www.urssaf.fr/accueil/employeur/cotisations/liste-cotisations/assurance-chomage-ags.html>, relevée le 30/12/2026
-- Urssaf, Avantages en nature : taux et barèmes 2026 <https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/avantages-en-nature.html>, relevée le 27/12/2026
+- Urssaf, Avantages en nature : taux et barèmes 2026 et 2027 <https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/avantages-en-nature.html>, relevée le 01/01/2027
 - Urssaf, Contributions à la formation professionnelle (mandataires sociaux) <https://www.urssaf.fr/accueil/employeur/cotisations/liste-cotisations/formation-professionnelle.html>, relevée le 30/12/2026
 - Urssaf, La réduction générale dégressive unique (conditions : rémunération inférieure à 3 Smic applicable au 1er janvier 2026, soit 2,9293 Smic applicable au 1er juin 2026) <https://www.urssaf.fr/accueil/employeur/beneficier-exonerations/reduction-generale-cotisation.html>, relevée le 04/12/2026
 - Urssaf, Taux de cotisations du secteur privé 2026 <https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/taux-cotisations-secteur-prive.html>, relevée le 22/12/2026
+- Urssaf, Taux de cotisations du secteur privé en 2027 <https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/taux-cotisations-secteur-prive.html>, relevée le 01/01/2027
 
 ## Préparer et traverser un contrôle fiscal (`controle-fiscal-fr`)
 
@@ -2543,6 +2546,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Service-Public, Impôts 2026 - Frais professionnels : les barèmes kilométriques 2026 sont disponibles (A14686) <https://www.service-public.gouv.fr/particuliers/actualites/A14686>, relevée le 29/11/2026
 - Socic : Indemnités kilométriques ou frais réels, quelle stratégie fiscale pour votre véhicule pro ? <https://www.socic.fr/ressources-comptabilite/articles/indemnites-kilometriques-ou-frais-reels>, relevée le 29/11/2026
 - Urssaf : Déclarer en DSN (dates limites et report au jour ouvrable suivant) <https://www.urssaf.fr/accueil/employeur/gerer-entreprise/declaration-sociale-nominative.html>, relevée le 22/12/2026
+- Urssaf, Frais professionnels : limites d'exonération au 1er janvier 2027 (repas, grand déplacement) <https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/frais-professionnels.html>, relevée le 01/01/2027
 - Urssaf, Frais professionnels : valeurs 2026 des limites d'exonération des allocations forfaitaires <https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/frais-professionnels.html>, relevée le 22/12/2026
 - Urssaf, Indemnités kilométriques <https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/indemnites-kilometriques.html>, relevée le 22/12/2026
 - Urssaf, Les frais professionnels (employeur) <https://www.urssaf.fr/accueil/employeur/beneficier-exonerations/frais-professionnels.html>, relevée le 22/12/2026
@@ -3342,6 +3346,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Service-Public Entreprendre, F37383 et F36613 <https://entreprendre.service-public.gouv.fr/vosdroits/F37383>, relevée le 25/12/2026
 - Service-Public, Durée d'assurance retraite du salarié du secteur privé (fiche F1761) <https://www.service-public.gouv.fr/particuliers/vosdroits/F1761>, relevée le 22/12/2026
 - Service-Public, F13243 : cumul emploi-retraite du salarié (vérifiée le 12/11/2026) <https://www.service-public.gouv.fr/particuliers/vosdroits/F13243>, relevée le 29/12/2026
+- Service-Public, F34328 : impôt sur le revenu, calcul de l'impôt (vérifiée le 01/01/2027) <https://www.service-public.gouv.fr/particuliers/vosdroits/F34328>, relevée le 01/01/2027
 - Service-Public, actualité A15386, plafond de la Sécurité sociale 2027 <https://www.service-public.gouv.fr/particuliers/actualites/A15386>, relevée le 25/12/2026
 - Simulateur de revenus pour dirigeant de SAS(U) (mon-entreprise.urssaf.fr) <https://mon-entreprise.urssaf.fr/simulateurs/sasu>, relevée le 22/12/2026
 - Sénat, réponse à la question écrite n° 08705, JO Sénat du 15 juillet 2021 <https://www.senat.fr/questions/base/2019/qSEQ190208705.html>, relevée le 25/12/2026
@@ -3861,6 +3866,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Service-Public Entreprendre F36613, création d'entreprise et allocation chômage <https://entreprendre.service-public.gouv.fr/vosdroits/F36613>, relevée le 25/12/2026
 - Service-Public Entreprendre, F39451 : hébergement touristique (vérifiée le 06/11/2026) <https://entreprendre.service-public.gouv.fr/vosdroits/F39451>, relevée le 29/12/2026
 - Service-Public, F1648 : cumul d’activités de l’agent public (vérifiée le 31/10/2026) <https://www.service-public.gouv.fr/particuliers/vosdroits/F1648>, relevée le 29/12/2026
+- Service-Public, F34328 : impôt sur le revenu, calcul de l'impôt (vérifiée le 01/01/2027) <https://www.service-public.gouv.fr/particuliers/vosdroits/F34328>, relevée le 01/01/2027
 - Sénat, rapport général n° 156 (2026-2027), tome III, annexe 32, mission Travail, emploi et administration des ministères sociaux <https://www.senat.fr/rap/l26-156-332/l26-156-332_mono.html>, relevée le 25/12/2026
 - Taux de cotisations - Artisan, commerçant et profession libérale non réglementée (Urssaf) <https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/taux-cotisations-ac-plnr.html>, relevée le 29/11/2026
 - Un artiste peut-il être micro-entrepreneur ? (Service-Public Entreprendre F22428, vérifié le 01/06/2026) <https://entreprendre.service-public.gouv.fr/vosdroits/F22428>, relevée le 25/12/2026
